@@ -1,0 +1,4991 @@
+{
+  "by_phase": {
+    "groups": {
+      "original": {
+        "coverage": {
+          "all": {
+            "n": 181,
+            "over": {
+              "planning": 0,
+              "return_path": 3,
+              "service": 1,
+              "total": 1
+            },
+            "rate": {
+              "planning": 0.0,
+              "return_path": 0.016574585635359115,
+              "service": 0.0055248618784530384,
+              "total": 0.0055248618784530384
+            }
+          },
+          "per_size": {
+            "1": {
+              "n": 30,
+              "over": {
+                "planning": 0,
+                "return_path": 0,
+                "service": 1,
+                "total": 1
+              },
+              "rate": {
+                "planning": 0.0,
+                "return_path": 0.0,
+                "service": 0.03333333333333333,
+                "total": 0.03333333333333333
+              }
+            },
+            "2": {
+              "n": 20,
+              "over": {
+                "planning": 0,
+                "return_path": 0,
+                "service": 0,
+                "total": 0
+              },
+              "rate": {
+                "planning": 0.0,
+                "return_path": 0.0,
+                "service": 0.0,
+                "total": 0.0
+              }
+            },
+            "3": {
+              "n": 131,
+              "over": {
+                "planning": 0,
+                "return_path": 3,
+                "service": 0,
+                "total": 0
+              },
+              "rate": {
+                "planning": 0.0,
+                "return_path": 0.022900763358778626,
+                "service": 0.0,
+                "total": 0.0
+              }
+            },
+            "4": {
+              "n": 0,
+              "over": {
+                "planning": 0,
+                "return_path": 0,
+                "service": 0,
+                "total": 0
+              },
+              "rate": {
+                "planning": null,
+                "return_path": null,
+                "service": null,
+                "total": null
+              }
+            },
+            "5": {
+              "n": 0,
+              "over": {
+                "planning": 0,
+                "return_path": 0,
+                "service": 0,
+                "total": 0
+              },
+              "rate": {
+                "planning": null,
+                "return_path": null,
+                "service": null,
+                "total": null
+              }
+            },
+            "6": {
+              "n": 0,
+              "over": {
+                "planning": 0,
+                "return_path": 0,
+                "service": 0,
+                "total": 0
+              },
+              "rate": {
+                "planning": null,
+                "return_path": null,
+                "service": null,
+                "total": null
+              }
+            }
+          }
+        },
+        "opportunities": {
+          "both_cued_pairs": 2,
+          "buffered_bilateral_pairs": 9,
+          "buffered_contact_pairs": 10,
+          "buffered_pairs": 18,
+          "buffered_reachable_pairs": 0,
+          "buffered_transition_pairs": 1,
+          "cue_A_pairs": 6,
+          "cue_B_pairs": 2,
+          "decisions": 132,
+          "decisions_with_buffers": 9,
+          "decisions_with_swaps": 9,
+          "eligible_decisions": 5,
+          "eligible_other_budget_fits_all": 4,
+          "equal_tick_single_cue": 8,
+          "first_A": 2,
+          "first_B": 1,
+          "multiple_pending": 132,
+          "neither_cued_pairs": 8,
+          "no_choice": 0,
+          "raw_contact_pairs": 10,
+          "raw_pairs": 18,
+          "redirect_decisions": 1,
+          "redirect_other_budget_fits_all": 1,
+          "single_cue_contact": 8,
+          "single_cue_pairs": 8
+        },
+        "rates": {
+          "denied_per_assigned": 0.019675925925925927,
+          "denied_per_issued": 0.035416666666666666,
+          "missed_or_denied_per_assigned": 0.019675925925925927,
+          "missed_or_denied_per_issued": 0.035416666666666666,
+          "missed_per_assigned": 0.0,
+          "missed_per_issued": 0.0,
+          "on_time_per_assigned": 0.5358796296296297,
+          "on_time_per_issued": 0.9645833333333333,
+          "overruns_per_step": 0.0,
+          "unissued_per_assigned": 0.4444444444444444
+        },
+        "same_batches": {
+          "batches": 181,
+          "batches_outside_other_budget": 0,
+          "changed_tick_if_timely": 128,
+          "outside_other_budget": 0,
+          "requests": 463
+        },
+        "stats": {
+          "assigned": 864,
+          "bilateral_target_steps": 952,
+          "clients": 18,
+          "consecutive": 0,
+          "decisions": 181,
+          "decisions_before_first_exit": 132,
+          "delayed_latch": 0,
+          "denied": 17,
+          "dispatches": 181,
+          "early_terminals": 17,
+          "episodes": 17,
+          "fallback_runs": 17,
+          "fallback_steps": 79,
+          "finger_contact_steps": 1209,
+          "initial_steps": 90,
+          "installed": 455,
+          "issued": 480,
+          "missed": 0,
+          "missed_or_denied": 17,
+          "new_steps": 514,
+          "old_steps": 1782,
+          "on_time": 463,
+          "over_planning": 0,
+          "over_return": 3,
+          "over_service": 1,
+          "over_total": 1,
+          "overruns": 0,
+          "recoveries": 17,
+          "requests": 480,
+          "right_censored": 0,
+          "robot_steps": 2465,
+          "served": 463,
+          "singles": 17,
+          "superseded": 0,
+          "target_contact_steps": 1195,
+          "terminals": 17,
+          "tick5": 169,
+          "trials": 3,
+          "unissued": 384,
+          "used": 285
+        },
+        "streaks": {
+          "affected_requests": 17,
+          "closed": 17,
+          "closed_by_length": {
+            "1": 17
+          },
+          "consecutive": 0,
+          "episodes": 17,
+          "longest_observed": 1,
+          "right_censored": 0,
+          "right_censored_by_length": {},
+          "singles": 17
+        }
+      },
+      "updated": {
+        "coverage": {
+          "all": {
+            "n": 168,
+            "over": {
+              "planning": 0,
+              "return_path": 3,
+              "service": 10,
+              "total": 7
+            },
+            "rate": {
+              "planning": 0.0,
+              "return_path": 0.017857142857142856,
+              "service": 0.05952380952380952,
+              "total": 0.041666666666666664
+            }
+          },
+          "per_size": {
+            "1": {
+              "n": 17,
+              "over": {
+                "planning": 0,
+                "return_path": 0,
+                "service": 1,
+                "total": 1
+              },
+              "rate": {
+                "planning": 0.0,
+                "return_path": 0.0,
+                "service": 0.058823529411764705,
+                "total": 0.058823529411764705
+              }
+            },
+            "2": {
+              "n": 22,
+              "over": {
+                "planning": 0,
+                "return_path": 0,
+                "service": 3,
+                "total": 2
+              },
+              "rate": {
+                "planning": 0.0,
+                "return_path": 0.0,
+                "service": 0.13636363636363635,
+                "total": 0.09090909090909091
+              }
+            },
+            "3": {
+              "n": 129,
+              "over": {
+                "planning": 0,
+                "return_path": 3,
+                "service": 6,
+                "total": 4
+              },
+              "rate": {
+                "planning": 0.0,
+                "return_path": 0.023255813953488372,
+                "service": 0.046511627906976744,
+                "total": 0.031007751937984496
+              }
+            },
+            "4": {
+              "n": 0,
+              "over": {
+                "planning": 0,
+                "return_path": 0,
+                "service": 0,
+                "total": 0
+              },
+              "rate": {
+                "planning": null,
+                "return_path": null,
+                "service": null,
+                "total": null
+              }
+            },
+            "5": {
+              "n": 0,
+              "over": {
+                "planning": 0,
+                "return_path": 0,
+                "service": 0,
+                "total": 0
+              },
+              "rate": {
+                "planning": null,
+                "return_path": null,
+                "service": null,
+                "total": null
+              }
+            },
+            "6": {
+              "n": 0,
+              "over": {
+                "planning": 0,
+                "return_path": 0,
+                "service": 0,
+                "total": 0
+              },
+              "rate": {
+                "planning": null,
+                "return_path": null,
+                "service": null,
+                "total": null
+              }
+            }
+          }
+        },
+        "opportunities": {
+          "both_cued_pairs": 0,
+          "buffered_bilateral_pairs": 4,
+          "buffered_contact_pairs": 4,
+          "buffered_pairs": 8,
+          "buffered_reachable_pairs": 0,
+          "buffered_transition_pairs": 1,
+          "cue_A_pairs": 2,
+          "cue_B_pairs": 2,
+          "decisions": 131,
+          "decisions_with_buffers": 6,
+          "decisions_with_swaps": 8,
+          "eligible_decisions": 4,
+          "eligible_other_budget_fits_all": 0,
+          "equal_tick_single_cue": 4,
+          "first_A": 1,
+          "first_B": 0,
+          "multiple_pending": 131,
+          "neither_cued_pairs": 4,
+          "no_buffer_pairs": 8,
+          "no_choice": 2,
+          "raw_contact_pairs": 11,
+          "raw_pairs": 16,
+          "redirect_decisions": 2,
+          "redirect_other_budget_fits_all": 0,
+          "single_cue_contact": 4,
+          "single_cue_pairs": 4
+        },
+        "rates": {
+          "denied_per_assigned": 0.015046296296296295,
+          "denied_per_issued": 0.028199566160520606,
+          "missed_or_denied_per_assigned": 0.015046296296296295,
+          "missed_or_denied_per_issued": 0.028199566160520606,
+          "missed_per_assigned": 0.0,
+          "missed_per_issued": 0.0,
+          "on_time_per_assigned": 0.5185185185185185,
+          "on_time_per_issued": 0.9718004338394793,
+          "overruns_per_step": 0.0,
+          "unissued_per_assigned": 0.4664351851851852
+        },
+        "same_batches": {
+          "batches": 168,
+          "batches_outside_other_budget": 10,
+          "changed_tick_if_timely": 151,
+          "outside_other_budget": 23,
+          "requests": 448
+        },
+        "stats": {
+          "assigned": 864,
+          "bilateral_target_steps": 920,
+          "clients": 18,
+          "consecutive": 2,
+          "decisions": 168,
+          "decisions_before_first_exit": 131,
+          "delayed_latch": 0,
+          "denied": 13,
+          "dispatches": 168,
+          "early_terminals": 18,
+          "episodes": 11,
+          "fallback_runs": 10,
+          "fallback_steps": 60,
+          "finger_contact_steps": 1172,
+          "initial_steps": 90,
+          "installed": 440,
+          "issued": 461,
+          "missed": 0,
+          "missed_or_denied": 13,
+          "new_steps": 476,
+          "old_steps": 1747,
+          "on_time": 448,
+          "over_planning": 0,
+          "over_return": 3,
+          "over_service": 10,
+          "over_total": 7,
+          "overruns": 0,
+          "recoveries": 10,
+          "requests": 461,
+          "right_censored": 1,
+          "robot_steps": 2373,
+          "served": 448,
+          "singles": 9,
+          "superseded": 0,
+          "target_contact_steps": 1168,
+          "terminals": 18,
+          "tick5": 169,
+          "trials": 3,
+          "unissued": 403,
+          "used": 270
+        },
+        "streaks": {
+          "affected_requests": 13,
+          "closed": 10,
+          "closed_by_length": {
+            "1": 8,
+            "2": 2
+          },
+          "consecutive": 2,
+          "episodes": 11,
+          "longest_observed": 2,
+          "right_censored": 1,
+          "right_censored_by_length": {
+            "1": 1
+          },
+          "singles": 9
+        }
+      }
+    },
+    "spread": {
+      "original": {
+        "coverage": {
+          "all": {
+            "n": 223,
+            "over": {
+              "planning": 1,
+              "return_path": 2,
+              "service": 0,
+              "total": 0
+            },
+            "rate": {
+              "planning": 0.004484304932735426,
+              "return_path": 0.008968609865470852,
+              "service": 0.0,
+              "total": 0.0
+            }
+          },
+          "per_size": {
+            "1": {
+              "n": 50,
+              "over": {
+                "planning": 0,
+                "return_path": 0,
+                "service": 0,
+                "total": 0
+              },
+              "rate": {
+                "planning": 0.0,
+                "return_path": 0.0,
+                "service": 0.0,
+                "total": 0.0
+              }
+            },
+            "2": {
+              "n": 127,
+              "over": {
+                "planning": 1,
+                "return_path": 2,
+                "service": 0,
+                "total": 0
+              },
+              "rate": {
+                "planning": 0.007874015748031496,
+                "return_path": 0.015748031496062992,
+                "service": 0.0,
+                "total": 0.0
+              }
+            },
+            "3": {
+              "n": 46,
+              "over": {
+                "planning": 0,
+                "return_path": 0,
+                "service": 0,
+                "total": 0
+              },
+              "rate": {
+                "planning": 0.0,
+                "return_path": 0.0,
+                "service": 0.0,
+                "total": 0.0
+              }
+            },
+            "4": {
+              "n": 0,
+              "over": {
+                "planning": 0,
+                "return_path": 0,
+                "service": 0,
+                "total": 0
+              },
+              "rate": {
+                "planning": null,
+                "return_path": null,
+                "service": null,
+                "total": null
+              }
+            },
+            "5": {
+              "n": 0,
+              "over": {
+                "planning": 0,
+                "return_path": 0,
+                "service": 0,
+                "total": 0
+              },
+              "rate": {
+                "planning": null,
+                "return_path": null,
+                "service": null,
+                "total": null
+              }
+            },
+            "6": {
+              "n": 0,
+              "over": {
+                "planning": 0,
+                "return_path": 0,
+                "service": 0,
+                "total": 0
+              },
+              "rate": {
+                "planning": null,
+                "return_path": null,
+                "service": null,
+                "total": null
+              }
+            }
+          }
+        },
+        "opportunities": {
+          "both_cued_pairs": 10,
+          "buffered_bilateral_pairs": 17,
+          "buffered_contact_pairs": 22,
+          "buffered_pairs": 46,
+          "buffered_reachable_pairs": 0,
+          "buffered_transition_pairs": 2,
+          "cue_A_pairs": 3,
+          "cue_B_pairs": 9,
+          "decisions": 159,
+          "decisions_with_buffers": 29,
+          "decisions_with_swaps": 29,
+          "eligible_decisions": 12,
+          "eligible_other_budget_fits_all": 12,
+          "equal_tick_single_cue": 0,
+          "first_A": 1,
+          "first_B": 2,
+          "multiple_pending": 156,
+          "neither_cued_pairs": 24,
+          "no_buffer_pairs": 12,
+          "no_choice": 0,
+          "raw_contact_pairs": 30,
+          "raw_pairs": 58,
+          "redirect_decisions": 9,
+          "redirect_other_budget_fits_all": 9,
+          "single_cue_contact": 12,
+          "single_cue_pairs": 12
+        },
+        "rates": {
+          "denied_per_assigned": 0.0775462962962963,
+          "denied_per_issued": 0.13163064833005894,
+          "missed_or_denied_per_assigned": 0.0775462962962963,
+          "missed_or_denied_per_issued": 0.13163064833005894,
+          "missed_per_assigned": 0.0,
+          "missed_per_issued": 0.0,
+          "on_time_per_assigned": 0.5115740740740741,
+          "on_time_per_issued": 0.8683693516699411,
+          "overruns_per_step": 0.0003832886163280951,
+          "unissued_per_assigned": 0.41087962962962965
+        },
+        "same_batches": {
+          "batches": 223,
+          "batches_outside_other_budget": 0,
+          "changed_tick_if_timely": 169,
+          "outside_other_budget": 0,
+          "requests": 442
+        },
+        "stats": {
+          "assigned": 864,
+          "bilateral_target_steps": 941,
+          "clients": 18,
+          "consecutive": 5,
+          "decisions": 223,
+          "decisions_before_first_exit": 159,
+          "delayed_latch": 0,
+          "denied": 67,
+          "dispatches": 223,
+          "early_terminals": 17,
+          "episodes": 62,
+          "fallback_runs": 61,
+          "fallback_steps": 300,
+          "finger_contact_steps": 1282,
+          "initial_steps": 90,
+          "installed": 433,
+          "issued": 509,
+          "missed": 0,
+          "missed_or_denied": 67,
+          "new_steps": 513,
+          "old_steps": 1706,
+          "on_time": 442,
+          "over_planning": 1,
+          "over_return": 2,
+          "over_service": 0,
+          "over_total": 0,
+          "overruns": 1,
+          "recoveries": 61,
+          "requests": 509,
+          "right_censored": 1,
+          "robot_steps": 2609,
+          "served": 442,
+          "singles": 57,
+          "superseded": 0,
+          "target_contact_steps": 1278,
+          "terminals": 17,
+          "tick5": 85,
+          "trials": 3,
+          "unissued": 355,
+          "used": 349
+        },
+        "streaks": {
+          "affected_requests": 67,
+          "closed": 61,
+          "closed_by_length": {
+            "1": 56,
+            "2": 5
+          },
+          "consecutive": 5,
+          "episodes": 62,
+          "longest_observed": 2,
+          "right_censored": 1,
+          "right_censored_by_length": {
+            "1": 1
+          },
+          "singles": 57
+        }
+      },
+      "updated": {
+        "coverage": {
+          "all": {
+            "n": 184,
+            "over": {
+              "planning": 0,
+              "return_path": 1,
+              "service": 13,
+              "total": 9
+            },
+            "rate": {
+              "planning": 0.0,
+              "return_path": 0.005434782608695652,
+              "service": 0.07065217391304347,
+              "total": 0.04891304347826087
+            }
+          },
+          "per_size": {
+            "1": {
+              "n": 30,
+              "over": {
+                "planning": 0,
+                "return_path": 0,
+                "service": 2,
+                "total": 1
+              },
+              "rate": {
+                "planning": 0.0,
+                "return_path": 0.0,
+                "service": 0.06666666666666667,
+                "total": 0.03333333333333333
+              }
+            },
+            "2": {
+              "n": 48,
+              "over": {
+                "planning": 0,
+                "return_path": 0,
+                "service": 6,
+                "total": 4
+              },
+              "rate": {
+                "planning": 0.0,
+                "return_path": 0.0,
+                "service": 0.125,
+                "total": 0.08333333333333333
+              }
+            },
+            "3": {
+              "n": 106,
+              "over": {
+                "planning": 0,
+                "return_path": 1,
+                "service": 5,
+                "total": 4
+              },
+              "rate": {
+                "planning": 0.0,
+                "return_path": 0.009433962264150943,
+                "service": 0.04716981132075472,
+                "total": 0.03773584905660377
+              }
+            },
+            "4": {
+              "n": 0,
+              "over": {
+                "planning": 0,
+                "return_path": 0,
+                "service": 0,
+                "total": 0
+              },
+              "rate": {
+                "planning": null,
+                "return_path": null,
+                "service": null,
+                "total": null
+              }
+            },
+            "5": {
+              "n": 0,
+              "over": {
+                "planning": 0,
+                "return_path": 0,
+                "service": 0,
+                "total": 0
+              },
+              "rate": {
+                "planning": null,
+                "return_path": null,
+                "service": null,
+                "total": null
+              }
+            },
+            "6": {
+              "n": 0,
+              "over": {
+                "planning": 0,
+                "return_path": 0,
+                "service": 0,
+                "total": 0
+              },
+              "rate": {
+                "planning": null,
+                "return_path": null,
+                "service": null,
+                "total": null
+              }
+            }
+          }
+        },
+        "opportunities": {
+          "both_cued_pairs": 12,
+          "buffered_bilateral_pairs": 18,
+          "buffered_contact_pairs": 18,
+          "buffered_pairs": 29,
+          "buffered_reachable_pairs": 0,
+          "buffered_transition_pairs": 1,
+          "cue_A_pairs": 2,
+          "cue_B_pairs": 4,
+          "decisions": 144,
+          "decisions_with_buffers": 16,
+          "decisions_with_swaps": 21,
+          "eligible_decisions": 5,
+          "eligible_other_budget_fits_all": 0,
+          "equal_tick_single_cue": 3,
+          "first_A": 2,
+          "first_B": 1,
+          "multiple_pending": 141,
+          "neither_cued_pairs": 11,
+          "no_buffer_pairs": 13,
+          "no_choice": 0,
+          "raw_contact_pairs": 28,
+          "raw_pairs": 42,
+          "redirect_decisions": 3,
+          "redirect_other_budget_fits_all": 0,
+          "single_cue_contact": 6,
+          "single_cue_pairs": 6
+        },
+        "rates": {
+          "denied_per_assigned": 0.032407407407407406,
+          "denied_per_issued": 0.059322033898305086,
+          "missed_or_denied_per_assigned": 0.03587962962962963,
+          "missed_or_denied_per_issued": 0.06567796610169492,
+          "missed_per_assigned": 0.003472222222222222,
+          "missed_per_issued": 0.006355932203389831,
+          "on_time_per_assigned": 0.5104166666666666,
+          "on_time_per_issued": 0.934322033898305,
+          "overruns_per_step": 0.004142502071251036,
+          "unissued_per_assigned": 0.4537037037037037
+        },
+        "same_batches": {
+          "batches": 184,
+          "batches_outside_other_budget": 99,
+          "changed_tick_if_timely": 108,
+          "outside_other_budget": 99,
+          "requests": 444
+        },
+        "stats": {
+          "assigned": 864,
+          "bilateral_target_steps": 889,
+          "clients": 18,
+          "consecutive": 5,
+          "decisions": 185,
+          "decisions_before_first_exit": 144,
+          "delayed_latch": 0,
+          "denied": 28,
+          "dispatches": 184,
+          "early_terminals": 18,
+          "episodes": 25,
+          "fallback_runs": 25,
+          "fallback_steps": 122,
+          "finger_contact_steps": 1188,
+          "initial_steps": 90,
+          "installed": 428,
+          "issued": 472,
+          "missed": 3,
+          "missed_or_denied": 31,
+          "new_steps": 417,
+          "old_steps": 1785,
+          "on_time": 441,
+          "over_planning": 0,
+          "over_return": 1,
+          "over_service": 13,
+          "over_total": 9,
+          "overruns": 10,
+          "recoveries": 25,
+          "requests": 472,
+          "right_censored": 0,
+          "robot_steps": 2414,
+          "served": 444,
+          "singles": 20,
+          "superseded": 0,
+          "target_contact_steps": 1184,
+          "terminals": 18,
+          "tick5": 144,
+          "trials": 3,
+          "unissued": 392,
+          "used": 286
+        },
+        "streaks": {
+          "affected_requests": 31,
+          "closed": 25,
+          "closed_by_length": {
+            "1": 20,
+            "2": 4,
+            "3": 1
+          },
+          "consecutive": 5,
+          "episodes": 25,
+          "longest_observed": 3,
+          "right_censored": 0,
+          "right_censored_by_length": {},
+          "singles": 20
+        }
+      }
+    }
+  },
+  "by_version": {
+    "original": {
+      "coverage": {
+        "all": {
+          "n": 404,
+          "over": {
+            "planning": 1,
+            "return_path": 5,
+            "service": 1,
+            "total": 1
+          },
+          "rate": {
+            "planning": 0.0024752475247524753,
+            "return_path": 0.012376237623762377,
+            "service": 0.0024752475247524753,
+            "total": 0.0024752475247524753
+          }
+        },
+        "per_size": {
+          "1": {
+            "n": 80,
+            "over": {
+              "planning": 0,
+              "return_path": 0,
+              "service": 1,
+              "total": 1
+            },
+            "rate": {
+              "planning": 0.0,
+              "return_path": 0.0,
+              "service": 0.0125,
+              "total": 0.0125
+            }
+          },
+          "2": {
+            "n": 147,
+            "over": {
+              "planning": 1,
+              "return_path": 2,
+              "service": 0,
+              "total": 0
+            },
+            "rate": {
+              "planning": 0.006802721088435374,
+              "return_path": 0.013605442176870748,
+              "service": 0.0,
+              "total": 0.0
+            }
+          },
+          "3": {
+            "n": 177,
+            "over": {
+              "planning": 0,
+              "return_path": 3,
+              "service": 0,
+              "total": 0
+            },
+            "rate": {
+              "planning": 0.0,
+              "return_path": 0.01694915254237288,
+              "service": 0.0,
+              "total": 0.0
+            }
+          },
+          "4": {
+            "n": 0,
+            "over": {
+              "planning": 0,
+              "return_path": 0,
+              "service": 0,
+              "total": 0
+            },
+            "rate": {
+              "planning": null,
+              "return_path": null,
+              "service": null,
+              "total": null
+            }
+          },
+          "5": {
+            "n": 0,
+            "over": {
+              "planning": 0,
+              "return_path": 0,
+              "service": 0,
+              "total": 0
+            },
+            "rate": {
+              "planning": null,
+              "return_path": null,
+              "service": null,
+              "total": null
+            }
+          },
+          "6": {
+            "n": 0,
+            "over": {
+              "planning": 0,
+              "return_path": 0,
+              "service": 0,
+              "total": 0
+            },
+            "rate": {
+              "planning": null,
+              "return_path": null,
+              "service": null,
+              "total": null
+            }
+          }
+        }
+      },
+      "opportunities": {
+        "both_cued_pairs": 12,
+        "buffered_bilateral_pairs": 26,
+        "buffered_contact_pairs": 32,
+        "buffered_pairs": 64,
+        "buffered_reachable_pairs": 0,
+        "buffered_transition_pairs": 3,
+        "cue_A_pairs": 9,
+        "cue_B_pairs": 11,
+        "decisions": 291,
+        "decisions_with_buffers": 38,
+        "decisions_with_swaps": 38,
+        "eligible_decisions": 17,
+        "eligible_other_budget_fits_all": 16,
+        "equal_tick_single_cue": 8,
+        "first_A": 3,
+        "first_B": 3,
+        "multiple_pending": 288,
+        "neither_cued_pairs": 32,
+        "no_buffer_pairs": 12,
+        "no_choice": 0,
+        "raw_contact_pairs": 40,
+        "raw_pairs": 76,
+        "redirect_decisions": 10,
+        "redirect_other_budget_fits_all": 10,
+        "single_cue_contact": 20,
+        "single_cue_pairs": 20
+      },
+      "rates": {
+        "denied_per_assigned": 0.04861111111111111,
+        "denied_per_issued": 0.08493427704752275,
+        "missed_or_denied_per_assigned": 0.04861111111111111,
+        "missed_or_denied_per_issued": 0.08493427704752275,
+        "missed_per_assigned": 0.0,
+        "missed_per_issued": 0.0,
+        "on_time_per_assigned": 0.5237268518518519,
+        "on_time_per_issued": 0.9150657229524772,
+        "overruns_per_step": 0.00019708316909735908,
+        "unissued_per_assigned": 0.42766203703703703
+      },
+      "same_batches": {
+        "batches": 404,
+        "batches_outside_other_budget": 0,
+        "changed_tick_if_timely": 297,
+        "outside_other_budget": 0,
+        "requests": 905
+      },
+      "stats": {
+        "assigned": 1728,
+        "bilateral_target_steps": 1893,
+        "clients": 36,
+        "consecutive": 5,
+        "decisions": 404,
+        "decisions_before_first_exit": 291,
+        "delayed_latch": 0,
+        "denied": 84,
+        "dispatches": 404,
+        "early_terminals": 34,
+        "episodes": 79,
+        "fallback_runs": 78,
+        "fallback_steps": 379,
+        "finger_contact_steps": 2491,
+        "initial_steps": 180,
+        "installed": 888,
+        "issued": 989,
+        "missed": 0,
+        "missed_or_denied": 84,
+        "new_steps": 1027,
+        "old_steps": 3488,
+        "on_time": 905,
+        "over_planning": 1,
+        "over_return": 5,
+        "over_service": 1,
+        "over_total": 1,
+        "overruns": 1,
+        "recoveries": 78,
+        "requests": 989,
+        "right_censored": 1,
+        "robot_steps": 5074,
+        "served": 905,
+        "singles": 74,
+        "superseded": 0,
+        "target_contact_steps": 2473,
+        "terminals": 34,
+        "tick5": 254,
+        "trials": 6,
+        "unissued": 739,
+        "used": 634
+      },
+      "streaks": {
+        "affected_requests": 84,
+        "closed": 78,
+        "closed_by_length": {
+          "1": 73,
+          "2": 5
+        },
+        "consecutive": 5,
+        "episodes": 79,
+        "longest_observed": 2,
+        "right_censored": 1,
+        "right_censored_by_length": {
+          "1": 1
+        },
+        "singles": 74
+      }
+    },
+    "updated": {
+      "coverage": {
+        "all": {
+          "n": 352,
+          "over": {
+            "planning": 0,
+            "return_path": 4,
+            "service": 23,
+            "total": 16
+          },
+          "rate": {
+            "planning": 0.0,
+            "return_path": 0.011363636363636364,
+            "service": 0.06534090909090909,
+            "total": 0.045454545454545456
+          }
+        },
+        "per_size": {
+          "1": {
+            "n": 47,
+            "over": {
+              "planning": 0,
+              "return_path": 0,
+              "service": 3,
+              "total": 2
+            },
+            "rate": {
+              "planning": 0.0,
+              "return_path": 0.0,
+              "service": 0.06382978723404255,
+              "total": 0.0425531914893617
+            }
+          },
+          "2": {
+            "n": 70,
+            "over": {
+              "planning": 0,
+              "return_path": 0,
+              "service": 9,
+              "total": 6
+            },
+            "rate": {
+              "planning": 0.0,
+              "return_path": 0.0,
+              "service": 0.12857142857142856,
+              "total": 0.08571428571428572
+            }
+          },
+          "3": {
+            "n": 235,
+            "over": {
+              "planning": 0,
+              "return_path": 4,
+              "service": 11,
+              "total": 8
+            },
+            "rate": {
+              "planning": 0.0,
+              "return_path": 0.01702127659574468,
+              "service": 0.04680851063829787,
+              "total": 0.03404255319148936
+            }
+          },
+          "4": {
+            "n": 0,
+            "over": {
+              "planning": 0,
+              "return_path": 0,
+              "service": 0,
+              "total": 0
+            },
+            "rate": {
+              "planning": null,
+              "return_path": null,
+              "service": null,
+              "total": null
+            }
+          },
+          "5": {
+            "n": 0,
+            "over": {
+              "planning": 0,
+              "return_path": 0,
+              "service": 0,
+              "total": 0
+            },
+            "rate": {
+              "planning": null,
+              "return_path": null,
+              "service": null,
+              "total": null
+            }
+          },
+          "6": {
+            "n": 0,
+            "over": {
+              "planning": 0,
+              "return_path": 0,
+              "service": 0,
+              "total": 0
+            },
+            "rate": {
+              "planning": null,
+              "return_path": null,
+              "service": null,
+              "total": null
+            }
+          }
+        }
+      },
+      "opportunities": {
+        "both_cued_pairs": 12,
+        "buffered_bilateral_pairs": 22,
+        "buffered_contact_pairs": 22,
+        "buffered_pairs": 37,
+        "buffered_reachable_pairs": 0,
+        "buffered_transition_pairs": 2,
+        "cue_A_pairs": 4,
+        "cue_B_pairs": 6,
+        "decisions": 275,
+        "decisions_with_buffers": 22,
+        "decisions_with_swaps": 29,
+        "eligible_decisions": 9,
+        "eligible_other_budget_fits_all": 0,
+        "equal_tick_single_cue": 7,
+        "first_A": 3,
+        "first_B": 1,
+        "multiple_pending": 272,
+        "neither_cued_pairs": 15,
+        "no_buffer_pairs": 21,
+        "no_choice": 2,
+        "raw_contact_pairs": 39,
+        "raw_pairs": 58,
+        "redirect_decisions": 5,
+        "redirect_other_budget_fits_all": 0,
+        "single_cue_contact": 10,
+        "single_cue_pairs": 10
+      },
+      "rates": {
+        "denied_per_assigned": 0.023726851851851853,
+        "denied_per_issued": 0.04394426580921758,
+        "missed_or_denied_per_assigned": 0.02546296296296296,
+        "missed_or_denied_per_issued": 0.04715969989281887,
+        "missed_per_assigned": 0.001736111111111111,
+        "missed_per_issued": 0.003215434083601286,
+        "on_time_per_assigned": 0.5144675925925926,
+        "on_time_per_issued": 0.9528403001071811,
+        "overruns_per_step": 0.0020889910173386254,
+        "unissued_per_assigned": 0.4600694444444444
+      },
+      "same_batches": {
+        "batches": 352,
+        "batches_outside_other_budget": 109,
+        "changed_tick_if_timely": 259,
+        "outside_other_budget": 122,
+        "requests": 892
+      },
+      "stats": {
+        "assigned": 1728,
+        "bilateral_target_steps": 1809,
+        "clients": 36,
+        "consecutive": 7,
+        "decisions": 353,
+        "decisions_before_first_exit": 275,
+        "delayed_latch": 0,
+        "denied": 41,
+        "dispatches": 352,
+        "early_terminals": 36,
+        "episodes": 36,
+        "fallback_runs": 35,
+        "fallback_steps": 182,
+        "finger_contact_steps": 2360,
+        "initial_steps": 180,
+        "installed": 868,
+        "issued": 933,
+        "missed": 3,
+        "missed_or_denied": 44,
+        "new_steps": 893,
+        "old_steps": 3532,
+        "on_time": 889,
+        "over_planning": 0,
+        "over_return": 4,
+        "over_service": 23,
+        "over_total": 16,
+        "overruns": 10,
+        "recoveries": 35,
+        "requests": 933,
+        "right_censored": 1,
+        "robot_steps": 4787,
+        "served": 892,
+        "singles": 29,
+        "superseded": 0,
+        "target_contact_steps": 2352,
+        "terminals": 36,
+        "tick5": 313,
+        "trials": 6,
+        "unissued": 795,
+        "used": 556
+      },
+      "streaks": {
+        "affected_requests": 44,
+        "closed": 35,
+        "closed_by_length": {
+          "1": 28,
+          "2": 6,
+          "3": 1
+        },
+        "consecutive": 7,
+        "episodes": 36,
+        "longest_observed": 3,
+        "right_censored": 1,
+        "right_censored_by_length": {
+          "1": 1
+        },
+        "singles": 29
+      }
+    }
+  },
+  "paired": {
+    "b3_n6_groups": {
+      "first_version": "original",
+      "opportunities": {
+        "buffered_pairs": -12,
+        "cue_A_pairs": -4,
+        "cue_B_pairs": 0,
+        "decisions": 0,
+        "decisions_with_swaps": -6,
+        "eligible_decisions": -3,
+        "eligible_other_budget_fits_all": -2,
+        "first_A": -1,
+        "first_B": 0,
+        "no_choice": 1,
+        "raw_pairs": -12,
+        "redirect_decisions": 0,
+        "redirect_other_budget_fits_all": 0,
+        "single_cue_pairs": -4
+      },
+      "rates": {
+        "denied_per_assigned": -0.03819444444444445,
+        "denied_per_issued": -0.05913978494623656,
+        "missed_or_denied_per_assigned": -0.03819444444444445,
+        "missed_or_denied_per_issued": -0.05913978494623656,
+        "missed_per_assigned": 0.0,
+        "missed_per_issued": 0.0,
+        "on_time_per_assigned": -0.05902777777777768,
+        "on_time_per_issued": 0.05913978494623651,
+        "overruns_per_step": 0.0,
+        "unissued_per_assigned": 0.09722222222222221
+      },
+      "stats": {
+        "assigned": 0,
+        "denied": -11,
+        "dispatches": -18,
+        "early_terminals": 1,
+        "fallback_steps": -53,
+        "issued": -28,
+        "missed": 0,
+        "missed_or_denied": -11,
+        "on_time": -17,
+        "over_total": -1,
+        "overruns": 0,
+        "robot_steps": -136,
+        "served": -17,
+        "terminals": 1,
+        "unissued": 28
+      }
+    },
+    "b3_n6_spread": {
+      "first_version": "updated",
+      "opportunities": {
+        "buffered_pairs": -13,
+        "cue_A_pairs": -2,
+        "cue_B_pairs": 0,
+        "decisions": -12,
+        "decisions_with_swaps": -9,
+        "eligible_decisions": -3,
+        "eligible_other_budget_fits_all": -4,
+        "first_A": -1,
+        "first_B": 1,
+        "no_choice": 0,
+        "raw_pairs": -18,
+        "redirect_decisions": -1,
+        "redirect_other_budget_fits_all": -2,
+        "single_cue_pairs": -2
+      },
+      "rates": {
+        "denied_per_assigned": -0.07291666666666666,
+        "denied_per_issued": -0.11831726555652936,
+        "missed_or_denied_per_assigned": -0.06944444444444445,
+        "missed_or_denied_per_issued": -0.11218229623137597,
+        "missed_per_assigned": 0.003472222222222222,
+        "missed_per_issued": 0.006134969325153374,
+        "on_time_per_assigned": 0.02777777777777779,
+        "on_time_per_issued": 0.11218229623137599,
+        "overruns_per_step": 0.007283407458273115,
+        "unissued_per_assigned": 0.041666666666666685
+      },
+      "stats": {
+        "assigned": 0,
+        "denied": -21,
+        "dispatches": -8,
+        "early_terminals": 0,
+        "fallback_steps": -93,
+        "issued": -12,
+        "missed": 1,
+        "missed_or_denied": -20,
+        "on_time": 8,
+        "over_total": 2,
+        "overruns": 6,
+        "robot_steps": -67,
+        "served": 9,
+        "terminals": 0,
+        "unissued": 12
+      }
+    },
+    "b4_n6_groups": {
+      "first_version": "updated",
+      "opportunities": {
+        "buffered_pairs": 4,
+        "cue_A_pairs": 2,
+        "cue_B_pairs": 0,
+        "decisions": -1,
+        "decisions_with_swaps": 6,
+        "eligible_decisions": 3,
+        "eligible_other_budget_fits_all": -1,
+        "first_A": 1,
+        "first_B": -1,
+        "no_choice": 0,
+        "raw_pairs": 12,
+        "redirect_decisions": 1,
+        "redirect_other_budget_fits_all": -1,
+        "single_cue_pairs": 2
+      },
+      "rates": {
+        "denied_per_assigned": 0.027777777777777776,
+        "denied_per_issued": 0.047632758833449876,
+        "missed_or_denied_per_assigned": 0.027777777777777776,
+        "missed_or_denied_per_issued": 0.047632758833449876,
+        "missed_per_assigned": 0.0,
+        "missed_per_issued": 0.0,
+        "on_time_per_assigned": 0.00694444444444442,
+        "on_time_per_issued": -0.04763275883344997,
+        "overruns_per_step": 0.0,
+        "unissued_per_assigned": -0.03472222222222221
+      },
+      "stats": {
+        "assigned": 0,
+        "denied": 8,
+        "dispatches": 5,
+        "early_terminals": 0,
+        "fallback_steps": 39,
+        "issued": 10,
+        "missed": 0,
+        "missed_or_denied": 8,
+        "on_time": 2,
+        "over_total": 6,
+        "overruns": 0,
+        "robot_steps": 50,
+        "served": 2,
+        "terminals": 0,
+        "unissued": -10
+      }
+    },
+    "b4_n6_spread": {
+      "first_version": "original",
+      "opportunities": {
+        "buffered_pairs": 3,
+        "cue_A_pairs": 0,
+        "cue_B_pairs": -2,
+        "decisions": 0,
+        "decisions_with_swaps": 6,
+        "eligible_decisions": -2,
+        "eligible_other_budget_fits_all": -5,
+        "first_A": 1,
+        "first_B": -1,
+        "no_choice": 0,
+        "raw_pairs": 12,
+        "redirect_decisions": -2,
+        "redirect_other_budget_fits_all": -4,
+        "single_cue_pairs": -2
+      },
+      "rates": {
+        "denied_per_assigned": -0.0034722222222222238,
+        "denied_per_issued": 0.0020097313306536857,
+        "missed_or_denied_per_assigned": 0.0034722222222222238,
+        "missed_or_denied_per_issued": 0.014279669980960433,
+        "missed_per_assigned": 0.006944444444444444,
+        "missed_per_issued": 0.012269938650306749,
+        "on_time_per_assigned": -0.041666666666666685,
+        "on_time_per_issued": -0.014279669980960419,
+        "overruns_per_step": 0.003592814371257485,
+        "unissued_per_assigned": 0.038194444444444475
+      },
+      "stats": {
+        "assigned": 0,
+        "denied": -1,
+        "dispatches": -19,
+        "early_terminals": 1,
+        "fallback_steps": -1,
+        "issued": -11,
+        "missed": 2,
+        "missed_or_denied": 1,
+        "on_time": -12,
+        "over_total": 7,
+        "overruns": 3,
+        "robot_steps": -57,
+        "served": -10,
+        "terminals": 1,
+        "unissued": 11
+      }
+    },
+    "b5_n6_groups": {
+      "first_version": "original",
+      "opportunities": {
+        "buffered_pairs": -2,
+        "cue_A_pairs": -2,
+        "cue_B_pairs": 0,
+        "decisions": 0,
+        "decisions_with_swaps": -1,
+        "eligible_decisions": -1,
+        "eligible_other_budget_fits_all": -1,
+        "first_A": -1,
+        "first_B": 0,
+        "no_choice": 1,
+        "raw_pairs": -2,
+        "redirect_decisions": 0,
+        "redirect_other_budget_fits_all": 0,
+        "single_cue_pairs": -2
+      },
+      "rates": {
+        "denied_per_assigned": -0.003472222222222222,
+        "denied_per_issued": -0.006993006993006993,
+        "missed_or_denied_per_assigned": -0.003472222222222222,
+        "missed_or_denied_per_issued": -0.006993006993006993,
+        "missed_per_assigned": 0.0,
+        "missed_per_issued": 0.0,
+        "on_time_per_assigned": 0.0,
+        "on_time_per_issued": 0.006993006993006978,
+        "overruns_per_step": 0.0,
+        "unissued_per_assigned": 0.00347222222222221
+      },
+      "stats": {
+        "assigned": 0,
+        "denied": -1,
+        "dispatches": 0,
+        "early_terminals": 0,
+        "fallback_steps": -5,
+        "issued": -1,
+        "missed": 0,
+        "missed_or_denied": -1,
+        "on_time": 0,
+        "over_total": 1,
+        "overruns": 0,
+        "robot_steps": -6,
+        "served": 0,
+        "terminals": 0,
+        "unissued": 1
+      }
+    },
+    "b5_n6_spread": {
+      "first_version": "updated",
+      "opportunities": {
+        "buffered_pairs": -7,
+        "cue_A_pairs": 1,
+        "cue_B_pairs": -3,
+        "decisions": -3,
+        "decisions_with_swaps": -5,
+        "eligible_decisions": -2,
+        "eligible_other_budget_fits_all": -3,
+        "first_A": 1,
+        "first_B": -1,
+        "no_choice": 0,
+        "raw_pairs": -10,
+        "redirect_decisions": -3,
+        "redirect_other_budget_fits_all": -3,
+        "single_cue_pairs": -2
+      },
+      "rates": {
+        "denied_per_assigned": -0.05902777777777778,
+        "denied_per_issued": -0.1038527397260274,
+        "missed_or_denied_per_assigned": -0.05902777777777778,
+        "missed_or_denied_per_issued": -0.1038527397260274,
+        "missed_per_assigned": 0.0,
+        "missed_per_issued": 0.0,
+        "on_time_per_assigned": 0.010416666666666685,
+        "on_time_per_issued": 0.10385273972602738,
+        "overruns_per_step": 0.0,
+        "unissued_per_assigned": 0.04861111111111116
+      },
+      "stats": {
+        "assigned": 0,
+        "denied": -17,
+        "dispatches": -12,
+        "early_terminals": 0,
+        "fallback_steps": -84,
+        "issued": -14,
+        "missed": 0,
+        "missed_or_denied": -17,
+        "on_time": 3,
+        "over_total": 0,
+        "overruns": 0,
+        "robot_steps": -71,
+        "served": 3,
+        "terminals": 0,
+        "unissued": 14
+      }
+    }
+  },
+  "refit_sha256": "f7ba26bf28d48861a1f61a9eebfc08597ad270b3b28f108cd39b7703f780efd8",
+  "scope": "Six paired timing trials per version in three blocks. Starts repeat across phases. Noise keys are compared across shared windows. Assigned counts request slots, including those unissued after exits. Early terminals end before the final command. Misses are served replies at or past expiry. Denials include supersessions. Streaks include observed right-censored lengths. Coverage rates count strict budget exceedances. Opportunities stop at the first client exit. First B counts trials whose first one-sided cue would redirect the grant. Same-batch comparisons and single-batch fits of all pending clients hold queues and decision times fixed. A strict deadline requires positive slack. Paired differences use updated minus original. No cue was deployed or scored for task benefit.",
+  "sha256": {
+    "b3_n6_groups_original.json": "070fe5f0313dd80f872fdd8a5f89a07a1edfeab250749316fe4a94213bc22060",
+    "b3_n6_groups_updated.json": "aaa3516a99089ccf392232e0f0b96cbc262fab78b22384637528473e2a31ca40",
+    "b3_n6_spread_original.json": "2ef97779998f79e1836b1a2119817b58b9fcbd80b29ab67951906524ddd0a530",
+    "b3_n6_spread_updated.json": "d7d787471f9e8d7d45bf5dd853d98211665ad2317f6e71dd9b6ddc7968365821",
+    "b4_n6_groups_original.json": "95996c15a1477ba75e95d810a336299210437f13fc3e7decfbb49c8c59b8e54d",
+    "b4_n6_groups_updated.json": "f1f5d35f3e659730e5a7baccbfa9dd5f23631766568665e9622e16311603bc49",
+    "b4_n6_spread_original.json": "32ca7a274fdde032169c855d0351dd151871ab9a0cd4dc960af52ee40a343242",
+    "b4_n6_spread_updated.json": "e0f54aceb0203e50b4c3fa7b322de7719fbc06ce925f66757d1790df920c20b1",
+    "b5_n6_groups_original.json": "ccc3a2d327165b81e3e4b58111333a51ba75126e6a133b18dad0cc21d17ea6c1",
+    "b5_n6_groups_updated.json": "a478a0c2feef5a17194e44ccf80f9e6e19210e0c13b3326e8a4e7726573b38ce",
+    "b5_n6_spread_original.json": "80d306d302ac68a981e619f57e432904a84d933082ceb1d0a86eb16485da0687",
+    "b5_n6_spread_updated.json": "2fda3e07add31b5b23fafa1bfaeba51d857a0471756df0c4da525ee9789d63ad",
+    "clients_3.json": "e65bbeb458d2205ba491f1642560f8e3d7be6ba0c95b270b9523f25c474e1be4",
+    "clients_4.json": "858dd57b550032e16fea1fddc9e4591babe1296c2670cac29c7e5455d4b36360",
+    "clients_5.json": "d207d1b8e5b595f89e9df95b9adec80a8c0683744ef75e5f3c2ff6f055572060",
+    "manifest.json": "2b52ef8d246015bbb6bd30e7a2880f9f72a7b6580e50b24f3679328f0763928c"
+  },
+  "thresholds": {
+    "original": {
+      "1": {
+        "budget_ns": 111731246,
+        "earliest_tick": 3,
+        "max_feasible_age_ns": 138268753,
+        "slack_after_one_tick_ns": 88268754
+      },
+      "2": {
+        "budget_ns": 144705501,
+        "earliest_tick": 3,
+        "max_feasible_age_ns": 105294498,
+        "slack_after_one_tick_ns": 55294499
+      },
+      "3": {
+        "budget_ns": 153940885,
+        "earliest_tick": 4,
+        "max_feasible_age_ns": 96059114,
+        "slack_after_one_tick_ns": 46059115
+      },
+      "4": {
+        "budget_ns": 186051506,
+        "earliest_tick": 4,
+        "max_feasible_age_ns": 63948493,
+        "slack_after_one_tick_ns": 13948494
+      },
+      "5": {
+        "budget_ns": 205498732,
+        "earliest_tick": 5,
+        "max_feasible_age_ns": 44501267,
+        "slack_after_one_tick_ns": -5498732
+      },
+      "6": {
+        "budget_ns": 222499382,
+        "earliest_tick": 5,
+        "max_feasible_age_ns": 27500617,
+        "slack_after_one_tick_ns": -22499382
+      }
+    },
+    "updated": {
+      "1": {
+        "budget_ns": 100082655,
+        "earliest_tick": 3,
+        "max_feasible_age_ns": 149917344,
+        "slack_after_one_tick_ns": 99917345
+      },
+      "2": {
+        "budget_ns": 124389862,
+        "earliest_tick": 3,
+        "max_feasible_age_ns": 125610137,
+        "slack_after_one_tick_ns": 75610138
+      },
+      "3": {
+        "budget_ns": 140210745,
+        "earliest_tick": 3,
+        "max_feasible_age_ns": 109789254,
+        "slack_after_one_tick_ns": 59789255
+      },
+      "4": {
+        "budget_ns": 164832356,
+        "earliest_tick": 4,
+        "max_feasible_age_ns": 85167643,
+        "slack_after_one_tick_ns": 35167644
+      },
+      "5": {
+        "budget_ns": 182808043,
+        "earliest_tick": 4,
+        "max_feasible_age_ns": 67191956,
+        "slack_after_one_tick_ns": 17191957
+      },
+      "6": {
+        "budget_ns": 196999399,
+        "earliest_tick": 4,
+        "max_feasible_age_ns": 53000600,
+        "slack_after_one_tick_ns": 3000601
+      }
+    }
+  },
+  "updated_minus_original": {
+    "opportunities": {
+      "buffered_pairs": -27,
+      "cue_A_pairs": -5,
+      "cue_B_pairs": -5,
+      "decisions": -16,
+      "decisions_with_swaps": -9,
+      "eligible_decisions": -8,
+      "eligible_other_budget_fits_all": -16,
+      "first_A": 0,
+      "first_B": -2,
+      "no_choice": 2,
+      "raw_pairs": -18,
+      "redirect_decisions": -5,
+      "redirect_other_budget_fits_all": -10,
+      "single_cue_pairs": -10
+    },
+    "rates": {
+      "denied_per_assigned": -0.02488425925925926,
+      "denied_per_issued": -0.040990011238305174,
+      "missed_or_denied_per_assigned": -0.02314814814814815,
+      "missed_or_denied_per_issued": -0.037774577154703885,
+      "missed_per_assigned": 0.001736111111111111,
+      "missed_per_issued": 0.003215434083601286,
+      "on_time_per_assigned": -0.0092592592592593,
+      "on_time_per_issued": 0.03777457715470389,
+      "overruns_per_step": 0.0018919078482412663,
+      "unissued_per_assigned": 0.032407407407407385
+    },
+    "stats": {
+      "assigned": 0,
+      "denied": -43,
+      "dispatches": -52,
+      "early_terminals": 2,
+      "fallback_steps": -197,
+      "issued": -56,
+      "missed": 3,
+      "missed_or_denied": -40,
+      "on_time": -16,
+      "over_total": 15,
+      "overruns": 9,
+      "robot_steps": -287,
+      "served": -13,
+      "terminals": 2,
+      "unissued": 56
+    }
+  },
+  "workloads": {
+    "b3_n6_groups_original": {
+      "batch_histogram": {
+        "1": 25,
+        "2": 9,
+        "3": 44
+      },
+      "block": 3,
+      "clients": 6,
+      "coverage": {
+        "all": {
+          "n": 78,
+          "over": {
+            "planning": 0,
+            "return_path": 0,
+            "service": 1,
+            "total": 1
+          },
+          "rate": {
+            "planning": 0.0,
+            "return_path": 0.0,
+            "service": 0.01282051282051282,
+            "total": 0.01282051282051282
+          }
+        },
+        "per_size": {
+          "1": {
+            "n": 25,
+            "over": {
+              "planning": 0,
+              "return_path": 0,
+              "service": 1,
+              "total": 1
+            },
+            "rate": {
+              "planning": 0.0,
+              "return_path": 0.0,
+              "service": 0.04,
+              "total": 0.04
+            }
+          },
+          "2": {
+            "n": 9,
+            "over": {
+              "planning": 0,
+              "return_path": 0,
+              "service": 0,
+              "total": 0
+            },
+            "rate": {
+              "planning": 0.0,
+              "return_path": 0.0,
+              "service": 0.0,
+              "total": 0.0
+            }
+          },
+          "3": {
+            "n": 44,
+            "over": {
+              "planning": 0,
+              "return_path": 0,
+              "service": 0,
+              "total": 0
+            },
+            "rate": {
+              "planning": 0.0,
+              "return_path": 0.0,
+              "service": 0.0,
+              "total": 0.0
+            }
+          },
+          "4": {
+            "n": 0,
+            "over": {
+              "planning": 0,
+              "return_path": 0,
+              "service": 0,
+              "total": 0
+            },
+            "rate": {
+              "planning": null,
+              "return_path": null,
+              "service": null,
+              "total": null
+            }
+          },
+          "5": {
+            "n": 0,
+            "over": {
+              "planning": 0,
+              "return_path": 0,
+              "service": 0,
+              "total": 0
+            },
+            "rate": {
+              "planning": null,
+              "return_path": null,
+              "service": null,
+              "total": null
+            }
+          },
+          "6": {
+            "n": 0,
+            "over": {
+              "planning": 0,
+              "return_path": 0,
+              "service": 0,
+              "total": 0
+            },
+            "rate": {
+              "planning": null,
+              "return_path": null,
+              "service": null,
+              "total": null
+            }
+          }
+        }
+      },
+      "first": {
+        "ages_ns": [
+          110749982,
+          110749982
+        ],
+        "available_ns": 139250018,
+        "cue": "A",
+        "cue_type": "contact",
+        "flags": [
+          {
+            "bilateral": true,
+            "buffer": true,
+            "contact": true,
+            "kind": "contact",
+            "masks": [
+              3,
+              3,
+              3
+            ],
+            "reachable": [],
+            "stale_steps": 0,
+            "tick": 5,
+            "transitions": []
+          },
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "kind": null,
+            "masks": [
+              0,
+              0,
+              0
+            ],
+            "reachable": [],
+            "stale_steps": 0,
+            "tick": 5,
+            "transitions": []
+          }
+        ],
+        "grant": "3",
+        "index": 27,
+        "other_budget_fits_all": false,
+        "pending": 3,
+        "predicted_ready": 5731890056563558,
+        "size": 1,
+        "swap_in": "4",
+        "ticks": [
+          5,
+          5
+        ],
+        "valid_buffers": true,
+        "windows": [
+          14,
+          14
+        ]
+      },
+      "first_exit_ns": 5731891900994198,
+      "mode": "fixed",
+      "opportunities": {
+        "both_cued_pairs": 2,
+        "buffered_bilateral_pairs": 6,
+        "buffered_contact_pairs": 6,
+        "buffered_pairs": 12,
+        "buffered_reachable_pairs": 0,
+        "buffered_transition_pairs": 1,
+        "cue_A_pairs": 4,
+        "cue_B_pairs": 0,
+        "decisions": 43,
+        "decisions_with_buffers": 6,
+        "decisions_with_swaps": 6,
+        "eligible_decisions": 3,
+        "eligible_other_budget_fits_all": 2,
+        "equal_tick_single_cue": 4,
+        "first_A": 1,
+        "first_B": 0,
+        "multiple_pending": 43,
+        "neither_cued_pairs": 6,
+        "no_choice": 0,
+        "raw_contact_pairs": 6,
+        "raw_pairs": 12,
+        "redirect_decisions": 0,
+        "redirect_other_budget_fits_all": 0,
+        "single_cue_contact": 4,
+        "single_cue_pairs": 4
+      },
+      "order": 0,
+      "phase": "groups",
+      "rates": {
+        "denied_per_assigned": 0.03819444444444445,
+        "denied_per_issued": 0.05913978494623656,
+        "missed_or_denied_per_assigned": 0.03819444444444445,
+        "missed_or_denied_per_issued": 0.05913978494623656,
+        "missed_per_assigned": 0.0,
+        "missed_per_issued": 0.0,
+        "on_time_per_assigned": 0.6076388888888888,
+        "on_time_per_issued": 0.9408602150537635,
+        "overruns_per_step": 0.0,
+        "unissued_per_assigned": 0.3541666666666667
+      },
+      "same_batches": {
+        "batches": 78,
+        "batches_outside_other_budget": 0,
+        "changed_tick_if_timely": 27,
+        "outside_other_budget": 0,
+        "requests": 175
+      },
+      "stats": {
+        "assigned": 288,
+        "bilateral_target_steps": 427,
+        "clients": 6,
+        "consecutive": 0,
+        "decisions": 78,
+        "decisions_before_first_exit": 43,
+        "delayed_latch": 0,
+        "denied": 11,
+        "dispatches": 78,
+        "early_terminals": 5,
+        "episodes": 11,
+        "fallback_runs": 11,
+        "fallback_steps": 53,
+        "finger_contact_steps": 485,
+        "initial_steps": 30,
+        "installed": 172,
+        "issued": 186,
+        "missed": 0,
+        "missed_or_denied": 11,
+        "new_steps": 213,
+        "old_steps": 654,
+        "on_time": 175,
+        "over_planning": 0,
+        "over_return": 0,
+        "over_service": 1,
+        "over_total": 1,
+        "overruns": 0,
+        "recoveries": 11,
+        "requests": 186,
+        "right_censored": 0,
+        "robot_steps": 950,
+        "served": 175,
+        "singles": 11,
+        "superseded": 0,
+        "target_contact_steps": 478,
+        "terminals": 5,
+        "tick5": 55,
+        "trials": 1,
+        "unissued": 102,
+        "used": 116
+      },
+      "streaks": {
+        "affected_requests": 11,
+        "closed": 11,
+        "closed_by_length": {
+          "1": 11
+        },
+        "consecutive": 0,
+        "episodes": 11,
+        "longest_observed": 1,
+        "right_censored": 0,
+        "right_censored_by_length": {},
+        "singles": 11
+      },
+      "version": "original"
+    },
+    "b3_n6_groups_updated": {
+      "batch_histogram": {
+        "1": 8,
+        "2": 6,
+        "3": 46
+      },
+      "block": 3,
+      "clients": 6,
+      "coverage": {
+        "all": {
+          "n": 60,
+          "over": {
+            "planning": 0,
+            "return_path": 0,
+            "service": 0,
+            "total": 0
+          },
+          "rate": {
+            "planning": 0.0,
+            "return_path": 0.0,
+            "service": 0.0,
+            "total": 0.0
+          }
+        },
+        "per_size": {
+          "1": {
+            "n": 8,
+            "over": {
+              "planning": 0,
+              "return_path": 0,
+              "service": 0,
+              "total": 0
+            },
+            "rate": {
+              "planning": 0.0,
+              "return_path": 0.0,
+              "service": 0.0,
+              "total": 0.0
+            }
+          },
+          "2": {
+            "n": 6,
+            "over": {
+              "planning": 0,
+              "return_path": 0,
+              "service": 0,
+              "total": 0
+            },
+            "rate": {
+              "planning": 0.0,
+              "return_path": 0.0,
+              "service": 0.0,
+              "total": 0.0
+            }
+          },
+          "3": {
+            "n": 46,
+            "over": {
+              "planning": 0,
+              "return_path": 0,
+              "service": 0,
+              "total": 0
+            },
+            "rate": {
+              "planning": 0.0,
+              "return_path": 0.0,
+              "service": 0.0,
+              "total": 0.0
+            }
+          },
+          "4": {
+            "n": 0,
+            "over": {
+              "planning": 0,
+              "return_path": 0,
+              "service": 0,
+              "total": 0
+            },
+            "rate": {
+              "planning": null,
+              "return_path": null,
+              "service": null,
+              "total": null
+            }
+          },
+          "5": {
+            "n": 0,
+            "over": {
+              "planning": 0,
+              "return_path": 0,
+              "service": 0,
+              "total": 0
+            },
+            "rate": {
+              "planning": null,
+              "return_path": null,
+              "service": null,
+              "total": null
+            }
+          },
+          "6": {
+            "n": 0,
+            "over": {
+              "planning": 0,
+              "return_path": 0,
+              "service": 0,
+              "total": 0
+            },
+            "rate": {
+              "planning": null,
+              "return_path": null,
+              "service": null,
+              "total": null
+            }
+          }
+        }
+      },
+      "first": null,
+      "first_exit_ns": 5731904517840699,
+      "mode": "fixed",
+      "opportunities": {
+        "buffered_pairs": 0,
+        "cue_A_pairs": 0,
+        "cue_B_pairs": 0,
+        "decisions": 43,
+        "decisions_with_swaps": 0,
+        "eligible_decisions": 0,
+        "eligible_other_budget_fits_all": 0,
+        "first_A": 0,
+        "first_B": 0,
+        "multiple_pending": 43,
+        "no_choice": 1,
+        "raw_pairs": 0,
+        "redirect_decisions": 0,
+        "redirect_other_budget_fits_all": 0,
+        "single_cue_pairs": 0
+      },
+      "order": 1,
+      "phase": "groups",
+      "rates": {
+        "denied_per_assigned": 0.0,
+        "denied_per_issued": 0.0,
+        "missed_or_denied_per_assigned": 0.0,
+        "missed_or_denied_per_issued": 0.0,
+        "missed_per_assigned": 0.0,
+        "missed_per_issued": 0.0,
+        "on_time_per_assigned": 0.5486111111111112,
+        "on_time_per_issued": 1.0,
+        "overruns_per_step": 0.0,
+        "unissued_per_assigned": 0.4513888888888889
+      },
+      "same_batches": {
+        "batches": 60,
+        "batches_outside_other_budget": 0,
+        "changed_tick_if_timely": 58,
+        "outside_other_budget": 0,
+        "requests": 158
+      },
+      "stats": {
+        "assigned": 288,
+        "bilateral_target_steps": 333,
+        "clients": 6,
+        "consecutive": 0,
+        "decisions": 60,
+        "decisions_before_first_exit": 43,
+        "delayed_latch": 0,
+        "denied": 0,
+        "dispatches": 60,
+        "early_terminals": 6,
+        "episodes": 0,
+        "fallback_runs": 0,
+        "fallback_steps": 0,
+        "finger_contact_steps": 414,
+        "initial_steps": 30,
+        "installed": 155,
+        "issued": 158,
+        "missed": 0,
+        "missed_or_denied": 0,
+        "new_steps": 189,
+        "old_steps": 595,
+        "on_time": 158,
+        "over_planning": 0,
+        "over_return": 0,
+        "over_service": 0,
+        "over_total": 0,
+        "overruns": 0,
+        "recoveries": 0,
+        "requests": 158,
+        "right_censored": 0,
+        "robot_steps": 814,
+        "served": 158,
+        "singles": 0,
+        "superseded": 0,
+        "target_contact_steps": 414,
+        "terminals": 6,
+        "tick5": 50,
+        "trials": 1,
+        "unissued": 130,
+        "used": 105
+      },
+      "streaks": {
+        "affected_requests": 0,
+        "closed": 0,
+        "closed_by_length": {},
+        "consecutive": 0,
+        "episodes": 0,
+        "longest_observed": 0,
+        "right_censored": 0,
+        "right_censored_by_length": {},
+        "singles": 0
+      },
+      "version": "updated"
+    },
+    "b3_n6_spread_original": {
+      "batch_histogram": {
+        "1": 10,
+        "2": 49,
+        "3": 14
+      },
+      "block": 3,
+      "clients": 6,
+      "coverage": {
+        "all": {
+          "n": 73,
+          "over": {
+            "planning": 1,
+            "return_path": 1,
+            "service": 0,
+            "total": 0
+          },
+          "rate": {
+            "planning": 0.0136986301369863,
+            "return_path": 0.0136986301369863,
+            "service": 0.0,
+            "total": 0.0
+          }
+        },
+        "per_size": {
+          "1": {
+            "n": 10,
+            "over": {
+              "planning": 0,
+              "return_path": 0,
+              "service": 0,
+              "total": 0
+            },
+            "rate": {
+              "planning": 0.0,
+              "return_path": 0.0,
+              "service": 0.0,
+              "total": 0.0
+            }
+          },
+          "2": {
+            "n": 49,
+            "over": {
+              "planning": 1,
+              "return_path": 1,
+              "service": 0,
+              "total": 0
+            },
+            "rate": {
+              "planning": 0.02040816326530612,
+              "return_path": 0.02040816326530612,
+              "service": 0.0,
+              "total": 0.0
+            }
+          },
+          "3": {
+            "n": 14,
+            "over": {
+              "planning": 0,
+              "return_path": 0,
+              "service": 0,
+              "total": 0
+            },
+            "rate": {
+              "planning": 0.0,
+              "return_path": 0.0,
+              "service": 0.0,
+              "total": 0.0
+            }
+          },
+          "4": {
+            "n": 0,
+            "over": {
+              "planning": 0,
+              "return_path": 0,
+              "service": 0,
+              "total": 0
+            },
+            "rate": {
+              "planning": null,
+              "return_path": null,
+              "service": null,
+              "total": null
+            }
+          },
+          "5": {
+            "n": 0,
+            "over": {
+              "planning": 0,
+              "return_path": 0,
+              "service": 0,
+              "total": 0
+            },
+            "rate": {
+              "planning": null,
+              "return_path": null,
+              "service": null,
+              "total": null
+            }
+          },
+          "6": {
+            "n": 0,
+            "over": {
+              "planning": 0,
+              "return_path": 0,
+              "service": 0,
+              "total": 0
+            },
+            "rate": {
+              "planning": null,
+              "return_path": null,
+              "service": null,
+              "total": null
+            }
+          }
+        }
+      },
+      "first": {
+        "ages_ns": [
+          98348322,
+          15014989
+        ],
+        "available_ns": 151651678,
+        "cue": "A",
+        "cue_type": "contact",
+        "flags": [
+          {
+            "bilateral": true,
+            "buffer": true,
+            "contact": true,
+            "kind": "contact",
+            "masks": [
+              3,
+              3,
+              3
+            ],
+            "reachable": [],
+            "stale_steps": 0,
+            "tick": 5,
+            "transitions": []
+          },
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "kind": null,
+            "masks": [
+              0,
+              0,
+              0
+            ],
+            "reachable": [],
+            "stale_steps": 0,
+            "tick": 4,
+            "transitions": []
+          }
+        ],
+        "grant": "5",
+        "index": 25,
+        "other_budget_fits_all": true,
+        "pending": 3,
+        "predicted_ready": 5731880467312119,
+        "size": 2,
+        "swap_in": "1",
+        "ticks": [
+          5,
+          4
+        ],
+        "valid_buffers": true,
+        "windows": [
+          11,
+          12
+        ]
+      },
+      "first_exit_ns": 5731883965877811,
+      "mode": "fixed",
+      "opportunities": {
+        "both_cued_pairs": 1,
+        "buffered_bilateral_pairs": 4,
+        "buffered_contact_pairs": 5,
+        "buffered_pairs": 15,
+        "buffered_reachable_pairs": 0,
+        "buffered_transition_pairs": 2,
+        "cue_A_pairs": 2,
+        "cue_B_pairs": 2,
+        "decisions": 58,
+        "decisions_with_buffers": 10,
+        "decisions_with_swaps": 10,
+        "eligible_decisions": 4,
+        "eligible_other_budget_fits_all": 4,
+        "equal_tick_single_cue": 0,
+        "first_A": 1,
+        "first_B": 0,
+        "multiple_pending": 57,
+        "neither_cued_pairs": 10,
+        "no_buffer_pairs": 5,
+        "no_choice": 0,
+        "raw_contact_pairs": 9,
+        "raw_pairs": 20,
+        "redirect_decisions": 2,
+        "redirect_other_budget_fits_all": 2,
+        "single_cue_contact": 4,
+        "single_cue_pairs": 4
+      },
+      "order": 1,
+      "phase": "spread",
+      "rates": {
+        "denied_per_assigned": 0.08680555555555555,
+        "denied_per_issued": 0.14285714285714285,
+        "missed_or_denied_per_assigned": 0.08680555555555555,
+        "missed_or_denied_per_issued": 0.14285714285714285,
+        "missed_per_assigned": 0.0,
+        "missed_per_issued": 0.0,
+        "on_time_per_assigned": 0.5208333333333334,
+        "on_time_per_issued": 0.8571428571428571,
+        "overruns_per_step": 0.0011098779134295228,
+        "unissued_per_assigned": 0.3923611111111111
+      },
+      "same_batches": {
+        "batches": 73,
+        "batches_outside_other_budget": 0,
+        "changed_tick_if_timely": 55,
+        "outside_other_budget": 0,
+        "requests": 150
+      },
+      "stats": {
+        "assigned": 288,
+        "bilateral_target_steps": 348,
+        "clients": 6,
+        "consecutive": 1,
+        "decisions": 73,
+        "decisions_before_first_exit": 58,
+        "delayed_latch": 0,
+        "denied": 25,
+        "dispatches": 73,
+        "early_terminals": 6,
+        "episodes": 24,
+        "fallback_runs": 24,
+        "fallback_steps": 113,
+        "finger_contact_steps": 458,
+        "initial_steps": 30,
+        "installed": 148,
+        "issued": 175,
+        "missed": 0,
+        "missed_or_denied": 25,
+        "new_steps": 162,
+        "old_steps": 596,
+        "on_time": 150,
+        "over_planning": 1,
+        "over_return": 1,
+        "over_service": 0,
+        "over_total": 0,
+        "overruns": 1,
+        "recoveries": 24,
+        "requests": 175,
+        "right_censored": 0,
+        "robot_steps": 901,
+        "served": 150,
+        "singles": 23,
+        "superseded": 0,
+        "target_contact_steps": 458,
+        "terminals": 6,
+        "tick5": 30,
+        "trials": 1,
+        "unissued": 113,
+        "used": 118
+      },
+      "streaks": {
+        "affected_requests": 25,
+        "closed": 24,
+        "closed_by_length": {
+          "1": 23,
+          "2": 1
+        },
+        "consecutive": 1,
+        "episodes": 24,
+        "longest_observed": 2,
+        "right_censored": 0,
+        "right_censored_by_length": {},
+        "singles": 23
+      },
+      "version": "original"
+    },
+    "b3_n6_spread_updated": {
+      "batch_histogram": {
+        "1": 12,
+        "2": 12,
+        "3": 41
+      },
+      "block": 3,
+      "clients": 6,
+      "coverage": {
+        "all": {
+          "n": 65,
+          "over": {
+            "planning": 0,
+            "return_path": 1,
+            "service": 3,
+            "total": 2
+          },
+          "rate": {
+            "planning": 0.0,
+            "return_path": 0.015384615384615385,
+            "service": 0.046153846153846156,
+            "total": 0.03076923076923077
+          }
+        },
+        "per_size": {
+          "1": {
+            "n": 12,
+            "over": {
+              "planning": 0,
+              "return_path": 0,
+              "service": 2,
+              "total": 1
+            },
+            "rate": {
+              "planning": 0.0,
+              "return_path": 0.0,
+              "service": 0.16666666666666666,
+              "total": 0.08333333333333333
+            }
+          },
+          "2": {
+            "n": 12,
+            "over": {
+              "planning": 0,
+              "return_path": 0,
+              "service": 1,
+              "total": 1
+            },
+            "rate": {
+              "planning": 0.0,
+              "return_path": 0.0,
+              "service": 0.08333333333333333,
+              "total": 0.08333333333333333
+            }
+          },
+          "3": {
+            "n": 41,
+            "over": {
+              "planning": 0,
+              "return_path": 1,
+              "service": 0,
+              "total": 0
+            },
+            "rate": {
+              "planning": 0.0,
+              "return_path": 0.024390243902439025,
+              "service": 0.0,
+              "total": 0.0
+            }
+          },
+          "4": {
+            "n": 0,
+            "over": {
+              "planning": 0,
+              "return_path": 0,
+              "service": 0,
+              "total": 0
+            },
+            "rate": {
+              "planning": null,
+              "return_path": null,
+              "service": null,
+              "total": null
+            }
+          },
+          "5": {
+            "n": 0,
+            "over": {
+              "planning": 0,
+              "return_path": 0,
+              "service": 0,
+              "total": 0
+            },
+            "rate": {
+              "planning": null,
+              "return_path": null,
+              "service": null,
+              "total": null
+            }
+          },
+          "6": {
+            "n": 0,
+            "over": {
+              "planning": 0,
+              "return_path": 0,
+              "service": 0,
+              "total": 0
+            },
+            "rate": {
+              "planning": null,
+              "return_path": null,
+              "service": null,
+              "total": null
+            }
+          }
+        }
+      },
+      "first": {
+        "ages_ns": [
+          113881066,
+          30547733
+        ],
+        "available_ns": 136118934,
+        "cue": "B",
+        "cue_type": "contact",
+        "flags": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "kind": null,
+            "masks": [
+              1,
+              0,
+              1
+            ],
+            "reachable": [],
+            "stale_steps": 0,
+            "tick": 5,
+            "transitions": []
+          },
+          {
+            "bilateral": true,
+            "buffer": true,
+            "contact": true,
+            "kind": "contact",
+            "masks": [
+              3,
+              3,
+              3
+            ],
+            "reachable": [],
+            "stale_steps": 0,
+            "tick": 4,
+            "transitions": []
+          }
+        ],
+        "grant": "3",
+        "index": 35,
+        "other_budget_fits_all": false,
+        "pending": 3,
+        "predicted_ready": 5731872250318354,
+        "size": 2,
+        "swap_in": "5",
+        "ticks": [
+          5,
+          4
+        ],
+        "valid_buffers": true,
+        "windows": [
+          17,
+          17
+        ]
+      },
+      "first_exit_ns": 5731873383018285,
+      "mode": "fixed",
+      "opportunities": {
+        "both_cued_pairs": 0,
+        "buffered_bilateral_pairs": 2,
+        "buffered_contact_pairs": 2,
+        "buffered_pairs": 2,
+        "buffered_reachable_pairs": 0,
+        "buffered_transition_pairs": 0,
+        "cue_A_pairs": 0,
+        "cue_B_pairs": 2,
+        "decisions": 46,
+        "decisions_with_buffers": 1,
+        "decisions_with_swaps": 1,
+        "eligible_decisions": 1,
+        "eligible_other_budget_fits_all": 0,
+        "equal_tick_single_cue": 1,
+        "first_A": 0,
+        "first_B": 1,
+        "multiple_pending": 45,
+        "neither_cued_pairs": 0,
+        "no_choice": 0,
+        "raw_contact_pairs": 2,
+        "raw_pairs": 2,
+        "redirect_decisions": 1,
+        "redirect_other_budget_fits_all": 0,
+        "single_cue_contact": 2,
+        "single_cue_pairs": 2
+      },
+      "order": 0,
+      "phase": "spread",
+      "rates": {
+        "denied_per_assigned": 0.013888888888888888,
+        "denied_per_issued": 0.024539877300613498,
+        "missed_or_denied_per_assigned": 0.017361111111111112,
+        "missed_or_denied_per_issued": 0.03067484662576687,
+        "missed_per_assigned": 0.003472222222222222,
+        "missed_per_issued": 0.006134969325153374,
+        "on_time_per_assigned": 0.5486111111111112,
+        "on_time_per_issued": 0.9693251533742331,
+        "overruns_per_step": 0.008393285371702638,
+        "unissued_per_assigned": 0.4340277777777778
+      },
+      "same_batches": {
+        "batches": 65,
+        "batches_outside_other_budget": 24,
+        "changed_tick_if_timely": 51,
+        "outside_other_budget": 24,
+        "requests": 159
+      },
+      "stats": {
+        "assigned": 288,
+        "bilateral_target_steps": 334,
+        "clients": 6,
+        "consecutive": 1,
+        "decisions": 66,
+        "decisions_before_first_exit": 46,
+        "delayed_latch": 0,
+        "denied": 4,
+        "dispatches": 65,
+        "early_terminals": 6,
+        "episodes": 4,
+        "fallback_runs": 4,
+        "fallback_steps": 20,
+        "finger_contact_steps": 438,
+        "initial_steps": 30,
+        "installed": 155,
+        "issued": 163,
+        "missed": 1,
+        "missed_or_denied": 5,
+        "new_steps": 160,
+        "old_steps": 624,
+        "on_time": 158,
+        "over_planning": 0,
+        "over_return": 1,
+        "over_service": 3,
+        "over_total": 2,
+        "overruns": 7,
+        "recoveries": 4,
+        "requests": 163,
+        "right_censored": 0,
+        "robot_steps": 834,
+        "served": 159,
+        "singles": 3,
+        "superseded": 0,
+        "target_contact_steps": 438,
+        "terminals": 6,
+        "tick5": 47,
+        "trials": 1,
+        "unissued": 125,
+        "used": 108
+      },
+      "streaks": {
+        "affected_requests": 5,
+        "closed": 4,
+        "closed_by_length": {
+          "1": 3,
+          "2": 1
+        },
+        "consecutive": 1,
+        "episodes": 4,
+        "longest_observed": 2,
+        "right_censored": 0,
+        "right_censored_by_length": {},
+        "singles": 3
+      },
+      "version": "updated"
+    },
+    "b4_n6_groups_original": {
+      "batch_histogram": {
+        "1": 2,
+        "2": 9,
+        "3": 42
+      },
+      "block": 4,
+      "clients": 6,
+      "coverage": {
+        "all": {
+          "n": 53,
+          "over": {
+            "planning": 0,
+            "return_path": 0,
+            "service": 0,
+            "total": 0
+          },
+          "rate": {
+            "planning": 0.0,
+            "return_path": 0.0,
+            "service": 0.0,
+            "total": 0.0
+          }
+        },
+        "per_size": {
+          "1": {
+            "n": 2,
+            "over": {
+              "planning": 0,
+              "return_path": 0,
+              "service": 0,
+              "total": 0
+            },
+            "rate": {
+              "planning": 0.0,
+              "return_path": 0.0,
+              "service": 0.0,
+              "total": 0.0
+            }
+          },
+          "2": {
+            "n": 9,
+            "over": {
+              "planning": 0,
+              "return_path": 0,
+              "service": 0,
+              "total": 0
+            },
+            "rate": {
+              "planning": 0.0,
+              "return_path": 0.0,
+              "service": 0.0,
+              "total": 0.0
+            }
+          },
+          "3": {
+            "n": 42,
+            "over": {
+              "planning": 0,
+              "return_path": 0,
+              "service": 0,
+              "total": 0
+            },
+            "rate": {
+              "planning": 0.0,
+              "return_path": 0.0,
+              "service": 0.0,
+              "total": 0.0
+            }
+          },
+          "4": {
+            "n": 0,
+            "over": {
+              "planning": 0,
+              "return_path": 0,
+              "service": 0,
+              "total": 0
+            },
+            "rate": {
+              "planning": null,
+              "return_path": null,
+              "service": null,
+              "total": null
+            }
+          },
+          "5": {
+            "n": 0,
+            "over": {
+              "planning": 0,
+              "return_path": 0,
+              "service": 0,
+              "total": 0
+            },
+            "rate": {
+              "planning": null,
+              "return_path": null,
+              "service": null,
+              "total": null
+            }
+          },
+          "6": {
+            "n": 0,
+            "over": {
+              "planning": 0,
+              "return_path": 0,
+              "service": 0,
+              "total": 0
+            },
+            "rate": {
+              "planning": null,
+              "return_path": null,
+              "service": null,
+              "total": null
+            }
+          }
+        }
+      },
+      "first": {
+        "ages_ns": [
+          104512332,
+          104512332
+        ],
+        "available_ns": 145487668,
+        "cue": "B",
+        "cue_type": "contact",
+        "flags": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "kind": null,
+            "masks": [
+              0,
+              0,
+              0
+            ],
+            "reachable": [],
+            "stale_steps": 0,
+            "tick": 5,
+            "transitions": []
+          },
+          {
+            "bilateral": true,
+            "buffer": true,
+            "contact": true,
+            "kind": "contact",
+            "masks": [
+              3,
+              3,
+              3
+            ],
+            "reachable": [],
+            "stale_steps": 0,
+            "tick": 5,
+            "transitions": []
+          }
+        ],
+        "grant": "5",
+        "index": 23,
+        "other_budget_fits_all": true,
+        "pending": 3,
+        "predicted_ready": 5731947742834339,
+        "size": 2,
+        "swap_in": "4",
+        "ticks": [
+          5,
+          5
+        ],
+        "valid_buffers": true,
+        "windows": [
+          12,
+          12
+        ]
+      },
+      "first_exit_ns": 5731950006868593,
+      "mode": "fixed",
+      "opportunities": {
+        "both_cued_pairs": 0,
+        "buffered_bilateral_pairs": 2,
+        "buffered_contact_pairs": 2,
+        "buffered_pairs": 4,
+        "buffered_reachable_pairs": 0,
+        "buffered_transition_pairs": 0,
+        "cue_A_pairs": 0,
+        "cue_B_pairs": 2,
+        "decisions": 43,
+        "decisions_with_buffers": 2,
+        "decisions_with_swaps": 2,
+        "eligible_decisions": 1,
+        "eligible_other_budget_fits_all": 1,
+        "equal_tick_single_cue": 2,
+        "first_A": 0,
+        "first_B": 1,
+        "multiple_pending": 43,
+        "neither_cued_pairs": 2,
+        "no_choice": 0,
+        "raw_contact_pairs": 2,
+        "raw_pairs": 4,
+        "redirect_decisions": 1,
+        "redirect_other_budget_fits_all": 1,
+        "single_cue_contact": 2,
+        "single_cue_pairs": 2
+      },
+      "order": 1,
+      "phase": "groups",
+      "rates": {
+        "denied_per_assigned": 0.017361111111111112,
+        "denied_per_issued": 0.033112582781456956,
+        "missed_or_denied_per_assigned": 0.017361111111111112,
+        "missed_or_denied_per_issued": 0.033112582781456956,
+        "missed_per_assigned": 0.0,
+        "missed_per_issued": 0.0,
+        "on_time_per_assigned": 0.5069444444444444,
+        "on_time_per_issued": 0.9668874172185431,
+        "overruns_per_step": 0.0,
+        "unissued_per_assigned": 0.4756944444444444
+      },
+      "same_batches": {
+        "batches": 53,
+        "batches_outside_other_budget": 0,
+        "changed_tick_if_timely": 48,
+        "outside_other_budget": 0,
+        "requests": 146
+      },
+      "stats": {
+        "assigned": 288,
+        "bilateral_target_steps": 285,
+        "clients": 6,
+        "consecutive": 0,
+        "decisions": 53,
+        "decisions_before_first_exit": 43,
+        "delayed_latch": 0,
+        "denied": 5,
+        "dispatches": 53,
+        "early_terminals": 6,
+        "episodes": 5,
+        "fallback_runs": 5,
+        "fallback_steps": 21,
+        "finger_contact_steps": 370,
+        "initial_steps": 30,
+        "installed": 142,
+        "issued": 151,
+        "missed": 0,
+        "missed_or_denied": 5,
+        "new_steps": 153,
+        "old_steps": 570,
+        "on_time": 146,
+        "over_planning": 0,
+        "over_return": 0,
+        "over_service": 0,
+        "over_total": 0,
+        "overruns": 0,
+        "recoveries": 5,
+        "requests": 151,
+        "right_censored": 0,
+        "robot_steps": 774,
+        "served": 146,
+        "singles": 5,
+        "superseded": 0,
+        "target_contact_steps": 368,
+        "terminals": 6,
+        "tick5": 53,
+        "trials": 1,
+        "unissued": 137,
+        "used": 89
+      },
+      "streaks": {
+        "affected_requests": 5,
+        "closed": 5,
+        "closed_by_length": {
+          "1": 5
+        },
+        "consecutive": 0,
+        "episodes": 5,
+        "longest_observed": 1,
+        "right_censored": 0,
+        "right_censored_by_length": {},
+        "singles": 5
+      },
+      "version": "original"
+    },
+    "b4_n6_groups_updated": {
+      "batch_histogram": {
+        "1": 5,
+        "2": 16,
+        "3": 37
+      },
+      "block": 4,
+      "clients": 6,
+      "coverage": {
+        "all": {
+          "n": 58,
+          "over": {
+            "planning": 0,
+            "return_path": 3,
+            "service": 9,
+            "total": 6
+          },
+          "rate": {
+            "planning": 0.0,
+            "return_path": 0.05172413793103448,
+            "service": 0.15517241379310345,
+            "total": 0.10344827586206896
+          }
+        },
+        "per_size": {
+          "1": {
+            "n": 5,
+            "over": {
+              "planning": 0,
+              "return_path": 0,
+              "service": 0,
+              "total": 0
+            },
+            "rate": {
+              "planning": 0.0,
+              "return_path": 0.0,
+              "service": 0.0,
+              "total": 0.0
+            }
+          },
+          "2": {
+            "n": 16,
+            "over": {
+              "planning": 0,
+              "return_path": 0,
+              "service": 3,
+              "total": 2
+            },
+            "rate": {
+              "planning": 0.0,
+              "return_path": 0.0,
+              "service": 0.1875,
+              "total": 0.125
+            }
+          },
+          "3": {
+            "n": 37,
+            "over": {
+              "planning": 0,
+              "return_path": 3,
+              "service": 6,
+              "total": 4
+            },
+            "rate": {
+              "planning": 0.0,
+              "return_path": 0.08108108108108109,
+              "service": 0.16216216216216217,
+              "total": 0.10810810810810811
+            }
+          },
+          "4": {
+            "n": 0,
+            "over": {
+              "planning": 0,
+              "return_path": 0,
+              "service": 0,
+              "total": 0
+            },
+            "rate": {
+              "planning": null,
+              "return_path": null,
+              "service": null,
+              "total": null
+            }
+          },
+          "5": {
+            "n": 0,
+            "over": {
+              "planning": 0,
+              "return_path": 0,
+              "service": 0,
+              "total": 0
+            },
+            "rate": {
+              "planning": null,
+              "return_path": null,
+              "service": null,
+              "total": null
+            }
+          },
+          "6": {
+            "n": 0,
+            "over": {
+              "planning": 0,
+              "return_path": 0,
+              "service": 0,
+              "total": 0
+            },
+            "rate": {
+              "planning": null,
+              "return_path": null,
+              "service": null,
+              "total": null
+            }
+          }
+        }
+      },
+      "first": {
+        "ages_ns": [
+          123769328,
+          123769328
+        ],
+        "available_ns": 126230672,
+        "cue": "A",
+        "cue_type": "contact",
+        "flags": [
+          {
+            "bilateral": true,
+            "buffer": true,
+            "contact": true,
+            "kind": "contact",
+            "masks": [
+              3,
+              3,
+              3
+            ],
+            "reachable": [],
+            "stale_steps": 0,
+            "tick": 5,
+            "transitions": []
+          },
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "kind": null,
+            "masks": [
+              0,
+              0,
+              0
+            ],
+            "reachable": [],
+            "stale_steps": 0,
+            "tick": 5,
+            "transitions": []
+          }
+        ],
+        "grant": "4",
+        "index": 25,
+        "other_budget_fits_all": false,
+        "pending": 3,
+        "predicted_ready": 5731939505433731,
+        "size": 2,
+        "swap_in": "3",
+        "ticks": [
+          5,
+          5
+        ],
+        "valid_buffers": true,
+        "windows": [
+          13,
+          13
+        ]
+      },
+      "first_exit_ns": 5731941426216897,
+      "mode": "fixed",
+      "opportunities": {
+        "both_cued_pairs": 0,
+        "buffered_bilateral_pairs": 4,
+        "buffered_contact_pairs": 4,
+        "buffered_pairs": 8,
+        "buffered_reachable_pairs": 0,
+        "buffered_transition_pairs": 1,
+        "cue_A_pairs": 2,
+        "cue_B_pairs": 2,
+        "decisions": 42,
+        "decisions_with_buffers": 6,
+        "decisions_with_swaps": 8,
+        "eligible_decisions": 4,
+        "eligible_other_budget_fits_all": 0,
+        "equal_tick_single_cue": 4,
+        "first_A": 1,
+        "first_B": 0,
+        "multiple_pending": 42,
+        "neither_cued_pairs": 4,
+        "no_buffer_pairs": 8,
+        "no_choice": 0,
+        "raw_contact_pairs": 11,
+        "raw_pairs": 16,
+        "redirect_decisions": 2,
+        "redirect_other_budget_fits_all": 0,
+        "single_cue_contact": 4,
+        "single_cue_pairs": 4
+      },
+      "order": 0,
+      "phase": "groups",
+      "rates": {
+        "denied_per_assigned": 0.04513888888888889,
+        "denied_per_issued": 0.08074534161490683,
+        "missed_or_denied_per_assigned": 0.04513888888888889,
+        "missed_or_denied_per_issued": 0.08074534161490683,
+        "missed_per_assigned": 0.0,
+        "missed_per_issued": 0.0,
+        "on_time_per_assigned": 0.5138888888888888,
+        "on_time_per_issued": 0.9192546583850931,
+        "overruns_per_step": 0.0,
+        "unissued_per_assigned": 0.4409722222222222
+      },
+      "same_batches": {
+        "batches": 58,
+        "batches_outside_other_budget": 10,
+        "changed_tick_if_timely": 41,
+        "outside_other_budget": 23,
+        "requests": 148
+      },
+      "stats": {
+        "assigned": 288,
+        "bilateral_target_steps": 348,
+        "clients": 6,
+        "consecutive": 2,
+        "decisions": 58,
+        "decisions_before_first_exit": 42,
+        "delayed_latch": 0,
+        "denied": 13,
+        "dispatches": 58,
+        "early_terminals": 6,
+        "episodes": 11,
+        "fallback_runs": 10,
+        "fallback_steps": 60,
+        "finger_contact_steps": 409,
+        "initial_steps": 30,
+        "installed": 145,
+        "issued": 161,
+        "missed": 0,
+        "missed_or_denied": 13,
+        "new_steps": 131,
+        "old_steps": 603,
+        "on_time": 148,
+        "over_planning": 0,
+        "over_return": 3,
+        "over_service": 9,
+        "over_total": 6,
+        "overruns": 0,
+        "recoveries": 10,
+        "requests": 161,
+        "right_censored": 1,
+        "robot_steps": 824,
+        "served": 148,
+        "singles": 9,
+        "superseded": 0,
+        "target_contact_steps": 409,
+        "terminals": 6,
+        "tick5": 62,
+        "trials": 1,
+        "unissued": 127,
+        "used": 82
+      },
+      "streaks": {
+        "affected_requests": 13,
+        "closed": 10,
+        "closed_by_length": {
+          "1": 8,
+          "2": 2
+        },
+        "consecutive": 2,
+        "episodes": 11,
+        "longest_observed": 2,
+        "right_censored": 1,
+        "right_censored_by_length": {
+          "1": 1
+        },
+        "singles": 9
+      },
+      "version": "updated"
+    },
+    "b4_n6_spread_original": {
+      "batch_histogram": {
+        "1": 30,
+        "2": 39,
+        "3": 15
+      },
+      "block": 4,
+      "clients": 6,
+      "coverage": {
+        "all": {
+          "n": 84,
+          "over": {
+            "planning": 0,
+            "return_path": 0,
+            "service": 0,
+            "total": 0
+          },
+          "rate": {
+            "planning": 0.0,
+            "return_path": 0.0,
+            "service": 0.0,
+            "total": 0.0
+          }
+        },
+        "per_size": {
+          "1": {
+            "n": 30,
+            "over": {
+              "planning": 0,
+              "return_path": 0,
+              "service": 0,
+              "total": 0
+            },
+            "rate": {
+              "planning": 0.0,
+              "return_path": 0.0,
+              "service": 0.0,
+              "total": 0.0
+            }
+          },
+          "2": {
+            "n": 39,
+            "over": {
+              "planning": 0,
+              "return_path": 0,
+              "service": 0,
+              "total": 0
+            },
+            "rate": {
+              "planning": 0.0,
+              "return_path": 0.0,
+              "service": 0.0,
+              "total": 0.0
+            }
+          },
+          "3": {
+            "n": 15,
+            "over": {
+              "planning": 0,
+              "return_path": 0,
+              "service": 0,
+              "total": 0
+            },
+            "rate": {
+              "planning": 0.0,
+              "return_path": 0.0,
+              "service": 0.0,
+              "total": 0.0
+            }
+          },
+          "4": {
+            "n": 0,
+            "over": {
+              "planning": 0,
+              "return_path": 0,
+              "service": 0,
+              "total": 0
+            },
+            "rate": {
+              "planning": null,
+              "return_path": null,
+              "service": null,
+              "total": null
+            }
+          },
+          "5": {
+            "n": 0,
+            "over": {
+              "planning": 0,
+              "return_path": 0,
+              "service": 0,
+              "total": 0
+            },
+            "rate": {
+              "planning": null,
+              "return_path": null,
+              "service": null,
+              "total": null
+            }
+          },
+          "6": {
+            "n": 0,
+            "over": {
+              "planning": 0,
+              "return_path": 0,
+              "service": 0,
+              "total": 0
+            },
+            "rate": {
+              "planning": null,
+              "return_path": null,
+              "service": null,
+              "total": null
+            }
+          }
+        }
+      },
+      "first": {
+        "ages_ns": [
+          58183946,
+          16517280
+        ],
+        "available_ns": 150149387,
+        "cue": "B",
+        "cue_type": "contact",
+        "flags": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "kind": null,
+            "masks": [
+              0,
+              0,
+              0
+            ],
+            "reachable": [],
+            "stale_steps": 0,
+            "tick": 5,
+            "transitions": []
+          },
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": true,
+            "kind": "contact",
+            "masks": [
+              2,
+              3,
+              3
+            ],
+            "reachable": [],
+            "stale_steps": 0,
+            "tick": 4,
+            "transitions": []
+          }
+        ],
+        "grant": "3",
+        "index": 24,
+        "other_budget_fits_all": true,
+        "pending": 3,
+        "predicted_ready": 5731917499488511,
+        "size": 2,
+        "swap_in": "4",
+        "ticks": [
+          5,
+          4
+        ],
+        "valid_buffers": true,
+        "windows": [
+          11,
+          11
+        ]
+      },
+      "first_exit_ns": 5731920125132063,
+      "mode": "fixed",
+      "opportunities": {
+        "both_cued_pairs": 6,
+        "buffered_bilateral_pairs": 8,
+        "buffered_contact_pairs": 11,
+        "buffered_pairs": 17,
+        "buffered_reachable_pairs": 0,
+        "buffered_transition_pairs": 0,
+        "cue_A_pairs": 1,
+        "cue_B_pairs": 4,
+        "decisions": 49,
+        "decisions_with_buffers": 10,
+        "decisions_with_swaps": 10,
+        "eligible_decisions": 5,
+        "eligible_other_budget_fits_all": 5,
+        "equal_tick_single_cue": 0,
+        "first_A": 0,
+        "first_B": 1,
+        "multiple_pending": 48,
+        "neither_cued_pairs": 6,
+        "no_buffer_pairs": 3,
+        "no_choice": 0,
+        "raw_contact_pairs": 13,
+        "raw_pairs": 20,
+        "redirect_decisions": 4,
+        "redirect_other_budget_fits_all": 4,
+        "single_cue_contact": 5,
+        "single_cue_pairs": 5
+      },
+      "order": 0,
+      "phase": "spread",
+      "rates": {
+        "denied_per_assigned": 0.07291666666666667,
+        "denied_per_issued": 0.1206896551724138,
+        "missed_or_denied_per_assigned": 0.07291666666666667,
+        "missed_or_denied_per_issued": 0.1206896551724138,
+        "missed_per_assigned": 0.0,
+        "missed_per_issued": 0.0,
+        "on_time_per_assigned": 0.53125,
+        "on_time_per_issued": 0.8793103448275862,
+        "overruns_per_step": 0.0,
+        "unissued_per_assigned": 0.3958333333333333
+      },
+      "same_batches": {
+        "batches": 84,
+        "batches_outside_other_budget": 0,
+        "changed_tick_if_timely": 53,
+        "outside_other_budget": 0,
+        "requests": 153
+      },
+      "stats": {
+        "assigned": 288,
+        "bilateral_target_steps": 364,
+        "clients": 6,
+        "consecutive": 2,
+        "decisions": 84,
+        "decisions_before_first_exit": 49,
+        "delayed_latch": 0,
+        "denied": 21,
+        "dispatches": 84,
+        "early_terminals": 5,
+        "episodes": 19,
+        "fallback_runs": 18,
+        "fallback_steps": 89,
+        "finger_contact_steps": 448,
+        "initial_steps": 30,
+        "installed": 150,
+        "issued": 174,
+        "missed": 0,
+        "missed_or_denied": 21,
+        "new_steps": 201,
+        "old_steps": 572,
+        "on_time": 153,
+        "over_planning": 0,
+        "over_return": 0,
+        "over_service": 0,
+        "over_total": 0,
+        "overruns": 0,
+        "recoveries": 18,
+        "requests": 174,
+        "right_censored": 1,
+        "robot_steps": 892,
+        "served": 153,
+        "singles": 17,
+        "superseded": 0,
+        "target_contact_steps": 444,
+        "terminals": 5,
+        "tick5": 28,
+        "trials": 1,
+        "unissued": 114,
+        "used": 123
+      },
+      "streaks": {
+        "affected_requests": 21,
+        "closed": 18,
+        "closed_by_length": {
+          "1": 16,
+          "2": 2
+        },
+        "consecutive": 2,
+        "episodes": 19,
+        "longest_observed": 2,
+        "right_censored": 1,
+        "right_censored_by_length": {
+          "1": 1
+        },
+        "singles": 17
+      },
+      "version": "original"
+    },
+    "b4_n6_spread_updated": {
+      "batch_histogram": {
+        "1": 14,
+        "2": 24,
+        "3": 27
+      },
+      "block": 4,
+      "clients": 6,
+      "coverage": {
+        "all": {
+          "n": 65,
+          "over": {
+            "planning": 0,
+            "return_path": 0,
+            "service": 10,
+            "total": 7
+          },
+          "rate": {
+            "planning": 0.0,
+            "return_path": 0.0,
+            "service": 0.15384615384615385,
+            "total": 0.1076923076923077
+          }
+        },
+        "per_size": {
+          "1": {
+            "n": 14,
+            "over": {
+              "planning": 0,
+              "return_path": 0,
+              "service": 0,
+              "total": 0
+            },
+            "rate": {
+              "planning": 0.0,
+              "return_path": 0.0,
+              "service": 0.0,
+              "total": 0.0
+            }
+          },
+          "2": {
+            "n": 24,
+            "over": {
+              "planning": 0,
+              "return_path": 0,
+              "service": 5,
+              "total": 3
+            },
+            "rate": {
+              "planning": 0.0,
+              "return_path": 0.0,
+              "service": 0.20833333333333334,
+              "total": 0.125
+            }
+          },
+          "3": {
+            "n": 27,
+            "over": {
+              "planning": 0,
+              "return_path": 0,
+              "service": 5,
+              "total": 4
+            },
+            "rate": {
+              "planning": 0.0,
+              "return_path": 0.0,
+              "service": 0.18518518518518517,
+              "total": 0.14814814814814814
+            }
+          },
+          "4": {
+            "n": 0,
+            "over": {
+              "planning": 0,
+              "return_path": 0,
+              "service": 0,
+              "total": 0
+            },
+            "rate": {
+              "planning": null,
+              "return_path": null,
+              "service": null,
+              "total": null
+            }
+          },
+          "5": {
+            "n": 0,
+            "over": {
+              "planning": 0,
+              "return_path": 0,
+              "service": 0,
+              "total": 0
+            },
+            "rate": {
+              "planning": null,
+              "return_path": null,
+              "service": null,
+              "total": null
+            }
+          },
+          "6": {
+            "n": 0,
+            "over": {
+              "planning": 0,
+              "return_path": 0,
+              "service": 0,
+              "total": 0
+            },
+            "rate": {
+              "planning": null,
+              "return_path": null,
+              "service": null,
+              "total": null
+            }
+          }
+        }
+      },
+      "first": {
+        "ages_ns": [
+          71204445,
+          29537779
+        ],
+        "available_ns": 137128888,
+        "cue": "A",
+        "cue_type": "contact",
+        "flags": [
+          {
+            "bilateral": true,
+            "buffer": true,
+            "contact": true,
+            "kind": "contact",
+            "masks": [
+              3,
+              3,
+              3
+            ],
+            "reachable": [],
+            "stale_steps": 0,
+            "tick": 4,
+            "transitions": []
+          },
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "kind": null,
+            "masks": [
+              0,
+              0,
+              0
+            ],
+            "reachable": [],
+            "stale_steps": 0,
+            "tick": 4,
+            "transitions": []
+          }
+        ],
+        "grant": "0",
+        "index": 25,
+        "other_budget_fits_all": false,
+        "pending": 3,
+        "predicted_ready": 5731930541579267,
+        "size": 2,
+        "swap_in": "1",
+        "ticks": [
+          4,
+          4
+        ],
+        "valid_buffers": true,
+        "windows": [
+          13,
+          13
+        ]
+      },
+      "first_exit_ns": 5731933391113548,
+      "mode": "fixed",
+      "opportunities": {
+        "both_cued_pairs": 9,
+        "buffered_bilateral_pairs": 12,
+        "buffered_contact_pairs": 12,
+        "buffered_pairs": 20,
+        "buffered_reachable_pairs": 0,
+        "buffered_transition_pairs": 1,
+        "cue_A_pairs": 1,
+        "cue_B_pairs": 2,
+        "decisions": 49,
+        "decisions_with_buffers": 11,
+        "decisions_with_swaps": 16,
+        "eligible_decisions": 3,
+        "eligible_other_budget_fits_all": 0,
+        "equal_tick_single_cue": 1,
+        "first_A": 1,
+        "first_B": 0,
+        "multiple_pending": 48,
+        "neither_cued_pairs": 8,
+        "no_buffer_pairs": 12,
+        "no_choice": 0,
+        "raw_contact_pairs": 21,
+        "raw_pairs": 32,
+        "redirect_decisions": 2,
+        "redirect_other_budget_fits_all": 0,
+        "single_cue_contact": 3,
+        "single_cue_pairs": 3
+      },
+      "order": 1,
+      "phase": "spread",
+      "rates": {
+        "denied_per_assigned": 0.06944444444444445,
+        "denied_per_issued": 0.12269938650306748,
+        "missed_or_denied_per_assigned": 0.0763888888888889,
+        "missed_or_denied_per_issued": 0.13496932515337423,
+        "missed_per_assigned": 0.006944444444444444,
+        "missed_per_issued": 0.012269938650306749,
+        "on_time_per_assigned": 0.4895833333333333,
+        "on_time_per_issued": 0.8650306748466258,
+        "overruns_per_step": 0.003592814371257485,
+        "unissued_per_assigned": 0.4340277777777778
+      },
+      "same_batches": {
+        "batches": 65,
+        "batches_outside_other_budget": 44,
+        "changed_tick_if_timely": 23,
+        "outside_other_budget": 44,
+        "requests": 143
+      },
+      "stats": {
+        "assigned": 288,
+        "bilateral_target_steps": 319,
+        "clients": 6,
+        "consecutive": 4,
+        "decisions": 65,
+        "decisions_before_first_exit": 49,
+        "delayed_latch": 0,
+        "denied": 20,
+        "dispatches": 65,
+        "early_terminals": 6,
+        "episodes": 17,
+        "fallback_runs": 17,
+        "fallback_steps": 88,
+        "finger_contact_steps": 398,
+        "initial_steps": 30,
+        "installed": 137,
+        "issued": 163,
+        "missed": 2,
+        "missed_or_denied": 22,
+        "new_steps": 116,
+        "old_steps": 601,
+        "on_time": 141,
+        "over_planning": 0,
+        "over_return": 0,
+        "over_service": 10,
+        "over_total": 7,
+        "overruns": 3,
+        "recoveries": 17,
+        "requests": 163,
+        "right_censored": 0,
+        "robot_steps": 835,
+        "served": 143,
+        "singles": 13,
+        "superseded": 0,
+        "target_contact_steps": 398,
+        "terminals": 6,
+        "tick5": 55,
+        "trials": 1,
+        "unissued": 125,
+        "used": 82
+      },
+      "streaks": {
+        "affected_requests": 22,
+        "closed": 17,
+        "closed_by_length": {
+          "1": 13,
+          "2": 3,
+          "3": 1
+        },
+        "consecutive": 4,
+        "episodes": 17,
+        "longest_observed": 3,
+        "right_censored": 0,
+        "right_censored_by_length": {},
+        "singles": 13
+      },
+      "version": "updated"
+    },
+    "b5_n6_groups_original": {
+      "batch_histogram": {
+        "1": 3,
+        "2": 2,
+        "3": 45
+      },
+      "block": 5,
+      "clients": 6,
+      "coverage": {
+        "all": {
+          "n": 50,
+          "over": {
+            "planning": 0,
+            "return_path": 3,
+            "service": 0,
+            "total": 0
+          },
+          "rate": {
+            "planning": 0.0,
+            "return_path": 0.06,
+            "service": 0.0,
+            "total": 0.0
+          }
+        },
+        "per_size": {
+          "1": {
+            "n": 3,
+            "over": {
+              "planning": 0,
+              "return_path": 0,
+              "service": 0,
+              "total": 0
+            },
+            "rate": {
+              "planning": 0.0,
+              "return_path": 0.0,
+              "service": 0.0,
+              "total": 0.0
+            }
+          },
+          "2": {
+            "n": 2,
+            "over": {
+              "planning": 0,
+              "return_path": 0,
+              "service": 0,
+              "total": 0
+            },
+            "rate": {
+              "planning": 0.0,
+              "return_path": 0.0,
+              "service": 0.0,
+              "total": 0.0
+            }
+          },
+          "3": {
+            "n": 45,
+            "over": {
+              "planning": 0,
+              "return_path": 3,
+              "service": 0,
+              "total": 0
+            },
+            "rate": {
+              "planning": 0.0,
+              "return_path": 0.06666666666666667,
+              "service": 0.0,
+              "total": 0.0
+            }
+          },
+          "4": {
+            "n": 0,
+            "over": {
+              "planning": 0,
+              "return_path": 0,
+              "service": 0,
+              "total": 0
+            },
+            "rate": {
+              "planning": null,
+              "return_path": null,
+              "service": null,
+              "total": null
+            }
+          },
+          "5": {
+            "n": 0,
+            "over": {
+              "planning": 0,
+              "return_path": 0,
+              "service": 0,
+              "total": 0
+            },
+            "rate": {
+              "planning": null,
+              "return_path": null,
+              "service": null,
+              "total": null
+            }
+          },
+          "6": {
+            "n": 0,
+            "over": {
+              "planning": 0,
+              "return_path": 0,
+              "service": 0,
+              "total": 0
+            },
+            "rate": {
+              "planning": null,
+              "return_path": null,
+              "service": null,
+              "total": null
+            }
+          }
+        }
+      },
+      "first": {
+        "ages_ns": [
+          104203215,
+          104203215
+        ],
+        "available_ns": 145796785,
+        "cue": "A",
+        "cue_type": "contact",
+        "flags": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": true,
+            "kind": "contact",
+            "masks": [
+              1,
+              1,
+              1
+            ],
+            "reachable": [],
+            "stale_steps": 0,
+            "tick": 5,
+            "transitions": []
+          },
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "kind": null,
+            "masks": [
+              0,
+              2,
+              2
+            ],
+            "reachable": [],
+            "stale_steps": 0,
+            "tick": 5,
+            "transitions": []
+          }
+        ],
+        "grant": "5",
+        "index": 37,
+        "other_budget_fits_all": true,
+        "pending": 3,
+        "predicted_ready": 5731978468192947,
+        "size": 2,
+        "swap_in": "4",
+        "ticks": [
+          5,
+          5
+        ],
+        "valid_buffers": true,
+        "windows": [
+          19,
+          19
+        ]
+      },
+      "first_exit_ns": 5731979333040902,
+      "mode": "fixed",
+      "opportunities": {
+        "both_cued_pairs": 0,
+        "buffered_bilateral_pairs": 1,
+        "buffered_contact_pairs": 2,
+        "buffered_pairs": 2,
+        "buffered_reachable_pairs": 0,
+        "buffered_transition_pairs": 0,
+        "cue_A_pairs": 2,
+        "cue_B_pairs": 0,
+        "decisions": 46,
+        "decisions_with_buffers": 1,
+        "decisions_with_swaps": 1,
+        "eligible_decisions": 1,
+        "eligible_other_budget_fits_all": 1,
+        "equal_tick_single_cue": 2,
+        "first_A": 1,
+        "first_B": 0,
+        "multiple_pending": 46,
+        "neither_cued_pairs": 0,
+        "no_choice": 0,
+        "raw_contact_pairs": 2,
+        "raw_pairs": 2,
+        "redirect_decisions": 0,
+        "redirect_other_budget_fits_all": 0,
+        "single_cue_contact": 2,
+        "single_cue_pairs": 2
+      },
+      "order": 0,
+      "phase": "groups",
+      "rates": {
+        "denied_per_assigned": 0.003472222222222222,
+        "denied_per_issued": 0.006993006993006993,
+        "missed_or_denied_per_assigned": 0.003472222222222222,
+        "missed_or_denied_per_issued": 0.006993006993006993,
+        "missed_per_assigned": 0.0,
+        "missed_per_issued": 0.0,
+        "on_time_per_assigned": 0.4930555555555556,
+        "on_time_per_issued": 0.993006993006993,
+        "overruns_per_step": 0.0,
+        "unissued_per_assigned": 0.5034722222222222
+      },
+      "same_batches": {
+        "batches": 50,
+        "batches_outside_other_budget": 0,
+        "changed_tick_if_timely": 53,
+        "outside_other_budget": 0,
+        "requests": 142
+      },
+      "stats": {
+        "assigned": 288,
+        "bilateral_target_steps": 240,
+        "clients": 6,
+        "consecutive": 0,
+        "decisions": 50,
+        "decisions_before_first_exit": 46,
+        "delayed_latch": 0,
+        "denied": 1,
+        "dispatches": 50,
+        "early_terminals": 6,
+        "episodes": 1,
+        "fallback_runs": 1,
+        "fallback_steps": 5,
+        "finger_contact_steps": 354,
+        "initial_steps": 30,
+        "installed": 141,
+        "issued": 143,
+        "missed": 0,
+        "missed_or_denied": 1,
+        "new_steps": 148,
+        "old_steps": 558,
+        "on_time": 142,
+        "over_planning": 0,
+        "over_return": 3,
+        "over_service": 0,
+        "over_total": 0,
+        "overruns": 0,
+        "recoveries": 1,
+        "requests": 143,
+        "right_censored": 0,
+        "robot_steps": 741,
+        "served": 142,
+        "singles": 1,
+        "superseded": 0,
+        "target_contact_steps": 349,
+        "terminals": 6,
+        "tick5": 61,
+        "trials": 1,
+        "unissued": 145,
+        "used": 80
+      },
+      "streaks": {
+        "affected_requests": 1,
+        "closed": 1,
+        "closed_by_length": {
+          "1": 1
+        },
+        "consecutive": 0,
+        "episodes": 1,
+        "longest_observed": 1,
+        "right_censored": 0,
+        "right_censored_by_length": {},
+        "singles": 1
+      },
+      "version": "original"
+    },
+    "b5_n6_groups_updated": {
+      "batch_histogram": {
+        "1": 4,
+        "3": 46
+      },
+      "block": 5,
+      "clients": 6,
+      "coverage": {
+        "all": {
+          "n": 50,
+          "over": {
+            "planning": 0,
+            "return_path": 0,
+            "service": 1,
+            "total": 1
+          },
+          "rate": {
+            "planning": 0.0,
+            "return_path": 0.0,
+            "service": 0.02,
+            "total": 0.02
+          }
+        },
+        "per_size": {
+          "1": {
+            "n": 4,
+            "over": {
+              "planning": 0,
+              "return_path": 0,
+              "service": 1,
+              "total": 1
+            },
+            "rate": {
+              "planning": 0.0,
+              "return_path": 0.0,
+              "service": 0.25,
+              "total": 0.25
+            }
+          },
+          "2": {
+            "n": 0,
+            "over": {
+              "planning": 0,
+              "return_path": 0,
+              "service": 0,
+              "total": 0
+            },
+            "rate": {
+              "planning": null,
+              "return_path": null,
+              "service": null,
+              "total": null
+            }
+          },
+          "3": {
+            "n": 46,
+            "over": {
+              "planning": 0,
+              "return_path": 0,
+              "service": 0,
+              "total": 0
+            },
+            "rate": {
+              "planning": 0.0,
+              "return_path": 0.0,
+              "service": 0.0,
+              "total": 0.0
+            }
+          },
+          "4": {
+            "n": 0,
+            "over": {
+              "planning": 0,
+              "return_path": 0,
+              "service": 0,
+              "total": 0
+            },
+            "rate": {
+              "planning": null,
+              "return_path": null,
+              "service": null,
+              "total": null
+            }
+          },
+          "5": {
+            "n": 0,
+            "over": {
+              "planning": 0,
+              "return_path": 0,
+              "service": 0,
+              "total": 0
+            },
+            "rate": {
+              "planning": null,
+              "return_path": null,
+              "service": null,
+              "total": null
+            }
+          },
+          "6": {
+            "n": 0,
+            "over": {
+              "planning": 0,
+              "return_path": 0,
+              "service": 0,
+              "total": 0
+            },
+            "rate": {
+              "planning": null,
+              "return_path": null,
+              "service": null,
+              "total": null
+            }
+          }
+        }
+      },
+      "first": null,
+      "first_exit_ns": 5731986363583471,
+      "mode": "fixed",
+      "opportunities": {
+        "buffered_pairs": 0,
+        "cue_A_pairs": 0,
+        "cue_B_pairs": 0,
+        "decisions": 46,
+        "decisions_with_swaps": 0,
+        "eligible_decisions": 0,
+        "eligible_other_budget_fits_all": 0,
+        "first_A": 0,
+        "first_B": 0,
+        "multiple_pending": 46,
+        "no_choice": 1,
+        "raw_pairs": 0,
+        "redirect_decisions": 0,
+        "redirect_other_budget_fits_all": 0,
+        "single_cue_pairs": 0
+      },
+      "order": 1,
+      "phase": "groups",
+      "rates": {
+        "denied_per_assigned": 0.0,
+        "denied_per_issued": 0.0,
+        "missed_or_denied_per_assigned": 0.0,
+        "missed_or_denied_per_issued": 0.0,
+        "missed_per_assigned": 0.0,
+        "missed_per_issued": 0.0,
+        "on_time_per_assigned": 0.4930555555555556,
+        "on_time_per_issued": 1.0,
+        "overruns_per_step": 0.0,
+        "unissued_per_assigned": 0.5069444444444444
+      },
+      "same_batches": {
+        "batches": 50,
+        "batches_outside_other_budget": 0,
+        "changed_tick_if_timely": 52,
+        "outside_other_budget": 0,
+        "requests": 142
+      },
+      "stats": {
+        "assigned": 288,
+        "bilateral_target_steps": 239,
+        "clients": 6,
+        "consecutive": 0,
+        "decisions": 50,
+        "decisions_before_first_exit": 46,
+        "delayed_latch": 0,
+        "denied": 0,
+        "dispatches": 50,
+        "early_terminals": 6,
+        "episodes": 0,
+        "fallback_runs": 0,
+        "fallback_steps": 0,
+        "finger_contact_steps": 349,
+        "initial_steps": 30,
+        "installed": 140,
+        "issued": 142,
+        "missed": 0,
+        "missed_or_denied": 0,
+        "new_steps": 156,
+        "old_steps": 549,
+        "on_time": 142,
+        "over_planning": 0,
+        "over_return": 0,
+        "over_service": 1,
+        "over_total": 1,
+        "overruns": 0,
+        "recoveries": 0,
+        "requests": 142,
+        "right_censored": 0,
+        "robot_steps": 735,
+        "served": 142,
+        "singles": 0,
+        "superseded": 0,
+        "target_contact_steps": 345,
+        "terminals": 6,
+        "tick5": 57,
+        "trials": 1,
+        "unissued": 146,
+        "used": 83
+      },
+      "streaks": {
+        "affected_requests": 0,
+        "closed": 0,
+        "closed_by_length": {},
+        "consecutive": 0,
+        "episodes": 0,
+        "longest_observed": 0,
+        "right_censored": 0,
+        "right_censored_by_length": {},
+        "singles": 0
+      },
+      "version": "updated"
+    },
+    "b5_n6_spread_original": {
+      "batch_histogram": {
+        "1": 10,
+        "2": 39,
+        "3": 17
+      },
+      "block": 5,
+      "clients": 6,
+      "coverage": {
+        "all": {
+          "n": 66,
+          "over": {
+            "planning": 0,
+            "return_path": 1,
+            "service": 0,
+            "total": 0
+          },
+          "rate": {
+            "planning": 0.0,
+            "return_path": 0.015151515151515152,
+            "service": 0.0,
+            "total": 0.0
+          }
+        },
+        "per_size": {
+          "1": {
+            "n": 10,
+            "over": {
+              "planning": 0,
+              "return_path": 0,
+              "service": 0,
+              "total": 0
+            },
+            "rate": {
+              "planning": 0.0,
+              "return_path": 0.0,
+              "service": 0.0,
+              "total": 0.0
+            }
+          },
+          "2": {
+            "n": 39,
+            "over": {
+              "planning": 0,
+              "return_path": 1,
+              "service": 0,
+              "total": 0
+            },
+            "rate": {
+              "planning": 0.0,
+              "return_path": 0.02564102564102564,
+              "service": 0.0,
+              "total": 0.0
+            }
+          },
+          "3": {
+            "n": 17,
+            "over": {
+              "planning": 0,
+              "return_path": 0,
+              "service": 0,
+              "total": 0
+            },
+            "rate": {
+              "planning": 0.0,
+              "return_path": 0.0,
+              "service": 0.0,
+              "total": 0.0
+            }
+          },
+          "4": {
+            "n": 0,
+            "over": {
+              "planning": 0,
+              "return_path": 0,
+              "service": 0,
+              "total": 0
+            },
+            "rate": {
+              "planning": null,
+              "return_path": null,
+              "service": null,
+              "total": null
+            }
+          },
+          "5": {
+            "n": 0,
+            "over": {
+              "planning": 0,
+              "return_path": 0,
+              "service": 0,
+              "total": 0
+            },
+            "rate": {
+              "planning": null,
+              "return_path": null,
+              "service": null,
+              "total": null
+            }
+          },
+          "6": {
+            "n": 0,
+            "over": {
+              "planning": 0,
+              "return_path": 0,
+              "service": 0,
+              "total": 0
+            },
+            "rate": {
+              "planning": null,
+              "return_path": null,
+              "service": null,
+              "total": null
+            }
+          }
+        }
+      },
+      "first": {
+        "ages_ns": [
+          60000937,
+          18334271
+        ],
+        "available_ns": 148332396,
+        "cue": "B",
+        "cue_type": "contact",
+        "flags": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "kind": null,
+            "masks": [
+              0,
+              0,
+              0
+            ],
+            "reachable": [],
+            "stale_steps": 0,
+            "tick": 5,
+            "transitions": []
+          },
+          {
+            "bilateral": true,
+            "buffer": true,
+            "contact": true,
+            "kind": "contact",
+            "masks": [
+              3,
+              3,
+              3
+            ],
+            "reachable": [],
+            "stale_steps": 0,
+            "tick": 4,
+            "transitions": []
+          }
+        ],
+        "grant": "0",
+        "index": 27,
+        "other_budget_fits_all": true,
+        "pending": 3,
+        "predicted_ready": 5731968722923609,
+        "size": 2,
+        "swap_in": "1",
+        "ticks": [
+          5,
+          4
+        ],
+        "valid_buffers": true,
+        "windows": [
+          13,
+          13
+        ]
+      },
+      "first_exit_ns": 5731971375224941,
+      "mode": "fixed",
+      "opportunities": {
+        "both_cued_pairs": 3,
+        "buffered_bilateral_pairs": 5,
+        "buffered_contact_pairs": 6,
+        "buffered_pairs": 14,
+        "buffered_reachable_pairs": 0,
+        "buffered_transition_pairs": 0,
+        "cue_A_pairs": 0,
+        "cue_B_pairs": 3,
+        "decisions": 52,
+        "decisions_with_buffers": 9,
+        "decisions_with_swaps": 9,
+        "eligible_decisions": 3,
+        "eligible_other_budget_fits_all": 3,
+        "equal_tick_single_cue": 0,
+        "first_A": 0,
+        "first_B": 1,
+        "multiple_pending": 51,
+        "neither_cued_pairs": 8,
+        "no_buffer_pairs": 4,
+        "no_choice": 0,
+        "raw_contact_pairs": 8,
+        "raw_pairs": 18,
+        "redirect_decisions": 3,
+        "redirect_other_budget_fits_all": 3,
+        "single_cue_contact": 3,
+        "single_cue_pairs": 3
+      },
+      "order": 1,
+      "phase": "spread",
+      "rates": {
+        "denied_per_assigned": 0.07291666666666667,
+        "denied_per_issued": 0.13125,
+        "missed_or_denied_per_assigned": 0.07291666666666667,
+        "missed_or_denied_per_issued": 0.13125,
+        "missed_per_assigned": 0.0,
+        "missed_per_issued": 0.0,
+        "on_time_per_assigned": 0.4826388888888889,
+        "on_time_per_issued": 0.86875,
+        "overruns_per_step": 0.0,
+        "unissued_per_assigned": 0.4444444444444444
+      },
+      "same_batches": {
+        "batches": 66,
+        "batches_outside_other_budget": 0,
+        "changed_tick_if_timely": 61,
+        "outside_other_budget": 0,
+        "requests": 139
+      },
+      "stats": {
+        "assigned": 288,
+        "bilateral_target_steps": 229,
+        "clients": 6,
+        "consecutive": 2,
+        "decisions": 66,
+        "decisions_before_first_exit": 52,
+        "delayed_latch": 0,
+        "denied": 21,
+        "dispatches": 66,
+        "early_terminals": 6,
+        "episodes": 19,
+        "fallback_runs": 19,
+        "fallback_steps": 98,
+        "finger_contact_steps": 376,
+        "initial_steps": 30,
+        "installed": 135,
+        "issued": 160,
+        "missed": 0,
+        "missed_or_denied": 21,
+        "new_steps": 150,
+        "old_steps": 538,
+        "on_time": 139,
+        "over_planning": 0,
+        "over_return": 1,
+        "over_service": 0,
+        "over_total": 0,
+        "overruns": 0,
+        "recoveries": 19,
+        "requests": 160,
+        "right_censored": 0,
+        "robot_steps": 816,
+        "served": 139,
+        "singles": 17,
+        "superseded": 0,
+        "target_contact_steps": 376,
+        "terminals": 6,
+        "tick5": 27,
+        "trials": 1,
+        "unissued": 128,
+        "used": 108
+      },
+      "streaks": {
+        "affected_requests": 21,
+        "closed": 19,
+        "closed_by_length": {
+          "1": 17,
+          "2": 2
+        },
+        "consecutive": 2,
+        "episodes": 19,
+        "longest_observed": 2,
+        "right_censored": 0,
+        "right_censored_by_length": {},
+        "singles": 17
+      },
+      "version": "original"
+    },
+    "b5_n6_spread_updated": {
+      "batch_histogram": {
+        "1": 4,
+        "2": 12,
+        "3": 38
+      },
+      "block": 5,
+      "clients": 6,
+      "coverage": {
+        "all": {
+          "n": 54,
+          "over": {
+            "planning": 0,
+            "return_path": 0,
+            "service": 0,
+            "total": 0
+          },
+          "rate": {
+            "planning": 0.0,
+            "return_path": 0.0,
+            "service": 0.0,
+            "total": 0.0
+          }
+        },
+        "per_size": {
+          "1": {
+            "n": 4,
+            "over": {
+              "planning": 0,
+              "return_path": 0,
+              "service": 0,
+              "total": 0
+            },
+            "rate": {
+              "planning": 0.0,
+              "return_path": 0.0,
+              "service": 0.0,
+              "total": 0.0
+            }
+          },
+          "2": {
+            "n": 12,
+            "over": {
+              "planning": 0,
+              "return_path": 0,
+              "service": 0,
+              "total": 0
+            },
+            "rate": {
+              "planning": 0.0,
+              "return_path": 0.0,
+              "service": 0.0,
+              "total": 0.0
+            }
+          },
+          "3": {
+            "n": 38,
+            "over": {
+              "planning": 0,
+              "return_path": 0,
+              "service": 0,
+              "total": 0
+            },
+            "rate": {
+              "planning": 0.0,
+              "return_path": 0.0,
+              "service": 0.0,
+              "total": 0.0
+            }
+          },
+          "4": {
+            "n": 0,
+            "over": {
+              "planning": 0,
+              "return_path": 0,
+              "service": 0,
+              "total": 0
+            },
+            "rate": {
+              "planning": null,
+              "return_path": null,
+              "service": null,
+              "total": null
+            }
+          },
+          "5": {
+            "n": 0,
+            "over": {
+              "planning": 0,
+              "return_path": 0,
+              "service": 0,
+              "total": 0
+            },
+            "rate": {
+              "planning": null,
+              "return_path": null,
+              "service": null,
+              "total": null
+            }
+          },
+          "6": {
+            "n": 0,
+            "over": {
+              "planning": 0,
+              "return_path": 0,
+              "service": 0,
+              "total": 0
+            },
+            "rate": {
+              "planning": null,
+              "return_path": null,
+              "service": null,
+              "total": null
+            }
+          }
+        }
+      },
+      "first": {
+        "ages_ns": [
+          71068958,
+          29402291
+        ],
+        "available_ns": 137264376,
+        "cue": "A",
+        "cue_type": "contact",
+        "flags": [
+          {
+            "bilateral": true,
+            "buffer": true,
+            "contact": true,
+            "kind": "contact",
+            "masks": [
+              3,
+              3,
+              3
+            ],
+            "reachable": [],
+            "stale_steps": 0,
+            "tick": 4,
+            "transitions": []
+          },
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "kind": null,
+            "masks": [
+              0,
+              0,
+              0
+            ],
+            "reachable": [],
+            "stale_steps": 0,
+            "tick": 4,
+            "transitions": []
+          }
+        ],
+        "grant": "1",
+        "index": 20,
+        "other_budget_fits_all": false,
+        "pending": 3,
+        "predicted_ready": 5731960945165565,
+        "size": 2,
+        "swap_in": "2",
+        "ticks": [
+          4,
+          4
+        ],
+        "valid_buffers": true,
+        "windows": [
+          10,
+          10
+        ]
+      },
+      "first_exit_ns": 5731964225088510,
+      "mode": "fixed",
+      "opportunities": {
+        "both_cued_pairs": 3,
+        "buffered_bilateral_pairs": 4,
+        "buffered_contact_pairs": 4,
+        "buffered_pairs": 7,
+        "buffered_reachable_pairs": 0,
+        "buffered_transition_pairs": 0,
+        "cue_A_pairs": 1,
+        "cue_B_pairs": 0,
+        "decisions": 49,
+        "decisions_with_buffers": 4,
+        "decisions_with_swaps": 4,
+        "eligible_decisions": 1,
+        "eligible_other_budget_fits_all": 0,
+        "equal_tick_single_cue": 1,
+        "first_A": 1,
+        "first_B": 0,
+        "multiple_pending": 48,
+        "neither_cued_pairs": 3,
+        "no_buffer_pairs": 1,
+        "no_choice": 0,
+        "raw_contact_pairs": 5,
+        "raw_pairs": 8,
+        "redirect_decisions": 0,
+        "redirect_other_budget_fits_all": 0,
+        "single_cue_contact": 1,
+        "single_cue_pairs": 1
+      },
+      "order": 0,
+      "phase": "spread",
+      "rates": {
+        "denied_per_assigned": 0.013888888888888888,
+        "denied_per_issued": 0.0273972602739726,
+        "missed_or_denied_per_assigned": 0.013888888888888888,
+        "missed_or_denied_per_issued": 0.0273972602739726,
+        "missed_per_assigned": 0.0,
+        "missed_per_issued": 0.0,
+        "on_time_per_assigned": 0.4930555555555556,
+        "on_time_per_issued": 0.9726027397260274,
+        "overruns_per_step": 0.0,
+        "unissued_per_assigned": 0.4930555555555556
+      },
+      "same_batches": {
+        "batches": 54,
+        "batches_outside_other_budget": 31,
+        "changed_tick_if_timely": 34,
+        "outside_other_budget": 31,
+        "requests": 142
+      },
+      "stats": {
+        "assigned": 288,
+        "bilateral_target_steps": 236,
+        "clients": 6,
+        "consecutive": 0,
+        "decisions": 54,
+        "decisions_before_first_exit": 49,
+        "delayed_latch": 0,
+        "denied": 4,
+        "dispatches": 54,
+        "early_terminals": 6,
+        "episodes": 4,
+        "fallback_runs": 4,
+        "fallback_steps": 14,
+        "finger_contact_steps": 352,
+        "initial_steps": 30,
+        "installed": 136,
+        "issued": 146,
+        "missed": 0,
+        "missed_or_denied": 4,
+        "new_steps": 141,
+        "old_steps": 560,
+        "on_time": 142,
+        "over_planning": 0,
+        "over_return": 0,
+        "over_service": 0,
+        "over_total": 0,
+        "overruns": 0,
+        "recoveries": 4,
+        "requests": 146,
+        "right_censored": 0,
+        "robot_steps": 745,
+        "served": 142,
+        "singles": 4,
+        "superseded": 0,
+        "target_contact_steps": 348,
+        "terminals": 6,
+        "tick5": 42,
+        "trials": 1,
+        "unissued": 142,
+        "used": 96
+      },
+      "streaks": {
+        "affected_requests": 4,
+        "closed": 4,
+        "closed_by_length": {
+          "1": 4
+        },
+        "consecutive": 0,
+        "episodes": 4,
+        "longest_observed": 1,
+        "right_censored": 0,
+        "right_censored_by_length": {},
+        "singles": 4
+      },
+      "version": "updated"
+    }
+  }
+}

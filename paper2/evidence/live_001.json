@@ -1,0 +1,44 @@
+{
+  "scope": "Paced single-host controller engineering check, no outcome or contention claim.",
+  "results": [
+    {
+      "trace_sha256": "06181d1c558afd3a59b6fc4b11b36c56472dfaf3ef429d8ce0a8d9b6ac7b945d",
+      "clients": 1,
+      "status": "complete",
+      "control_ticks": 65,
+      "robot_steps": 65,
+      "requested_batches": 12,
+      "batches_overlapping_physics": 12,
+      "deadline_misses": 0,
+      "overrun_ticks": 1,
+      "max_latch_lag_ms": 8.352512,
+      "median_ready_ms": 69.295936,
+      "max_ready_ms": 99.634506,
+      "installed_ticks": {
+        "2": 12
+      },
+      "trace_consistent": true,
+      "full_paced_run": false
+    },
+    {
+      "trace_sha256": "0ae1e282a3edb52ea2d2d8fcad489ea6c97dd25f21b61f744dad0dd7504cd598",
+      "clients": 2,
+      "status": "complete",
+      "control_ticks": 65,
+      "robot_steps": 130,
+      "requested_batches": 12,
+      "batches_overlapping_physics": 12,
+      "deadline_misses": 0,
+      "overrun_ticks": 1,
+      "max_latch_lag_ms": 5.637643,
+      "median_ready_ms": 95.6782365,
+      "max_ready_ms": 101.152809,
+      "installed_ticks": {
+        "2": 11,
+        "3": 1
+      },
+      "trace_consistent": true,
+      "full_paced_run": false
+    }
+  ]
+}

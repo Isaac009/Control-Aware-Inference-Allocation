@@ -1,0 +1,6234 @@
+{
+  "totals": {
+    "branches": 168,
+    "steps": 13516,
+    "completed": 160,
+    "fallback_steps": 616,
+    "actual_on_time": 7,
+    "same_pair_both_checks": 3,
+    "early_terminals": 160,
+    "single_action_change": 56,
+    "single_identical_commands": 0,
+    "double_action_change": 56,
+    "double_identical_commands": 0,
+    "second_only_action_change": 56,
+    "second_only_identical_commands": 0
+  },
+  "cases": [
+    {
+      "name": "b1_n5_spread_calendar",
+      "block": 1,
+      "cue": "A",
+      "cue_type": "contact",
+      "ticks": [
+        4,
+        3
+      ],
+      "tasks": [
+        "push_the_plate_to_the_front_of_the_stove",
+        "put_the_wine_bottle_on_the_rack"
+      ],
+      "ids": [
+        1,
+        2
+      ],
+      "same_pair_size_cue": {
+        "0": true,
+        "1": false
+      },
+      "observed_delay_ms": 164.079942,
+      "actual_tick": 4,
+      "actual_on_time": true,
+      "draws": [
+        {
+          "outcomes": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "terminal_steps": [
+            148,
+            142,
+            139,
+            148,
+            134,
+            141
+          ],
+          "first_different_index": [
+            4,
+            4,
+            8,
+            3,
+            3,
+            8
+          ]
+        },
+        {
+          "outcomes": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "terminal_steps": [
+            181,
+            134,
+            135,
+            138,
+            139,
+            154
+          ],
+          "first_different_index": [
+            4,
+            4,
+            8,
+            3,
+            3,
+            8
+          ]
+        },
+        {
+          "outcomes": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "terminal_steps": [
+            147,
+            141,
+            207,
+            134,
+            134,
+            153
+          ],
+          "first_different_index": [
+            4,
+            4,
+            8,
+            3,
+            3,
+            8
+          ]
+        },
+        {
+          "outcomes": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "terminal_steps": [
+            143,
+            142,
+            140,
+            140,
+            153,
+            164
+          ],
+          "first_different_index": [
+            4,
+            4,
+            8,
+            3,
+            3,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "name": "b0_n5_groups_fixed",
+      "block": 0,
+      "cue": "A",
+      "cue_type": "contact",
+      "ticks": [
+        5,
+        4
+      ],
+      "tasks": [
+        "pick_up_the_milk_and_place_it_in_the_basket",
+        "put_the_wine_bottle_on_the_rack"
+      ],
+      "ids": [
+        0,
+        3
+      ],
+      "same_pair_size_cue": {
+        "0": true,
+        "1": true
+      },
+      "observed_delay_ms": 212.622534,
+      "actual_tick": 5,
+      "actual_on_time": true,
+      "draws": [
+        {
+          "outcomes": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "terminal_steps": [
+            131,
+            133,
+            138,
+            134,
+            128,
+            131
+          ],
+          "first_different_index": [
+            5,
+            5,
+            8,
+            4,
+            4,
+            8
+          ]
+        },
+        {
+          "outcomes": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "terminal_steps": [
+            131,
+            134,
+            139,
+            125,
+            128,
+            131
+          ],
+          "first_different_index": [
+            5,
+            5,
+            8,
+            4,
+            4,
+            8
+          ]
+        },
+        {
+          "outcomes": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "terminal_steps": [
+            131,
+            134,
+            139,
+            125,
+            136,
+            133
+          ],
+          "first_different_index": [
+            5,
+            5,
+            8,
+            4,
+            4,
+            8
+          ]
+        },
+        {
+          "outcomes": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "terminal_steps": [
+            132,
+            134,
+            139,
+            134,
+            138,
+            143
+          ],
+          "first_different_index": [
+            5,
+            5,
+            8,
+            4,
+            4,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "name": "b0_n6_spread_fixed",
+      "block": 0,
+      "cue": "A",
+      "cue_type": "contact",
+      "ticks": [
+        5,
+        4
+      ],
+      "tasks": [
+        "pick_up_the_milk_and_place_it_in_the_basket",
+        "open_the_middle_drawer_of_the_cabinet"
+      ],
+      "ids": [
+        4,
+        5
+      ],
+      "same_pair_size_cue": {
+        "0": true,
+        "1": true
+      },
+      "observed_delay_ms": 171.872206,
+      "actual_tick": 4,
+      "actual_on_time": true,
+      "draws": [
+        {
+          "outcomes": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "terminal_steps": [
+            157,
+            158,
+            167,
+            142,
+            143,
+            151
+          ],
+          "first_different_index": [
+            5,
+            5,
+            8,
+            4,
+            4,
+            8
+          ]
+        },
+        {
+          "outcomes": [
+            1,
+            0,
+            0,
+            1,
+            1,
+            1
+          ],
+          "terminal_steps": [
+            169,
+            280,
+            280,
+            138,
+            140,
+            146
+          ],
+          "first_different_index": [
+            5,
+            5,
+            8,
+            4,
+            4,
+            8
+          ]
+        },
+        {
+          "outcomes": [
+            1,
+            0,
+            0,
+            1,
+            1,
+            1
+          ],
+          "terminal_steps": [
+            164,
+            280,
+            280,
+            136,
+            138,
+            144
+          ],
+          "first_different_index": [
+            5,
+            5,
+            8,
+            4,
+            4,
+            8
+          ]
+        },
+        {
+          "outcomes": [
+            1,
+            1,
+            0,
+            1,
+            1,
+            1
+          ],
+          "terminal_steps": [
+            164,
+            169,
+            280,
+            143,
+            143,
+            145
+          ],
+          "first_different_index": [
+            5,
+            5,
+            8,
+            4,
+            4,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "name": "b1_n6_spread_fixed",
+      "block": 1,
+      "cue": "B",
+      "cue_type": "contact",
+      "ticks": [
+        5,
+        4
+      ],
+      "tasks": [
+        "put_the_wine_bottle_on_the_rack",
+        "pick_up_the_milk_and_place_it_in_the_basket"
+      ],
+      "ids": [
+        2,
+        3
+      ],
+      "same_pair_size_cue": {
+        "0": false,
+        "1": true
+      },
+      "observed_delay_ms": 154.754426,
+      "actual_tick": 4,
+      "actual_on_time": true,
+      "draws": [
+        {
+          "outcomes": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "terminal_steps": [
+            220,
+            139,
+            149,
+            119,
+            120,
+            124
+          ],
+          "first_different_index": [
+            5,
+            5,
+            8,
+            4,
+            4,
+            8
+          ]
+        },
+        {
+          "outcomes": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "terminal_steps": [
+            144,
+            144,
+            137,
+            118,
+            118,
+            123
+          ],
+          "first_different_index": [
+            5,
+            5,
+            8,
+            4,
+            4,
+            8
+          ]
+        },
+        {
+          "outcomes": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "terminal_steps": [
+            145,
+            145,
+            154,
+            119,
+            119,
+            123
+          ],
+          "first_different_index": [
+            5,
+            5,
+            8,
+            4,
+            4,
+            8
+          ]
+        },
+        {
+          "outcomes": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "terminal_steps": [
+            144,
+            139,
+            145,
+            119,
+            119,
+            123
+          ],
+          "first_different_index": [
+            5,
+            5,
+            8,
+            4,
+            4,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "name": "b2_n6_spread_fixed",
+      "block": 2,
+      "cue": "A",
+      "cue_type": "contact",
+      "ticks": [
+        5,
+        4
+      ],
+      "tasks": [
+        "pick_up_the_milk_and_place_it_in_the_basket",
+        "open_the_middle_drawer_of_the_cabinet"
+      ],
+      "ids": [
+        2,
+        3
+      ],
+      "same_pair_size_cue": {
+        "0": true,
+        "1": false
+      },
+      "observed_delay_ms": 171.670522,
+      "actual_tick": 4,
+      "actual_on_time": true,
+      "draws": [
+        {
+          "outcomes": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "terminal_steps": [
+            130,
+            131,
+            136,
+            121,
+            125,
+            129
+          ],
+          "first_different_index": [
+            5,
+            5,
+            8,
+            4,
+            4,
+            8
+          ]
+        },
+        {
+          "outcomes": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "terminal_steps": [
+            130,
+            131,
+            136,
+            127,
+            142,
+            136
+          ],
+          "first_different_index": [
+            5,
+            5,
+            8,
+            4,
+            4,
+            8
+          ]
+        },
+        {
+          "outcomes": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "terminal_steps": [
+            130,
+            131,
+            136,
+            126,
+            126,
+            131
+          ],
+          "first_different_index": [
+            5,
+            5,
+            8,
+            4,
+            4,
+            8
+          ]
+        },
+        {
+          "outcomes": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "terminal_steps": [
+            129,
+            130,
+            135,
+            131,
+            128,
+            130
+          ],
+          "first_different_index": [
+            5,
+            5,
+            8,
+            4,
+            4,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "name": "b0_n6_groups_fixed",
+      "block": 0,
+      "cue": "B",
+      "cue_type": "contact",
+      "ticks": [
+        5,
+        5
+      ],
+      "tasks": [
+        "open_the_middle_drawer_of_the_cabinet",
+        "put_the_wine_bottle_on_the_rack"
+      ],
+      "ids": [
+        5,
+        3
+      ],
+      "same_pair_size_cue": {
+        "0": false,
+        "1": true
+      },
+      "observed_delay_ms": 205.095409,
+      "actual_tick": 5,
+      "actual_on_time": true,
+      "draws": [
+        {
+          "outcomes": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            0
+          ],
+          "terminal_steps": [
+            166,
+            167,
+            178,
+            145,
+            148,
+            300
+          ],
+          "first_different_index": [
+            5,
+            5,
+            8,
+            5,
+            5,
+            8
+          ]
+        },
+        {
+          "outcomes": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "terminal_steps": [
+            163,
+            169,
+            170,
+            141,
+            142,
+            295
+          ],
+          "first_different_index": [
+            5,
+            5,
+            8,
+            5,
+            5,
+            8
+          ]
+        },
+        {
+          "outcomes": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            0
+          ],
+          "terminal_steps": [
+            168,
+            168,
+            171,
+            144,
+            148,
+            300
+          ],
+          "first_different_index": [
+            5,
+            5,
+            8,
+            5,
+            5,
+            8
+          ]
+        },
+        {
+          "outcomes": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            0
+          ],
+          "terminal_steps": [
+            175,
+            172,
+            174,
+            142,
+            141,
+            300
+          ],
+          "first_different_index": [
+            5,
+            5,
+            8,
+            5,
+            5,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "name": "b1_n6_groups_fixed",
+      "block": 1,
+      "cue": "B",
+      "cue_type": "contact",
+      "ticks": [
+        5,
+        5
+      ],
+      "tasks": [
+        "open_the_middle_drawer_of_the_cabinet",
+        "push_the_plate_to_the_front_of_the_stove"
+      ],
+      "ids": [
+        4,
+        5
+      ],
+      "same_pair_size_cue": {
+        "0": true,
+        "1": true
+      },
+      "observed_delay_ms": 221.870985,
+      "actual_tick": 5,
+      "actual_on_time": true,
+      "draws": [
+        {
+          "outcomes": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "terminal_steps": [
+            134,
+            133,
+            137,
+            124,
+            129,
+            132
+          ],
+          "first_different_index": [
+            5,
+            5,
+            8,
+            5,
+            5,
+            8
+          ]
+        },
+        {
+          "outcomes": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "terminal_steps": [
+            131,
+            132,
+            138,
+            122,
+            126,
+            134
+          ],
+          "first_different_index": [
+            5,
+            5,
+            8,
+            5,
+            5,
+            8
+          ]
+        },
+        {
+          "outcomes": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "terminal_steps": [
+            128,
+            133,
+            139,
+            126,
+            130,
+            133
+          ],
+          "first_different_index": [
+            5,
+            5,
+            8,
+            5,
+            5,
+            8
+          ]
+        },
+        {
+          "outcomes": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "terminal_steps": [
+            130,
+            134,
+            140,
+            125,
+            130,
+            134
+          ],
+          "first_different_index": [
+            5,
+            5,
+            8,
+            5,
+            5,
+            8
+          ]
+        }
+      ]
+    }
+  ],
+  "hashes": {
+    "screen.json": "3224d97b1c7e307396d3a708050344c61c33616fabd8576391a38fbac89025a8",
+    "manifest.json": "9ec2f209eca5404f8df84630a4d6613848e1980150164257db262191981b5203",
+    "fleet/manifest.json": "a3f7fd68aa15b99f82d5c597eebfec4e319f73f0e8f2b9768886f98da7eddc52",
+    "fleet/b1_n5_spread_calendar.json": "a6f880b173c763d4bc2ce28a47bb13cd08d303d84963b700e6d2416419d324c7",
+    "case_0.json": "45e763b60bd5441b78de542a58d4cfb49b8d4594c8728e1480108166bd12671b",
+    "fleet/clients_1.json": "7cfe7b8647a9c3fd56f26a89e30d86f466360a71ef9118ae2eaf059389bdc034",
+    "case_0_draw_0.json.gz": "2ecf9dc9d5e7b4a8f5d5e8a6d30f269b7e25bb77aa92c9b1c7bf51fe6783dab9",
+    "case_0_draw_1.json.gz": "43c3db9cc09080ee25b6feac149f40121be5d260d5471a75e39f4282e2d02da8",
+    "case_0_draw_2.json.gz": "1c57bcaba71603d2a98b4414678153379658ec27e161799e5a0a8aca3982b8d0",
+    "case_0_draw_3.json.gz": "7eddb3e6c77dd5b6ec68dea733d52c23ec11c24daf11fac184853945858f2816",
+    "fleet/b0_n5_groups_fixed.json": "67cf34823839063078ad291b48042fe9e73be53749571d4883bcd94bdd6db8b6",
+    "case_1.json": "abaa71499fce44bd6ac92dfccf4bb02fe3f26867c45dc2f4debc24d94909a6f3",
+    "fleet/clients_0.json": "022a0c10dd3c8cc2340ea17aa9cd0f20a288ef883ba6d7900eeb191125adf0c8",
+    "case_1_draw_0.json.gz": "79e1522db088d178bf22f2ae5429a02d2697e8b4f06ac4efd13e3a9f4c4c7434",
+    "case_1_draw_1.json.gz": "f143e21c069541a1ec730479dc9ea6ab4729934be0770e21e3d822ece7258d44",
+    "case_1_draw_2.json.gz": "f9aae75428a468e2425219898c3821a85e41628f528894d885c1f1f657c1748e",
+    "case_1_draw_3.json.gz": "77ea216000856a68527bf7d81e3dcd9535b28c39ed554f94fc483d496a115e21",
+    "fleet/b0_n6_spread_fixed.json": "80403a4fe7bdac1126f6fa78e11cbbcd7c019fad7210ed8fc1e36bb7d82c1007",
+    "case_2.json": "5d23c682e64094add7e38f592f08abf7528b421e7dec52198b20df081d2248c7",
+    "case_2_draw_0.json.gz": "30343bcecff1bcb58b67ed3dec58e119b2dc513e64aad450fd132adb35e4587a",
+    "case_2_draw_1.json.gz": "4ac0e0d7add9cb016f2a495b5ade63be96db19ba4d571b54d9a429c09bf1d1eb",
+    "case_2_draw_2.json.gz": "d0ba8215b8515749b9ad09ffb4bf5da2c62a1633549d445ea8dbb7231c715af4",
+    "case_2_draw_3.json.gz": "0dd4e4a8507c77a34f20dd39d1a416d385ff48d3485590a8486fcda2a556bcd1",
+    "fleet/b1_n6_spread_fixed.json": "b8b4f1d054a33febf353e23bf1359f0622d96cfe665d37aba8830a1d13d33d6b",
+    "case_3.json": "b798817b26d030bd148d9953b789aaeefd9780877d6234b44f0688aeddfbb852",
+    "case_3_draw_0.json.gz": "2ab92ffb1717b5854324c93f5bd9aec0a54d48f75ef7284922ab22024226c747",
+    "case_3_draw_1.json.gz": "32725de37528583021b1beb6c52d198c9f626a186fa1f53ec8b824f5291539c3",
+    "case_3_draw_2.json.gz": "c98aa6a69dc49f96795b4af4fd0f99c835b32ad825f44b196a71b184d13a7c82",
+    "case_3_draw_3.json.gz": "1d238e090f5aa791e43fc4de79259ad5474984655006b0d729b2722653bdedaf",
+    "fleet/b2_n6_spread_fixed.json": "fea671f6c6ecc4f2caa8ec2c9aff5bdbe70cb26af2ea77bf1271818411b273f5",
+    "case_4.json": "7428e8fb80a9b90fc5b3eaf5d6940726308b359feb9616b5d33678b9fc568ebf",
+    "fleet/clients_2.json": "f163da60713e7ba8e3705db7a53f990806ce4d198b74cabd48261130592f03f2",
+    "case_4_draw_0.json.gz": "748e6dc380dfddecb12785225a62fa75ef0f17a50f71fd17f36dc25f09c64d52",
+    "case_4_draw_1.json.gz": "2608a742632808487b23512904133843850cb280daf75112d95fbf8cf2934a11",
+    "case_4_draw_2.json.gz": "8b0b73cdd03aca02a82bfe9b446d8a934b92fa2124cfc75a53c8cd7cc8efd1fe",
+    "case_4_draw_3.json.gz": "ddd0bbea483d625c6869fbc420f9f8251b5663adabe171a70e283b7fdb798bb4",
+    "fleet/b0_n6_groups_fixed.json": "b279fdebd924251e5b4c7d8e7ebfc16e7187595ae20dd97b2807b262095285ce",
+    "case_5.json": "ad566209cff9bc8e70cf7bcf1ccc6f2359c18aa0ebf73a84e0de927adce4e09d",
+    "case_5_draw_0.json.gz": "ca9ddda06fd457f7d620a12c4b5a7f0137a1e3a49e92f72a88f1b5accdf87d3e",
+    "case_5_draw_1.json.gz": "ab259d4cf5e1c5af12fcd5d4c07b5063a95959a33984b9af2c7dec461b7c57db",
+    "case_5_draw_2.json.gz": "a9d96d9bc90a720977fbe2f2ad8177bfa023bf69fdbd409d75b211f53e4574f9",
+    "case_5_draw_3.json.gz": "635bbd1ef18407b1eb7088837ff941f18758123a8e3046071d0a01c9426e08b1",
+    "fleet/b1_n6_groups_fixed.json": "a4605b75c98641e26d460592de2bfacd39a2368f7db6780b471f53b0814fa2a5",
+    "case_6.json": "1db5bd19aca45a49c14508dbe2a12e7c5381eb77a8cadaa616acc03049b87140",
+    "case_6_draw_0.json.gz": "7cfccac14e9d7c35b8541e5ab5e2f03094cbf99df9852548822ac7e9e96a3e43",
+    "case_6_draw_1.json.gz": "357ce2012bb91ea06ede6bfc26ebba5da5a7dface5ce5fe99c598021c93ad1e4",
+    "case_6_draw_2.json.gz": "d0b39f18e58c5f7af3f2e640eba6148a35409110776295d1d464b33d80983c49",
+    "case_6_draw_3.json.gz": "aadb9b944eb93c5bada2c227c1b7c54f78b21c7e0d77946f95ed8934ae4f33cd"
+  },
+  "service_check": {
+    "n": 28,
+    "median_abs_gap_ns": 7769634.0,
+    "max_abs_gap_ns": 9058515164,
+    "scope": "Offline label generation including compilation. Only prescribed ticks affect actions."
+  },
+  "discrepancy": {
+    "branch_comparisons": 288,
+    "branch_mismatches": [
+      {
+        "case_index": 0,
+        "draw": 0,
+        "robot": "B",
+        "window": 11,
+        "first_command_difference": 8,
+        "single": "2c365335fb788962e808c023ec15ad5bd79886ecda360cc63cd18ccf9961745b",
+        "double": "a3352562b11b94fdd8e2b4bace47a2cc503b6f90842ec03a773bd43f6607e8b5",
+        "single_consumed": true,
+        "double_consumed": false
+      }
+    ],
+    "live_by_offset": {
+      "0": {
+        "comparisons": 168,
+        "matched": 168
+      },
+      "1": {
+        "comparisons": 100,
+        "matched": 92
+      },
+      "2": {
+        "comparisons": 20,
+        "matched": 20
+      }
+    },
+    "live_mismatches": [
+      {
+        "case_index": 0,
+        "draw": 0,
+        "robot": "B",
+        "denial": 1,
+        "window": 11,
+        "consumed": true,
+        "branch": "2c365335fb788962e808c023ec15ad5bd79886ecda360cc63cd18ccf9961745b",
+        "live": "5a1d4bd0a1f61c2c8007b50929a5e5c84b053dc3002b87d96a5e674bd623cd5c"
+      },
+      {
+        "case_index": 0,
+        "draw": 0,
+        "robot": "B",
+        "denial": 2,
+        "window": 11,
+        "consumed": false,
+        "branch": "a3352562b11b94fdd8e2b4bace47a2cc503b6f90842ec03a773bd43f6607e8b5",
+        "live": "5a1d4bd0a1f61c2c8007b50929a5e5c84b053dc3002b87d96a5e674bd623cd5c"
+      },
+      {
+        "case_index": 0,
+        "draw": 1,
+        "robot": "B",
+        "denial": 1,
+        "window": 11,
+        "consumed": true,
+        "branch": "a3352562b11b94fdd8e2b4bace47a2cc503b6f90842ec03a773bd43f6607e8b5",
+        "live": "5a1d4bd0a1f61c2c8007b50929a5e5c84b053dc3002b87d96a5e674bd623cd5c"
+      },
+      {
+        "case_index": 0,
+        "draw": 1,
+        "robot": "B",
+        "denial": 2,
+        "window": 11,
+        "consumed": false,
+        "branch": "a3352562b11b94fdd8e2b4bace47a2cc503b6f90842ec03a773bd43f6607e8b5",
+        "live": "5a1d4bd0a1f61c2c8007b50929a5e5c84b053dc3002b87d96a5e674bd623cd5c"
+      },
+      {
+        "case_index": 0,
+        "draw": 2,
+        "robot": "B",
+        "denial": 1,
+        "window": 11,
+        "consumed": true,
+        "branch": "a3352562b11b94fdd8e2b4bace47a2cc503b6f90842ec03a773bd43f6607e8b5",
+        "live": "5a1d4bd0a1f61c2c8007b50929a5e5c84b053dc3002b87d96a5e674bd623cd5c"
+      },
+      {
+        "case_index": 0,
+        "draw": 2,
+        "robot": "B",
+        "denial": 2,
+        "window": 11,
+        "consumed": false,
+        "branch": "a3352562b11b94fdd8e2b4bace47a2cc503b6f90842ec03a773bd43f6607e8b5",
+        "live": "5a1d4bd0a1f61c2c8007b50929a5e5c84b053dc3002b87d96a5e674bd623cd5c"
+      },
+      {
+        "case_index": 0,
+        "draw": 3,
+        "robot": "B",
+        "denial": 1,
+        "window": 11,
+        "consumed": true,
+        "branch": "a3352562b11b94fdd8e2b4bace47a2cc503b6f90842ec03a773bd43f6607e8b5",
+        "live": "5a1d4bd0a1f61c2c8007b50929a5e5c84b053dc3002b87d96a5e674bd623cd5c"
+      },
+      {
+        "case_index": 0,
+        "draw": 3,
+        "robot": "B",
+        "denial": 2,
+        "window": 11,
+        "consumed": false,
+        "branch": "a3352562b11b94fdd8e2b4bace47a2cc503b6f90842ec03a773bd43f6607e8b5",
+        "live": "5a1d4bd0a1f61c2c8007b50929a5e5c84b053dc3002b87d96a5e674bd623cd5c"
+      }
+    ]
+  },
+  "scope": "Single and double denial at prescribed service times. First differences are zero-based command offsets for grant vs single, grant vs double, single vs double in order for A then B. Null means identical commands through shared follow-up. Strict audit failed. Original histories retained. Indices are zero-based. Live and branch views compared only while preceding commands match.",
+  "scoring": {
+    "coverage": {
+      "assigned": 105,
+      "trials": 21,
+      "eligible": 7,
+      "no_opportunity": 14,
+      "disagreements": 3,
+      "scored": 7,
+      "scored_disagreements": 3,
+      "unscored": [],
+      "missing_disagreements": []
+    },
+    "primary": {
+      "summary": {
+        "denials": 1,
+        "n_pairs": 7,
+        "n_draws": 28,
+        "total_cue_gain": 0,
+        "mean_cue_gain": 0,
+        "gain_per_assigned": 0.0,
+        "bounds_per_assigned": [
+          0.0,
+          0.0
+        ],
+        "ceiling_per_assigned": 0.05714285714285714,
+        "repeat_cases": 0,
+        "repeat_blocks": [],
+        "repeat_harms": 0,
+        "cue_minus_alternatives": {
+          "earlier_tick": 0.07142857142857142,
+          "lower_id": 0.0,
+          "task_only": 0.0
+        },
+        "threshold": 0.01,
+        "lower_meets_threshold": false,
+        "upper_below_threshold": true,
+        "replicated_across_blocks": false,
+        "beats_scored_alternatives": false,
+        "task_support_complete": false
+      },
+      "ledger": {
+        "status": "inconclusive",
+        "reason": "no_replicated_task_shift",
+        "pairs": [
+          {
+            "name": "b1_n5_spread_calendar",
+            "tasks": [
+              "push_the_plate_to_the_front_of_the_stove",
+              "put_the_wine_bottle_on_the_rack"
+            ],
+            "outcomes": [
+              [
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                1,
+                1,
+                1,
+                1
+              ]
+            ],
+            "grants": {
+              "A": {
+                "granted": 4,
+                "denied": 4,
+                "rescues": 0,
+                "spoils": 0,
+                "effect": 0
+              },
+              "B": {
+                "granted": 4,
+                "denied": 4,
+                "rescues": 0,
+                "spoils": 0,
+                "effect": 0
+              }
+            },
+            "edf": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "alternative": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "alternative_minus_edf": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "mean_alternative_minus_edf": 0,
+            "half_preferences": [
+              "tie",
+              "tie"
+            ],
+            "stable_recipient": null,
+            "stable_task": null,
+            "held_out_recipients": [
+              "A",
+              "A"
+            ],
+            "held_out_gains": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "mean_held_out_gain_over_edf": 0
+          },
+          {
+            "name": "b0_n5_groups_fixed",
+            "tasks": [
+              "pick_up_the_milk_and_place_it_in_the_basket",
+              "put_the_wine_bottle_on_the_rack"
+            ],
+            "outcomes": [
+              [
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                1,
+                1,
+                1,
+                1
+              ]
+            ],
+            "grants": {
+              "A": {
+                "granted": 4,
+                "denied": 4,
+                "rescues": 0,
+                "spoils": 0,
+                "effect": 0
+              },
+              "B": {
+                "granted": 4,
+                "denied": 4,
+                "rescues": 0,
+                "spoils": 0,
+                "effect": 0
+              }
+            },
+            "edf": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "alternative": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "alternative_minus_edf": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "mean_alternative_minus_edf": 0,
+            "half_preferences": [
+              "tie",
+              "tie"
+            ],
+            "stable_recipient": null,
+            "stable_task": null,
+            "held_out_recipients": [
+              "A",
+              "A"
+            ],
+            "held_out_gains": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "mean_held_out_gain_over_edf": 0
+          },
+          {
+            "name": "b0_n6_spread_fixed",
+            "tasks": [
+              "pick_up_the_milk_and_place_it_in_the_basket",
+              "open_the_middle_drawer_of_the_cabinet"
+            ],
+            "outcomes": [
+              [
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                1,
+                0,
+                1,
+                1
+              ],
+              [
+                1,
+                0,
+                1,
+                1
+              ],
+              [
+                1,
+                1,
+                1,
+                1
+              ]
+            ],
+            "grants": {
+              "A": {
+                "granted": 4,
+                "denied": 2,
+                "rescues": 2,
+                "spoils": 0,
+                "effect": 0.5
+              },
+              "B": {
+                "granted": 4,
+                "denied": 4,
+                "rescues": 0,
+                "spoils": 0,
+                "effect": 0
+              }
+            },
+            "edf": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "alternative": [
+              2,
+              1,
+              1,
+              2
+            ],
+            "alternative_minus_edf": [
+              0,
+              -1,
+              -1,
+              0
+            ],
+            "mean_alternative_minus_edf": -0.5,
+            "half_preferences": [
+              "A",
+              "A"
+            ],
+            "stable_recipient": "A",
+            "stable_task": "pick_up_the_milk_and_place_it_in_the_basket",
+            "held_out_recipients": [
+              "A",
+              "A"
+            ],
+            "held_out_gains": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "mean_held_out_gain_over_edf": 0
+          },
+          {
+            "name": "b1_n6_spread_fixed",
+            "tasks": [
+              "put_the_wine_bottle_on_the_rack",
+              "pick_up_the_milk_and_place_it_in_the_basket"
+            ],
+            "outcomes": [
+              [
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                1,
+                1,
+                1,
+                1
+              ]
+            ],
+            "grants": {
+              "A": {
+                "granted": 4,
+                "denied": 4,
+                "rescues": 0,
+                "spoils": 0,
+                "effect": 0
+              },
+              "B": {
+                "granted": 4,
+                "denied": 4,
+                "rescues": 0,
+                "spoils": 0,
+                "effect": 0
+              }
+            },
+            "edf": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "alternative": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "alternative_minus_edf": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "mean_alternative_minus_edf": 0,
+            "half_preferences": [
+              "tie",
+              "tie"
+            ],
+            "stable_recipient": null,
+            "stable_task": null,
+            "held_out_recipients": [
+              "A",
+              "A"
+            ],
+            "held_out_gains": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "mean_held_out_gain_over_edf": 0
+          },
+          {
+            "name": "b2_n6_spread_fixed",
+            "tasks": [
+              "pick_up_the_milk_and_place_it_in_the_basket",
+              "open_the_middle_drawer_of_the_cabinet"
+            ],
+            "outcomes": [
+              [
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                1,
+                1,
+                1,
+                1
+              ]
+            ],
+            "grants": {
+              "A": {
+                "granted": 4,
+                "denied": 4,
+                "rescues": 0,
+                "spoils": 0,
+                "effect": 0
+              },
+              "B": {
+                "granted": 4,
+                "denied": 4,
+                "rescues": 0,
+                "spoils": 0,
+                "effect": 0
+              }
+            },
+            "edf": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "alternative": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "alternative_minus_edf": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "mean_alternative_minus_edf": 0,
+            "half_preferences": [
+              "tie",
+              "tie"
+            ],
+            "stable_recipient": null,
+            "stable_task": null,
+            "held_out_recipients": [
+              "A",
+              "A"
+            ],
+            "held_out_gains": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "mean_held_out_gain_over_edf": 0
+          },
+          {
+            "name": "b0_n6_groups_fixed",
+            "tasks": [
+              "open_the_middle_drawer_of_the_cabinet",
+              "put_the_wine_bottle_on_the_rack"
+            ],
+            "outcomes": [
+              [
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                1,
+                1,
+                1,
+                1
+              ]
+            ],
+            "grants": {
+              "A": {
+                "granted": 4,
+                "denied": 4,
+                "rescues": 0,
+                "spoils": 0,
+                "effect": 0
+              },
+              "B": {
+                "granted": 4,
+                "denied": 4,
+                "rescues": 0,
+                "spoils": 0,
+                "effect": 0
+              }
+            },
+            "edf": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "alternative": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "alternative_minus_edf": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "mean_alternative_minus_edf": 0,
+            "half_preferences": [
+              "tie",
+              "tie"
+            ],
+            "stable_recipient": null,
+            "stable_task": null,
+            "held_out_recipients": [
+              "A",
+              "A"
+            ],
+            "held_out_gains": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "mean_held_out_gain_over_edf": 0
+          },
+          {
+            "name": "b1_n6_groups_fixed",
+            "tasks": [
+              "open_the_middle_drawer_of_the_cabinet",
+              "push_the_plate_to_the_front_of_the_stove"
+            ],
+            "outcomes": [
+              [
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                1,
+                1,
+                1,
+                1
+              ]
+            ],
+            "grants": {
+              "A": {
+                "granted": 4,
+                "denied": 4,
+                "rescues": 0,
+                "spoils": 0,
+                "effect": 0
+              },
+              "B": {
+                "granted": 4,
+                "denied": 4,
+                "rescues": 0,
+                "spoils": 0,
+                "effect": 0
+              }
+            },
+            "edf": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "alternative": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "alternative_minus_edf": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "mean_alternative_minus_edf": 0,
+            "half_preferences": [
+              "tie",
+              "tie"
+            ],
+            "stable_recipient": null,
+            "stable_task": null,
+            "held_out_recipients": [
+              "A",
+              "A"
+            ],
+            "held_out_gains": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "mean_held_out_gain_over_edf": 0
+          }
+        ],
+        "summary": {
+          "n_pairs": 7,
+          "n_draws": 28,
+          "n_shifts": 0,
+          "draw_ties": 26,
+          "half_ties": 12,
+          "pair_ties": 6,
+          "stable_a": 1,
+          "stable_b": 0,
+          "opposite_halves": 0,
+          "mean_alternative_minus_edf": -0.07142857142857142,
+          "mean_held_out_gain_over_edf": 0
+        },
+        "shifts": [],
+        "scope": "Descriptive screen only. Shift comparisons may share trials. Check independence, execution and service validity separately. No fleet throughput, significance or generalization estimate."
+      },
+      "cases": [
+        {
+          "name": "b1_n5_spread_calendar",
+          "block": 1,
+          "tasks": [
+            "push_the_plate_to_the_front_of_the_stove",
+            "put_the_wine_bottle_on_the_rack"
+          ],
+          "ids": [
+            1,
+            2
+          ],
+          "ticks": [
+            4,
+            3
+          ],
+          "cue": "A",
+          "cue_type": "contact",
+          "recipients": {
+            "edf": "A",
+            "cue": "A",
+            "earlier_tick": "B",
+            "lower_id": "A",
+            "task_only": "A"
+          },
+          "gains": {
+            "edf": 0,
+            "cue": 0,
+            "earlier_tick": 0,
+            "lower_id": 0,
+            "task_only": 0
+          },
+          "task_support": [
+            0,
+            2
+          ],
+          "task_effects": [
+            null,
+            0
+          ],
+          "cue_half_gains": [
+            0,
+            0
+          ],
+          "repeated_improvement": false,
+          "repeated_harm": false
+        },
+        {
+          "name": "b0_n5_groups_fixed",
+          "block": 0,
+          "tasks": [
+            "pick_up_the_milk_and_place_it_in_the_basket",
+            "put_the_wine_bottle_on_the_rack"
+          ],
+          "ids": [
+            0,
+            3
+          ],
+          "ticks": [
+            5,
+            4
+          ],
+          "cue": "A",
+          "cue_type": "contact",
+          "recipients": {
+            "edf": "A",
+            "cue": "A",
+            "earlier_tick": "B",
+            "lower_id": "A",
+            "task_only": "A"
+          },
+          "gains": {
+            "edf": 0,
+            "cue": 0,
+            "earlier_tick": 0,
+            "lower_id": 0,
+            "task_only": 0
+          },
+          "task_support": [
+            2,
+            2
+          ],
+          "task_effects": [
+            0,
+            0
+          ],
+          "cue_half_gains": [
+            0,
+            0
+          ],
+          "repeated_improvement": false,
+          "repeated_harm": false
+        },
+        {
+          "name": "b0_n6_spread_fixed",
+          "block": 0,
+          "tasks": [
+            "pick_up_the_milk_and_place_it_in_the_basket",
+            "open_the_middle_drawer_of_the_cabinet"
+          ],
+          "ids": [
+            4,
+            5
+          ],
+          "ticks": [
+            5,
+            4
+          ],
+          "cue": "A",
+          "cue_type": "contact",
+          "recipients": {
+            "edf": "A",
+            "cue": "A",
+            "earlier_tick": "B",
+            "lower_id": "A",
+            "task_only": "A"
+          },
+          "gains": {
+            "edf": 0,
+            "cue": 0,
+            "earlier_tick": -0.5,
+            "lower_id": 0,
+            "task_only": 0
+          },
+          "task_support": [
+            2,
+            2
+          ],
+          "task_effects": [
+            0,
+            0
+          ],
+          "cue_half_gains": [
+            0,
+            0
+          ],
+          "repeated_improvement": false,
+          "repeated_harm": false
+        },
+        {
+          "name": "b1_n6_spread_fixed",
+          "block": 1,
+          "tasks": [
+            "put_the_wine_bottle_on_the_rack",
+            "pick_up_the_milk_and_place_it_in_the_basket"
+          ],
+          "ids": [
+            2,
+            3
+          ],
+          "ticks": [
+            5,
+            4
+          ],
+          "cue": "B",
+          "cue_type": "contact",
+          "recipients": {
+            "edf": "A",
+            "cue": "B",
+            "earlier_tick": "B",
+            "lower_id": "A",
+            "task_only": "B"
+          },
+          "gains": {
+            "edf": 0,
+            "cue": 0,
+            "earlier_tick": 0,
+            "lower_id": 0,
+            "task_only": 0
+          },
+          "task_support": [
+            2,
+            3
+          ],
+          "task_effects": [
+            0,
+            0.16666666666666666
+          ],
+          "cue_half_gains": [
+            0,
+            0
+          ],
+          "repeated_improvement": false,
+          "repeated_harm": false
+        },
+        {
+          "name": "b2_n6_spread_fixed",
+          "block": 2,
+          "tasks": [
+            "pick_up_the_milk_and_place_it_in_the_basket",
+            "open_the_middle_drawer_of_the_cabinet"
+          ],
+          "ids": [
+            2,
+            3
+          ],
+          "ticks": [
+            5,
+            4
+          ],
+          "cue": "A",
+          "cue_type": "contact",
+          "recipients": {
+            "edf": "A",
+            "cue": "A",
+            "earlier_tick": "B",
+            "lower_id": "A",
+            "task_only": "A"
+          },
+          "gains": {
+            "edf": 0,
+            "cue": 0,
+            "earlier_tick": 0,
+            "lower_id": 0,
+            "task_only": 0
+          },
+          "task_support": [
+            3,
+            3
+          ],
+          "task_effects": [
+            0.16666666666666666,
+            0
+          ],
+          "cue_half_gains": [
+            0,
+            0
+          ],
+          "repeated_improvement": false,
+          "repeated_harm": false
+        },
+        {
+          "name": "b0_n6_groups_fixed",
+          "block": 0,
+          "tasks": [
+            "open_the_middle_drawer_of_the_cabinet",
+            "put_the_wine_bottle_on_the_rack"
+          ],
+          "ids": [
+            5,
+            3
+          ],
+          "ticks": [
+            5,
+            5
+          ],
+          "cue": "B",
+          "cue_type": "contact",
+          "recipients": {
+            "edf": "A",
+            "cue": "B",
+            "earlier_tick": "A",
+            "lower_id": "B",
+            "task_only": "A"
+          },
+          "gains": {
+            "edf": 0,
+            "cue": 0,
+            "earlier_tick": 0,
+            "lower_id": 0,
+            "task_only": 0
+          },
+          "task_support": [
+            2,
+            2
+          ],
+          "task_effects": [
+            0,
+            0
+          ],
+          "cue_half_gains": [
+            0,
+            0
+          ],
+          "repeated_improvement": false,
+          "repeated_harm": false
+        },
+        {
+          "name": "b1_n6_groups_fixed",
+          "block": 1,
+          "tasks": [
+            "open_the_middle_drawer_of_the_cabinet",
+            "push_the_plate_to_the_front_of_the_stove"
+          ],
+          "ids": [
+            4,
+            5
+          ],
+          "ticks": [
+            5,
+            5
+          ],
+          "cue": "B",
+          "cue_type": "contact",
+          "recipients": {
+            "edf": "A",
+            "cue": "B",
+            "earlier_tick": "A",
+            "lower_id": "A",
+            "task_only": "A"
+          },
+          "gains": {
+            "edf": 0,
+            "cue": 0,
+            "earlier_tick": 0,
+            "lower_id": 0,
+            "task_only": 0
+          },
+          "task_support": [
+            3,
+            0
+          ],
+          "task_effects": [
+            0,
+            null
+          ],
+          "cue_half_gains": [
+            0,
+            0
+          ],
+          "repeated_improvement": false,
+          "repeated_harm": false
+        }
+      ],
+      "rules": {
+        "edf": {
+          "n": 7,
+          "switches": 0,
+          "total_gain": 0,
+          "mean_gain": 0,
+          "robot_rescues": 0,
+          "robot_spoils": 0,
+          "wins": 0,
+          "losses": 0,
+          "ties": 28
+        },
+        "cue": {
+          "n": 7,
+          "switches": 3,
+          "total_gain": 0,
+          "mean_gain": 0,
+          "robot_rescues": 0,
+          "robot_spoils": 0,
+          "wins": 0,
+          "losses": 0,
+          "ties": 28
+        },
+        "earlier_tick": {
+          "n": 7,
+          "switches": 5,
+          "total_gain": -0.5,
+          "mean_gain": -0.07142857142857142,
+          "robot_rescues": 0,
+          "robot_spoils": 2,
+          "wins": 0,
+          "losses": 2,
+          "ties": 26
+        },
+        "lower_id": {
+          "n": 7,
+          "switches": 1,
+          "total_gain": 0,
+          "mean_gain": 0,
+          "robot_rescues": 0,
+          "robot_spoils": 0,
+          "wins": 0,
+          "losses": 0,
+          "ties": 28
+        },
+        "task_only": {
+          "n": 7,
+          "switches": 1,
+          "total_gain": 0,
+          "mean_gain": 0,
+          "robot_rescues": 0,
+          "robot_spoils": 0,
+          "wins": 0,
+          "losses": 0,
+          "ties": 28
+        }
+      },
+      "subgroups": {
+        "contact": {
+          "n": 7,
+          "switches": 3,
+          "total_gain": 0,
+          "mean_gain": 0,
+          "robot_rescues": 0,
+          "robot_spoils": 0,
+          "wins": 0,
+          "losses": 0,
+          "ties": 28
+        },
+        "reachable": {
+          "n": 0,
+          "switches": 0,
+          "total_gain": 0,
+          "mean_gain": null,
+          "robot_rescues": 0,
+          "robot_spoils": 0,
+          "wins": 0,
+          "losses": 0,
+          "ties": 0
+        },
+        "both": {
+          "n": 0,
+          "switches": 0,
+          "total_gain": 0,
+          "mean_gain": null,
+          "robot_rescues": 0,
+          "robot_spoils": 0,
+          "wins": 0,
+          "losses": 0,
+          "ties": 0
+        },
+        "contact_only": {
+          "n": 7,
+          "switches": 3,
+          "total_gain": 0,
+          "mean_gain": 0,
+          "robot_rescues": 0,
+          "robot_spoils": 0,
+          "wins": 0,
+          "losses": 0,
+          "ties": 28
+        },
+        "reachable_only": {
+          "n": 0,
+          "switches": 0,
+          "total_gain": 0,
+          "mean_gain": null,
+          "robot_rescues": 0,
+          "robot_spoils": 0,
+          "wins": 0,
+          "losses": 0,
+          "ties": 0
+        },
+        "equal_ticks": {
+          "n": 2,
+          "switches": 2,
+          "total_gain": 0,
+          "mean_gain": 0,
+          "robot_rescues": 0,
+          "robot_spoils": 0,
+          "wins": 0,
+          "losses": 0,
+          "ties": 8
+        },
+        "unequal_ticks": {
+          "n": 5,
+          "switches": 1,
+          "total_gain": 0,
+          "mean_gain": 0,
+          "robot_rescues": 0,
+          "robot_spoils": 0,
+          "wins": 0,
+          "losses": 0,
+          "ties": 20
+        },
+        "disagreements": {
+          "n": 3,
+          "switches": 3,
+          "total_gain": 0,
+          "mean_gain": 0,
+          "robot_rescues": 0,
+          "robot_spoils": 0,
+          "wins": 0,
+          "losses": 0,
+          "ties": 12
+        },
+        "task_supported": {
+          "n": 5,
+          "switches": 2,
+          "total_gain": 0,
+          "mean_gain": 0,
+          "robot_rescues": 0,
+          "robot_spoils": 0,
+          "wins": 0,
+          "losses": 0,
+          "ties": 20
+        }
+      }
+    },
+    "secondary": {
+      "summary": {
+        "denials": 2,
+        "n_pairs": 7,
+        "n_draws": 28,
+        "total_cue_gain": 0.75,
+        "mean_cue_gain": 0.10714285714285714,
+        "gain_per_assigned": 0.007142857142857143,
+        "bounds_per_assigned": [
+          0.007142857142857143,
+          0.007142857142857143
+        ],
+        "ceiling_per_assigned": 0.05714285714285714,
+        "repeat_cases": 1,
+        "repeat_blocks": [
+          0
+        ],
+        "repeat_harms": 0,
+        "cue_minus_alternatives": {
+          "earlier_tick": 0.21428571428571427,
+          "lower_id": 0.0,
+          "task_only": 0.10714285714285714
+        },
+        "threshold": 0.01,
+        "lower_meets_threshold": false,
+        "upper_below_threshold": true,
+        "replicated_across_blocks": false,
+        "beats_scored_alternatives": false,
+        "task_support_complete": false
+      },
+      "ledger": {
+        "status": "inconclusive",
+        "reason": "no_replicated_task_shift",
+        "pairs": [
+          {
+            "name": "b1_n5_spread_calendar",
+            "tasks": [
+              "push_the_plate_to_the_front_of_the_stove",
+              "put_the_wine_bottle_on_the_rack"
+            ],
+            "outcomes": [
+              [
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                1,
+                1,
+                1,
+                1
+              ]
+            ],
+            "grants": {
+              "A": {
+                "granted": 4,
+                "denied": 4,
+                "rescues": 0,
+                "spoils": 0,
+                "effect": 0
+              },
+              "B": {
+                "granted": 4,
+                "denied": 4,
+                "rescues": 0,
+                "spoils": 0,
+                "effect": 0
+              }
+            },
+            "edf": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "alternative": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "alternative_minus_edf": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "mean_alternative_minus_edf": 0,
+            "half_preferences": [
+              "tie",
+              "tie"
+            ],
+            "stable_recipient": null,
+            "stable_task": null,
+            "held_out_recipients": [
+              "A",
+              "A"
+            ],
+            "held_out_gains": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "mean_held_out_gain_over_edf": 0
+          },
+          {
+            "name": "b0_n5_groups_fixed",
+            "tasks": [
+              "pick_up_the_milk_and_place_it_in_the_basket",
+              "put_the_wine_bottle_on_the_rack"
+            ],
+            "outcomes": [
+              [
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                1,
+                1,
+                1,
+                1
+              ]
+            ],
+            "grants": {
+              "A": {
+                "granted": 4,
+                "denied": 4,
+                "rescues": 0,
+                "spoils": 0,
+                "effect": 0
+              },
+              "B": {
+                "granted": 4,
+                "denied": 4,
+                "rescues": 0,
+                "spoils": 0,
+                "effect": 0
+              }
+            },
+            "edf": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "alternative": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "alternative_minus_edf": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "mean_alternative_minus_edf": 0,
+            "half_preferences": [
+              "tie",
+              "tie"
+            ],
+            "stable_recipient": null,
+            "stable_task": null,
+            "held_out_recipients": [
+              "A",
+              "A"
+            ],
+            "held_out_gains": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "mean_held_out_gain_over_edf": 0
+          },
+          {
+            "name": "b0_n6_spread_fixed",
+            "tasks": [
+              "pick_up_the_milk_and_place_it_in_the_basket",
+              "open_the_middle_drawer_of_the_cabinet"
+            ],
+            "outcomes": [
+              [
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                1,
+                0,
+                1,
+                1
+              ],
+              [
+                1,
+                0,
+                1,
+                1
+              ],
+              [
+                1,
+                0,
+                1,
+                1
+              ]
+            ],
+            "grants": {
+              "A": {
+                "granted": 4,
+                "denied": 1,
+                "rescues": 3,
+                "spoils": 0,
+                "effect": 0.75
+              },
+              "B": {
+                "granted": 4,
+                "denied": 4,
+                "rescues": 0,
+                "spoils": 0,
+                "effect": 0
+              }
+            },
+            "edf": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "alternative": [
+              2,
+              1,
+              1,
+              1
+            ],
+            "alternative_minus_edf": [
+              0,
+              -1,
+              -1,
+              -1
+            ],
+            "mean_alternative_minus_edf": -0.75,
+            "half_preferences": [
+              "A",
+              "A"
+            ],
+            "stable_recipient": "A",
+            "stable_task": "pick_up_the_milk_and_place_it_in_the_basket",
+            "held_out_recipients": [
+              "A",
+              "A"
+            ],
+            "held_out_gains": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "mean_held_out_gain_over_edf": 0
+          },
+          {
+            "name": "b1_n6_spread_fixed",
+            "tasks": [
+              "put_the_wine_bottle_on_the_rack",
+              "pick_up_the_milk_and_place_it_in_the_basket"
+            ],
+            "outcomes": [
+              [
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                1,
+                1,
+                1,
+                1
+              ]
+            ],
+            "grants": {
+              "A": {
+                "granted": 4,
+                "denied": 4,
+                "rescues": 0,
+                "spoils": 0,
+                "effect": 0
+              },
+              "B": {
+                "granted": 4,
+                "denied": 4,
+                "rescues": 0,
+                "spoils": 0,
+                "effect": 0
+              }
+            },
+            "edf": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "alternative": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "alternative_minus_edf": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "mean_alternative_minus_edf": 0,
+            "half_preferences": [
+              "tie",
+              "tie"
+            ],
+            "stable_recipient": null,
+            "stable_task": null,
+            "held_out_recipients": [
+              "A",
+              "A"
+            ],
+            "held_out_gains": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "mean_held_out_gain_over_edf": 0
+          },
+          {
+            "name": "b2_n6_spread_fixed",
+            "tasks": [
+              "pick_up_the_milk_and_place_it_in_the_basket",
+              "open_the_middle_drawer_of_the_cabinet"
+            ],
+            "outcomes": [
+              [
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                1,
+                1,
+                1,
+                1
+              ]
+            ],
+            "grants": {
+              "A": {
+                "granted": 4,
+                "denied": 4,
+                "rescues": 0,
+                "spoils": 0,
+                "effect": 0
+              },
+              "B": {
+                "granted": 4,
+                "denied": 4,
+                "rescues": 0,
+                "spoils": 0,
+                "effect": 0
+              }
+            },
+            "edf": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "alternative": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "alternative_minus_edf": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "mean_alternative_minus_edf": 0,
+            "half_preferences": [
+              "tie",
+              "tie"
+            ],
+            "stable_recipient": null,
+            "stable_task": null,
+            "held_out_recipients": [
+              "A",
+              "A"
+            ],
+            "held_out_gains": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "mean_held_out_gain_over_edf": 0
+          },
+          {
+            "name": "b0_n6_groups_fixed",
+            "tasks": [
+              "open_the_middle_drawer_of_the_cabinet",
+              "put_the_wine_bottle_on_the_rack"
+            ],
+            "outcomes": [
+              [
+                1,
+                1,
+                1,
+                0
+              ],
+              [
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                1,
+                1,
+                1,
+                0
+              ],
+              [
+                1,
+                1,
+                1,
+                0
+              ]
+            ],
+            "grants": {
+              "A": {
+                "granted": 4,
+                "denied": 4,
+                "rescues": 0,
+                "spoils": 0,
+                "effect": 0
+              },
+              "B": {
+                "granted": 4,
+                "denied": 1,
+                "rescues": 3,
+                "spoils": 0,
+                "effect": 0.75
+              }
+            },
+            "edf": [
+              1,
+              2,
+              1,
+              1
+            ],
+            "alternative": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "alternative_minus_edf": [
+              1,
+              0,
+              1,
+              1
+            ],
+            "mean_alternative_minus_edf": 0.75,
+            "half_preferences": [
+              "B",
+              "B"
+            ],
+            "stable_recipient": "B",
+            "stable_task": "put_the_wine_bottle_on_the_rack",
+            "held_out_recipients": [
+              "B",
+              "B"
+            ],
+            "held_out_gains": [
+              1,
+              0,
+              1,
+              1
+            ],
+            "mean_held_out_gain_over_edf": 0.75
+          },
+          {
+            "name": "b1_n6_groups_fixed",
+            "tasks": [
+              "open_the_middle_drawer_of_the_cabinet",
+              "push_the_plate_to_the_front_of_the_stove"
+            ],
+            "outcomes": [
+              [
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                1,
+                1,
+                1,
+                1
+              ]
+            ],
+            "grants": {
+              "A": {
+                "granted": 4,
+                "denied": 4,
+                "rescues": 0,
+                "spoils": 0,
+                "effect": 0
+              },
+              "B": {
+                "granted": 4,
+                "denied": 4,
+                "rescues": 0,
+                "spoils": 0,
+                "effect": 0
+              }
+            },
+            "edf": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "alternative": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "alternative_minus_edf": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "mean_alternative_minus_edf": 0,
+            "half_preferences": [
+              "tie",
+              "tie"
+            ],
+            "stable_recipient": null,
+            "stable_task": null,
+            "held_out_recipients": [
+              "A",
+              "A"
+            ],
+            "held_out_gains": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "mean_held_out_gain_over_edf": 0
+          }
+        ],
+        "summary": {
+          "n_pairs": 7,
+          "n_draws": 28,
+          "n_shifts": 0,
+          "draw_ties": 22,
+          "half_ties": 10,
+          "pair_ties": 5,
+          "stable_a": 1,
+          "stable_b": 1,
+          "opposite_halves": 0,
+          "mean_alternative_minus_edf": 0.0,
+          "mean_held_out_gain_over_edf": 0.10714285714285714
+        },
+        "shifts": [],
+        "scope": "Descriptive screen only. Shift comparisons may share trials. Check independence, execution and service validity separately. No fleet throughput, significance or generalization estimate."
+      },
+      "cases": [
+        {
+          "name": "b1_n5_spread_calendar",
+          "block": 1,
+          "tasks": [
+            "push_the_plate_to_the_front_of_the_stove",
+            "put_the_wine_bottle_on_the_rack"
+          ],
+          "ids": [
+            1,
+            2
+          ],
+          "ticks": [
+            4,
+            3
+          ],
+          "cue": "A",
+          "cue_type": "contact",
+          "recipients": {
+            "edf": "A",
+            "cue": "A",
+            "earlier_tick": "B",
+            "lower_id": "A",
+            "task_only": "A"
+          },
+          "gains": {
+            "edf": 0,
+            "cue": 0,
+            "earlier_tick": 0,
+            "lower_id": 0,
+            "task_only": 0
+          },
+          "task_support": [
+            0,
+            2
+          ],
+          "task_effects": [
+            null,
+            0.375
+          ],
+          "cue_half_gains": [
+            0,
+            0
+          ],
+          "repeated_improvement": false,
+          "repeated_harm": false
+        },
+        {
+          "name": "b0_n5_groups_fixed",
+          "block": 0,
+          "tasks": [
+            "pick_up_the_milk_and_place_it_in_the_basket",
+            "put_the_wine_bottle_on_the_rack"
+          ],
+          "ids": [
+            0,
+            3
+          ],
+          "ticks": [
+            5,
+            4
+          ],
+          "cue": "A",
+          "cue_type": "contact",
+          "recipients": {
+            "edf": "A",
+            "cue": "A",
+            "earlier_tick": "B",
+            "lower_id": "A",
+            "task_only": "A"
+          },
+          "gains": {
+            "edf": 0,
+            "cue": 0,
+            "earlier_tick": 0,
+            "lower_id": 0,
+            "task_only": 0
+          },
+          "task_support": [
+            2,
+            2
+          ],
+          "task_effects": [
+            0,
+            0
+          ],
+          "cue_half_gains": [
+            0,
+            0
+          ],
+          "repeated_improvement": false,
+          "repeated_harm": false
+        },
+        {
+          "name": "b0_n6_spread_fixed",
+          "block": 0,
+          "tasks": [
+            "pick_up_the_milk_and_place_it_in_the_basket",
+            "open_the_middle_drawer_of_the_cabinet"
+          ],
+          "ids": [
+            4,
+            5
+          ],
+          "ticks": [
+            5,
+            4
+          ],
+          "cue": "A",
+          "cue_type": "contact",
+          "recipients": {
+            "edf": "A",
+            "cue": "A",
+            "earlier_tick": "B",
+            "lower_id": "A",
+            "task_only": "A"
+          },
+          "gains": {
+            "edf": 0,
+            "cue": 0,
+            "earlier_tick": -0.75,
+            "lower_id": 0,
+            "task_only": 0
+          },
+          "task_support": [
+            2,
+            2
+          ],
+          "task_effects": [
+            0,
+            0
+          ],
+          "cue_half_gains": [
+            0,
+            0
+          ],
+          "repeated_improvement": false,
+          "repeated_harm": false
+        },
+        {
+          "name": "b1_n6_spread_fixed",
+          "block": 1,
+          "tasks": [
+            "put_the_wine_bottle_on_the_rack",
+            "pick_up_the_milk_and_place_it_in_the_basket"
+          ],
+          "ids": [
+            2,
+            3
+          ],
+          "ticks": [
+            5,
+            4
+          ],
+          "cue": "B",
+          "cue_type": "contact",
+          "recipients": {
+            "edf": "A",
+            "cue": "B",
+            "earlier_tick": "B",
+            "lower_id": "A",
+            "task_only": "A"
+          },
+          "gains": {
+            "edf": 0,
+            "cue": 0,
+            "earlier_tick": 0,
+            "lower_id": 0,
+            "task_only": 0
+          },
+          "task_support": [
+            2,
+            3
+          ],
+          "task_effects": [
+            0.375,
+            0.25
+          ],
+          "cue_half_gains": [
+            0,
+            0
+          ],
+          "repeated_improvement": false,
+          "repeated_harm": false
+        },
+        {
+          "name": "b2_n6_spread_fixed",
+          "block": 2,
+          "tasks": [
+            "pick_up_the_milk_and_place_it_in_the_basket",
+            "open_the_middle_drawer_of_the_cabinet"
+          ],
+          "ids": [
+            2,
+            3
+          ],
+          "ticks": [
+            5,
+            4
+          ],
+          "cue": "A",
+          "cue_type": "contact",
+          "recipients": {
+            "edf": "A",
+            "cue": "A",
+            "earlier_tick": "B",
+            "lower_id": "A",
+            "task_only": "A"
+          },
+          "gains": {
+            "edf": 0,
+            "cue": 0,
+            "earlier_tick": 0,
+            "lower_id": 0,
+            "task_only": 0
+          },
+          "task_support": [
+            3,
+            3
+          ],
+          "task_effects": [
+            0.25,
+            0
+          ],
+          "cue_half_gains": [
+            0,
+            0
+          ],
+          "repeated_improvement": false,
+          "repeated_harm": false
+        },
+        {
+          "name": "b0_n6_groups_fixed",
+          "block": 0,
+          "tasks": [
+            "open_the_middle_drawer_of_the_cabinet",
+            "put_the_wine_bottle_on_the_rack"
+          ],
+          "ids": [
+            5,
+            3
+          ],
+          "ticks": [
+            5,
+            5
+          ],
+          "cue": "B",
+          "cue_type": "contact",
+          "recipients": {
+            "edf": "A",
+            "cue": "B",
+            "earlier_tick": "A",
+            "lower_id": "B",
+            "task_only": "A"
+          },
+          "gains": {
+            "edf": 0,
+            "cue": 0.75,
+            "earlier_tick": 0,
+            "lower_id": 0.75,
+            "task_only": 0
+          },
+          "task_support": [
+            2,
+            2
+          ],
+          "task_effects": [
+            0,
+            0
+          ],
+          "cue_half_gains": [
+            0.5,
+            1
+          ],
+          "repeated_improvement": true,
+          "repeated_harm": false
+        },
+        {
+          "name": "b1_n6_groups_fixed",
+          "block": 1,
+          "tasks": [
+            "open_the_middle_drawer_of_the_cabinet",
+            "push_the_plate_to_the_front_of_the_stove"
+          ],
+          "ids": [
+            4,
+            5
+          ],
+          "ticks": [
+            5,
+            5
+          ],
+          "cue": "B",
+          "cue_type": "contact",
+          "recipients": {
+            "edf": "A",
+            "cue": "B",
+            "earlier_tick": "A",
+            "lower_id": "A",
+            "task_only": "A"
+          },
+          "gains": {
+            "edf": 0,
+            "cue": 0,
+            "earlier_tick": 0,
+            "lower_id": 0,
+            "task_only": 0
+          },
+          "task_support": [
+            3,
+            0
+          ],
+          "task_effects": [
+            0,
+            null
+          ],
+          "cue_half_gains": [
+            0,
+            0
+          ],
+          "repeated_improvement": false,
+          "repeated_harm": false
+        }
+      ],
+      "rules": {
+        "edf": {
+          "n": 7,
+          "switches": 0,
+          "total_gain": 0,
+          "mean_gain": 0,
+          "robot_rescues": 0,
+          "robot_spoils": 0,
+          "wins": 0,
+          "losses": 0,
+          "ties": 28
+        },
+        "cue": {
+          "n": 7,
+          "switches": 3,
+          "total_gain": 0.75,
+          "mean_gain": 0.10714285714285714,
+          "robot_rescues": 3,
+          "robot_spoils": 0,
+          "wins": 3,
+          "losses": 0,
+          "ties": 25
+        },
+        "earlier_tick": {
+          "n": 7,
+          "switches": 5,
+          "total_gain": -0.75,
+          "mean_gain": -0.10714285714285714,
+          "robot_rescues": 0,
+          "robot_spoils": 3,
+          "wins": 0,
+          "losses": 3,
+          "ties": 25
+        },
+        "lower_id": {
+          "n": 7,
+          "switches": 1,
+          "total_gain": 0.75,
+          "mean_gain": 0.10714285714285714,
+          "robot_rescues": 3,
+          "robot_spoils": 0,
+          "wins": 3,
+          "losses": 0,
+          "ties": 25
+        },
+        "task_only": {
+          "n": 7,
+          "switches": 0,
+          "total_gain": 0,
+          "mean_gain": 0,
+          "robot_rescues": 0,
+          "robot_spoils": 0,
+          "wins": 0,
+          "losses": 0,
+          "ties": 28
+        }
+      },
+      "subgroups": {
+        "contact": {
+          "n": 7,
+          "switches": 3,
+          "total_gain": 0.75,
+          "mean_gain": 0.10714285714285714,
+          "robot_rescues": 3,
+          "robot_spoils": 0,
+          "wins": 3,
+          "losses": 0,
+          "ties": 25
+        },
+        "reachable": {
+          "n": 0,
+          "switches": 0,
+          "total_gain": 0,
+          "mean_gain": null,
+          "robot_rescues": 0,
+          "robot_spoils": 0,
+          "wins": 0,
+          "losses": 0,
+          "ties": 0
+        },
+        "both": {
+          "n": 0,
+          "switches": 0,
+          "total_gain": 0,
+          "mean_gain": null,
+          "robot_rescues": 0,
+          "robot_spoils": 0,
+          "wins": 0,
+          "losses": 0,
+          "ties": 0
+        },
+        "contact_only": {
+          "n": 7,
+          "switches": 3,
+          "total_gain": 0.75,
+          "mean_gain": 0.10714285714285714,
+          "robot_rescues": 3,
+          "robot_spoils": 0,
+          "wins": 3,
+          "losses": 0,
+          "ties": 25
+        },
+        "reachable_only": {
+          "n": 0,
+          "switches": 0,
+          "total_gain": 0,
+          "mean_gain": null,
+          "robot_rescues": 0,
+          "robot_spoils": 0,
+          "wins": 0,
+          "losses": 0,
+          "ties": 0
+        },
+        "equal_ticks": {
+          "n": 2,
+          "switches": 2,
+          "total_gain": 0.75,
+          "mean_gain": 0.375,
+          "robot_rescues": 3,
+          "robot_spoils": 0,
+          "wins": 3,
+          "losses": 0,
+          "ties": 5
+        },
+        "unequal_ticks": {
+          "n": 5,
+          "switches": 1,
+          "total_gain": 0,
+          "mean_gain": 0,
+          "robot_rescues": 0,
+          "robot_spoils": 0,
+          "wins": 0,
+          "losses": 0,
+          "ties": 20
+        },
+        "disagreements": {
+          "n": 3,
+          "switches": 3,
+          "total_gain": 0.75,
+          "mean_gain": 0.25,
+          "robot_rescues": 3,
+          "robot_spoils": 0,
+          "wins": 3,
+          "losses": 0,
+          "ties": 9
+        },
+        "task_supported": {
+          "n": 5,
+          "switches": 2,
+          "total_gain": 0.75,
+          "mean_gain": 0.15,
+          "robot_rescues": 3,
+          "robot_spoils": 0,
+          "wins": 3,
+          "losses": 0,
+          "ties": 17
+        }
+      }
+    },
+    "scope": "Fixed-service paired screen. Rule wins, losses and ties count draws. Contact and reachable subgroups overlap. The B0 ledger is diagnostic. Secondary stress cannot qualify the primary test. Check service support separately. No fleet throughput or independent-draw inference."
+  },
+  "omission": {
+    "excluded": "b1_n5_spread_calendar",
+    "scoring": {
+      "coverage": {
+        "assigned": 105,
+        "trials": 21,
+        "eligible": 7,
+        "no_opportunity": 14,
+        "disagreements": 3,
+        "scored": 6,
+        "scored_disagreements": 3,
+        "unscored": [
+          "b1_n5_spread_calendar"
+        ],
+        "missing_disagreements": []
+      },
+      "primary": {
+        "summary": {
+          "denials": 1,
+          "n_pairs": 6,
+          "n_draws": 24,
+          "total_cue_gain": 0,
+          "mean_cue_gain": 0,
+          "gain_per_assigned": 0.0,
+          "bounds_per_assigned": [
+            0.0,
+            0.0
+          ],
+          "ceiling_per_assigned": 0.05714285714285714,
+          "repeat_cases": 0,
+          "repeat_blocks": [],
+          "repeat_harms": 0,
+          "cue_minus_alternatives": {
+            "earlier_tick": 0.08333333333333333,
+            "lower_id": 0.0,
+            "task_only": 0.0
+          },
+          "threshold": 0.01,
+          "lower_meets_threshold": false,
+          "upper_below_threshold": true,
+          "replicated_across_blocks": false,
+          "beats_scored_alternatives": false,
+          "task_support_complete": false
+        },
+        "ledger": {
+          "status": "inconclusive",
+          "reason": "no_replicated_task_shift",
+          "pairs": [
+            {
+              "name": "b0_n5_groups_fixed",
+              "tasks": [
+                "pick_up_the_milk_and_place_it_in_the_basket",
+                "put_the_wine_bottle_on_the_rack"
+              ],
+              "outcomes": [
+                [
+                  1,
+                  1,
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  1,
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  1,
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  1,
+                  1,
+                  1
+                ]
+              ],
+              "grants": {
+                "A": {
+                  "granted": 4,
+                  "denied": 4,
+                  "rescues": 0,
+                  "spoils": 0,
+                  "effect": 0
+                },
+                "B": {
+                  "granted": 4,
+                  "denied": 4,
+                  "rescues": 0,
+                  "spoils": 0,
+                  "effect": 0
+                }
+              },
+              "edf": [
+                2,
+                2,
+                2,
+                2
+              ],
+              "alternative": [
+                2,
+                2,
+                2,
+                2
+              ],
+              "alternative_minus_edf": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "mean_alternative_minus_edf": 0,
+              "half_preferences": [
+                "tie",
+                "tie"
+              ],
+              "stable_recipient": null,
+              "stable_task": null,
+              "held_out_recipients": [
+                "A",
+                "A"
+              ],
+              "held_out_gains": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "mean_held_out_gain_over_edf": 0
+            },
+            {
+              "name": "b0_n6_spread_fixed",
+              "tasks": [
+                "pick_up_the_milk_and_place_it_in_the_basket",
+                "open_the_middle_drawer_of_the_cabinet"
+              ],
+              "outcomes": [
+                [
+                  1,
+                  1,
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  0,
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  0,
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  1,
+                  1,
+                  1
+                ]
+              ],
+              "grants": {
+                "A": {
+                  "granted": 4,
+                  "denied": 2,
+                  "rescues": 2,
+                  "spoils": 0,
+                  "effect": 0.5
+                },
+                "B": {
+                  "granted": 4,
+                  "denied": 4,
+                  "rescues": 0,
+                  "spoils": 0,
+                  "effect": 0
+                }
+              },
+              "edf": [
+                2,
+                2,
+                2,
+                2
+              ],
+              "alternative": [
+                2,
+                1,
+                1,
+                2
+              ],
+              "alternative_minus_edf": [
+                0,
+                -1,
+                -1,
+                0
+              ],
+              "mean_alternative_minus_edf": -0.5,
+              "half_preferences": [
+                "A",
+                "A"
+              ],
+              "stable_recipient": "A",
+              "stable_task": "pick_up_the_milk_and_place_it_in_the_basket",
+              "held_out_recipients": [
+                "A",
+                "A"
+              ],
+              "held_out_gains": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "mean_held_out_gain_over_edf": 0
+            },
+            {
+              "name": "b1_n6_spread_fixed",
+              "tasks": [
+                "put_the_wine_bottle_on_the_rack",
+                "pick_up_the_milk_and_place_it_in_the_basket"
+              ],
+              "outcomes": [
+                [
+                  1,
+                  1,
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  1,
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  1,
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  1,
+                  1,
+                  1
+                ]
+              ],
+              "grants": {
+                "A": {
+                  "granted": 4,
+                  "denied": 4,
+                  "rescues": 0,
+                  "spoils": 0,
+                  "effect": 0
+                },
+                "B": {
+                  "granted": 4,
+                  "denied": 4,
+                  "rescues": 0,
+                  "spoils": 0,
+                  "effect": 0
+                }
+              },
+              "edf": [
+                2,
+                2,
+                2,
+                2
+              ],
+              "alternative": [
+                2,
+                2,
+                2,
+                2
+              ],
+              "alternative_minus_edf": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "mean_alternative_minus_edf": 0,
+              "half_preferences": [
+                "tie",
+                "tie"
+              ],
+              "stable_recipient": null,
+              "stable_task": null,
+              "held_out_recipients": [
+                "A",
+                "A"
+              ],
+              "held_out_gains": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "mean_held_out_gain_over_edf": 0
+            },
+            {
+              "name": "b2_n6_spread_fixed",
+              "tasks": [
+                "pick_up_the_milk_and_place_it_in_the_basket",
+                "open_the_middle_drawer_of_the_cabinet"
+              ],
+              "outcomes": [
+                [
+                  1,
+                  1,
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  1,
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  1,
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  1,
+                  1,
+                  1
+                ]
+              ],
+              "grants": {
+                "A": {
+                  "granted": 4,
+                  "denied": 4,
+                  "rescues": 0,
+                  "spoils": 0,
+                  "effect": 0
+                },
+                "B": {
+                  "granted": 4,
+                  "denied": 4,
+                  "rescues": 0,
+                  "spoils": 0,
+                  "effect": 0
+                }
+              },
+              "edf": [
+                2,
+                2,
+                2,
+                2
+              ],
+              "alternative": [
+                2,
+                2,
+                2,
+                2
+              ],
+              "alternative_minus_edf": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "mean_alternative_minus_edf": 0,
+              "half_preferences": [
+                "tie",
+                "tie"
+              ],
+              "stable_recipient": null,
+              "stable_task": null,
+              "held_out_recipients": [
+                "A",
+                "A"
+              ],
+              "held_out_gains": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "mean_held_out_gain_over_edf": 0
+            },
+            {
+              "name": "b0_n6_groups_fixed",
+              "tasks": [
+                "open_the_middle_drawer_of_the_cabinet",
+                "put_the_wine_bottle_on_the_rack"
+              ],
+              "outcomes": [
+                [
+                  1,
+                  1,
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  1,
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  1,
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  1,
+                  1,
+                  1
+                ]
+              ],
+              "grants": {
+                "A": {
+                  "granted": 4,
+                  "denied": 4,
+                  "rescues": 0,
+                  "spoils": 0,
+                  "effect": 0
+                },
+                "B": {
+                  "granted": 4,
+                  "denied": 4,
+                  "rescues": 0,
+                  "spoils": 0,
+                  "effect": 0
+                }
+              },
+              "edf": [
+                2,
+                2,
+                2,
+                2
+              ],
+              "alternative": [
+                2,
+                2,
+                2,
+                2
+              ],
+              "alternative_minus_edf": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "mean_alternative_minus_edf": 0,
+              "half_preferences": [
+                "tie",
+                "tie"
+              ],
+              "stable_recipient": null,
+              "stable_task": null,
+              "held_out_recipients": [
+                "A",
+                "A"
+              ],
+              "held_out_gains": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "mean_held_out_gain_over_edf": 0
+            },
+            {
+              "name": "b1_n6_groups_fixed",
+              "tasks": [
+                "open_the_middle_drawer_of_the_cabinet",
+                "push_the_plate_to_the_front_of_the_stove"
+              ],
+              "outcomes": [
+                [
+                  1,
+                  1,
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  1,
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  1,
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  1,
+                  1,
+                  1
+                ]
+              ],
+              "grants": {
+                "A": {
+                  "granted": 4,
+                  "denied": 4,
+                  "rescues": 0,
+                  "spoils": 0,
+                  "effect": 0
+                },
+                "B": {
+                  "granted": 4,
+                  "denied": 4,
+                  "rescues": 0,
+                  "spoils": 0,
+                  "effect": 0
+                }
+              },
+              "edf": [
+                2,
+                2,
+                2,
+                2
+              ],
+              "alternative": [
+                2,
+                2,
+                2,
+                2
+              ],
+              "alternative_minus_edf": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "mean_alternative_minus_edf": 0,
+              "half_preferences": [
+                "tie",
+                "tie"
+              ],
+              "stable_recipient": null,
+              "stable_task": null,
+              "held_out_recipients": [
+                "A",
+                "A"
+              ],
+              "held_out_gains": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "mean_held_out_gain_over_edf": 0
+            }
+          ],
+          "summary": {
+            "n_pairs": 6,
+            "n_draws": 24,
+            "n_shifts": 0,
+            "draw_ties": 22,
+            "half_ties": 10,
+            "pair_ties": 5,
+            "stable_a": 1,
+            "stable_b": 0,
+            "opposite_halves": 0,
+            "mean_alternative_minus_edf": -0.08333333333333333,
+            "mean_held_out_gain_over_edf": 0
+          },
+          "shifts": [],
+          "scope": "Descriptive screen only. Shift comparisons may share trials. Check independence, execution and service validity separately. No fleet throughput, significance or generalization estimate."
+        },
+        "cases": [
+          {
+            "name": "b0_n5_groups_fixed",
+            "block": 0,
+            "tasks": [
+              "pick_up_the_milk_and_place_it_in_the_basket",
+              "put_the_wine_bottle_on_the_rack"
+            ],
+            "ids": [
+              0,
+              3
+            ],
+            "ticks": [
+              5,
+              4
+            ],
+            "cue": "A",
+            "cue_type": "contact",
+            "recipients": {
+              "edf": "A",
+              "cue": "A",
+              "earlier_tick": "B",
+              "lower_id": "A",
+              "task_only": "A"
+            },
+            "gains": {
+              "edf": 0,
+              "cue": 0,
+              "earlier_tick": 0,
+              "lower_id": 0,
+              "task_only": 0
+            },
+            "task_support": [
+              2,
+              1
+            ],
+            "task_effects": [
+              0,
+              0
+            ],
+            "cue_half_gains": [
+              0,
+              0
+            ],
+            "repeated_improvement": false,
+            "repeated_harm": false
+          },
+          {
+            "name": "b0_n6_spread_fixed",
+            "block": 0,
+            "tasks": [
+              "pick_up_the_milk_and_place_it_in_the_basket",
+              "open_the_middle_drawer_of_the_cabinet"
+            ],
+            "ids": [
+              4,
+              5
+            ],
+            "ticks": [
+              5,
+              4
+            ],
+            "cue": "A",
+            "cue_type": "contact",
+            "recipients": {
+              "edf": "A",
+              "cue": "A",
+              "earlier_tick": "B",
+              "lower_id": "A",
+              "task_only": "A"
+            },
+            "gains": {
+              "edf": 0,
+              "cue": 0,
+              "earlier_tick": -0.5,
+              "lower_id": 0,
+              "task_only": 0
+            },
+            "task_support": [
+              2,
+              2
+            ],
+            "task_effects": [
+              0,
+              0
+            ],
+            "cue_half_gains": [
+              0,
+              0
+            ],
+            "repeated_improvement": false,
+            "repeated_harm": false
+          },
+          {
+            "name": "b1_n6_spread_fixed",
+            "block": 1,
+            "tasks": [
+              "put_the_wine_bottle_on_the_rack",
+              "pick_up_the_milk_and_place_it_in_the_basket"
+            ],
+            "ids": [
+              2,
+              3
+            ],
+            "ticks": [
+              5,
+              4
+            ],
+            "cue": "B",
+            "cue_type": "contact",
+            "recipients": {
+              "edf": "A",
+              "cue": "B",
+              "earlier_tick": "B",
+              "lower_id": "A",
+              "task_only": "B"
+            },
+            "gains": {
+              "edf": 0,
+              "cue": 0,
+              "earlier_tick": 0,
+              "lower_id": 0,
+              "task_only": 0
+            },
+            "task_support": [
+              2,
+              3
+            ],
+            "task_effects": [
+              0,
+              0.16666666666666666
+            ],
+            "cue_half_gains": [
+              0,
+              0
+            ],
+            "repeated_improvement": false,
+            "repeated_harm": false
+          },
+          {
+            "name": "b2_n6_spread_fixed",
+            "block": 2,
+            "tasks": [
+              "pick_up_the_milk_and_place_it_in_the_basket",
+              "open_the_middle_drawer_of_the_cabinet"
+            ],
+            "ids": [
+              2,
+              3
+            ],
+            "ticks": [
+              5,
+              4
+            ],
+            "cue": "A",
+            "cue_type": "contact",
+            "recipients": {
+              "edf": "A",
+              "cue": "A",
+              "earlier_tick": "B",
+              "lower_id": "A",
+              "task_only": "A"
+            },
+            "gains": {
+              "edf": 0,
+              "cue": 0,
+              "earlier_tick": 0,
+              "lower_id": 0,
+              "task_only": 0
+            },
+            "task_support": [
+              3,
+              3
+            ],
+            "task_effects": [
+              0.16666666666666666,
+              0
+            ],
+            "cue_half_gains": [
+              0,
+              0
+            ],
+            "repeated_improvement": false,
+            "repeated_harm": false
+          },
+          {
+            "name": "b0_n6_groups_fixed",
+            "block": 0,
+            "tasks": [
+              "open_the_middle_drawer_of_the_cabinet",
+              "put_the_wine_bottle_on_the_rack"
+            ],
+            "ids": [
+              5,
+              3
+            ],
+            "ticks": [
+              5,
+              5
+            ],
+            "cue": "B",
+            "cue_type": "contact",
+            "recipients": {
+              "edf": "A",
+              "cue": "B",
+              "earlier_tick": "A",
+              "lower_id": "B",
+              "task_only": "A"
+            },
+            "gains": {
+              "edf": 0,
+              "cue": 0,
+              "earlier_tick": 0,
+              "lower_id": 0,
+              "task_only": 0
+            },
+            "task_support": [
+              2,
+              1
+            ],
+            "task_effects": [
+              0,
+              0
+            ],
+            "cue_half_gains": [
+              0,
+              0
+            ],
+            "repeated_improvement": false,
+            "repeated_harm": false
+          },
+          {
+            "name": "b1_n6_groups_fixed",
+            "block": 1,
+            "tasks": [
+              "open_the_middle_drawer_of_the_cabinet",
+              "push_the_plate_to_the_front_of_the_stove"
+            ],
+            "ids": [
+              4,
+              5
+            ],
+            "ticks": [
+              5,
+              5
+            ],
+            "cue": "B",
+            "cue_type": "contact",
+            "recipients": {
+              "edf": "A",
+              "cue": "B",
+              "earlier_tick": "A",
+              "lower_id": "A",
+              "task_only": "A"
+            },
+            "gains": {
+              "edf": 0,
+              "cue": 0,
+              "earlier_tick": 0,
+              "lower_id": 0,
+              "task_only": 0
+            },
+            "task_support": [
+              3,
+              0
+            ],
+            "task_effects": [
+              0,
+              null
+            ],
+            "cue_half_gains": [
+              0,
+              0
+            ],
+            "repeated_improvement": false,
+            "repeated_harm": false
+          }
+        ],
+        "rules": {
+          "edf": {
+            "n": 6,
+            "switches": 0,
+            "total_gain": 0,
+            "mean_gain": 0,
+            "robot_rescues": 0,
+            "robot_spoils": 0,
+            "wins": 0,
+            "losses": 0,
+            "ties": 24
+          },
+          "cue": {
+            "n": 6,
+            "switches": 3,
+            "total_gain": 0,
+            "mean_gain": 0,
+            "robot_rescues": 0,
+            "robot_spoils": 0,
+            "wins": 0,
+            "losses": 0,
+            "ties": 24
+          },
+          "earlier_tick": {
+            "n": 6,
+            "switches": 4,
+            "total_gain": -0.5,
+            "mean_gain": -0.08333333333333333,
+            "robot_rescues": 0,
+            "robot_spoils": 2,
+            "wins": 0,
+            "losses": 2,
+            "ties": 22
+          },
+          "lower_id": {
+            "n": 6,
+            "switches": 1,
+            "total_gain": 0,
+            "mean_gain": 0,
+            "robot_rescues": 0,
+            "robot_spoils": 0,
+            "wins": 0,
+            "losses": 0,
+            "ties": 24
+          },
+          "task_only": {
+            "n": 6,
+            "switches": 1,
+            "total_gain": 0,
+            "mean_gain": 0,
+            "robot_rescues": 0,
+            "robot_spoils": 0,
+            "wins": 0,
+            "losses": 0,
+            "ties": 24
+          }
+        },
+        "subgroups": {
+          "contact": {
+            "n": 6,
+            "switches": 3,
+            "total_gain": 0,
+            "mean_gain": 0,
+            "robot_rescues": 0,
+            "robot_spoils": 0,
+            "wins": 0,
+            "losses": 0,
+            "ties": 24
+          },
+          "reachable": {
+            "n": 0,
+            "switches": 0,
+            "total_gain": 0,
+            "mean_gain": null,
+            "robot_rescues": 0,
+            "robot_spoils": 0,
+            "wins": 0,
+            "losses": 0,
+            "ties": 0
+          },
+          "both": {
+            "n": 0,
+            "switches": 0,
+            "total_gain": 0,
+            "mean_gain": null,
+            "robot_rescues": 0,
+            "robot_spoils": 0,
+            "wins": 0,
+            "losses": 0,
+            "ties": 0
+          },
+          "contact_only": {
+            "n": 6,
+            "switches": 3,
+            "total_gain": 0,
+            "mean_gain": 0,
+            "robot_rescues": 0,
+            "robot_spoils": 0,
+            "wins": 0,
+            "losses": 0,
+            "ties": 24
+          },
+          "reachable_only": {
+            "n": 0,
+            "switches": 0,
+            "total_gain": 0,
+            "mean_gain": null,
+            "robot_rescues": 0,
+            "robot_spoils": 0,
+            "wins": 0,
+            "losses": 0,
+            "ties": 0
+          },
+          "equal_ticks": {
+            "n": 2,
+            "switches": 2,
+            "total_gain": 0,
+            "mean_gain": 0,
+            "robot_rescues": 0,
+            "robot_spoils": 0,
+            "wins": 0,
+            "losses": 0,
+            "ties": 8
+          },
+          "unequal_ticks": {
+            "n": 4,
+            "switches": 1,
+            "total_gain": 0,
+            "mean_gain": 0,
+            "robot_rescues": 0,
+            "robot_spoils": 0,
+            "wins": 0,
+            "losses": 0,
+            "ties": 16
+          },
+          "disagreements": {
+            "n": 3,
+            "switches": 3,
+            "total_gain": 0,
+            "mean_gain": 0,
+            "robot_rescues": 0,
+            "robot_spoils": 0,
+            "wins": 0,
+            "losses": 0,
+            "ties": 12
+          },
+          "task_supported": {
+            "n": 5,
+            "switches": 2,
+            "total_gain": 0,
+            "mean_gain": 0,
+            "robot_rescues": 0,
+            "robot_spoils": 0,
+            "wins": 0,
+            "losses": 0,
+            "ties": 20
+          }
+        }
+      },
+      "secondary": {
+        "summary": {
+          "denials": 2,
+          "n_pairs": 6,
+          "n_draws": 24,
+          "total_cue_gain": 0.75,
+          "mean_cue_gain": 0.125,
+          "gain_per_assigned": 0.007142857142857143,
+          "bounds_per_assigned": [
+            0.007142857142857143,
+            0.007142857142857143
+          ],
+          "ceiling_per_assigned": 0.05714285714285714,
+          "repeat_cases": 1,
+          "repeat_blocks": [
+            0
+          ],
+          "repeat_harms": 0,
+          "cue_minus_alternatives": {
+            "earlier_tick": 0.25,
+            "lower_id": 0.0,
+            "task_only": 0.125
+          },
+          "threshold": 0.01,
+          "lower_meets_threshold": false,
+          "upper_below_threshold": true,
+          "replicated_across_blocks": false,
+          "beats_scored_alternatives": false,
+          "task_support_complete": false
+        },
+        "ledger": {
+          "status": "inconclusive",
+          "reason": "no_replicated_task_shift",
+          "pairs": [
+            {
+              "name": "b0_n5_groups_fixed",
+              "tasks": [
+                "pick_up_the_milk_and_place_it_in_the_basket",
+                "put_the_wine_bottle_on_the_rack"
+              ],
+              "outcomes": [
+                [
+                  1,
+                  1,
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  1,
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  1,
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  1,
+                  1,
+                  1
+                ]
+              ],
+              "grants": {
+                "A": {
+                  "granted": 4,
+                  "denied": 4,
+                  "rescues": 0,
+                  "spoils": 0,
+                  "effect": 0
+                },
+                "B": {
+                  "granted": 4,
+                  "denied": 4,
+                  "rescues": 0,
+                  "spoils": 0,
+                  "effect": 0
+                }
+              },
+              "edf": [
+                2,
+                2,
+                2,
+                2
+              ],
+              "alternative": [
+                2,
+                2,
+                2,
+                2
+              ],
+              "alternative_minus_edf": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "mean_alternative_minus_edf": 0,
+              "half_preferences": [
+                "tie",
+                "tie"
+              ],
+              "stable_recipient": null,
+              "stable_task": null,
+              "held_out_recipients": [
+                "A",
+                "A"
+              ],
+              "held_out_gains": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "mean_held_out_gain_over_edf": 0
+            },
+            {
+              "name": "b0_n6_spread_fixed",
+              "tasks": [
+                "pick_up_the_milk_and_place_it_in_the_basket",
+                "open_the_middle_drawer_of_the_cabinet"
+              ],
+              "outcomes": [
+                [
+                  1,
+                  1,
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  0,
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  0,
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  0,
+                  1,
+                  1
+                ]
+              ],
+              "grants": {
+                "A": {
+                  "granted": 4,
+                  "denied": 1,
+                  "rescues": 3,
+                  "spoils": 0,
+                  "effect": 0.75
+                },
+                "B": {
+                  "granted": 4,
+                  "denied": 4,
+                  "rescues": 0,
+                  "spoils": 0,
+                  "effect": 0
+                }
+              },
+              "edf": [
+                2,
+                2,
+                2,
+                2
+              ],
+              "alternative": [
+                2,
+                1,
+                1,
+                1
+              ],
+              "alternative_minus_edf": [
+                0,
+                -1,
+                -1,
+                -1
+              ],
+              "mean_alternative_minus_edf": -0.75,
+              "half_preferences": [
+                "A",
+                "A"
+              ],
+              "stable_recipient": "A",
+              "stable_task": "pick_up_the_milk_and_place_it_in_the_basket",
+              "held_out_recipients": [
+                "A",
+                "A"
+              ],
+              "held_out_gains": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "mean_held_out_gain_over_edf": 0
+            },
+            {
+              "name": "b1_n6_spread_fixed",
+              "tasks": [
+                "put_the_wine_bottle_on_the_rack",
+                "pick_up_the_milk_and_place_it_in_the_basket"
+              ],
+              "outcomes": [
+                [
+                  1,
+                  1,
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  1,
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  1,
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  1,
+                  1,
+                  1
+                ]
+              ],
+              "grants": {
+                "A": {
+                  "granted": 4,
+                  "denied": 4,
+                  "rescues": 0,
+                  "spoils": 0,
+                  "effect": 0
+                },
+                "B": {
+                  "granted": 4,
+                  "denied": 4,
+                  "rescues": 0,
+                  "spoils": 0,
+                  "effect": 0
+                }
+              },
+              "edf": [
+                2,
+                2,
+                2,
+                2
+              ],
+              "alternative": [
+                2,
+                2,
+                2,
+                2
+              ],
+              "alternative_minus_edf": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "mean_alternative_minus_edf": 0,
+              "half_preferences": [
+                "tie",
+                "tie"
+              ],
+              "stable_recipient": null,
+              "stable_task": null,
+              "held_out_recipients": [
+                "A",
+                "A"
+              ],
+              "held_out_gains": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "mean_held_out_gain_over_edf": 0
+            },
+            {
+              "name": "b2_n6_spread_fixed",
+              "tasks": [
+                "pick_up_the_milk_and_place_it_in_the_basket",
+                "open_the_middle_drawer_of_the_cabinet"
+              ],
+              "outcomes": [
+                [
+                  1,
+                  1,
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  1,
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  1,
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  1,
+                  1,
+                  1
+                ]
+              ],
+              "grants": {
+                "A": {
+                  "granted": 4,
+                  "denied": 4,
+                  "rescues": 0,
+                  "spoils": 0,
+                  "effect": 0
+                },
+                "B": {
+                  "granted": 4,
+                  "denied": 4,
+                  "rescues": 0,
+                  "spoils": 0,
+                  "effect": 0
+                }
+              },
+              "edf": [
+                2,
+                2,
+                2,
+                2
+              ],
+              "alternative": [
+                2,
+                2,
+                2,
+                2
+              ],
+              "alternative_minus_edf": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "mean_alternative_minus_edf": 0,
+              "half_preferences": [
+                "tie",
+                "tie"
+              ],
+              "stable_recipient": null,
+              "stable_task": null,
+              "held_out_recipients": [
+                "A",
+                "A"
+              ],
+              "held_out_gains": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "mean_held_out_gain_over_edf": 0
+            },
+            {
+              "name": "b0_n6_groups_fixed",
+              "tasks": [
+                "open_the_middle_drawer_of_the_cabinet",
+                "put_the_wine_bottle_on_the_rack"
+              ],
+              "outcomes": [
+                [
+                  1,
+                  1,
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  1,
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  1,
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  1,
+                  1,
+                  0
+                ]
+              ],
+              "grants": {
+                "A": {
+                  "granted": 4,
+                  "denied": 4,
+                  "rescues": 0,
+                  "spoils": 0,
+                  "effect": 0
+                },
+                "B": {
+                  "granted": 4,
+                  "denied": 1,
+                  "rescues": 3,
+                  "spoils": 0,
+                  "effect": 0.75
+                }
+              },
+              "edf": [
+                1,
+                2,
+                1,
+                1
+              ],
+              "alternative": [
+                2,
+                2,
+                2,
+                2
+              ],
+              "alternative_minus_edf": [
+                1,
+                0,
+                1,
+                1
+              ],
+              "mean_alternative_minus_edf": 0.75,
+              "half_preferences": [
+                "B",
+                "B"
+              ],
+              "stable_recipient": "B",
+              "stable_task": "put_the_wine_bottle_on_the_rack",
+              "held_out_recipients": [
+                "B",
+                "B"
+              ],
+              "held_out_gains": [
+                1,
+                0,
+                1,
+                1
+              ],
+              "mean_held_out_gain_over_edf": 0.75
+            },
+            {
+              "name": "b1_n6_groups_fixed",
+              "tasks": [
+                "open_the_middle_drawer_of_the_cabinet",
+                "push_the_plate_to_the_front_of_the_stove"
+              ],
+              "outcomes": [
+                [
+                  1,
+                  1,
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  1,
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  1,
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  1,
+                  1,
+                  1
+                ]
+              ],
+              "grants": {
+                "A": {
+                  "granted": 4,
+                  "denied": 4,
+                  "rescues": 0,
+                  "spoils": 0,
+                  "effect": 0
+                },
+                "B": {
+                  "granted": 4,
+                  "denied": 4,
+                  "rescues": 0,
+                  "spoils": 0,
+                  "effect": 0
+                }
+              },
+              "edf": [
+                2,
+                2,
+                2,
+                2
+              ],
+              "alternative": [
+                2,
+                2,
+                2,
+                2
+              ],
+              "alternative_minus_edf": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "mean_alternative_minus_edf": 0,
+              "half_preferences": [
+                "tie",
+                "tie"
+              ],
+              "stable_recipient": null,
+              "stable_task": null,
+              "held_out_recipients": [
+                "A",
+                "A"
+              ],
+              "held_out_gains": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "mean_held_out_gain_over_edf": 0
+            }
+          ],
+          "summary": {
+            "n_pairs": 6,
+            "n_draws": 24,
+            "n_shifts": 0,
+            "draw_ties": 18,
+            "half_ties": 8,
+            "pair_ties": 4,
+            "stable_a": 1,
+            "stable_b": 1,
+            "opposite_halves": 0,
+            "mean_alternative_minus_edf": 0.0,
+            "mean_held_out_gain_over_edf": 0.125
+          },
+          "shifts": [],
+          "scope": "Descriptive screen only. Shift comparisons may share trials. Check independence, execution and service validity separately. No fleet throughput, significance or generalization estimate."
+        },
+        "cases": [
+          {
+            "name": "b0_n5_groups_fixed",
+            "block": 0,
+            "tasks": [
+              "pick_up_the_milk_and_place_it_in_the_basket",
+              "put_the_wine_bottle_on_the_rack"
+            ],
+            "ids": [
+              0,
+              3
+            ],
+            "ticks": [
+              5,
+              4
+            ],
+            "cue": "A",
+            "cue_type": "contact",
+            "recipients": {
+              "edf": "A",
+              "cue": "A",
+              "earlier_tick": "B",
+              "lower_id": "A",
+              "task_only": "A"
+            },
+            "gains": {
+              "edf": 0,
+              "cue": 0,
+              "earlier_tick": 0,
+              "lower_id": 0,
+              "task_only": 0
+            },
+            "task_support": [
+              2,
+              1
+            ],
+            "task_effects": [
+              0,
+              0
+            ],
+            "cue_half_gains": [
+              0,
+              0
+            ],
+            "repeated_improvement": false,
+            "repeated_harm": false
+          },
+          {
+            "name": "b0_n6_spread_fixed",
+            "block": 0,
+            "tasks": [
+              "pick_up_the_milk_and_place_it_in_the_basket",
+              "open_the_middle_drawer_of_the_cabinet"
+            ],
+            "ids": [
+              4,
+              5
+            ],
+            "ticks": [
+              5,
+              4
+            ],
+            "cue": "A",
+            "cue_type": "contact",
+            "recipients": {
+              "edf": "A",
+              "cue": "A",
+              "earlier_tick": "B",
+              "lower_id": "A",
+              "task_only": "A"
+            },
+            "gains": {
+              "edf": 0,
+              "cue": 0,
+              "earlier_tick": -0.75,
+              "lower_id": 0,
+              "task_only": 0
+            },
+            "task_support": [
+              2,
+              2
+            ],
+            "task_effects": [
+              0,
+              0
+            ],
+            "cue_half_gains": [
+              0,
+              0
+            ],
+            "repeated_improvement": false,
+            "repeated_harm": false
+          },
+          {
+            "name": "b1_n6_spread_fixed",
+            "block": 1,
+            "tasks": [
+              "put_the_wine_bottle_on_the_rack",
+              "pick_up_the_milk_and_place_it_in_the_basket"
+            ],
+            "ids": [
+              2,
+              3
+            ],
+            "ticks": [
+              5,
+              4
+            ],
+            "cue": "B",
+            "cue_type": "contact",
+            "recipients": {
+              "edf": "A",
+              "cue": "B",
+              "earlier_tick": "B",
+              "lower_id": "A",
+              "task_only": "A"
+            },
+            "gains": {
+              "edf": 0,
+              "cue": 0,
+              "earlier_tick": 0,
+              "lower_id": 0,
+              "task_only": 0
+            },
+            "task_support": [
+              2,
+              3
+            ],
+            "task_effects": [
+              0.375,
+              0.25
+            ],
+            "cue_half_gains": [
+              0,
+              0
+            ],
+            "repeated_improvement": false,
+            "repeated_harm": false
+          },
+          {
+            "name": "b2_n6_spread_fixed",
+            "block": 2,
+            "tasks": [
+              "pick_up_the_milk_and_place_it_in_the_basket",
+              "open_the_middle_drawer_of_the_cabinet"
+            ],
+            "ids": [
+              2,
+              3
+            ],
+            "ticks": [
+              5,
+              4
+            ],
+            "cue": "A",
+            "cue_type": "contact",
+            "recipients": {
+              "edf": "A",
+              "cue": "A",
+              "earlier_tick": "B",
+              "lower_id": "A",
+              "task_only": "A"
+            },
+            "gains": {
+              "edf": 0,
+              "cue": 0,
+              "earlier_tick": 0,
+              "lower_id": 0,
+              "task_only": 0
+            },
+            "task_support": [
+              3,
+              3
+            ],
+            "task_effects": [
+              0.25,
+              0
+            ],
+            "cue_half_gains": [
+              0,
+              0
+            ],
+            "repeated_improvement": false,
+            "repeated_harm": false
+          },
+          {
+            "name": "b0_n6_groups_fixed",
+            "block": 0,
+            "tasks": [
+              "open_the_middle_drawer_of_the_cabinet",
+              "put_the_wine_bottle_on_the_rack"
+            ],
+            "ids": [
+              5,
+              3
+            ],
+            "ticks": [
+              5,
+              5
+            ],
+            "cue": "B",
+            "cue_type": "contact",
+            "recipients": {
+              "edf": "A",
+              "cue": "B",
+              "earlier_tick": "A",
+              "lower_id": "B",
+              "task_only": "A"
+            },
+            "gains": {
+              "edf": 0,
+              "cue": 0.75,
+              "earlier_tick": 0,
+              "lower_id": 0.75,
+              "task_only": 0
+            },
+            "task_support": [
+              2,
+              1
+            ],
+            "task_effects": [
+              0,
+              0
+            ],
+            "cue_half_gains": [
+              0.5,
+              1
+            ],
+            "repeated_improvement": true,
+            "repeated_harm": false
+          },
+          {
+            "name": "b1_n6_groups_fixed",
+            "block": 1,
+            "tasks": [
+              "open_the_middle_drawer_of_the_cabinet",
+              "push_the_plate_to_the_front_of_the_stove"
+            ],
+            "ids": [
+              4,
+              5
+            ],
+            "ticks": [
+              5,
+              5
+            ],
+            "cue": "B",
+            "cue_type": "contact",
+            "recipients": {
+              "edf": "A",
+              "cue": "B",
+              "earlier_tick": "A",
+              "lower_id": "A",
+              "task_only": "A"
+            },
+            "gains": {
+              "edf": 0,
+              "cue": 0,
+              "earlier_tick": 0,
+              "lower_id": 0,
+              "task_only": 0
+            },
+            "task_support": [
+              3,
+              0
+            ],
+            "task_effects": [
+              0,
+              null
+            ],
+            "cue_half_gains": [
+              0,
+              0
+            ],
+            "repeated_improvement": false,
+            "repeated_harm": false
+          }
+        ],
+        "rules": {
+          "edf": {
+            "n": 6,
+            "switches": 0,
+            "total_gain": 0,
+            "mean_gain": 0,
+            "robot_rescues": 0,
+            "robot_spoils": 0,
+            "wins": 0,
+            "losses": 0,
+            "ties": 24
+          },
+          "cue": {
+            "n": 6,
+            "switches": 3,
+            "total_gain": 0.75,
+            "mean_gain": 0.125,
+            "robot_rescues": 3,
+            "robot_spoils": 0,
+            "wins": 3,
+            "losses": 0,
+            "ties": 21
+          },
+          "earlier_tick": {
+            "n": 6,
+            "switches": 4,
+            "total_gain": -0.75,
+            "mean_gain": -0.125,
+            "robot_rescues": 0,
+            "robot_spoils": 3,
+            "wins": 0,
+            "losses": 3,
+            "ties": 21
+          },
+          "lower_id": {
+            "n": 6,
+            "switches": 1,
+            "total_gain": 0.75,
+            "mean_gain": 0.125,
+            "robot_rescues": 3,
+            "robot_spoils": 0,
+            "wins": 3,
+            "losses": 0,
+            "ties": 21
+          },
+          "task_only": {
+            "n": 6,
+            "switches": 0,
+            "total_gain": 0,
+            "mean_gain": 0,
+            "robot_rescues": 0,
+            "robot_spoils": 0,
+            "wins": 0,
+            "losses": 0,
+            "ties": 24
+          }
+        },
+        "subgroups": {
+          "contact": {
+            "n": 6,
+            "switches": 3,
+            "total_gain": 0.75,
+            "mean_gain": 0.125,
+            "robot_rescues": 3,
+            "robot_spoils": 0,
+            "wins": 3,
+            "losses": 0,
+            "ties": 21
+          },
+          "reachable": {
+            "n": 0,
+            "switches": 0,
+            "total_gain": 0,
+            "mean_gain": null,
+            "robot_rescues": 0,
+            "robot_spoils": 0,
+            "wins": 0,
+            "losses": 0,
+            "ties": 0
+          },
+          "both": {
+            "n": 0,
+            "switches": 0,
+            "total_gain": 0,
+            "mean_gain": null,
+            "robot_rescues": 0,
+            "robot_spoils": 0,
+            "wins": 0,
+            "losses": 0,
+            "ties": 0
+          },
+          "contact_only": {
+            "n": 6,
+            "switches": 3,
+            "total_gain": 0.75,
+            "mean_gain": 0.125,
+            "robot_rescues": 3,
+            "robot_spoils": 0,
+            "wins": 3,
+            "losses": 0,
+            "ties": 21
+          },
+          "reachable_only": {
+            "n": 0,
+            "switches": 0,
+            "total_gain": 0,
+            "mean_gain": null,
+            "robot_rescues": 0,
+            "robot_spoils": 0,
+            "wins": 0,
+            "losses": 0,
+            "ties": 0
+          },
+          "equal_ticks": {
+            "n": 2,
+            "switches": 2,
+            "total_gain": 0.75,
+            "mean_gain": 0.375,
+            "robot_rescues": 3,
+            "robot_spoils": 0,
+            "wins": 3,
+            "losses": 0,
+            "ties": 5
+          },
+          "unequal_ticks": {
+            "n": 4,
+            "switches": 1,
+            "total_gain": 0,
+            "mean_gain": 0,
+            "robot_rescues": 0,
+            "robot_spoils": 0,
+            "wins": 0,
+            "losses": 0,
+            "ties": 16
+          },
+          "disagreements": {
+            "n": 3,
+            "switches": 3,
+            "total_gain": 0.75,
+            "mean_gain": 0.25,
+            "robot_rescues": 3,
+            "robot_spoils": 0,
+            "wins": 3,
+            "losses": 0,
+            "ties": 9
+          },
+          "task_supported": {
+            "n": 5,
+            "switches": 2,
+            "total_gain": 0.75,
+            "mean_gain": 0.15,
+            "robot_rescues": 3,
+            "robot_spoils": 0,
+            "wins": 3,
+            "losses": 0,
+            "ties": 17
+          }
+        }
+      },
+      "scope": "Fixed-service paired screen. Rule wins, losses and ties count draws. Contact and reachable subgroups overlap. The B0 ledger is diagnostic. Secondary stress cannot qualify the primary test. Check service support separately. No fleet throughput or independent-draw inference."
+    },
+    "scope": "Exclude case 1 and refit task-only choices. Keep the trial census."
+  },
+  "diagnostic": {
+    "totals": {
+      "branches": 24,
+      "steps": 2314,
+      "completed": 24,
+      "fallback_steps": 88,
+      "actual_on_time": 1,
+      "same_pair_both_checks": 0,
+      "early_terminals": 24,
+      "single_action_change": 8,
+      "single_identical_commands": 0,
+      "double_action_change": 8,
+      "double_identical_commands": 0,
+      "second_only_action_change": 8,
+      "second_only_identical_commands": 0
+    },
+    "cases": [
+      {
+        "name": "b1_n5_spread_calendar",
+        "block": 1,
+        "cue": "A",
+        "cue_type": "contact",
+        "ticks": [
+          4,
+          3
+        ],
+        "tasks": [
+          "push_the_plate_to_the_front_of_the_stove",
+          "put_the_wine_bottle_on_the_rack"
+        ],
+        "ids": [
+          1,
+          2
+        ],
+        "same_pair_size_cue": {
+          "0": true,
+          "1": false
+        },
+        "observed_delay_ms": 164.079942,
+        "actual_tick": 4,
+        "actual_on_time": true,
+        "draws": [
+          {
+            "outcomes": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "terminal_steps": [
+              148,
+              142,
+              138,
+              150,
+              134,
+              142
+            ],
+            "first_different_index": [
+              4,
+              4,
+              8,
+              3,
+              3,
+              8
+            ]
+          },
+          {
+            "outcomes": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "terminal_steps": [
+              181,
+              135,
+              135,
+              133,
+              135,
+              152
+            ],
+            "first_different_index": [
+              4,
+              4,
+              8,
+              3,
+              3,
+              8
+            ]
+          },
+          {
+            "outcomes": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "terminal_steps": [
+              147,
+              137,
+              206,
+              134,
+              135,
+              151
+            ],
+            "first_different_index": [
+              4,
+              4,
+              8,
+              3,
+              3,
+              8
+            ]
+          },
+          {
+            "outcomes": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "terminal_steps": [
+              143,
+              142,
+              139,
+              140,
+              154,
+              161
+            ],
+            "first_different_index": [
+              4,
+              4,
+              8,
+              3,
+              3,
+              8
+            ]
+          }
+        ]
+      }
+    ],
+    "hashes": {
+      "screen.json": "3224d97b1c7e307396d3a708050344c61c33616fabd8576391a38fbac89025a8",
+      "manifest.json": "40a51c93fa6c0a8314821f7a4314dd224e809aebc90d5274b2bfe2042a9371d5",
+      "fleet/manifest.json": "a3f7fd68aa15b99f82d5c597eebfec4e319f73f0e8f2b9768886f98da7eddc52",
+      "fleet/b1_n5_spread_calendar.json": "a6f880b173c763d4bc2ce28a47bb13cd08d303d84963b700e6d2416419d324c7",
+      "case_0.json": "45e763b60bd5441b78de542a58d4cfb49b8d4594c8728e1480108166bd12671b",
+      "fleet/clients_1.json": "7cfe7b8647a9c3fd56f26a89e30d86f466360a71ef9118ae2eaf059389bdc034",
+      "case_0_draw_0.json.gz": "8f6ef69131f3d1d2f5d9ad2a76eb8de4b77d5669e2da4eec37bbbc0a169b3c85",
+      "case_0_draw_1.json.gz": "a020c51811c17a98a424091e97602185d363c32f0c9b9aff6820ed698ac3e393",
+      "case_0_draw_2.json.gz": "2b4b16dbf029da98ebbb494c3be91bef49d854550bfd305930e6e4492c8f8f40",
+      "case_0_draw_3.json.gz": "4968c04d72e307abf921c181b03afa1d89eb334031b6ced3167b7a9ab38d7cd6"
+    },
+    "service_check": {
+      "n": 4,
+      "median_abs_gap_ns": 15235113.5,
+      "max_abs_gap_ns": 9239177746,
+      "scope": "Offline label generation including compilation. Only prescribed ticks affect actions."
+    },
+    "discrepancy": {
+      "branch_comparisons": 32,
+      "branch_mismatches": [
+        {
+          "case_index": 0,
+          "draw": 1,
+          "robot": "B",
+          "window": 11,
+          "first_command_difference": 8,
+          "single": "a3352562b11b94fdd8e2b4bace47a2cc503b6f90842ec03a773bd43f6607e8b5",
+          "double": "2c365335fb788962e808c023ec15ad5bd79886ecda360cc63cd18ccf9961745b",
+          "single_consumed": true,
+          "double_consumed": false
+        },
+        {
+          "case_index": 0,
+          "draw": 2,
+          "robot": "B",
+          "window": 11,
+          "first_command_difference": 8,
+          "single": "5a1d4bd0a1f61c2c8007b50929a5e5c84b053dc3002b87d96a5e674bd623cd5c",
+          "double": "a3352562b11b94fdd8e2b4bace47a2cc503b6f90842ec03a773bd43f6607e8b5",
+          "single_consumed": true,
+          "double_consumed": false
+        }
+      ],
+      "live_by_offset": {
+        "0": {
+          "comparisons": 24,
+          "matched": 24
+        },
+        "1": {
+          "comparisons": 8,
+          "matched": 1
+        }
+      },
+      "live_mismatches": [
+        {
+          "case_index": 0,
+          "draw": 0,
+          "robot": "B",
+          "denial": 1,
+          "window": 11,
+          "consumed": true,
+          "branch": "a3352562b11b94fdd8e2b4bace47a2cc503b6f90842ec03a773bd43f6607e8b5",
+          "live": "5a1d4bd0a1f61c2c8007b50929a5e5c84b053dc3002b87d96a5e674bd623cd5c"
+        },
+        {
+          "case_index": 0,
+          "draw": 0,
+          "robot": "B",
+          "denial": 2,
+          "window": 11,
+          "consumed": false,
+          "branch": "a3352562b11b94fdd8e2b4bace47a2cc503b6f90842ec03a773bd43f6607e8b5",
+          "live": "5a1d4bd0a1f61c2c8007b50929a5e5c84b053dc3002b87d96a5e674bd623cd5c"
+        },
+        {
+          "case_index": 0,
+          "draw": 1,
+          "robot": "B",
+          "denial": 1,
+          "window": 11,
+          "consumed": true,
+          "branch": "a3352562b11b94fdd8e2b4bace47a2cc503b6f90842ec03a773bd43f6607e8b5",
+          "live": "5a1d4bd0a1f61c2c8007b50929a5e5c84b053dc3002b87d96a5e674bd623cd5c"
+        },
+        {
+          "case_index": 0,
+          "draw": 1,
+          "robot": "B",
+          "denial": 2,
+          "window": 11,
+          "consumed": false,
+          "branch": "2c365335fb788962e808c023ec15ad5bd79886ecda360cc63cd18ccf9961745b",
+          "live": "5a1d4bd0a1f61c2c8007b50929a5e5c84b053dc3002b87d96a5e674bd623cd5c"
+        },
+        {
+          "case_index": 0,
+          "draw": 2,
+          "robot": "B",
+          "denial": 2,
+          "window": 11,
+          "consumed": false,
+          "branch": "a3352562b11b94fdd8e2b4bace47a2cc503b6f90842ec03a773bd43f6607e8b5",
+          "live": "5a1d4bd0a1f61c2c8007b50929a5e5c84b053dc3002b87d96a5e674bd623cd5c"
+        },
+        {
+          "case_index": 0,
+          "draw": 3,
+          "robot": "B",
+          "denial": 1,
+          "window": 11,
+          "consumed": true,
+          "branch": "a3352562b11b94fdd8e2b4bace47a2cc503b6f90842ec03a773bd43f6607e8b5",
+          "live": "5a1d4bd0a1f61c2c8007b50929a5e5c84b053dc3002b87d96a5e674bd623cd5c"
+        },
+        {
+          "case_index": 0,
+          "draw": 3,
+          "robot": "B",
+          "denial": 2,
+          "window": 11,
+          "consumed": false,
+          "branch": "a3352562b11b94fdd8e2b4bace47a2cc503b6f90842ec03a773bd43f6607e8b5",
+          "live": "5a1d4bd0a1f61c2c8007b50929a5e5c84b053dc3002b87d96a5e674bd623cd5c"
+        }
+      ]
+    },
+    "scope": "Case 1 only, replayed from start with rotated workers. Timing excluded from history comparisons. No repeat contributes to scoring.",
+    "status": "completed",
+    "comparison": {
+      "counts": {
+        "histories": 24,
+        "identical_histories": 0,
+        "identical_commands": 0,
+        "identical_states": 0,
+        "identical_terminal_flags": 10,
+        "identical_outcomes": 24,
+        "shared_windows": 472,
+        "comparable_views": 56,
+        "comparable_views_matched": 48,
+        "served_followups_same_view_key": 17,
+        "changed_same_view_actions": 17
+      },
+      "differences": [
+        {
+          "draw": 0,
+          "robot": "A",
+          "denial": 0,
+          "first_command_difference": 8,
+          "terminal_steps": [
+            148,
+            148
+          ],
+          "outcomes": [
+            1,
+            1
+          ]
+        },
+        {
+          "draw": 0,
+          "robot": "A",
+          "denial": 1,
+          "first_command_difference": 8,
+          "terminal_steps": [
+            142,
+            142
+          ],
+          "outcomes": [
+            1,
+            1
+          ]
+        },
+        {
+          "draw": 0,
+          "robot": "A",
+          "denial": 2,
+          "first_command_difference": 13,
+          "terminal_steps": [
+            139,
+            138
+          ],
+          "outcomes": [
+            1,
+            1
+          ]
+        },
+        {
+          "draw": 0,
+          "robot": "B",
+          "denial": 0,
+          "first_command_difference": 8,
+          "terminal_steps": [
+            148,
+            150
+          ],
+          "outcomes": [
+            1,
+            1
+          ]
+        },
+        {
+          "draw": 0,
+          "robot": "B",
+          "denial": 1,
+          "first_command_difference": 8,
+          "terminal_steps": [
+            134,
+            134
+          ],
+          "outcomes": [
+            1,
+            1
+          ]
+        },
+        {
+          "draw": 0,
+          "robot": "B",
+          "denial": 2,
+          "first_command_difference": 13,
+          "terminal_steps": [
+            141,
+            142
+          ],
+          "outcomes": [
+            1,
+            1
+          ]
+        },
+        {
+          "draw": 1,
+          "robot": "A",
+          "denial": 0,
+          "first_command_difference": 8,
+          "terminal_steps": [
+            181,
+            181
+          ],
+          "outcomes": [
+            1,
+            1
+          ]
+        },
+        {
+          "draw": 1,
+          "robot": "A",
+          "denial": 1,
+          "first_command_difference": 8,
+          "terminal_steps": [
+            134,
+            135
+          ],
+          "outcomes": [
+            1,
+            1
+          ]
+        },
+        {
+          "draw": 1,
+          "robot": "A",
+          "denial": 2,
+          "first_command_difference": 13,
+          "terminal_steps": [
+            135,
+            135
+          ],
+          "outcomes": [
+            1,
+            1
+          ]
+        },
+        {
+          "draw": 1,
+          "robot": "B",
+          "denial": 0,
+          "first_command_difference": 8,
+          "terminal_steps": [
+            138,
+            133
+          ],
+          "outcomes": [
+            1,
+            1
+          ]
+        },
+        {
+          "draw": 1,
+          "robot": "B",
+          "denial": 1,
+          "first_command_difference": 8,
+          "terminal_steps": [
+            139,
+            135
+          ],
+          "outcomes": [
+            1,
+            1
+          ]
+        },
+        {
+          "draw": 1,
+          "robot": "B",
+          "denial": 2,
+          "first_command_difference": 13,
+          "terminal_steps": [
+            154,
+            152
+          ],
+          "outcomes": [
+            1,
+            1
+          ]
+        },
+        {
+          "draw": 2,
+          "robot": "A",
+          "denial": 0,
+          "first_command_difference": 8,
+          "terminal_steps": [
+            147,
+            147
+          ],
+          "outcomes": [
+            1,
+            1
+          ]
+        },
+        {
+          "draw": 2,
+          "robot": "A",
+          "denial": 1,
+          "first_command_difference": 8,
+          "terminal_steps": [
+            141,
+            137
+          ],
+          "outcomes": [
+            1,
+            1
+          ]
+        },
+        {
+          "draw": 2,
+          "robot": "A",
+          "denial": 2,
+          "first_command_difference": 13,
+          "terminal_steps": [
+            207,
+            206
+          ],
+          "outcomes": [
+            1,
+            1
+          ]
+        },
+        {
+          "draw": 2,
+          "robot": "B",
+          "denial": 0,
+          "first_command_difference": 8,
+          "terminal_steps": [
+            134,
+            134
+          ],
+          "outcomes": [
+            1,
+            1
+          ]
+        },
+        {
+          "draw": 2,
+          "robot": "B",
+          "denial": 1,
+          "first_command_difference": 8,
+          "terminal_steps": [
+            134,
+            135
+          ],
+          "outcomes": [
+            1,
+            1
+          ]
+        },
+        {
+          "draw": 2,
+          "robot": "B",
+          "denial": 2,
+          "first_command_difference": 13,
+          "terminal_steps": [
+            153,
+            151
+          ],
+          "outcomes": [
+            1,
+            1
+          ]
+        },
+        {
+          "draw": 3,
+          "robot": "A",
+          "denial": 0,
+          "first_command_difference": 8,
+          "terminal_steps": [
+            143,
+            143
+          ],
+          "outcomes": [
+            1,
+            1
+          ]
+        },
+        {
+          "draw": 3,
+          "robot": "A",
+          "denial": 1,
+          "first_command_difference": 8,
+          "terminal_steps": [
+            142,
+            142
+          ],
+          "outcomes": [
+            1,
+            1
+          ]
+        },
+        {
+          "draw": 3,
+          "robot": "A",
+          "denial": 2,
+          "first_command_difference": 13,
+          "terminal_steps": [
+            140,
+            139
+          ],
+          "outcomes": [
+            1,
+            1
+          ]
+        },
+        {
+          "draw": 3,
+          "robot": "B",
+          "denial": 0,
+          "first_command_difference": 8,
+          "terminal_steps": [
+            140,
+            140
+          ],
+          "outcomes": [
+            1,
+            1
+          ]
+        },
+        {
+          "draw": 3,
+          "robot": "B",
+          "denial": 1,
+          "first_command_difference": 8,
+          "terminal_steps": [
+            153,
+            154
+          ],
+          "outcomes": [
+            1,
+            1
+          ]
+        },
+        {
+          "draw": 3,
+          "robot": "B",
+          "denial": 2,
+          "first_command_difference": 13,
+          "terminal_steps": [
+            164,
+            161
+          ],
+          "outcomes": [
+            1,
+            1
+          ]
+        }
+      ],
+      "changed_views": [
+        {
+          "draw": 0,
+          "robot": "B",
+          "denial": 0,
+          "offset": 1,
+          "original": "326b5737eac2338044fe37be0762a3d412e7639f1bc9977fcbfa3fba1021dcdc",
+          "repeat": "83ea6ff3c1f37c583649982a3ef6cc6ea22b6df460e284ae222cd4314b50a2d9",
+          "consumed": true
+        },
+        {
+          "draw": 0,
+          "robot": "B",
+          "denial": 1,
+          "offset": 1,
+          "original": "2c365335fb788962e808c023ec15ad5bd79886ecda360cc63cd18ccf9961745b",
+          "repeat": "a3352562b11b94fdd8e2b4bace47a2cc503b6f90842ec03a773bd43f6607e8b5",
+          "consumed": true
+        },
+        {
+          "draw": 0,
+          "robot": "B",
+          "denial": 2,
+          "offset": 2,
+          "original": "9cae6576f447240cd64390ec2bd40442b50cc91b6aa7deda1c9f600be071d3b9",
+          "repeat": "3f4289cd57799a4e06ab15a06821bcff07b4e5d284f1bf3447b9d93e27c7912e",
+          "consumed": true
+        },
+        {
+          "draw": 1,
+          "robot": "B",
+          "denial": 0,
+          "offset": 1,
+          "original": "c7d68940309bc166d0e3ed4b6533ff376a46648de9ae0df4bfddaa5d651b1b05",
+          "repeat": "a564e5000ce9c975d2244e2345db18b6ddebdcb565d3b327e0aac105979b635a",
+          "consumed": true
+        },
+        {
+          "draw": 1,
+          "robot": "B",
+          "denial": 2,
+          "offset": 1,
+          "original": "a3352562b11b94fdd8e2b4bace47a2cc503b6f90842ec03a773bd43f6607e8b5",
+          "repeat": "2c365335fb788962e808c023ec15ad5bd79886ecda360cc63cd18ccf9961745b",
+          "consumed": false
+        },
+        {
+          "draw": 2,
+          "robot": "B",
+          "denial": 0,
+          "offset": 1,
+          "original": "6ed5353c1c8f0d7f8cd4d1e03af776e1a816ef69415d759cc240ce9efa4f82ee",
+          "repeat": "48babb5df34aa192b61ae9afcc0fd7eeedee59371410bc397626e6e3cdceb239",
+          "consumed": true
+        },
+        {
+          "draw": 2,
+          "robot": "B",
+          "denial": 1,
+          "offset": 1,
+          "original": "a3352562b11b94fdd8e2b4bace47a2cc503b6f90842ec03a773bd43f6607e8b5",
+          "repeat": "5a1d4bd0a1f61c2c8007b50929a5e5c84b053dc3002b87d96a5e674bd623cd5c",
+          "consumed": true
+        },
+        {
+          "draw": 3,
+          "robot": "B",
+          "denial": 0,
+          "offset": 1,
+          "original": "92021486db82504376ca7f87be6c316043afa0cd98885210afd38cb40d6c07d7",
+          "repeat": "bd58a531e9348aa99c54f27942c9277942d1c500599876ca9d1a9034b299a74c",
+          "consumed": true
+        }
+      ],
+      "changed_same_view_actions": [
+        {
+          "draw": 0,
+          "robot": "A",
+          "denial": 0,
+          "offset": 1,
+          "key": 3776492198,
+          "max_abs_action_difference": 0.0019527353515624846
+        },
+        {
+          "draw": 0,
+          "robot": "A",
+          "denial": 1,
+          "offset": 1,
+          "key": 3776492198,
+          "max_abs_action_difference": 0.002166683939456737
+        },
+        {
+          "draw": 0,
+          "robot": "A",
+          "denial": 2,
+          "offset": 2,
+          "key": 2507279583,
+          "max_abs_action_difference": 0.0017086434326171185
+        },
+        {
+          "draw": 1,
+          "robot": "A",
+          "denial": 0,
+          "offset": 1,
+          "key": 1834435694,
+          "max_abs_action_difference": 0.0019527353515624846
+        },
+        {
+          "draw": 1,
+          "robot": "A",
+          "denial": 1,
+          "offset": 1,
+          "key": 1834435694,
+          "max_abs_action_difference": 0.002929103027343727
+        },
+        {
+          "draw": 1,
+          "robot": "A",
+          "denial": 2,
+          "offset": 2,
+          "key": 1713587018,
+          "max_abs_action_difference": 0.0019527353515625956
+        },
+        {
+          "draw": 1,
+          "robot": "B",
+          "denial": 1,
+          "offset": 1,
+          "key": 1667047653,
+          "max_abs_action_difference": 0.002440859596699374
+        },
+        {
+          "draw": 1,
+          "robot": "B",
+          "denial": 2,
+          "offset": 2,
+          "key": 2170966982,
+          "max_abs_action_difference": 0.002929103027343727
+        },
+        {
+          "draw": 2,
+          "robot": "A",
+          "denial": 0,
+          "offset": 1,
+          "key": 1208675682,
+          "max_abs_action_difference": 0.0016168222656249842
+        },
+        {
+          "draw": 2,
+          "robot": "A",
+          "denial": 1,
+          "offset": 1,
+          "key": 1208675682,
+          "max_abs_action_difference": 0.0016168222656249842
+        },
+        {
+          "draw": 2,
+          "robot": "A",
+          "denial": 2,
+          "offset": 2,
+          "key": 2149554126,
+          "max_abs_action_difference": 0.003905470703124969
+        },
+        {
+          "draw": 2,
+          "robot": "B",
+          "denial": 2,
+          "offset": 2,
+          "key": 1567459185,
+          "max_abs_action_difference": 0.003966493682861394
+        },
+        {
+          "draw": 3,
+          "robot": "A",
+          "denial": 0,
+          "offset": 1,
+          "key": 3864411752,
+          "max_abs_action_difference": 0.006346389892578186
+        },
+        {
+          "draw": 3,
+          "robot": "A",
+          "denial": 1,
+          "offset": 1,
+          "key": 3864411752,
+          "max_abs_action_difference": 0.003417286865234348
+        },
+        {
+          "draw": 3,
+          "robot": "A",
+          "denial": 2,
+          "offset": 2,
+          "key": 4082591774,
+          "max_abs_action_difference": 0.002929043434590106
+        },
+        {
+          "draw": 3,
+          "robot": "B",
+          "denial": 1,
+          "offset": 1,
+          "key": 2603859553,
+          "max_abs_action_difference": 0.0021968272705077396
+        },
+        {
+          "draw": 3,
+          "robot": "B",
+          "denial": 2,
+          "offset": 2,
+          "key": 368912795,
+          "max_abs_action_difference": 0.00390547070312508
+        }
+      ],
+      "scope": "Original then repeat. Compare views and follow-up actions only through matching command prefixes. Other views in the batch can differ."
+    }
+  }
+}

@@ -1,0 +1,2090 @@
+{
+  "scope": "Development selection. Alternative profiles replan the observed queues only.",
+  "timing_tables": {
+    "refit": {
+      "1": 100074150,
+      "2": 133782759,
+      "3": 138081175,
+      "4": 169164641,
+      "5": 187202888,
+      "6": 207029191
+    },
+    "fleet_median": {
+      "1": 82988021,
+      "2": 109096487,
+      "3": 125174667,
+      "4": 153884833,
+      "5": 168891487,
+      "6": 192516409
+    },
+    "frozen": {
+      "1": 94926158,
+      "2": 121889018,
+      "3": 139532062,
+      "4": 154344523,
+      "5": 175200357,
+      "6": 194269157
+    }
+  },
+  "by_mode": {
+    "fixed": {
+      "trials": 18,
+      "assigned": 1440,
+      "eligible": 18,
+      "forecast_denials": 91,
+      "late": 30,
+      "denied": 116,
+      "opportunities": 34,
+      "missed_or_denied": 146,
+      "multiple": 452,
+      "decisions": 501,
+      "issued": 1440,
+      "unissued": 0,
+      "pre_exit": 499,
+      "options": 32,
+      "trials_with_choice": 9,
+      "superseded": 4,
+      "eligible_refit": 18,
+      "eligible_fleet_median": 10,
+      "eligible_frozen": 31
+    },
+    "calendar": {
+      "trials": 18,
+      "assigned": 1440,
+      "eligible": 9,
+      "forecast_denials": 111,
+      "late": 24,
+      "denied": 134,
+      "opportunities": 15,
+      "missed_or_denied": 158,
+      "multiple": 392,
+      "decisions": 460,
+      "issued": 1440,
+      "unissued": 0,
+      "pre_exit": 457,
+      "options": 19,
+      "trials_with_choice": 5,
+      "eligible_refit": 9,
+      "eligible_frozen": 23,
+      "eligible_fleet_median": 4
+    }
+  },
+  "cells": {
+    "n4_sync_fixed": {
+      "trials": 2,
+      "assigned": 128,
+      "eligible": 0,
+      "forecast_denials": 0,
+      "late": 0,
+      "denied": 0,
+      "opportunities": 0,
+      "missed_or_denied": 0,
+      "multiple": 32,
+      "decisions": 32,
+      "issued": 128,
+      "unissued": 0,
+      "pre_exit": 32,
+      "options": 0,
+      "trials_with_choice": 0
+    },
+    "n4_sync_calendar": {
+      "trials": 2,
+      "assigned": 128,
+      "eligible": 0,
+      "forecast_denials": 0,
+      "late": 0,
+      "denied": 0,
+      "opportunities": 0,
+      "missed_or_denied": 0,
+      "multiple": 32,
+      "decisions": 32,
+      "issued": 128,
+      "unissued": 0,
+      "pre_exit": 32,
+      "options": 0,
+      "trials_with_choice": 0
+    },
+    "n4_spread_fixed": {
+      "trials": 2,
+      "assigned": 128,
+      "eligible": 1,
+      "forecast_denials": 3,
+      "late": 2,
+      "denied": 9,
+      "opportunities": 3,
+      "missed_or_denied": 11,
+      "multiple": 41,
+      "decisions": 81,
+      "issued": 128,
+      "unissued": 0,
+      "pre_exit": 81,
+      "options": 1,
+      "superseded": 4,
+      "trials_with_choice": 1,
+      "eligible_refit": 1,
+      "eligible_frozen": 1
+    },
+    "n4_spread_calendar": {
+      "trials": 2,
+      "assigned": 128,
+      "eligible": 1,
+      "forecast_denials": 1,
+      "late": 0,
+      "denied": 1,
+      "opportunities": 1,
+      "missed_or_denied": 1,
+      "multiple": 43,
+      "decisions": 85,
+      "issued": 128,
+      "unissued": 0,
+      "pre_exit": 85,
+      "options": 1,
+      "eligible_refit": 1,
+      "trials_with_choice": 1
+    },
+    "n4_groups_fixed": {
+      "trials": 2,
+      "assigned": 128,
+      "eligible": 4,
+      "forecast_denials": 8,
+      "late": 4,
+      "denied": 9,
+      "opportunities": 7,
+      "missed_or_denied": 13,
+      "multiple": 61,
+      "decisions": 62,
+      "issued": 128,
+      "unissued": 0,
+      "pre_exit": 62,
+      "options": 4,
+      "eligible_refit": 4,
+      "eligible_fleet_median": 2,
+      "eligible_frozen": 3,
+      "trials_with_choice": 2
+    },
+    "n4_groups_calendar": {
+      "trials": 2,
+      "assigned": 128,
+      "eligible": 0,
+      "forecast_denials": 0,
+      "late": 2,
+      "denied": 0,
+      "opportunities": 0,
+      "missed_or_denied": 2,
+      "multiple": 32,
+      "decisions": 32,
+      "issued": 128,
+      "unissued": 0,
+      "pre_exit": 32,
+      "options": 0,
+      "trials_with_choice": 0
+    },
+    "n5_sync_fixed": {
+      "trials": 2,
+      "assigned": 160,
+      "eligible": 0,
+      "forecast_denials": 1,
+      "late": 0,
+      "denied": 1,
+      "opportunities": 0,
+      "missed_or_denied": 1,
+      "multiple": 32,
+      "decisions": 33,
+      "issued": 160,
+      "unissued": 0,
+      "pre_exit": 33,
+      "options": 0,
+      "trials_with_choice": 0
+    },
+    "n5_sync_calendar": {
+      "trials": 2,
+      "assigned": 160,
+      "eligible": 0,
+      "forecast_denials": 0,
+      "late": 0,
+      "denied": 0,
+      "opportunities": 0,
+      "missed_or_denied": 0,
+      "multiple": 32,
+      "decisions": 32,
+      "issued": 160,
+      "unissued": 0,
+      "pre_exit": 32,
+      "options": 0,
+      "trials_with_choice": 0
+    },
+    "n5_spread_fixed": {
+      "trials": 2,
+      "assigned": 160,
+      "eligible": 1,
+      "forecast_denials": 26,
+      "late": 2,
+      "denied": 26,
+      "opportunities": 1,
+      "missed_or_denied": 28,
+      "multiple": 64,
+      "decisions": 66,
+      "issued": 160,
+      "unissued": 0,
+      "pre_exit": 65,
+      "options": 2,
+      "eligible_refit": 1,
+      "trials_with_choice": 1
+    },
+    "n5_spread_calendar": {
+      "trials": 2,
+      "assigned": 160,
+      "eligible": 0,
+      "forecast_denials": 21,
+      "late": 3,
+      "denied": 21,
+      "opportunities": 1,
+      "missed_or_denied": 24,
+      "multiple": 67,
+      "decisions": 67,
+      "issued": 160,
+      "unissued": 0,
+      "pre_exit": 66,
+      "options": 0,
+      "trials_with_choice": 0
+    },
+    "n5_groups_fixed": {
+      "trials": 2,
+      "assigned": 160,
+      "eligible": 6,
+      "forecast_denials": 9,
+      "late": 6,
+      "denied": 16,
+      "opportunities": 9,
+      "missed_or_denied": 22,
+      "multiple": 62,
+      "decisions": 62,
+      "issued": 160,
+      "unissued": 0,
+      "pre_exit": 62,
+      "options": 12,
+      "eligible_refit": 6,
+      "eligible_fleet_median": 4,
+      "eligible_frozen": 8,
+      "trials_with_choice": 2
+    },
+    "n5_groups_calendar": {
+      "trials": 2,
+      "assigned": 160,
+      "eligible": 0,
+      "forecast_denials": 21,
+      "late": 6,
+      "denied": 21,
+      "opportunities": 0,
+      "missed_or_denied": 27,
+      "multiple": 32,
+      "decisions": 53,
+      "issued": 160,
+      "unissued": 0,
+      "pre_exit": 53,
+      "options": 0,
+      "trials_with_choice": 0
+    },
+    "n6_sync_fixed": {
+      "trials": 2,
+      "assigned": 192,
+      "eligible": 0,
+      "forecast_denials": 3,
+      "late": 0,
+      "denied": 5,
+      "opportunities": 0,
+      "missed_or_denied": 5,
+      "multiple": 33,
+      "decisions": 35,
+      "issued": 192,
+      "unissued": 0,
+      "pre_exit": 35,
+      "options": 0,
+      "eligible_fleet_median": 1,
+      "trials_with_choice": 0
+    },
+    "n6_sync_calendar": {
+      "trials": 2,
+      "assigned": 192,
+      "eligible": 0,
+      "forecast_denials": 1,
+      "late": 0,
+      "denied": 2,
+      "opportunities": 0,
+      "missed_or_denied": 2,
+      "multiple": 33,
+      "decisions": 33,
+      "issued": 192,
+      "unissued": 0,
+      "pre_exit": 33,
+      "options": 0,
+      "trials_with_choice": 0
+    },
+    "n6_spread_fixed": {
+      "trials": 2,
+      "assigned": 192,
+      "eligible": 3,
+      "forecast_denials": 29,
+      "late": 1,
+      "denied": 29,
+      "opportunities": 5,
+      "missed_or_denied": 30,
+      "multiple": 64,
+      "decisions": 66,
+      "issued": 192,
+      "unissued": 0,
+      "pre_exit": 65,
+      "options": 7,
+      "eligible_frozen": 16,
+      "eligible_refit": 3,
+      "trials_with_choice": 2
+    },
+    "n6_spread_calendar": {
+      "trials": 2,
+      "assigned": 192,
+      "eligible": 6,
+      "forecast_denials": 35,
+      "late": 1,
+      "denied": 35,
+      "opportunities": 7,
+      "missed_or_denied": 36,
+      "multiple": 66,
+      "decisions": 67,
+      "issued": 192,
+      "unissued": 0,
+      "pre_exit": 65,
+      "options": 10,
+      "eligible_refit": 6,
+      "eligible_frozen": 21,
+      "trials_with_choice": 2
+    },
+    "n6_groups_fixed": {
+      "trials": 2,
+      "assigned": 192,
+      "eligible": 3,
+      "forecast_denials": 12,
+      "late": 15,
+      "denied": 21,
+      "opportunities": 9,
+      "missed_or_denied": 36,
+      "multiple": 63,
+      "decisions": 64,
+      "issued": 192,
+      "unissued": 0,
+      "pre_exit": 64,
+      "options": 6,
+      "trials_with_choice": 1,
+      "eligible_refit": 3,
+      "eligible_frozen": 3,
+      "eligible_fleet_median": 3
+    },
+    "n6_groups_calendar": {
+      "trials": 2,
+      "assigned": 192,
+      "eligible": 2,
+      "forecast_denials": 32,
+      "late": 12,
+      "denied": 54,
+      "opportunities": 6,
+      "missed_or_denied": 66,
+      "multiple": 55,
+      "decisions": 59,
+      "issued": 192,
+      "unissued": 0,
+      "pre_exit": 59,
+      "options": 8,
+      "eligible_refit": 2,
+      "eligible_fleet_median": 4,
+      "eligible_frozen": 2,
+      "trials_with_choice": 2
+    }
+  },
+  "selected": "fixed",
+  "first_per_trial": {
+    "fixed": [
+      {
+        "name": "b0_n4_groups_fixed",
+        "sha256": "71d3f903b76600807b7da475905d5110d7dfbc91003d9c3b6e612c96b91c7762",
+        "index": 3,
+        "grant": "2",
+        "swap_in": "3",
+        "size": 1,
+        "windows": [
+          2,
+          2
+        ],
+        "ages_ns": [
+          140104161,
+          140104161
+        ],
+        "predicted_ready": 5728283981734224,
+        "ticks": [
+          5,
+          5
+        ],
+        "same_pair_support": {
+          "refit": true,
+          "fleet_median": true,
+          "frozen": true
+        }
+      },
+      {
+        "name": "b0_n5_spread_fixed",
+        "sha256": "0a31d57a41299bdb5bc24ae168adcbd7ab7f2775b1b74948d485e6fd3b29cc21",
+        "index": 27,
+        "grant": "2",
+        "swap_in": "4",
+        "size": 2,
+        "windows": [
+          13,
+          13
+        ],
+        "ages_ns": [
+          113563669,
+          13563669
+        ],
+        "predicted_ready": 5728305099364585,
+        "ticks": [
+          5,
+          3
+        ],
+        "same_pair_support": {
+          "refit": true,
+          "fleet_median": false,
+          "frozen": false
+        }
+      },
+      {
+        "name": "b0_n5_groups_fixed",
+        "sha256": "1e7fb18b08d66274e8eb13be874f9c019614999669e3e785f0ad3c207c551934",
+        "index": 3,
+        "grant": "4",
+        "swap_in": "3",
+        "size": 1,
+        "windows": [
+          2,
+          2
+        ],
+        "ages_ns": [
+          144473806,
+          144473806
+        ],
+        "predicted_ready": 5728316376773696,
+        "ticks": [
+          5,
+          5
+        ],
+        "same_pair_support": {
+          "refit": true,
+          "fleet_median": true,
+          "frozen": true
+        }
+      },
+      {
+        "name": "b0_n6_spread_fixed",
+        "sha256": "0104b3d34e1d5076029834f9234137d9a4d6772c44d7f66eaf07a28dff214d96",
+        "index": 20,
+        "grant": "2",
+        "swap_in": "4",
+        "size": 2,
+        "windows": [
+          10,
+          10
+        ],
+        "ages_ns": [
+          111883568,
+          28550235
+        ],
+        "predicted_ready": 5728336940277780,
+        "ticks": [
+          5,
+          4
+        ],
+        "same_pair_support": {
+          "refit": true,
+          "fleet_median": false,
+          "frozen": false
+        }
+      },
+      {
+        "name": "b1_n4_spread_fixed",
+        "sha256": "76d171f9e43081d4622180d1016f08be10c052a7da46a23eb31782aa3eced2be",
+        "index": 28,
+        "grant": "1",
+        "swap_in": "2",
+        "size": 1,
+        "windows": [
+          11,
+          11
+        ],
+        "ages_ns": [
+          126252874,
+          63752874
+        ],
+        "predicted_ready": 5728367110722448,
+        "ticks": [
+          5,
+          4
+        ],
+        "same_pair_support": {
+          "refit": true,
+          "fleet_median": false,
+          "frozen": true
+        }
+      },
+      {
+        "name": "b1_n4_groups_fixed",
+        "sha256": "ac13c3fdc3e2ddbb34a5752447ba6155a3d31c5b5d0a393a13c0f44b36540cee",
+        "index": 21,
+        "grant": "3",
+        "swap_in": "2",
+        "size": 1,
+        "windows": [
+          11,
+          11
+        ],
+        "ages_ns": [
+          130376916,
+          130376916
+        ],
+        "predicted_ready": 5728381173488704,
+        "ticks": [
+          5,
+          5
+        ],
+        "same_pair_support": {
+          "refit": true,
+          "fleet_median": false,
+          "frozen": true
+        }
+      },
+      {
+        "name": "b1_n5_groups_fixed",
+        "sha256": "7e31594e23e9a3d61ab94a9b70c8e0859b1634901196915d0089706295cfae78",
+        "index": 8,
+        "grant": "2",
+        "swap_in": "4",
+        "size": 1,
+        "windows": [
+          5,
+          5
+        ],
+        "ages_ns": [
+          122141310,
+          122141310
+        ],
+        "predicted_ready": 5728402844317270,
+        "ticks": [
+          5,
+          5
+        ],
+        "same_pair_support": {
+          "refit": true,
+          "fleet_median": false,
+          "frozen": false
+        }
+      },
+      {
+        "name": "b1_n6_spread_fixed",
+        "sha256": "bfafb83a2b90a17cd8bfdf5330bbcb9616a17c66dd5241979479a82c81f226f8",
+        "index": 23,
+        "grant": "4",
+        "swap_in": "0",
+        "size": 2,
+        "windows": [
+          12,
+          13
+        ],
+        "ages_ns": [
+          113001959,
+          29668625
+        ],
+        "predicted_ready": 5728423117090579,
+        "ticks": [
+          5,
+          4
+        ],
+        "same_pair_support": {
+          "refit": true,
+          "fleet_median": false,
+          "frozen": false
+        }
+      },
+      {
+        "name": "b1_n6_groups_fixed",
+        "sha256": "86a50a51872a620de4b151b58e24b3824341bbec41b5381804f417e46163e9c9",
+        "index": 1,
+        "grant": "4",
+        "swap_in": "3",
+        "size": 2,
+        "windows": [
+          1,
+          1
+        ],
+        "ages_ns": [
+          110519436,
+          110519436
+        ],
+        "predicted_ready": 5728434358726948,
+        "ticks": [
+          5,
+          5
+        ],
+        "same_pair_support": {
+          "refit": true,
+          "fleet_median": false,
+          "frozen": true
+        }
+      }
+    ],
+    "calendar": [
+      {
+        "name": "b0_n4_spread_calendar",
+        "sha256": "eb7ec11c6dfff080c12d75eaefc964b73fd87a4037bc2a3f91a93c7f4f52ca7d",
+        "index": 28,
+        "grant": "3",
+        "swap_in": "0",
+        "size": 1,
+        "windows": [
+          10,
+          11
+        ],
+        "ages_ns": [
+          117613573,
+          55113573
+        ],
+        "predicted_ready": 5728276631100029,
+        "ticks": [
+          5,
+          4
+        ],
+        "same_pair_support": {
+          "refit": true,
+          "fleet_median": false,
+          "frozen": false
+        }
+      },
+      {
+        "name": "b0_n6_spread_calendar",
+        "sha256": "db758a7354839c81bf7f972af3b047c0db0ecc1ed08f8686185723c3860aa113",
+        "index": 1,
+        "grant": "2",
+        "swap_in": "4",
+        "size": 2,
+        "windows": [
+          1,
+          1
+        ],
+        "ages_ns": [
+          110244474,
+          26911141
+        ],
+        "predicted_ready": 5728329941738196,
+        "ticks": [
+          5,
+          4
+        ],
+        "same_pair_support": {
+          "refit": true,
+          "fleet_median": false,
+          "frozen": false
+        }
+      },
+      {
+        "name": "b0_n6_groups_calendar",
+        "sha256": "01afc9fbd9a8b5888ecbce47a52461adb13baf2a120f6bcd9a4dc6e5741a2ce8",
+        "index": 4,
+        "grant": "2",
+        "swap_in": "5",
+        "size": 5,
+        "windows": [
+          3,
+          3
+        ],
+        "ages_ns": [
+          56469021,
+          6469021
+        ],
+        "predicted_ready": 5728344506993836,
+        "ticks": [
+          5,
+          4
+        ],
+        "same_pair_support": {
+          "refit": true,
+          "fleet_median": true,
+          "frozen": true
+        }
+      },
+      {
+        "name": "b1_n6_spread_calendar",
+        "sha256": "657adb74ab2d0a8897ede0f06c8922acd4569de17fdf3ddaeb8db2ff08dbfe59",
+        "index": 20,
+        "grant": "5",
+        "swap_in": "0",
+        "size": 2,
+        "windows": [
+          10,
+          11
+        ],
+        "ages_ns": [
+          69218999,
+          27552332
+        ],
+        "predicted_ready": 5728427365196390,
+        "ticks": [
+          5,
+          4
+        ],
+        "same_pair_support": {
+          "refit": true,
+          "fleet_median": false,
+          "frozen": false
+        }
+      },
+      {
+        "name": "b1_n6_groups_calendar",
+        "sha256": "719edcfc7cd5f4b097666dd28ace18f43cea7697e677ea1faed305d777413625",
+        "index": 0,
+        "grant": "2",
+        "swap_in": "5",
+        "size": 5,
+        "windows": [
+          1,
+          1
+        ],
+        "ages_ns": [
+          56571719,
+          6571719
+        ],
+        "predicted_ready": 5728429707432082,
+        "ticks": [
+          5,
+          4
+        ],
+        "same_pair_support": {
+          "refit": true,
+          "fleet_median": true,
+          "frozen": true
+        }
+      }
+    ]
+  },
+  "pilot": [
+    {
+      "name": "b0_n4_groups_fixed",
+      "sha256": "71d3f903b76600807b7da475905d5110d7dfbc91003d9c3b6e612c96b91c7762",
+      "index": 3,
+      "grant": "2",
+      "swap_in": "3",
+      "size": 1,
+      "windows": [
+        2,
+        2
+      ],
+      "ages_ns": [
+        140104161,
+        140104161
+      ],
+      "predicted_ready": 5728283981734224,
+      "ticks": [
+        5,
+        5
+      ],
+      "same_pair_support": {
+        "refit": true,
+        "fleet_median": true,
+        "frozen": true
+      }
+    },
+    {
+      "name": "b0_n5_spread_fixed",
+      "sha256": "0a31d57a41299bdb5bc24ae168adcbd7ab7f2775b1b74948d485e6fd3b29cc21",
+      "index": 27,
+      "grant": "2",
+      "swap_in": "4",
+      "size": 2,
+      "windows": [
+        13,
+        13
+      ],
+      "ages_ns": [
+        113563669,
+        13563669
+      ],
+      "predicted_ready": 5728305099364585,
+      "ticks": [
+        5,
+        3
+      ],
+      "same_pair_support": {
+        "refit": true,
+        "fleet_median": false,
+        "frozen": false
+      }
+    },
+    {
+      "name": "b0_n5_groups_fixed",
+      "sha256": "1e7fb18b08d66274e8eb13be874f9c019614999669e3e785f0ad3c207c551934",
+      "index": 3,
+      "grant": "4",
+      "swap_in": "3",
+      "size": 1,
+      "windows": [
+        2,
+        2
+      ],
+      "ages_ns": [
+        144473806,
+        144473806
+      ],
+      "predicted_ready": 5728316376773696,
+      "ticks": [
+        5,
+        5
+      ],
+      "same_pair_support": {
+        "refit": true,
+        "fleet_median": true,
+        "frozen": true
+      }
+    },
+    {
+      "name": "b0_n6_spread_fixed",
+      "sha256": "0104b3d34e1d5076029834f9234137d9a4d6772c44d7f66eaf07a28dff214d96",
+      "index": 20,
+      "grant": "2",
+      "swap_in": "4",
+      "size": 2,
+      "windows": [
+        10,
+        10
+      ],
+      "ages_ns": [
+        111883568,
+        28550235
+      ],
+      "predicted_ready": 5728336940277780,
+      "ticks": [
+        5,
+        4
+      ],
+      "same_pair_support": {
+        "refit": true,
+        "fleet_median": false,
+        "frozen": false
+      }
+    },
+    {
+      "name": "b1_n4_spread_fixed",
+      "sha256": "76d171f9e43081d4622180d1016f08be10c052a7da46a23eb31782aa3eced2be",
+      "index": 28,
+      "grant": "1",
+      "swap_in": "2",
+      "size": 1,
+      "windows": [
+        11,
+        11
+      ],
+      "ages_ns": [
+        126252874,
+        63752874
+      ],
+      "predicted_ready": 5728367110722448,
+      "ticks": [
+        5,
+        4
+      ],
+      "same_pair_support": {
+        "refit": true,
+        "fleet_median": false,
+        "frozen": true
+      }
+    },
+    {
+      "name": "b1_n4_groups_fixed",
+      "sha256": "ac13c3fdc3e2ddbb34a5752447ba6155a3d31c5b5d0a393a13c0f44b36540cee",
+      "index": 21,
+      "grant": "3",
+      "swap_in": "2",
+      "size": 1,
+      "windows": [
+        11,
+        11
+      ],
+      "ages_ns": [
+        130376916,
+        130376916
+      ],
+      "predicted_ready": 5728381173488704,
+      "ticks": [
+        5,
+        5
+      ],
+      "same_pair_support": {
+        "refit": true,
+        "fleet_median": false,
+        "frozen": true
+      }
+    },
+    {
+      "name": "b1_n5_groups_fixed",
+      "sha256": "7e31594e23e9a3d61ab94a9b70c8e0859b1634901196915d0089706295cfae78",
+      "index": 8,
+      "grant": "2",
+      "swap_in": "4",
+      "size": 1,
+      "windows": [
+        5,
+        5
+      ],
+      "ages_ns": [
+        122141310,
+        122141310
+      ],
+      "predicted_ready": 5728402844317270,
+      "ticks": [
+        5,
+        5
+      ],
+      "same_pair_support": {
+        "refit": true,
+        "fleet_median": false,
+        "frozen": false
+      }
+    },
+    {
+      "name": "b1_n6_spread_fixed",
+      "sha256": "bfafb83a2b90a17cd8bfdf5330bbcb9616a17c66dd5241979479a82c81f226f8",
+      "index": 23,
+      "grant": "4",
+      "swap_in": "0",
+      "size": 2,
+      "windows": [
+        12,
+        13
+      ],
+      "ages_ns": [
+        113001959,
+        29668625
+      ],
+      "predicted_ready": 5728423117090579,
+      "ticks": [
+        5,
+        4
+      ],
+      "same_pair_support": {
+        "refit": true,
+        "fleet_median": false,
+        "frozen": false
+      }
+    }
+  ],
+  "trials": {
+    "b0_n4_sync_fixed": {
+      "stats": {
+        "trials": 1,
+        "assigned": 64,
+        "eligible": 0,
+        "forecast_denials": 0,
+        "late": 0,
+        "denied": 0,
+        "opportunities": 0,
+        "missed_or_denied": 0,
+        "multiple": 16,
+        "decisions": 16,
+        "issued": 64,
+        "unissued": 0,
+        "pre_exit": 16,
+        "options": 0,
+        "trials_with_choice": 0
+      },
+      "first": null
+    },
+    "b0_n4_sync_calendar": {
+      "stats": {
+        "trials": 1,
+        "assigned": 64,
+        "eligible": 0,
+        "forecast_denials": 0,
+        "late": 0,
+        "denied": 0,
+        "opportunities": 0,
+        "missed_or_denied": 0,
+        "multiple": 16,
+        "decisions": 16,
+        "issued": 64,
+        "unissued": 0,
+        "pre_exit": 16,
+        "options": 0,
+        "trials_with_choice": 0
+      },
+      "first": null
+    },
+    "b0_n4_spread_fixed": {
+      "stats": {
+        "trials": 1,
+        "assigned": 64,
+        "eligible": 0,
+        "forecast_denials": 1,
+        "late": 1,
+        "denied": 7,
+        "opportunities": 1,
+        "missed_or_denied": 8,
+        "multiple": 18,
+        "decisions": 40,
+        "issued": 64,
+        "unissued": 0,
+        "pre_exit": 40,
+        "options": 0,
+        "superseded": 4,
+        "trials_with_choice": 0
+      },
+      "first": null
+    },
+    "b0_n4_spread_calendar": {
+      "stats": {
+        "trials": 1,
+        "assigned": 64,
+        "eligible": 1,
+        "forecast_denials": 1,
+        "late": 0,
+        "denied": 1,
+        "opportunities": 1,
+        "missed_or_denied": 1,
+        "multiple": 19,
+        "decisions": 45,
+        "issued": 64,
+        "unissued": 0,
+        "pre_exit": 45,
+        "options": 1,
+        "eligible_refit": 1,
+        "trials_with_choice": 1
+      },
+      "first": {
+        "name": "b0_n4_spread_calendar",
+        "sha256": "eb7ec11c6dfff080c12d75eaefc964b73fd87a4037bc2a3f91a93c7f4f52ca7d",
+        "index": 28,
+        "grant": "3",
+        "swap_in": "0",
+        "size": 1,
+        "windows": [
+          10,
+          11
+        ],
+        "ages_ns": [
+          117613573,
+          55113573
+        ],
+        "predicted_ready": 5728276631100029,
+        "ticks": [
+          5,
+          4
+        ],
+        "same_pair_support": {
+          "refit": true,
+          "fleet_median": false,
+          "frozen": false
+        }
+      }
+    },
+    "b0_n4_groups_fixed": {
+      "stats": {
+        "trials": 1,
+        "assigned": 64,
+        "eligible": 3,
+        "forecast_denials": 4,
+        "late": 2,
+        "denied": 4,
+        "opportunities": 4,
+        "missed_or_denied": 6,
+        "multiple": 29,
+        "decisions": 30,
+        "issued": 64,
+        "unissued": 0,
+        "pre_exit": 30,
+        "options": 3,
+        "eligible_refit": 3,
+        "eligible_fleet_median": 1,
+        "eligible_frozen": 1,
+        "trials_with_choice": 1
+      },
+      "first": {
+        "name": "b0_n4_groups_fixed",
+        "sha256": "71d3f903b76600807b7da475905d5110d7dfbc91003d9c3b6e612c96b91c7762",
+        "index": 3,
+        "grant": "2",
+        "swap_in": "3",
+        "size": 1,
+        "windows": [
+          2,
+          2
+        ],
+        "ages_ns": [
+          140104161,
+          140104161
+        ],
+        "predicted_ready": 5728283981734224,
+        "ticks": [
+          5,
+          5
+        ],
+        "same_pair_support": {
+          "refit": true,
+          "fleet_median": true,
+          "frozen": true
+        }
+      }
+    },
+    "b0_n4_groups_calendar": {
+      "stats": {
+        "trials": 1,
+        "assigned": 64,
+        "eligible": 0,
+        "forecast_denials": 0,
+        "late": 2,
+        "denied": 0,
+        "opportunities": 0,
+        "missed_or_denied": 2,
+        "multiple": 16,
+        "decisions": 16,
+        "issued": 64,
+        "unissued": 0,
+        "pre_exit": 16,
+        "options": 0,
+        "trials_with_choice": 0
+      },
+      "first": null
+    },
+    "b0_n5_sync_fixed": {
+      "stats": {
+        "trials": 1,
+        "assigned": 80,
+        "eligible": 0,
+        "forecast_denials": 1,
+        "late": 0,
+        "denied": 1,
+        "opportunities": 0,
+        "missed_or_denied": 1,
+        "multiple": 16,
+        "decisions": 17,
+        "issued": 80,
+        "unissued": 0,
+        "pre_exit": 17,
+        "options": 0,
+        "trials_with_choice": 0
+      },
+      "first": null
+    },
+    "b0_n5_sync_calendar": {
+      "stats": {
+        "trials": 1,
+        "assigned": 80,
+        "eligible": 0,
+        "forecast_denials": 0,
+        "late": 0,
+        "denied": 0,
+        "opportunities": 0,
+        "missed_or_denied": 0,
+        "multiple": 16,
+        "decisions": 16,
+        "issued": 80,
+        "unissued": 0,
+        "pre_exit": 16,
+        "options": 0,
+        "trials_with_choice": 0
+      },
+      "first": null
+    },
+    "b0_n5_spread_fixed": {
+      "stats": {
+        "trials": 1,
+        "assigned": 80,
+        "eligible": 1,
+        "forecast_denials": 9,
+        "late": 0,
+        "denied": 9,
+        "opportunities": 1,
+        "missed_or_denied": 9,
+        "multiple": 34,
+        "decisions": 35,
+        "issued": 80,
+        "unissued": 0,
+        "pre_exit": 34,
+        "options": 2,
+        "eligible_refit": 1,
+        "trials_with_choice": 1
+      },
+      "first": {
+        "name": "b0_n5_spread_fixed",
+        "sha256": "0a31d57a41299bdb5bc24ae168adcbd7ab7f2775b1b74948d485e6fd3b29cc21",
+        "index": 27,
+        "grant": "2",
+        "swap_in": "4",
+        "size": 2,
+        "windows": [
+          13,
+          13
+        ],
+        "ages_ns": [
+          113563669,
+          13563669
+        ],
+        "predicted_ready": 5728305099364585,
+        "ticks": [
+          5,
+          3
+        ],
+        "same_pair_support": {
+          "refit": true,
+          "fleet_median": false,
+          "frozen": false
+        }
+      }
+    },
+    "b0_n5_spread_calendar": {
+      "stats": {
+        "trials": 1,
+        "assigned": 80,
+        "eligible": 0,
+        "forecast_denials": 9,
+        "late": 2,
+        "denied": 9,
+        "opportunities": 0,
+        "missed_or_denied": 11,
+        "multiple": 33,
+        "decisions": 33,
+        "issued": 80,
+        "unissued": 0,
+        "pre_exit": 33,
+        "options": 0,
+        "trials_with_choice": 0
+      },
+      "first": null
+    },
+    "b0_n5_groups_fixed": {
+      "stats": {
+        "trials": 1,
+        "assigned": 80,
+        "eligible": 2,
+        "forecast_denials": 4,
+        "late": 0,
+        "denied": 7,
+        "opportunities": 4,
+        "missed_or_denied": 7,
+        "multiple": 32,
+        "decisions": 32,
+        "issued": 80,
+        "unissued": 0,
+        "pre_exit": 32,
+        "options": 4,
+        "eligible_refit": 2,
+        "eligible_fleet_median": 2,
+        "eligible_frozen": 3,
+        "trials_with_choice": 1
+      },
+      "first": {
+        "name": "b0_n5_groups_fixed",
+        "sha256": "1e7fb18b08d66274e8eb13be874f9c019614999669e3e785f0ad3c207c551934",
+        "index": 3,
+        "grant": "4",
+        "swap_in": "3",
+        "size": 1,
+        "windows": [
+          2,
+          2
+        ],
+        "ages_ns": [
+          144473806,
+          144473806
+        ],
+        "predicted_ready": 5728316376773696,
+        "ticks": [
+          5,
+          5
+        ],
+        "same_pair_support": {
+          "refit": true,
+          "fleet_median": true,
+          "frozen": true
+        }
+      }
+    },
+    "b0_n5_groups_calendar": {
+      "stats": {
+        "trials": 1,
+        "assigned": 80,
+        "eligible": 0,
+        "forecast_denials": 12,
+        "late": 0,
+        "denied": 12,
+        "opportunities": 0,
+        "missed_or_denied": 12,
+        "multiple": 16,
+        "decisions": 28,
+        "issued": 80,
+        "unissued": 0,
+        "pre_exit": 28,
+        "options": 0,
+        "trials_with_choice": 0
+      },
+      "first": null
+    },
+    "b0_n6_sync_fixed": {
+      "stats": {
+        "trials": 1,
+        "assigned": 96,
+        "eligible": 0,
+        "forecast_denials": 1,
+        "late": 0,
+        "denied": 3,
+        "opportunities": 0,
+        "missed_or_denied": 3,
+        "multiple": 17,
+        "decisions": 17,
+        "issued": 96,
+        "unissued": 0,
+        "pre_exit": 17,
+        "options": 0,
+        "eligible_fleet_median": 1,
+        "trials_with_choice": 0
+      },
+      "first": null
+    },
+    "b0_n6_sync_calendar": {
+      "stats": {
+        "trials": 1,
+        "assigned": 96,
+        "eligible": 0,
+        "forecast_denials": 0,
+        "late": 0,
+        "denied": 0,
+        "opportunities": 0,
+        "missed_or_denied": 0,
+        "multiple": 16,
+        "decisions": 16,
+        "issued": 96,
+        "unissued": 0,
+        "pre_exit": 16,
+        "options": 0,
+        "trials_with_choice": 0
+      },
+      "first": null
+    },
+    "b0_n6_spread_fixed": {
+      "stats": {
+        "trials": 1,
+        "assigned": 96,
+        "eligible": 2,
+        "forecast_denials": 6,
+        "late": 0,
+        "denied": 6,
+        "opportunities": 2,
+        "missed_or_denied": 6,
+        "multiple": 33,
+        "decisions": 34,
+        "issued": 96,
+        "unissued": 0,
+        "pre_exit": 34,
+        "options": 4,
+        "eligible_frozen": 4,
+        "eligible_refit": 2,
+        "trials_with_choice": 1
+      },
+      "first": {
+        "name": "b0_n6_spread_fixed",
+        "sha256": "0104b3d34e1d5076029834f9234137d9a4d6772c44d7f66eaf07a28dff214d96",
+        "index": 20,
+        "grant": "2",
+        "swap_in": "4",
+        "size": 2,
+        "windows": [
+          10,
+          10
+        ],
+        "ages_ns": [
+          111883568,
+          28550235
+        ],
+        "predicted_ready": 5728336940277780,
+        "ticks": [
+          5,
+          4
+        ],
+        "same_pair_support": {
+          "refit": true,
+          "fleet_median": false,
+          "frozen": false
+        }
+      }
+    },
+    "b0_n6_spread_calendar": {
+      "stats": {
+        "trials": 1,
+        "assigned": 96,
+        "eligible": 4,
+        "forecast_denials": 9,
+        "late": 1,
+        "denied": 9,
+        "opportunities": 4,
+        "missed_or_denied": 10,
+        "multiple": 33,
+        "decisions": 34,
+        "issued": 96,
+        "unissued": 0,
+        "pre_exit": 33,
+        "options": 7,
+        "eligible_refit": 4,
+        "eligible_frozen": 2,
+        "trials_with_choice": 1
+      },
+      "first": {
+        "name": "b0_n6_spread_calendar",
+        "sha256": "db758a7354839c81bf7f972af3b047c0db0ecc1ed08f8686185723c3860aa113",
+        "index": 1,
+        "grant": "2",
+        "swap_in": "4",
+        "size": 2,
+        "windows": [
+          1,
+          1
+        ],
+        "ages_ns": [
+          110244474,
+          26911141
+        ],
+        "predicted_ready": 5728329941738196,
+        "ticks": [
+          5,
+          4
+        ],
+        "same_pair_support": {
+          "refit": true,
+          "fleet_median": false,
+          "frozen": false
+        }
+      }
+    },
+    "b0_n6_groups_fixed": {
+      "stats": {
+        "trials": 1,
+        "assigned": 96,
+        "eligible": 0,
+        "forecast_denials": 1,
+        "late": 3,
+        "denied": 1,
+        "opportunities": 0,
+        "missed_or_denied": 4,
+        "multiple": 32,
+        "decisions": 32,
+        "issued": 96,
+        "unissued": 0,
+        "pre_exit": 32,
+        "options": 0,
+        "trials_with_choice": 0
+      },
+      "first": null
+    },
+    "b0_n6_groups_calendar": {
+      "stats": {
+        "trials": 1,
+        "assigned": 96,
+        "eligible": 1,
+        "forecast_denials": 16,
+        "late": 0,
+        "denied": 28,
+        "opportunities": 3,
+        "missed_or_denied": 28,
+        "multiple": 29,
+        "decisions": 30,
+        "issued": 96,
+        "unissued": 0,
+        "pre_exit": 30,
+        "options": 3,
+        "eligible_refit": 1,
+        "eligible_fleet_median": 3,
+        "eligible_frozen": 1,
+        "trials_with_choice": 1
+      },
+      "first": {
+        "name": "b0_n6_groups_calendar",
+        "sha256": "01afc9fbd9a8b5888ecbce47a52461adb13baf2a120f6bcd9a4dc6e5741a2ce8",
+        "index": 4,
+        "grant": "2",
+        "swap_in": "5",
+        "size": 5,
+        "windows": [
+          3,
+          3
+        ],
+        "ages_ns": [
+          56469021,
+          6469021
+        ],
+        "predicted_ready": 5728344506993836,
+        "ticks": [
+          5,
+          4
+        ],
+        "same_pair_support": {
+          "refit": true,
+          "fleet_median": true,
+          "frozen": true
+        }
+      }
+    },
+    "b1_n4_sync_fixed": {
+      "stats": {
+        "trials": 1,
+        "assigned": 64,
+        "eligible": 0,
+        "forecast_denials": 0,
+        "late": 0,
+        "denied": 0,
+        "opportunities": 0,
+        "missed_or_denied": 0,
+        "multiple": 16,
+        "decisions": 16,
+        "issued": 64,
+        "unissued": 0,
+        "pre_exit": 16,
+        "options": 0,
+        "trials_with_choice": 0
+      },
+      "first": null
+    },
+    "b1_n4_sync_calendar": {
+      "stats": {
+        "trials": 1,
+        "assigned": 64,
+        "eligible": 0,
+        "forecast_denials": 0,
+        "late": 0,
+        "denied": 0,
+        "opportunities": 0,
+        "missed_or_denied": 0,
+        "multiple": 16,
+        "decisions": 16,
+        "issued": 64,
+        "unissued": 0,
+        "pre_exit": 16,
+        "options": 0,
+        "trials_with_choice": 0
+      },
+      "first": null
+    },
+    "b1_n4_spread_fixed": {
+      "stats": {
+        "trials": 1,
+        "assigned": 64,
+        "eligible": 1,
+        "forecast_denials": 2,
+        "late": 1,
+        "denied": 2,
+        "opportunities": 2,
+        "missed_or_denied": 3,
+        "multiple": 23,
+        "decisions": 41,
+        "issued": 64,
+        "unissued": 0,
+        "pre_exit": 41,
+        "options": 1,
+        "eligible_refit": 1,
+        "eligible_frozen": 1,
+        "trials_with_choice": 1
+      },
+      "first": {
+        "name": "b1_n4_spread_fixed",
+        "sha256": "76d171f9e43081d4622180d1016f08be10c052a7da46a23eb31782aa3eced2be",
+        "index": 28,
+        "grant": "1",
+        "swap_in": "2",
+        "size": 1,
+        "windows": [
+          11,
+          11
+        ],
+        "ages_ns": [
+          126252874,
+          63752874
+        ],
+        "predicted_ready": 5728367110722448,
+        "ticks": [
+          5,
+          4
+        ],
+        "same_pair_support": {
+          "refit": true,
+          "fleet_median": false,
+          "frozen": true
+        }
+      }
+    },
+    "b1_n4_spread_calendar": {
+      "stats": {
+        "trials": 1,
+        "assigned": 64,
+        "eligible": 0,
+        "forecast_denials": 0,
+        "late": 0,
+        "denied": 0,
+        "opportunities": 0,
+        "missed_or_denied": 0,
+        "multiple": 24,
+        "decisions": 40,
+        "issued": 64,
+        "unissued": 0,
+        "pre_exit": 40,
+        "options": 0,
+        "trials_with_choice": 0
+      },
+      "first": null
+    },
+    "b1_n4_groups_fixed": {
+      "stats": {
+        "trials": 1,
+        "assigned": 64,
+        "eligible": 1,
+        "forecast_denials": 4,
+        "late": 2,
+        "denied": 5,
+        "opportunities": 3,
+        "missed_or_denied": 7,
+        "multiple": 32,
+        "decisions": 32,
+        "issued": 64,
+        "unissued": 0,
+        "pre_exit": 32,
+        "options": 1,
+        "eligible_fleet_median": 1,
+        "eligible_frozen": 2,
+        "eligible_refit": 1,
+        "trials_with_choice": 1
+      },
+      "first": {
+        "name": "b1_n4_groups_fixed",
+        "sha256": "ac13c3fdc3e2ddbb34a5752447ba6155a3d31c5b5d0a393a13c0f44b36540cee",
+        "index": 21,
+        "grant": "3",
+        "swap_in": "2",
+        "size": 1,
+        "windows": [
+          11,
+          11
+        ],
+        "ages_ns": [
+          130376916,
+          130376916
+        ],
+        "predicted_ready": 5728381173488704,
+        "ticks": [
+          5,
+          5
+        ],
+        "same_pair_support": {
+          "refit": true,
+          "fleet_median": false,
+          "frozen": true
+        }
+      }
+    },
+    "b1_n4_groups_calendar": {
+      "stats": {
+        "trials": 1,
+        "assigned": 64,
+        "eligible": 0,
+        "forecast_denials": 0,
+        "late": 0,
+        "denied": 0,
+        "opportunities": 0,
+        "missed_or_denied": 0,
+        "multiple": 16,
+        "decisions": 16,
+        "issued": 64,
+        "unissued": 0,
+        "pre_exit": 16,
+        "options": 0,
+        "trials_with_choice": 0
+      },
+      "first": null
+    },
+    "b1_n5_sync_fixed": {
+      "stats": {
+        "trials": 1,
+        "assigned": 80,
+        "eligible": 0,
+        "forecast_denials": 0,
+        "late": 0,
+        "denied": 0,
+        "opportunities": 0,
+        "missed_or_denied": 0,
+        "multiple": 16,
+        "decisions": 16,
+        "issued": 80,
+        "unissued": 0,
+        "pre_exit": 16,
+        "options": 0,
+        "trials_with_choice": 0
+      },
+      "first": null
+    },
+    "b1_n5_sync_calendar": {
+      "stats": {
+        "trials": 1,
+        "assigned": 80,
+        "eligible": 0,
+        "forecast_denials": 0,
+        "late": 0,
+        "denied": 0,
+        "opportunities": 0,
+        "missed_or_denied": 0,
+        "multiple": 16,
+        "decisions": 16,
+        "issued": 80,
+        "unissued": 0,
+        "pre_exit": 16,
+        "options": 0,
+        "trials_with_choice": 0
+      },
+      "first": null
+    },
+    "b1_n5_spread_fixed": {
+      "stats": {
+        "trials": 1,
+        "assigned": 80,
+        "eligible": 0,
+        "forecast_denials": 17,
+        "late": 2,
+        "denied": 17,
+        "opportunities": 0,
+        "missed_or_denied": 19,
+        "multiple": 30,
+        "decisions": 31,
+        "issued": 80,
+        "unissued": 0,
+        "pre_exit": 31,
+        "options": 0,
+        "trials_with_choice": 0
+      },
+      "first": null
+    },
+    "b1_n5_spread_calendar": {
+      "stats": {
+        "trials": 1,
+        "assigned": 80,
+        "eligible": 0,
+        "forecast_denials": 12,
+        "late": 1,
+        "denied": 12,
+        "opportunities": 1,
+        "missed_or_denied": 13,
+        "multiple": 34,
+        "decisions": 34,
+        "issued": 80,
+        "unissued": 0,
+        "pre_exit": 33,
+        "options": 0,
+        "trials_with_choice": 0
+      },
+      "first": null
+    },
+    "b1_n5_groups_fixed": {
+      "stats": {
+        "trials": 1,
+        "assigned": 80,
+        "eligible": 4,
+        "forecast_denials": 5,
+        "late": 6,
+        "denied": 9,
+        "opportunities": 5,
+        "missed_or_denied": 15,
+        "multiple": 30,
+        "decisions": 30,
+        "issued": 80,
+        "unissued": 0,
+        "pre_exit": 30,
+        "options": 8,
+        "eligible_frozen": 5,
+        "eligible_refit": 4,
+        "eligible_fleet_median": 2,
+        "trials_with_choice": 1
+      },
+      "first": {
+        "name": "b1_n5_groups_fixed",
+        "sha256": "7e31594e23e9a3d61ab94a9b70c8e0859b1634901196915d0089706295cfae78",
+        "index": 8,
+        "grant": "2",
+        "swap_in": "4",
+        "size": 1,
+        "windows": [
+          5,
+          5
+        ],
+        "ages_ns": [
+          122141310,
+          122141310
+        ],
+        "predicted_ready": 5728402844317270,
+        "ticks": [
+          5,
+          5
+        ],
+        "same_pair_support": {
+          "refit": true,
+          "fleet_median": false,
+          "frozen": false
+        }
+      }
+    },
+    "b1_n5_groups_calendar": {
+      "stats": {
+        "trials": 1,
+        "assigned": 80,
+        "eligible": 0,
+        "forecast_denials": 9,
+        "late": 6,
+        "denied": 9,
+        "opportunities": 0,
+        "missed_or_denied": 15,
+        "multiple": 16,
+        "decisions": 25,
+        "issued": 80,
+        "unissued": 0,
+        "pre_exit": 25,
+        "options": 0,
+        "trials_with_choice": 0
+      },
+      "first": null
+    },
+    "b1_n6_sync_fixed": {
+      "stats": {
+        "trials": 1,
+        "assigned": 96,
+        "eligible": 0,
+        "forecast_denials": 2,
+        "late": 0,
+        "denied": 2,
+        "opportunities": 0,
+        "missed_or_denied": 2,
+        "multiple": 16,
+        "decisions": 18,
+        "issued": 96,
+        "unissued": 0,
+        "pre_exit": 18,
+        "options": 0,
+        "trials_with_choice": 0
+      },
+      "first": null
+    },
+    "b1_n6_sync_calendar": {
+      "stats": {
+        "trials": 1,
+        "assigned": 96,
+        "eligible": 0,
+        "forecast_denials": 1,
+        "late": 0,
+        "denied": 2,
+        "opportunities": 0,
+        "missed_or_denied": 2,
+        "multiple": 17,
+        "decisions": 17,
+        "issued": 96,
+        "unissued": 0,
+        "pre_exit": 17,
+        "options": 0,
+        "trials_with_choice": 0
+      },
+      "first": null
+    },
+    "b1_n6_spread_fixed": {
+      "stats": {
+        "trials": 1,
+        "assigned": 96,
+        "eligible": 1,
+        "forecast_denials": 23,
+        "late": 1,
+        "denied": 23,
+        "opportunities": 3,
+        "missed_or_denied": 24,
+        "multiple": 31,
+        "decisions": 32,
+        "issued": 96,
+        "unissued": 0,
+        "pre_exit": 31,
+        "options": 3,
+        "eligible_frozen": 12,
+        "eligible_refit": 1,
+        "trials_with_choice": 1
+      },
+      "first": {
+        "name": "b1_n6_spread_fixed",
+        "sha256": "bfafb83a2b90a17cd8bfdf5330bbcb9616a17c66dd5241979479a82c81f226f8",
+        "index": 23,
+        "grant": "4",
+        "swap_in": "0",
+        "size": 2,
+        "windows": [
+          12,
+          13
+        ],
+        "ages_ns": [
+          113001959,
+          29668625
+        ],
+        "predicted_ready": 5728423117090579,
+        "ticks": [
+          5,
+          4
+        ],
+        "same_pair_support": {
+          "refit": true,
+          "fleet_median": false,
+          "frozen": false
+        }
+      }
+    },
+    "b1_n6_spread_calendar": {
+      "stats": {
+        "trials": 1,
+        "assigned": 96,
+        "eligible": 2,
+        "forecast_denials": 26,
+        "late": 0,
+        "denied": 26,
+        "opportunities": 3,
+        "missed_or_denied": 26,
+        "multiple": 33,
+        "decisions": 33,
+        "issued": 96,
+        "unissued": 0,
+        "pre_exit": 32,
+        "options": 3,
+        "eligible_frozen": 19,
+        "eligible_refit": 2,
+        "trials_with_choice": 1
+      },
+      "first": {
+        "name": "b1_n6_spread_calendar",
+        "sha256": "657adb74ab2d0a8897ede0f06c8922acd4569de17fdf3ddaeb8db2ff08dbfe59",
+        "index": 20,
+        "grant": "5",
+        "swap_in": "0",
+        "size": 2,
+        "windows": [
+          10,
+          11
+        ],
+        "ages_ns": [
+          69218999,
+          27552332
+        ],
+        "predicted_ready": 5728427365196390,
+        "ticks": [
+          5,
+          4
+        ],
+        "same_pair_support": {
+          "refit": true,
+          "fleet_median": false,
+          "frozen": false
+        }
+      }
+    },
+    "b1_n6_groups_fixed": {
+      "stats": {
+        "trials": 1,
+        "assigned": 96,
+        "eligible": 3,
+        "forecast_denials": 11,
+        "late": 12,
+        "denied": 20,
+        "opportunities": 9,
+        "missed_or_denied": 32,
+        "multiple": 31,
+        "decisions": 32,
+        "issued": 96,
+        "unissued": 0,
+        "pre_exit": 32,
+        "options": 6,
+        "eligible_refit": 3,
+        "eligible_frozen": 3,
+        "eligible_fleet_median": 3,
+        "trials_with_choice": 1
+      },
+      "first": {
+        "name": "b1_n6_groups_fixed",
+        "sha256": "86a50a51872a620de4b151b58e24b3824341bbec41b5381804f417e46163e9c9",
+        "index": 1,
+        "grant": "4",
+        "swap_in": "3",
+        "size": 2,
+        "windows": [
+          1,
+          1
+        ],
+        "ages_ns": [
+          110519436,
+          110519436
+        ],
+        "predicted_ready": 5728434358726948,
+        "ticks": [
+          5,
+          5
+        ],
+        "same_pair_support": {
+          "refit": true,
+          "fleet_median": false,
+          "frozen": true
+        }
+      }
+    },
+    "b1_n6_groups_calendar": {
+      "stats": {
+        "trials": 1,
+        "assigned": 96,
+        "eligible": 1,
+        "forecast_denials": 16,
+        "late": 12,
+        "denied": 26,
+        "opportunities": 3,
+        "missed_or_denied": 38,
+        "multiple": 26,
+        "decisions": 29,
+        "issued": 96,
+        "unissued": 0,
+        "pre_exit": 29,
+        "options": 5,
+        "eligible_refit": 1,
+        "eligible_fleet_median": 1,
+        "eligible_frozen": 1,
+        "trials_with_choice": 1
+      },
+      "first": {
+        "name": "b1_n6_groups_calendar",
+        "sha256": "719edcfc7cd5f4b097666dd28ace18f43cea7697e677ea1faed305d777413625",
+        "index": 0,
+        "grant": "2",
+        "swap_in": "5",
+        "size": 5,
+        "windows": [
+          1,
+          1
+        ],
+        "ages_ns": [
+          56571719,
+          6571719
+        ],
+        "predicted_ready": 5728429707432082,
+        "ticks": [
+          5,
+          4
+        ],
+        "same_pair_support": {
+          "refit": true,
+          "fleet_median": true,
+          "frozen": true
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,307 @@
+{
+  "calendar": {
+    "counts": {
+      "cumulative_over_planning": 10,
+      "decisions": 1061,
+      "decisions_after_extension": 478,
+      "decisions_after_wait": 478,
+      "extended_passes": 1018,
+      "final_over_planning": 19,
+      "over_service_1": 13,
+      "over_service_2": 48,
+      "over_service_3": 25,
+      "over_service_4": 3,
+      "over_service_5": 75,
+      "passes": 2080,
+      "trials": 16,
+      "wait_passes": 1019
+    },
+    "durations": {
+      "cumulative_evaluation_per_decision": {
+        "max_ns": 814522,
+        "n": 1061,
+        "p50_ns": 60204,
+        "p95_ns": 385418,
+        "p99_ns": 488845,
+        "sum_ns": 144395614
+      },
+      "enqueue_to_model": {
+        "max_ns": 133749179,
+        "n": 2558,
+        "p50_ns": 50533064,
+        "p95_ns": 93826829,
+        "p99_ns": 110208390,
+        "sum_ns": 108123684690
+      },
+      "evaluation": {
+        "max_ns": 465651,
+        "n": 2080,
+        "p50_ns": 51111,
+        "p95_ns": 157866,
+        "p99_ns": 287658,
+        "sum_ns": 144395614
+      },
+      "final_decision_to_model": {
+        "max_ns": 705329,
+        "n": 927,
+        "p50_ns": 114927,
+        "p95_ns": 395779,
+        "p99_ns": 541664,
+        "sum_ns": 131655539
+      },
+      "including_wait_to_model": {
+        "max_ns": 62297976,
+        "n": 927,
+        "p50_ns": 10623848,
+        "p95_ns": 60378357,
+        "p99_ns": 61543951,
+        "sum_ns": 21262271905
+      },
+      "non_evaluation_time_to_final_pass": {
+        "max_ns": 61468472,
+        "n": 1061,
+        "p50_ns": 0,
+        "p95_ns": 53560068,
+        "p99_ns": 61166671,
+        "sum_ns": 21075901360
+      },
+      "service_1": {
+        "max_ns": 112814259,
+        "n": 210,
+        "p50_ns": 84826022,
+        "p95_ns": 98340836,
+        "p99_ns": 103941535,
+        "sum_ns": 18180520618
+      },
+      "service_2": {
+        "max_ns": 145096499,
+        "n": 231,
+        "p50_ns": 117865019,
+        "p95_ns": 128905847,
+        "p99_ns": 136798704,
+        "sum_ns": 26818479759
+      },
+      "service_3": {
+        "max_ns": 163531783,
+        "n": 264,
+        "p50_ns": 123706013,
+        "p95_ns": 141279718,
+        "p99_ns": 157851763,
+        "sum_ns": 33291953773
+      },
+      "service_4": {
+        "max_ns": 165984258,
+        "n": 16,
+        "p50_ns": 152086360,
+        "p95_ns": 165984258,
+        "p99_ns": 165984258,
+        "sum_ns": 2466071412
+      },
+      "service_5": {
+        "max_ns": 207822399,
+        "n": 206,
+        "p50_ns": 176603128,
+        "p95_ns": 191811002,
+        "p99_ns": 203459950,
+        "sum_ns": 36494064641
+      }
+    }
+  },
+  "fixed": {
+    "counts": {
+      "cumulative_over_planning": 0,
+      "decisions": 1106,
+      "decisions_after_extension": 0,
+      "decisions_after_wait": 264,
+      "final_over_planning": 3,
+      "over_service_1": 11,
+      "over_service_2": 44,
+      "over_service_3": 39,
+      "passes": 1486,
+      "trials": 16,
+      "wait_passes": 380
+    },
+    "durations": {
+      "cumulative_evaluation_per_decision": {
+        "max_ns": 355802,
+        "n": 1106,
+        "p50_ns": 33061,
+        "p95_ns": 151703,
+        "p99_ns": 216727,
+        "sum_ns": 58839236
+      },
+      "enqueue_to_model": {
+        "max_ns": 131919927,
+        "n": 2540,
+        "p50_ns": 45710939,
+        "p95_ns": 100841632,
+        "p99_ns": 114959978,
+        "sum_ns": 124450133416
+      },
+      "evaluation": {
+        "max_ns": 309359,
+        "n": 1486,
+        "p50_ns": 33203,
+        "p95_ns": 91130,
+        "p99_ns": 139144,
+        "sum_ns": 58839236
+      },
+      "final_decision_to_model": {
+        "max_ns": 2718560,
+        "n": 1106,
+        "p50_ns": 54849,
+        "p95_ns": 163860,
+        "p99_ns": 261492,
+        "sum_ns": 86030270
+      },
+      "including_wait_to_model": {
+        "max_ns": 5749857,
+        "n": 1106,
+        "p50_ns": 55555,
+        "p95_ns": 5062961,
+        "p99_ns": 5112493,
+        "sum_ns": 1306728253
+      },
+      "non_evaluation_time_to_final_pass": {
+        "max_ns": 5610515,
+        "n": 1106,
+        "p50_ns": 0,
+        "p95_ns": 4896407,
+        "p99_ns": 4951965,
+        "sum_ns": 1208980042
+      },
+      "service_1": {
+        "max_ns": 115369203,
+        "n": 256,
+        "p50_ns": 83203330,
+        "p95_ns": 97386155,
+        "p99_ns": 107308021,
+        "sum_ns": 21635302514
+      },
+      "service_2": {
+        "max_ns": 158945506,
+        "n": 266,
+        "p50_ns": 115854791,
+        "p95_ns": 125418434,
+        "p99_ns": 136859699,
+        "sum_ns": 30581735993
+      },
+      "service_3": {
+        "max_ns": 153015167,
+        "n": 584,
+        "p50_ns": 123514956,
+        "p95_ns": 138608272,
+        "p99_ns": 150178149,
+        "sum_ns": 73574100554
+      }
+    }
+  },
+  "proactive": {
+    "counts": {
+      "cumulative_over_planning": 18,
+      "decisions": 997,
+      "decisions_after_extension": 213,
+      "decisions_after_wait": 395,
+      "extended_passes": 369,
+      "final_over_planning": 1,
+      "over_service_1": 5,
+      "over_service_2": 28,
+      "over_service_3": 34,
+      "over_service_4": 3,
+      "over_service_5": 15,
+      "passes": 1652,
+      "trials": 16,
+      "wait_passes": 655
+    },
+    "durations": {
+      "cumulative_evaluation_per_decision": {
+        "max_ns": 757792,
+        "n": 997,
+        "p50_ns": 54466,
+        "p95_ns": 278843,
+        "p99_ns": 623923,
+        "sum_ns": 107801872
+      },
+      "enqueue_to_model": {
+        "max_ns": 121388509,
+        "n": 2506,
+        "p50_ns": 48303984,
+        "p95_ns": 93887646,
+        "p99_ns": 105148135,
+        "sum_ns": 108256713044
+      },
+      "evaluation": {
+        "max_ns": 612983,
+        "n": 1652,
+        "p50_ns": 51885,
+        "p95_ns": 138985,
+        "p99_ns": 220216,
+        "sum_ns": 107801872
+      },
+      "final_decision_to_model": {
+        "max_ns": 713479,
+        "n": 972,
+        "p50_ns": 74819,
+        "p95_ns": 217270,
+        "p99_ns": 309108,
+        "sum_ns": 93851253
+      },
+      "including_wait_to_model": {
+        "max_ns": 84443025,
+        "n": 972,
+        "p50_ns": 89338,
+        "p95_ns": 41754699,
+        "p99_ns": 52633442,
+        "sum_ns": 5353398157
+      },
+      "non_evaluation_time_to_final_pass": {
+        "max_ns": 84194663,
+        "n": 997,
+        "p50_ns": 0,
+        "p95_ns": 41407730,
+        "p99_ns": 52043651,
+        "sum_ns": 5216972858
+      },
+      "service_1": {
+        "max_ns": 108806431,
+        "n": 172,
+        "p50_ns": 84257320,
+        "p95_ns": 94353664,
+        "p99_ns": 107166536,
+        "sum_ns": 14601728702
+      },
+      "service_2": {
+        "max_ns": 143453355,
+        "n": 173,
+        "p50_ns": 111948297,
+        "p95_ns": 129807400,
+        "p99_ns": 141765333,
+        "sum_ns": 19712956154
+      },
+      "service_3": {
+        "max_ns": 160877887,
+        "n": 570,
+        "p50_ns": 122037446,
+        "p95_ns": 138563845,
+        "p99_ns": 147383220,
+        "sum_ns": 70889685129
+      },
+      "service_4": {
+        "max_ns": 166500083,
+        "n": 7,
+        "p50_ns": 156474955,
+        "p95_ns": 166500083,
+        "p99_ns": 166500083,
+        "sum_ns": 1101944430
+      },
+      "service_5": {
+        "max_ns": 189193309,
+        "n": 50,
+        "p50_ns": 174947126,
+        "p95_ns": 186966941,
+        "p99_ns": 189193309,
+        "sum_ns": 8742285333
+      }
+    }
+  }
+}

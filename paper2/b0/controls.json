@@ -1,0 +1,186 @@
+{
+  "passed": true,
+  "tasks": [
+    {
+      "name": "pick_up_the_milk_and_place_it_in_the_basket",
+      "horizon": 280,
+      "passed": true,
+      "reference": {
+        "length": 280,
+        "success": false
+      },
+      "masked": {
+        "length": 280,
+        "success": false
+      },
+      "paired_keys": true,
+      "prefix_match": true,
+      "onset_step": 29,
+      "first_command_difference": 29,
+      "first_state_difference": 29,
+      "controls": {
+        "passed": true,
+        "reached": true,
+        "delay_ns": [
+          null,
+          250000000,
+          300000000
+        ],
+        "denial_steps": 15,
+        "identical_paths": true,
+        "identical_finals": true,
+        "matches_masked_until_recovery": true
+      },
+      "fallback_steps": [
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38
+      ],
+      "recovery_step": 39,
+      "recovery_observed": true
+    },
+    {
+      "name": "open_the_middle_drawer_of_the_cabinet",
+      "horizon": 300,
+      "passed": true,
+      "reference": {
+        "length": 117,
+        "success": true
+      },
+      "masked": {
+        "length": 122,
+        "success": true
+      },
+      "paired_keys": true,
+      "prefix_match": true,
+      "onset_step": 29,
+      "first_command_difference": 29,
+      "first_state_difference": 29,
+      "controls": {
+        "passed": true,
+        "reached": true,
+        "delay_ns": [
+          null,
+          250000000,
+          300000000
+        ],
+        "denial_steps": 15,
+        "identical_paths": true,
+        "identical_finals": true,
+        "matches_masked_until_recovery": true
+      },
+      "fallback_steps": [
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38
+      ],
+      "recovery_step": 39,
+      "recovery_observed": true
+    },
+    {
+      "name": "push_the_plate_to_the_front_of_the_stove",
+      "horizon": 300,
+      "passed": true,
+      "reference": {
+        "length": 140,
+        "success": true
+      },
+      "masked": {
+        "length": 151,
+        "success": true
+      },
+      "paired_keys": true,
+      "prefix_match": true,
+      "onset_step": 29,
+      "first_command_difference": 29,
+      "first_state_difference": 29,
+      "controls": {
+        "passed": true,
+        "reached": true,
+        "delay_ns": [
+          null,
+          250000000,
+          300000000
+        ],
+        "denial_steps": 15,
+        "identical_paths": true,
+        "identical_finals": true,
+        "matches_masked_until_recovery": true
+      },
+      "fallback_steps": [
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38
+      ],
+      "recovery_step": 39,
+      "recovery_observed": true
+    },
+    {
+      "name": "put_the_wine_bottle_on_the_rack",
+      "horizon": 300,
+      "passed": true,
+      "reference": {
+        "length": 115,
+        "success": true
+      },
+      "masked": {
+        "length": 121,
+        "success": true
+      },
+      "paired_keys": true,
+      "prefix_match": true,
+      "onset_step": 29,
+      "first_command_difference": 29,
+      "first_state_difference": 29,
+      "controls": {
+        "passed": true,
+        "reached": true,
+        "delay_ns": [
+          null,
+          250000000,
+          300000000
+        ],
+        "denial_steps": 15,
+        "identical_paths": true,
+        "identical_finals": true,
+        "matches_masked_until_recovery": true
+      },
+      "fallback_steps": [
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38
+      ],
+      "recovery_step": 39,
+      "recovery_observed": true
+    }
+  ],
+  "sha256": {
+    "manifest.json": "57ced3e816e36a742d2d1e19f352a0ad7270a40a7f0c671bac93496c0cacd280",
+    "tasks.json": "04f65295292342f2615e439b5a3d40f6d0ba0ffe77a0fc9260cd52e142590260",
+    "reference.json": "b1791bc9d213cc2065406712b7bc0b5bff2e5be1e8b2fc05ddbee25925f3427e",
+    "masked.json": "c661583920fdfffb162fbd7c737ba8c3a5e95b012a2dd0f2b36ae8f066b8321b"
+  },
+  "expected_onset_step": 29,
+  "expected_recovery_step": 39,
+  "scope": "One-based command steps. Injected denials and deterministic replay. Recovery denotes resumed use of a fresh chunk, independent of task success. Control paths exercise the same empty-response input. They do not establish rejection under real concurrent message delivery."
+}

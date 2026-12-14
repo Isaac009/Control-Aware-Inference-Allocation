@@ -1,0 +1,1584 @@
+{
+  "exact_observation_replay": false,
+  "workers": 3,
+  "paths": 36,
+  "recorded_steps": 55,
+  "prefix_windows_1_to_9": {
+    "compared": 108,
+    "matched": 108
+  },
+  "reset_sources": {
+    "episode": "67fa4a3270065573e4751aca79a0955952491d710ccab0613c1b928aef0c43db",
+    "w10": "944fd701adb1c509bf1378ee1a47d994cb1809ca4f9d0d247431cfd02a70af63"
+  },
+  "trace": "cef7f9f3b043f32d545ecc4561eb847640e8675633121f4bdaf33aa10c4e3be3",
+  "windows": {
+    "10": {
+      "n": 36,
+      "match_live": 36,
+      "live": "8789d40442fca1d2212f84ef6f35b8cb7e3231f8203f169513c902c53afef339",
+      "variants": {
+        "8789d40442fca1d2212f84ef6f35b8cb7e3231f8203f169513c902c53afef339": {
+          "policy": {
+            "policy/observation/image": "5b4c0cd5a5ade1bd3a445cb2f9af37976fde8a7538cd5671146d0f36afcc5cea",
+            "policy/observation/state": "aefd1eed00001e84c6325ba174dd7afb8862a5143f2ba6277468600130cb3f46",
+            "policy/observation/wrist_image": "a923acb85de2097415bde1091adf05d7db69976c612e64d53966e13a025d78fe"
+          },
+          "live": true,
+          "prior": null,
+          "by_route": {
+            "fleet": 12,
+            "prefix": 12,
+            "snapshot": 12
+          },
+          "by_worker": {
+            "0": 12,
+            "1": 12,
+            "2": 12
+          }
+        }
+      },
+      "by_route": {
+        "fleet": {
+          "8789d40442fca1d2212f84ef6f35b8cb7e3231f8203f169513c902c53afef339": 12
+        },
+        "prefix": {
+          "8789d40442fca1d2212f84ef6f35b8cb7e3231f8203f169513c902c53afef339": 12
+        },
+        "snapshot": {
+          "8789d40442fca1d2212f84ef6f35b8cb7e3231f8203f169513c902c53afef339": 12
+        }
+      },
+      "by_worker": {
+        "0": {
+          "8789d40442fca1d2212f84ef6f35b8cb7e3231f8203f169513c902c53afef339": 12
+        },
+        "1": {
+          "8789d40442fca1d2212f84ef6f35b8cb7e3231f8203f169513c902c53afef339": 12
+        },
+        "2": {
+          "8789d40442fca1d2212f84ef6f35b8cb7e3231f8203f169513c902c53afef339": 12
+        }
+      },
+      "changed_components": [],
+      "components": {
+        "policy/observation/image": {
+          "dtype": "uint8",
+          "shape": [
+            224,
+            224,
+            3
+          ],
+          "hashes": [
+            "5b4c0cd5a5ade1bd3a445cb2f9af37976fde8a7538cd5671146d0f36afcc5cea"
+          ],
+          "comparisons": []
+        },
+        "policy/observation/state": {
+          "dtype": "float64",
+          "shape": [
+            8
+          ],
+          "hashes": [
+            "aefd1eed00001e84c6325ba174dd7afb8862a5143f2ba6277468600130cb3f46"
+          ],
+          "comparisons": []
+        },
+        "policy/observation/wrist_image": {
+          "dtype": "uint8",
+          "shape": [
+            224,
+            224,
+            3
+          ],
+          "hashes": [
+            "a923acb85de2097415bde1091adf05d7db69976c612e64d53966e13a025d78fe"
+          ],
+          "comparisons": []
+        },
+        "raw/agentview_image": {
+          "dtype": "uint8",
+          "shape": [
+            256,
+            256,
+            3
+          ],
+          "hashes": [
+            "aa72f8b7839e55ba9582a2c8d7f8a00a2d1044695d787db9ec80eac18269deed"
+          ],
+          "comparisons": []
+        },
+        "raw/robot0_eef_pos": {
+          "dtype": "float64",
+          "shape": [
+            3
+          ],
+          "hashes": [
+            "5702de0d8f5f00808979a81f9f8d43ef570d3940f855e07ce74659dd03780e7e"
+          ],
+          "comparisons": []
+        },
+        "raw/robot0_eef_quat": {
+          "dtype": "float64",
+          "shape": [
+            4
+          ],
+          "hashes": [
+            "71a187bb35a00ad657375842b4af00873d6dde6d2e697220f5323146f940b367"
+          ],
+          "comparisons": []
+        },
+        "raw/robot0_eye_in_hand_image": {
+          "dtype": "uint8",
+          "shape": [
+            256,
+            256,
+            3
+          ],
+          "hashes": [
+            "ad67eabc9713cc9b39923dada0343af4ae2cb3e950a31ec4fbd8af6b482ff314"
+          ],
+          "comparisons": []
+        },
+        "raw/robot0_gripper_qpos": {
+          "dtype": "float64",
+          "shape": [
+            2
+          ],
+          "hashes": [
+            "c080fafa0b657691d6fc144c999d8a42f5f27473898a51c95d58f163cc34f23d"
+          ],
+          "comparisons": []
+        }
+      },
+      "pairwise_ranges": {},
+      "reproduced_prior_differences": [],
+      "all_routes_exact": true
+    },
+    "11": {
+      "n": 36,
+      "match_live": 6,
+      "live": "5a1d4bd0a1f61c2c8007b50929a5e5c84b053dc3002b87d96a5e674bd623cd5c",
+      "variants": {
+        "a3352562b11b94fdd8e2b4bace47a2cc503b6f90842ec03a773bd43f6607e8b5": {
+          "policy": {
+            "policy/observation/image": "67afb97e92d2fe2d4a2ff27638161866efacf0acdc648309e4d81f0ffb52f57c",
+            "policy/observation/state": "9a3420d967e6c41606ffb880ff2f6457dd454d05e1bd72516ff25aa7bf09272a",
+            "policy/observation/wrist_image": "f0541e7a80ebf7bd51fc657263600428e449f220ea0e41919a1cc434a7a99611"
+          },
+          "live": false,
+          "prior": "B1 other denials",
+          "by_route": {
+            "fleet": 3,
+            "prefix": 4,
+            "snapshot": 1
+          },
+          "by_worker": {
+            "0": 3,
+            "1": 1,
+            "2": 4
+          }
+        },
+        "9449a513157799909a6538d275647271ca7d9d0f6e943b62bc2090c619ad798f": {
+          "policy": {
+            "policy/observation/image": "67afb97e92d2fe2d4a2ff27638161866efacf0acdc648309e4d81f0ffb52f57c",
+            "policy/observation/state": "9a3420d967e6c41606ffb880ff2f6457dd454d05e1bd72516ff25aa7bf09272a",
+            "policy/observation/wrist_image": "088aa4b226edb9c2aef450f8417cfcf15170106dcebfef2b77b1fc949cbfdf10"
+          },
+          "live": false,
+          "prior": null,
+          "by_route": {
+            "fleet": 5,
+            "prefix": 3,
+            "snapshot": 4
+          },
+          "by_worker": {
+            "0": 5,
+            "1": 2,
+            "2": 5
+          }
+        },
+        "2c365335fb788962e808c023ec15ad5bd79886ecda360cc63cd18ccf9961745b": {
+          "policy": {
+            "policy/observation/image": "67afb97e92d2fe2d4a2ff27638161866efacf0acdc648309e4d81f0ffb52f57c",
+            "policy/observation/state": "9a3420d967e6c41606ffb880ff2f6457dd454d05e1bd72516ff25aa7bf09272a",
+            "policy/observation/wrist_image": "6ee84bcddd54eb3f4b5de35b5fe607303bdb36251438b63c9a8677615cf035be"
+          },
+          "live": false,
+          "prior": "B1 single, draw 1",
+          "by_route": {
+            "prefix": 2,
+            "snapshot": 3,
+            "fleet": 3
+          },
+          "by_worker": {
+            "0": 3,
+            "1": 5
+          }
+        },
+        "0f545801a0ecfb100d7e8b6a8ead76125b48e50bd0482d23020932127ec7e84c": {
+          "policy": {
+            "policy/observation/image": "67afb97e92d2fe2d4a2ff27638161866efacf0acdc648309e4d81f0ffb52f57c",
+            "policy/observation/state": "9a3420d967e6c41606ffb880ff2f6457dd454d05e1bd72516ff25aa7bf09272a",
+            "policy/observation/wrist_image": "132ba0bbb0cc91b94594f11e5d04f6ba8b1794531b5d1a04ab4d3e401796d970"
+          },
+          "live": false,
+          "prior": null,
+          "by_route": {
+            "snapshot": 1,
+            "prefix": 1
+          },
+          "by_worker": {
+            "0": 1,
+            "2": 1
+          }
+        },
+        "5a1d4bd0a1f61c2c8007b50929a5e5c84b053dc3002b87d96a5e674bd623cd5c": {
+          "policy": {
+            "policy/observation/image": "67afb97e92d2fe2d4a2ff27638161866efacf0acdc648309e4d81f0ffb52f57c",
+            "policy/observation/state": "9a3420d967e6c41606ffb880ff2f6457dd454d05e1bd72516ff25aa7bf09272a",
+            "policy/observation/wrist_image": "d7f7cf014d4d4a45f1f38974142e098be4f837a19dfdd3c5377e4b8cde07e904"
+          },
+          "live": true,
+          "prior": null,
+          "by_route": {
+            "prefix": 2,
+            "snapshot": 3,
+            "fleet": 1
+          },
+          "by_worker": {
+            "1": 4,
+            "2": 2
+          }
+        }
+      },
+      "by_route": {
+        "fleet": {
+          "a3352562b11b94fdd8e2b4bace47a2cc503b6f90842ec03a773bd43f6607e8b5": 3,
+          "9449a513157799909a6538d275647271ca7d9d0f6e943b62bc2090c619ad798f": 5,
+          "2c365335fb788962e808c023ec15ad5bd79886ecda360cc63cd18ccf9961745b": 3,
+          "5a1d4bd0a1f61c2c8007b50929a5e5c84b053dc3002b87d96a5e674bd623cd5c": 1
+        },
+        "prefix": {
+          "2c365335fb788962e808c023ec15ad5bd79886ecda360cc63cd18ccf9961745b": 2,
+          "a3352562b11b94fdd8e2b4bace47a2cc503b6f90842ec03a773bd43f6607e8b5": 4,
+          "9449a513157799909a6538d275647271ca7d9d0f6e943b62bc2090c619ad798f": 3,
+          "5a1d4bd0a1f61c2c8007b50929a5e5c84b053dc3002b87d96a5e674bd623cd5c": 2,
+          "0f545801a0ecfb100d7e8b6a8ead76125b48e50bd0482d23020932127ec7e84c": 1
+        },
+        "snapshot": {
+          "a3352562b11b94fdd8e2b4bace47a2cc503b6f90842ec03a773bd43f6607e8b5": 1,
+          "0f545801a0ecfb100d7e8b6a8ead76125b48e50bd0482d23020932127ec7e84c": 1,
+          "2c365335fb788962e808c023ec15ad5bd79886ecda360cc63cd18ccf9961745b": 3,
+          "9449a513157799909a6538d275647271ca7d9d0f6e943b62bc2090c619ad798f": 4,
+          "5a1d4bd0a1f61c2c8007b50929a5e5c84b053dc3002b87d96a5e674bd623cd5c": 3
+        }
+      },
+      "by_worker": {
+        "0": {
+          "a3352562b11b94fdd8e2b4bace47a2cc503b6f90842ec03a773bd43f6607e8b5": 3,
+          "9449a513157799909a6538d275647271ca7d9d0f6e943b62bc2090c619ad798f": 5,
+          "2c365335fb788962e808c023ec15ad5bd79886ecda360cc63cd18ccf9961745b": 3,
+          "0f545801a0ecfb100d7e8b6a8ead76125b48e50bd0482d23020932127ec7e84c": 1
+        },
+        "1": {
+          "5a1d4bd0a1f61c2c8007b50929a5e5c84b053dc3002b87d96a5e674bd623cd5c": 4,
+          "9449a513157799909a6538d275647271ca7d9d0f6e943b62bc2090c619ad798f": 2,
+          "a3352562b11b94fdd8e2b4bace47a2cc503b6f90842ec03a773bd43f6607e8b5": 1,
+          "2c365335fb788962e808c023ec15ad5bd79886ecda360cc63cd18ccf9961745b": 5
+        },
+        "2": {
+          "9449a513157799909a6538d275647271ca7d9d0f6e943b62bc2090c619ad798f": 5,
+          "5a1d4bd0a1f61c2c8007b50929a5e5c84b053dc3002b87d96a5e674bd623cd5c": 2,
+          "a3352562b11b94fdd8e2b4bace47a2cc503b6f90842ec03a773bd43f6607e8b5": 4,
+          "0f545801a0ecfb100d7e8b6a8ead76125b48e50bd0482d23020932127ec7e84c": 1
+        }
+      },
+      "changed_components": [
+        "policy/observation/wrist_image",
+        "raw/robot0_eye_in_hand_image"
+      ],
+      "components": {
+        "policy/observation/image": {
+          "dtype": "uint8",
+          "shape": [
+            224,
+            224,
+            3
+          ],
+          "hashes": [
+            "67afb97e92d2fe2d4a2ff27638161866efacf0acdc648309e4d81f0ffb52f57c"
+          ],
+          "comparisons": []
+        },
+        "policy/observation/state": {
+          "dtype": "float64",
+          "shape": [
+            8
+          ],
+          "hashes": [
+            "9a3420d967e6c41606ffb880ff2f6457dd454d05e1bd72516ff25aa7bf09272a"
+          ],
+          "comparisons": []
+        },
+        "policy/observation/wrist_image": {
+          "dtype": "uint8",
+          "shape": [
+            224,
+            224,
+            3
+          ],
+          "hashes": [
+            "088aa4b226edb9c2aef450f8417cfcf15170106dcebfef2b77b1fc949cbfdf10",
+            "132ba0bbb0cc91b94594f11e5d04f6ba8b1794531b5d1a04ab4d3e401796d970",
+            "6ee84bcddd54eb3f4b5de35b5fe607303bdb36251438b63c9a8677615cf035be",
+            "d7f7cf014d4d4a45f1f38974142e098be4f837a19dfdd3c5377e4b8cde07e904",
+            "f0541e7a80ebf7bd51fc657263600428e449f220ea0e41919a1cc434a7a99611"
+          ],
+          "comparisons": [
+            {
+              "hashes": [
+                "088aa4b226edb9c2aef450f8417cfcf15170106dcebfef2b77b1fc949cbfdf10",
+                "132ba0bbb0cc91b94594f11e5d04f6ba8b1794531b5d1a04ab4d3e401796d970"
+              ],
+              "changed": 16,
+              "elements": 150528,
+              "changed_pixels": 14,
+              "max_abs": 1.0,
+              "mean_abs": 0.00010629251700680272,
+              "examples": [
+                {
+                  "index": [
+                    175,
+                    152,
+                    0
+                  ],
+                  "values": [
+                    125,
+                    126
+                  ]
+                },
+                {
+                  "index": [
+                    175,
+                    155,
+                    1
+                  ],
+                  "values": [
+                    95,
+                    94
+                  ]
+                },
+                {
+                  "index": [
+                    176,
+                    147,
+                    2
+                  ],
+                  "values": [
+                    80,
+                    81
+                  ]
+                },
+                {
+                  "index": [
+                    176,
+                    153,
+                    2
+                  ],
+                  "values": [
+                    83,
+                    84
+                  ]
+                }
+              ]
+            },
+            {
+              "hashes": [
+                "088aa4b226edb9c2aef450f8417cfcf15170106dcebfef2b77b1fc949cbfdf10",
+                "6ee84bcddd54eb3f4b5de35b5fe607303bdb36251438b63c9a8677615cf035be"
+              ],
+              "changed": 4,
+              "elements": 150528,
+              "changed_pixels": 4,
+              "max_abs": 1.0,
+              "mean_abs": 2.657312925170068e-05,
+              "examples": [
+                {
+                  "index": [
+                    175,
+                    152,
+                    0
+                  ],
+                  "values": [
+                    125,
+                    126
+                  ]
+                },
+                {
+                  "index": [
+                    176,
+                    147,
+                    2
+                  ],
+                  "values": [
+                    80,
+                    81
+                  ]
+                },
+                {
+                  "index": [
+                    176,
+                    153,
+                    2
+                  ],
+                  "values": [
+                    83,
+                    84
+                  ]
+                },
+                {
+                  "index": [
+                    177,
+                    148,
+                    1
+                  ],
+                  "values": [
+                    102,
+                    103
+                  ]
+                }
+              ]
+            },
+            {
+              "hashes": [
+                "088aa4b226edb9c2aef450f8417cfcf15170106dcebfef2b77b1fc949cbfdf10",
+                "d7f7cf014d4d4a45f1f38974142e098be4f837a19dfdd3c5377e4b8cde07e904"
+              ],
+              "changed": 9,
+              "elements": 150528,
+              "changed_pixels": 7,
+              "max_abs": 1.0,
+              "mean_abs": 5.978954081632653e-05,
+              "examples": [
+                {
+                  "index": [
+                    182,
+                    103,
+                    2
+                  ],
+                  "values": [
+                    82,
+                    83
+                  ]
+                },
+                {
+                  "index": [
+                    183,
+                    102,
+                    2
+                  ],
+                  "values": [
+                    82,
+                    83
+                  ]
+                },
+                {
+                  "index": [
+                    183,
+                    103,
+                    2
+                  ],
+                  "values": [
+                    83,
+                    84
+                  ]
+                },
+                {
+                  "index": [
+                    183,
+                    104,
+                    2
+                  ],
+                  "values": [
+                    84,
+                    85
+                  ]
+                }
+              ]
+            },
+            {
+              "hashes": [
+                "088aa4b226edb9c2aef450f8417cfcf15170106dcebfef2b77b1fc949cbfdf10",
+                "f0541e7a80ebf7bd51fc657263600428e449f220ea0e41919a1cc434a7a99611"
+              ],
+              "changed": 13,
+              "elements": 150528,
+              "changed_pixels": 11,
+              "max_abs": 1.0,
+              "mean_abs": 8.636267006802721e-05,
+              "examples": [
+                {
+                  "index": [
+                    175,
+                    152,
+                    0
+                  ],
+                  "values": [
+                    125,
+                    126
+                  ]
+                },
+                {
+                  "index": [
+                    176,
+                    147,
+                    2
+                  ],
+                  "values": [
+                    80,
+                    81
+                  ]
+                },
+                {
+                  "index": [
+                    176,
+                    153,
+                    2
+                  ],
+                  "values": [
+                    83,
+                    84
+                  ]
+                },
+                {
+                  "index": [
+                    177,
+                    148,
+                    1
+                  ],
+                  "values": [
+                    102,
+                    103
+                  ]
+                }
+              ]
+            },
+            {
+              "hashes": [
+                "132ba0bbb0cc91b94594f11e5d04f6ba8b1794531b5d1a04ab4d3e401796d970",
+                "6ee84bcddd54eb3f4b5de35b5fe607303bdb36251438b63c9a8677615cf035be"
+              ],
+              "changed": 12,
+              "elements": 150528,
+              "changed_pixels": 10,
+              "max_abs": 1.0,
+              "mean_abs": 7.971938775510203e-05,
+              "examples": [
+                {
+                  "index": [
+                    175,
+                    155,
+                    1
+                  ],
+                  "values": [
+                    94,
+                    95
+                  ]
+                },
+                {
+                  "index": [
+                    176,
+                    157,
+                    0
+                  ],
+                  "values": [
+                    110,
+                    111
+                  ]
+                },
+                {
+                  "index": [
+                    178,
+                    154,
+                    1
+                  ],
+                  "values": [
+                    100,
+                    101
+                  ]
+                },
+                {
+                  "index": [
+                    182,
+                    103,
+                    2
+                  ],
+                  "values": [
+                    83,
+                    82
+                  ]
+                }
+              ]
+            },
+            {
+              "hashes": [
+                "132ba0bbb0cc91b94594f11e5d04f6ba8b1794531b5d1a04ab4d3e401796d970",
+                "d7f7cf014d4d4a45f1f38974142e098be4f837a19dfdd3c5377e4b8cde07e904"
+              ],
+              "changed": 7,
+              "elements": 150528,
+              "changed_pixels": 7,
+              "max_abs": 1.0,
+              "mean_abs": 4.650297619047619e-05,
+              "examples": [
+                {
+                  "index": [
+                    175,
+                    152,
+                    0
+                  ],
+                  "values": [
+                    126,
+                    125
+                  ]
+                },
+                {
+                  "index": [
+                    175,
+                    155,
+                    1
+                  ],
+                  "values": [
+                    94,
+                    95
+                  ]
+                },
+                {
+                  "index": [
+                    176,
+                    147,
+                    2
+                  ],
+                  "values": [
+                    81,
+                    80
+                  ]
+                },
+                {
+                  "index": [
+                    176,
+                    153,
+                    2
+                  ],
+                  "values": [
+                    84,
+                    83
+                  ]
+                }
+              ]
+            },
+            {
+              "hashes": [
+                "132ba0bbb0cc91b94594f11e5d04f6ba8b1794531b5d1a04ab4d3e401796d970",
+                "f0541e7a80ebf7bd51fc657263600428e449f220ea0e41919a1cc434a7a99611"
+              ],
+              "changed": 3,
+              "elements": 150528,
+              "changed_pixels": 3,
+              "max_abs": 1.0,
+              "mean_abs": 1.992984693877551e-05,
+              "examples": [
+                {
+                  "index": [
+                    175,
+                    155,
+                    1
+                  ],
+                  "values": [
+                    94,
+                    95
+                  ]
+                },
+                {
+                  "index": [
+                    176,
+                    157,
+                    0
+                  ],
+                  "values": [
+                    110,
+                    111
+                  ]
+                },
+                {
+                  "index": [
+                    178,
+                    154,
+                    1
+                  ],
+                  "values": [
+                    100,
+                    101
+                  ]
+                }
+              ]
+            },
+            {
+              "hashes": [
+                "6ee84bcddd54eb3f4b5de35b5fe607303bdb36251438b63c9a8677615cf035be",
+                "d7f7cf014d4d4a45f1f38974142e098be4f837a19dfdd3c5377e4b8cde07e904"
+              ],
+              "changed": 13,
+              "elements": 150528,
+              "changed_pixels": 11,
+              "max_abs": 1.0,
+              "mean_abs": 8.636267006802721e-05,
+              "examples": [
+                {
+                  "index": [
+                    175,
+                    152,
+                    0
+                  ],
+                  "values": [
+                    126,
+                    125
+                  ]
+                },
+                {
+                  "index": [
+                    176,
+                    147,
+                    2
+                  ],
+                  "values": [
+                    81,
+                    80
+                  ]
+                },
+                {
+                  "index": [
+                    176,
+                    153,
+                    2
+                  ],
+                  "values": [
+                    84,
+                    83
+                  ]
+                },
+                {
+                  "index": [
+                    177,
+                    148,
+                    1
+                  ],
+                  "values": [
+                    103,
+                    102
+                  ]
+                }
+              ]
+            },
+            {
+              "hashes": [
+                "6ee84bcddd54eb3f4b5de35b5fe607303bdb36251438b63c9a8677615cf035be",
+                "f0541e7a80ebf7bd51fc657263600428e449f220ea0e41919a1cc434a7a99611"
+              ],
+              "changed": 9,
+              "elements": 150528,
+              "changed_pixels": 7,
+              "max_abs": 1.0,
+              "mean_abs": 5.978954081632653e-05,
+              "examples": [
+                {
+                  "index": [
+                    182,
+                    103,
+                    2
+                  ],
+                  "values": [
+                    82,
+                    83
+                  ]
+                },
+                {
+                  "index": [
+                    183,
+                    102,
+                    2
+                  ],
+                  "values": [
+                    82,
+                    83
+                  ]
+                },
+                {
+                  "index": [
+                    183,
+                    103,
+                    2
+                  ],
+                  "values": [
+                    83,
+                    84
+                  ]
+                },
+                {
+                  "index": [
+                    183,
+                    104,
+                    2
+                  ],
+                  "values": [
+                    84,
+                    85
+                  ]
+                }
+              ]
+            },
+            {
+              "hashes": [
+                "d7f7cf014d4d4a45f1f38974142e098be4f837a19dfdd3c5377e4b8cde07e904",
+                "f0541e7a80ebf7bd51fc657263600428e449f220ea0e41919a1cc434a7a99611"
+              ],
+              "changed": 4,
+              "elements": 150528,
+              "changed_pixels": 4,
+              "max_abs": 1.0,
+              "mean_abs": 2.657312925170068e-05,
+              "examples": [
+                {
+                  "index": [
+                    175,
+                    152,
+                    0
+                  ],
+                  "values": [
+                    125,
+                    126
+                  ]
+                },
+                {
+                  "index": [
+                    176,
+                    147,
+                    2
+                  ],
+                  "values": [
+                    80,
+                    81
+                  ]
+                },
+                {
+                  "index": [
+                    176,
+                    153,
+                    2
+                  ],
+                  "values": [
+                    83,
+                    84
+                  ]
+                },
+                {
+                  "index": [
+                    177,
+                    148,
+                    1
+                  ],
+                  "values": [
+                    102,
+                    103
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "raw/agentview_image": {
+          "dtype": "uint8",
+          "shape": [
+            256,
+            256,
+            3
+          ],
+          "hashes": [
+            "10609d8b264f7bfdb5e33fd981fe32887814ba6545610ad1095287d620765820"
+          ],
+          "comparisons": []
+        },
+        "raw/robot0_eef_pos": {
+          "dtype": "float64",
+          "shape": [
+            3
+          ],
+          "hashes": [
+            "f2045006d975aaffc52f62b7359432d1a89fdc07d524aeb791ec22e2fad67065"
+          ],
+          "comparisons": []
+        },
+        "raw/robot0_eef_quat": {
+          "dtype": "float64",
+          "shape": [
+            4
+          ],
+          "hashes": [
+            "2a7419e5d662b5776dd0af029c100f294871d3b35be58c4714c244f7e111ccb0"
+          ],
+          "comparisons": []
+        },
+        "raw/robot0_eye_in_hand_image": {
+          "dtype": "uint8",
+          "shape": [
+            256,
+            256,
+            3
+          ],
+          "hashes": [
+            "0f10401a7a783e40c2ab8193dc596e07dd9e724bbef493d837bfb1188708858a",
+            "215e183484113d205e0eb4a42bca4a5abe66c631ad1ddc65ad9af962dfab27ed",
+            "47e14171c0872bed3d273d775a4e643e32d3cb2fb0d5306959a0dbd93aec9f09",
+            "aba8f941b11052b99b5c5e3186bcef9e31a8f06122f490a6e182d877954933ab",
+            "b4e82b08ae6db9b710dae2207775eccbc0d38edae6c8ebeb6b86d13793edac00"
+          ],
+          "comparisons": [
+            {
+              "hashes": [
+                "0f10401a7a783e40c2ab8193dc596e07dd9e724bbef493d837bfb1188708858a",
+                "215e183484113d205e0eb4a42bca4a5abe66c631ad1ddc65ad9af962dfab27ed"
+              ],
+              "changed": 12,
+              "elements": 196608,
+              "changed_pixels": 7,
+              "max_abs": 1.0,
+              "mean_abs": 6.103515625e-05,
+              "examples": [
+                {
+                  "index": [
+                    45,
+                    136,
+                    0
+                  ],
+                  "values": [
+                    126,
+                    127
+                  ]
+                },
+                {
+                  "index": [
+                    45,
+                    136,
+                    1
+                  ],
+                  "values": [
+                    105,
+                    106
+                  ]
+                },
+                {
+                  "index": [
+                    45,
+                    136,
+                    2
+                  ],
+                  "values": [
+                    83,
+                    84
+                  ]
+                },
+                {
+                  "index": [
+                    45,
+                    138,
+                    2
+                  ],
+                  "values": [
+                    81,
+                    82
+                  ]
+                }
+              ]
+            },
+            {
+              "hashes": [
+                "0f10401a7a783e40c2ab8193dc596e07dd9e724bbef493d837bfb1188708858a",
+                "47e14171c0872bed3d273d775a4e643e32d3cb2fb0d5306959a0dbd93aec9f09"
+              ],
+              "changed": 15,
+              "elements": 196608,
+              "changed_pixels": 10,
+              "max_abs": 1.0,
+              "mean_abs": 7.62939453125e-05,
+              "examples": [
+                {
+                  "index": [
+                    45,
+                    136,
+                    0
+                  ],
+                  "values": [
+                    126,
+                    127
+                  ]
+                },
+                {
+                  "index": [
+                    45,
+                    136,
+                    1
+                  ],
+                  "values": [
+                    105,
+                    106
+                  ]
+                },
+                {
+                  "index": [
+                    45,
+                    136,
+                    2
+                  ],
+                  "values": [
+                    83,
+                    84
+                  ]
+                },
+                {
+                  "index": [
+                    45,
+                    138,
+                    2
+                  ],
+                  "values": [
+                    81,
+                    82
+                  ]
+                }
+              ]
+            },
+            {
+              "hashes": [
+                "0f10401a7a783e40c2ab8193dc596e07dd9e724bbef493d837bfb1188708858a",
+                "aba8f941b11052b99b5c5e3186bcef9e31a8f06122f490a6e182d877954933ab"
+              ],
+              "changed": 6,
+              "elements": 196608,
+              "changed_pixels": 3,
+              "max_abs": 1.0,
+              "mean_abs": 3.0517578125e-05,
+              "examples": [
+                {
+                  "index": [
+                    45,
+                    136,
+                    0
+                  ],
+                  "values": [
+                    126,
+                    127
+                  ]
+                },
+                {
+                  "index": [
+                    45,
+                    136,
+                    1
+                  ],
+                  "values": [
+                    105,
+                    106
+                  ]
+                },
+                {
+                  "index": [
+                    45,
+                    136,
+                    2
+                  ],
+                  "values": [
+                    83,
+                    84
+                  ]
+                },
+                {
+                  "index": [
+                    45,
+                    138,
+                    2
+                  ],
+                  "values": [
+                    81,
+                    82
+                  ]
+                }
+              ]
+            },
+            {
+              "hashes": [
+                "0f10401a7a783e40c2ab8193dc596e07dd9e724bbef493d837bfb1188708858a",
+                "b4e82b08ae6db9b710dae2207775eccbc0d38edae6c8ebeb6b86d13793edac00"
+              ],
+              "changed": 9,
+              "elements": 196608,
+              "changed_pixels": 7,
+              "max_abs": 1.0,
+              "mean_abs": 4.57763671875e-05,
+              "examples": [
+                {
+                  "index": [
+                    52,
+                    85,
+                    0
+                  ],
+                  "values": [
+                    120,
+                    119
+                  ]
+                },
+                {
+                  "index": [
+                    52,
+                    85,
+                    1
+                  ],
+                  "values": [
+                    102,
+                    101
+                  ]
+                },
+                {
+                  "index": [
+                    52,
+                    87,
+                    0
+                  ],
+                  "values": [
+                    114,
+                    115
+                  ]
+                },
+                {
+                  "index": [
+                    53,
+                    80,
+                    0
+                  ],
+                  "values": [
+                    122,
+                    121
+                  ]
+                }
+              ]
+            },
+            {
+              "hashes": [
+                "215e183484113d205e0eb4a42bca4a5abe66c631ad1ddc65ad9af962dfab27ed",
+                "47e14171c0872bed3d273d775a4e643e32d3cb2fb0d5306959a0dbd93aec9f09"
+              ],
+              "changed": 15,
+              "elements": 196608,
+              "changed_pixels": 11,
+              "max_abs": 1.0,
+              "mean_abs": 7.62939453125e-05,
+              "examples": [
+                {
+                  "index": [
+                    52,
+                    76,
+                    2
+                  ],
+                  "values": [
+                    71,
+                    70
+                  ]
+                },
+                {
+                  "index": [
+                    52,
+                    78,
+                    1
+                  ],
+                  "values": [
+                    95,
+                    96
+                  ]
+                },
+                {
+                  "index": [
+                    52,
+                    78,
+                    2
+                  ],
+                  "values": [
+                    76,
+                    77
+                  ]
+                },
+                {
+                  "index": [
+                    52,
+                    85,
+                    0
+                  ],
+                  "values": [
+                    120,
+                    119
+                  ]
+                }
+              ]
+            },
+            {
+              "hashes": [
+                "215e183484113d205e0eb4a42bca4a5abe66c631ad1ddc65ad9af962dfab27ed",
+                "aba8f941b11052b99b5c5e3186bcef9e31a8f06122f490a6e182d877954933ab"
+              ],
+              "changed": 6,
+              "elements": 196608,
+              "changed_pixels": 4,
+              "max_abs": 1.0,
+              "mean_abs": 3.0517578125e-05,
+              "examples": [
+                {
+                  "index": [
+                    52,
+                    76,
+                    2
+                  ],
+                  "values": [
+                    71,
+                    70
+                  ]
+                },
+                {
+                  "index": [
+                    52,
+                    78,
+                    1
+                  ],
+                  "values": [
+                    95,
+                    96
+                  ]
+                },
+                {
+                  "index": [
+                    52,
+                    78,
+                    2
+                  ],
+                  "values": [
+                    76,
+                    77
+                  ]
+                },
+                {
+                  "index": [
+                    54,
+                    76,
+                    0
+                  ],
+                  "values": [
+                    103,
+                    104
+                  ]
+                }
+              ]
+            },
+            {
+              "hashes": [
+                "215e183484113d205e0eb4a42bca4a5abe66c631ad1ddc65ad9af962dfab27ed",
+                "b4e82b08ae6db9b710dae2207775eccbc0d38edae6c8ebeb6b86d13793edac00"
+              ],
+              "changed": 21,
+              "elements": 196608,
+              "changed_pixels": 14,
+              "max_abs": 1.0,
+              "mean_abs": 0.0001068115234375,
+              "examples": [
+                {
+                  "index": [
+                    45,
+                    136,
+                    0
+                  ],
+                  "values": [
+                    127,
+                    126
+                  ]
+                },
+                {
+                  "index": [
+                    45,
+                    136,
+                    1
+                  ],
+                  "values": [
+                    106,
+                    105
+                  ]
+                },
+                {
+                  "index": [
+                    45,
+                    136,
+                    2
+                  ],
+                  "values": [
+                    84,
+                    83
+                  ]
+                },
+                {
+                  "index": [
+                    45,
+                    138,
+                    2
+                  ],
+                  "values": [
+                    82,
+                    81
+                  ]
+                }
+              ]
+            },
+            {
+              "hashes": [
+                "47e14171c0872bed3d273d775a4e643e32d3cb2fb0d5306959a0dbd93aec9f09",
+                "aba8f941b11052b99b5c5e3186bcef9e31a8f06122f490a6e182d877954933ab"
+              ],
+              "changed": 9,
+              "elements": 196608,
+              "changed_pixels": 7,
+              "max_abs": 1.0,
+              "mean_abs": 4.57763671875e-05,
+              "examples": [
+                {
+                  "index": [
+                    52,
+                    85,
+                    0
+                  ],
+                  "values": [
+                    119,
+                    120
+                  ]
+                },
+                {
+                  "index": [
+                    52,
+                    85,
+                    1
+                  ],
+                  "values": [
+                    101,
+                    102
+                  ]
+                },
+                {
+                  "index": [
+                    52,
+                    87,
+                    0
+                  ],
+                  "values": [
+                    115,
+                    114
+                  ]
+                },
+                {
+                  "index": [
+                    53,
+                    80,
+                    0
+                  ],
+                  "values": [
+                    121,
+                    122
+                  ]
+                }
+              ]
+            },
+            {
+              "hashes": [
+                "47e14171c0872bed3d273d775a4e643e32d3cb2fb0d5306959a0dbd93aec9f09",
+                "b4e82b08ae6db9b710dae2207775eccbc0d38edae6c8ebeb6b86d13793edac00"
+              ],
+              "changed": 6,
+              "elements": 196608,
+              "changed_pixels": 3,
+              "max_abs": 1.0,
+              "mean_abs": 3.0517578125e-05,
+              "examples": [
+                {
+                  "index": [
+                    45,
+                    136,
+                    0
+                  ],
+                  "values": [
+                    127,
+                    126
+                  ]
+                },
+                {
+                  "index": [
+                    45,
+                    136,
+                    1
+                  ],
+                  "values": [
+                    106,
+                    105
+                  ]
+                },
+                {
+                  "index": [
+                    45,
+                    136,
+                    2
+                  ],
+                  "values": [
+                    84,
+                    83
+                  ]
+                },
+                {
+                  "index": [
+                    45,
+                    138,
+                    2
+                  ],
+                  "values": [
+                    82,
+                    81
+                  ]
+                }
+              ]
+            },
+            {
+              "hashes": [
+                "aba8f941b11052b99b5c5e3186bcef9e31a8f06122f490a6e182d877954933ab",
+                "b4e82b08ae6db9b710dae2207775eccbc0d38edae6c8ebeb6b86d13793edac00"
+              ],
+              "changed": 15,
+              "elements": 196608,
+              "changed_pixels": 10,
+              "max_abs": 1.0,
+              "mean_abs": 7.62939453125e-05,
+              "examples": [
+                {
+                  "index": [
+                    45,
+                    136,
+                    0
+                  ],
+                  "values": [
+                    127,
+                    126
+                  ]
+                },
+                {
+                  "index": [
+                    45,
+                    136,
+                    1
+                  ],
+                  "values": [
+                    106,
+                    105
+                  ]
+                },
+                {
+                  "index": [
+                    45,
+                    136,
+                    2
+                  ],
+                  "values": [
+                    84,
+                    83
+                  ]
+                },
+                {
+                  "index": [
+                    45,
+                    138,
+                    2
+                  ],
+                  "values": [
+                    82,
+                    81
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "raw/robot0_gripper_qpos": {
+          "dtype": "float64",
+          "shape": [
+            2
+          ],
+          "hashes": [
+            "51677df03e749cac3152bfb45dfb26f87e6e26c3e5d5ee28e05019ec29fe3ec3"
+          ],
+          "comparisons": []
+        }
+      },
+      "pairwise_ranges": {
+        "policy/observation/wrist_image": {
+          "pairs": 10,
+          "max_abs": 1.0,
+          "pixel_range": [
+            3,
+            14
+          ]
+        },
+        "raw/robot0_eye_in_hand_image": {
+          "pairs": 10,
+          "max_abs": 1.0,
+          "pixel_range": [
+            3,
+            14
+          ]
+        }
+      },
+      "reproduced_prior_differences": [
+        {
+          "left": "B1 live",
+          "right": "B1 single, draw 1",
+          "component": "policy/observation/wrist_image",
+          "changed_pixels": 11,
+          "changed_elements": 13,
+          "max_abs": 1.0
+        },
+        {
+          "left": "B1 live",
+          "right": "B1 other denials",
+          "component": "policy/observation/wrist_image",
+          "changed_pixels": 4,
+          "changed_elements": 4,
+          "max_abs": 1.0
+        },
+        {
+          "left": "B1 single, draw 1",
+          "right": "B1 other denials",
+          "component": "policy/observation/wrist_image",
+          "changed_pixels": 7,
+          "changed_elements": 9,
+          "max_abs": 1.0
+        }
+      ],
+      "all_routes_exact": false
+    }
+  },
+  "acquisition": "017ddeb3185d19e4d0a48a05ca975916d5756cbfffc8d1be173de7ef6e1d9aa3",
+  "scope": "B1 case 1, robot B, same 55 commands, state hashes, contacts and terminal flags. Fleet-style captures use the recorded commands without wall pacing or policy calls. Each snapshot path shares its worker's first 50 steps. Live archives retain whole input hashes only. Numerical differences compare newly captured components.",
+  "control": "Capture once for branches sharing a task, start and verified command/state prefix. Reuse the exact bytes until command divergence. Archive full input batches and keys. Check independently rendered copies separately before claiming exact replay.",
+  "files": {
+    "manifest.json": "e244d826526e2c94137f9ca9adafb77f2711750c7a1d87bc82013f40604ba9c8",
+    "observations.json": "d16d75c6ca2cd1fc0025ca34492eccf54c5c4eff10da7653e20058413389f27c"
+  }
+}

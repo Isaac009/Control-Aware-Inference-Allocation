@@ -1,0 +1,7616 @@
+{
+  "alternative_tables": {
+    "0": {
+      "both_cued_pairs": 14,
+      "buffered_bilateral_pairs": 26,
+      "buffered_contact_pairs": 35,
+      "buffered_pairs": 60,
+      "buffered_reachable_pairs": 0,
+      "buffered_transition_pairs": 5,
+      "cue_A_pairs": 13,
+      "cue_B_pairs": 8,
+      "decisions": 953,
+      "decisions_with_buffers": 32,
+      "decisions_with_swaps": 35,
+      "eligible_decisions": 15,
+      "equal_tick_single_cue": 5,
+      "multiple_pending": 817,
+      "neither_cued_pairs": 25,
+      "no_buffer_pairs": 11,
+      "raw_contact_pairs": 37,
+      "raw_pairs": 71,
+      "redirect_decisions": 7,
+      "single_cue_contact": 21,
+      "single_cue_pairs": 21
+    },
+    "1": {
+      "both_cued_pairs": 16,
+      "buffered_bilateral_pairs": 39,
+      "buffered_contact_pairs": 44,
+      "buffered_pairs": 86,
+      "buffered_reachable_pairs": 0,
+      "buffered_transition_pairs": 6,
+      "cue_A_pairs": 11,
+      "cue_B_pairs": 17,
+      "decisions": 953,
+      "decisions_with_buffers": 51,
+      "decisions_with_swaps": 60,
+      "eligible_decisions": 21,
+      "equal_tick_single_cue": 16,
+      "multiple_pending": 817,
+      "neither_cued_pairs": 42,
+      "no_buffer_pairs": 34,
+      "raw_contact_pairs": 59,
+      "raw_pairs": 120,
+      "redirect_decisions": 14,
+      "single_cue_contact": 28,
+      "single_cue_pairs": 28
+    }
+  },
+  "exposure": {
+    "bilateral": 977,
+    "bilateral_loss": 40,
+    "bilateral_loss_after_loss": 4,
+    "closing": 70,
+    "closing_loss": 3,
+    "closing_loss_after_loss": 0,
+    "issued": 2830,
+    "loss": 129,
+    "no_buffer": 126,
+    "opening": 35,
+    "opening_loss": 0,
+    "opening_loss_after_loss": 0,
+    "stale_capture": 3,
+    "sustained": 1278,
+    "sustained_loss": 54,
+    "sustained_loss_after_loss": 4,
+    "transition": 102,
+    "transition_loss": 3,
+    "transition_loss_after_loss": 0
+  },
+  "pairs_by_decision": [
+    {
+      "index": 21,
+      "name": "b1_n5_spread_calendar",
+      "pre_exit": true,
+      "records": [
+        {
+          "ages_ns": [
+            104818245,
+            4818245
+          ],
+          "cue": null,
+          "cue_type": null,
+          "flags": [
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": []
+            },
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 3,
+              "transitions": []
+            }
+          ],
+          "grant": "0",
+          "predicted_ready": 5731191192101529,
+          "size": 2,
+          "swap_in": "2",
+          "ticks": [
+            5,
+            3
+          ],
+          "valid_buffers": true,
+          "windows": [
+            10,
+            10
+          ]
+        },
+        {
+          "ages_ns": [
+            54818245,
+            4818245
+          ],
+          "cue": "A",
+          "cue_type": "contact",
+          "flags": [
+            {
+              "bilateral": true,
+              "buffer": true,
+              "contact": true,
+              "kind": "contact",
+              "masks": [
+                3,
+                3,
+                3
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 4,
+              "transitions": []
+            },
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 3,
+              "transitions": []
+            }
+          ],
+          "grant": "1",
+          "predicted_ready": 5731191192101529,
+          "size": 2,
+          "swap_in": "2",
+          "ticks": [
+            4,
+            3
+          ],
+          "valid_buffers": true,
+          "windows": [
+            10,
+            10
+          ]
+        }
+      ]
+    },
+    {
+      "index": 39,
+      "name": "b1_n5_spread_calendar",
+      "pre_exit": true,
+      "records": [
+        {
+          "ages_ns": [
+            105031039,
+            5031039
+          ],
+          "cue": "B",
+          "cue_type": "contact",
+          "flags": [
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": []
+            },
+            {
+              "bilateral": true,
+              "buffer": true,
+              "contact": true,
+              "kind": "contact",
+              "masks": [
+                3,
+                3,
+                3
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 3,
+              "transitions": []
+            }
+          ],
+          "grant": "0",
+          "predicted_ready": 5731193192314323,
+          "size": 2,
+          "swap_in": "2",
+          "ticks": [
+            5,
+            3
+          ],
+          "valid_buffers": true,
+          "windows": [
+            18,
+            18
+          ]
+        },
+        {
+          "ages_ns": [
+            55031039,
+            5031039
+          ],
+          "cue": null,
+          "cue_type": null,
+          "flags": [
+            {
+              "bilateral": true,
+              "buffer": true,
+              "contact": true,
+              "kind": "contact",
+              "masks": [
+                3,
+                3,
+                3
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 4,
+              "transitions": []
+            },
+            {
+              "bilateral": true,
+              "buffer": true,
+              "contact": true,
+              "kind": "contact",
+              "masks": [
+                3,
+                3,
+                3
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 3,
+              "transitions": []
+            }
+          ],
+          "grant": "1",
+          "predicted_ready": 5731193192314323,
+          "size": 2,
+          "swap_in": "2",
+          "ticks": [
+            4,
+            3
+          ],
+          "valid_buffers": true,
+          "windows": [
+            18,
+            18
+          ]
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "name": "b0_n5_groups_fixed",
+      "pre_exit": true,
+      "records": [
+        {
+          "ages_ns": [
+            92971893,
+            42971893
+          ],
+          "cue": "A",
+          "cue_type": "contact",
+          "flags": [
+            {
+              "bilateral": true,
+              "buffer": true,
+              "contact": true,
+              "kind": "contact",
+              "masks": [
+                3,
+                3,
+                3
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": []
+            },
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                1
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 4,
+              "transitions": []
+            }
+          ],
+          "grant": "0",
+          "predicted_ready": 5731129319035125,
+          "size": 3,
+          "swap_in": "3",
+          "ticks": [
+            5,
+            4
+          ],
+          "valid_buffers": true,
+          "windows": [
+            16,
+            16
+          ]
+        },
+        {
+          "ages_ns": [
+            42971893,
+            42971893
+          ],
+          "cue": "A",
+          "cue_type": "contact",
+          "flags": [
+            {
+              "bilateral": true,
+              "buffer": true,
+              "contact": true,
+              "kind": "contact",
+              "masks": [
+                3,
+                3,
+                3
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 4,
+              "transitions": []
+            },
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                1
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 4,
+              "transitions": []
+            }
+          ],
+          "grant": "2",
+          "predicted_ready": 5731129319035125,
+          "size": 3,
+          "swap_in": "3",
+          "ticks": [
+            4,
+            4
+          ],
+          "valid_buffers": true,
+          "windows": [
+            16,
+            16
+          ]
+        },
+        {
+          "ages_ns": [
+            42971893,
+            42971893
+          ],
+          "cue": "A",
+          "cue_type": "contact",
+          "flags": [
+            {
+              "bilateral": true,
+              "buffer": true,
+              "contact": true,
+              "kind": "contact",
+              "masks": [
+                3,
+                3,
+                3
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 4,
+              "transitions": []
+            },
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                1
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 4,
+              "transitions": []
+            }
+          ],
+          "grant": "4",
+          "predicted_ready": 5731129319035125,
+          "size": 3,
+          "swap_in": "3",
+          "ticks": [
+            4,
+            4
+          ],
+          "valid_buffers": true,
+          "windows": [
+            16,
+            16
+          ]
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "name": "b0_n6_spread_fixed",
+      "pre_exit": true,
+      "records": [
+        {
+          "ages_ns": [
+            103623085,
+            20289752
+          ],
+          "cue": null,
+          "cue_type": null,
+          "flags": [
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": []
+            },
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 4,
+              "transitions": []
+            }
+          ],
+          "grant": "3",
+          "predicted_ready": 5731142248912743,
+          "size": 2,
+          "swap_in": "5",
+          "ticks": [
+            5,
+            4
+          ],
+          "valid_buffers": true,
+          "windows": [
+            2,
+            2
+          ]
+        },
+        {
+          "ages_ns": [
+            61956419,
+            20289752
+          ],
+          "cue": null,
+          "cue_type": null,
+          "flags": [
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": []
+            },
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 4,
+              "transitions": []
+            }
+          ],
+          "grant": "4",
+          "predicted_ready": 5731142248912743,
+          "size": 2,
+          "swap_in": "5",
+          "ticks": [
+            5,
+            4
+          ],
+          "valid_buffers": true,
+          "windows": [
+            2,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "name": "b0_n6_spread_fixed",
+      "pre_exit": true,
+      "records": [
+        {
+          "ages_ns": [
+            102255795,
+            18922462
+          ],
+          "cue": null,
+          "cue_type": null,
+          "flags": [
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": []
+            },
+            {
+              "bilateral": false,
+              "buffer": false,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 4,
+              "transitions": []
+            }
+          ],
+          "grant": "3",
+          "predicted_ready": 5731142497545453,
+          "size": 2,
+          "swap_in": "5",
+          "ticks": [
+            5,
+            4
+          ],
+          "valid_buffers": false,
+          "windows": [
+            3,
+            3
+          ]
+        },
+        {
+          "ages_ns": [
+            60589129,
+            18922462
+          ],
+          "cue": null,
+          "cue_type": null,
+          "flags": [
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": []
+            },
+            {
+              "bilateral": false,
+              "buffer": false,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 4,
+              "transitions": []
+            }
+          ],
+          "grant": "4",
+          "predicted_ready": 5731142497545453,
+          "size": 2,
+          "swap_in": "5",
+          "ticks": [
+            5,
+            4
+          ],
+          "valid_buffers": false,
+          "windows": [
+            3,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "name": "b0_n6_spread_fixed",
+      "pre_exit": true,
+      "records": [
+        {
+          "ages_ns": [
+            96340102,
+            13006769
+          ],
+          "cue": null,
+          "cue_type": null,
+          "flags": [
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": []
+            },
+            {
+              "bilateral": false,
+              "buffer": false,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 4,
+              "transitions": []
+            }
+          ],
+          "grant": "3",
+          "predicted_ready": 5731142741629760,
+          "size": 2,
+          "swap_in": "5",
+          "ticks": [
+            5,
+            4
+          ],
+          "valid_buffers": false,
+          "windows": [
+            4,
+            4
+          ]
+        },
+        {
+          "ages_ns": [
+            54673436,
+            13006769
+          ],
+          "cue": null,
+          "cue_type": null,
+          "flags": [
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 4,
+              "transitions": []
+            },
+            {
+              "bilateral": false,
+              "buffer": false,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 4,
+              "transitions": []
+            }
+          ],
+          "grant": "4",
+          "predicted_ready": 5731142741629760,
+          "size": 2,
+          "swap_in": "5",
+          "ticks": [
+            4,
+            4
+          ],
+          "valid_buffers": false,
+          "windows": [
+            4,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "name": "b0_n6_spread_fixed",
+      "pre_exit": true,
+      "records": [
+        {
+          "ages_ns": [
+            103833056,
+            20499723
+          ],
+          "cue": null,
+          "cue_type": null,
+          "flags": [
+            {
+              "bilateral": false,
+              "buffer": false,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": []
+            },
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 4,
+              "transitions": []
+            }
+          ],
+          "grant": "5",
+          "predicted_ready": 5731143082456047,
+          "size": 2,
+          "swap_in": "1",
+          "ticks": [
+            5,
+            4
+          ],
+          "valid_buffers": false,
+          "windows": [
+            5,
+            6
+          ]
+        },
+        {
+          "ages_ns": [
+            62166389,
+            20499723
+          ],
+          "cue": null,
+          "cue_type": null,
+          "flags": [
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": []
+            },
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 4,
+              "transitions": []
+            }
+          ],
+          "grant": "0",
+          "predicted_ready": 5731143082456047,
+          "size": 2,
+          "swap_in": "1",
+          "ticks": [
+            5,
+            4
+          ],
+          "valid_buffers": true,
+          "windows": [
+            6,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "name": "b0_n6_spread_fixed",
+      "pre_exit": true,
+      "records": [
+        {
+          "ages_ns": [
+            100623733,
+            17290399
+          ],
+          "cue": null,
+          "cue_type": null,
+          "flags": [
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": [
+                {
+                  "kind": "close",
+                  "offset": 3
+                }
+              ]
+            },
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 4,
+              "transitions": []
+            }
+          ],
+          "grant": "4",
+          "predicted_ready": 5731143787580057,
+          "size": 2,
+          "swap_in": "0",
+          "ticks": [
+            5,
+            4
+          ],
+          "valid_buffers": true,
+          "windows": [
+            8,
+            9
+          ]
+        },
+        {
+          "ages_ns": [
+            58957066,
+            17290399
+          ],
+          "cue": null,
+          "cue_type": null,
+          "flags": [
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": []
+            },
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 4,
+              "transitions": []
+            }
+          ],
+          "grant": "5",
+          "predicted_ready": 5731143787580057,
+          "size": 2,
+          "swap_in": "0",
+          "ticks": [
+            5,
+            4
+          ],
+          "valid_buffers": true,
+          "windows": [
+            8,
+            9
+          ]
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "name": "b0_n6_spread_fixed",
+      "pre_exit": true,
+      "records": [
+        {
+          "ages_ns": [
+            103585416,
+            20252083
+          ],
+          "cue": null,
+          "cue_type": null,
+          "flags": [
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": []
+            },
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 4,
+              "transitions": []
+            }
+          ],
+          "grant": "3",
+          "predicted_ready": 5731144248875074,
+          "size": 2,
+          "swap_in": "5",
+          "ticks": [
+            5,
+            4
+          ],
+          "valid_buffers": true,
+          "windows": [
+            10,
+            10
+          ]
+        },
+        {
+          "ages_ns": [
+            61918750,
+            20252083
+          ],
+          "cue": "A",
+          "cue_type": "contact",
+          "flags": [
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": true,
+              "kind": "contact",
+              "masks": [
+                2,
+                2,
+                2
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": []
+            },
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 4,
+              "transitions": []
+            }
+          ],
+          "grant": "4",
+          "predicted_ready": 5731144248875074,
+          "size": 2,
+          "swap_in": "5",
+          "ticks": [
+            5,
+            4
+          ],
+          "valid_buffers": true,
+          "windows": [
+            10,
+            10
+          ]
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "name": "b0_n6_spread_fixed",
+      "pre_exit": true,
+      "records": [
+        {
+          "ages_ns": [
+            100175518,
+            16842185
+          ],
+          "cue": null,
+          "cue_type": null,
+          "flags": [
+            {
+              "bilateral": false,
+              "buffer": false,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": []
+            },
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 4,
+              "transitions": []
+            }
+          ],
+          "grant": "5",
+          "predicted_ready": 5731145328798509,
+          "size": 2,
+          "swap_in": "1",
+          "ticks": [
+            5,
+            4
+          ],
+          "valid_buffers": false,
+          "windows": [
+            14,
+            15
+          ]
+        },
+        {
+          "ages_ns": [
+            58508851,
+            16842185
+          ],
+          "cue": "A",
+          "cue_type": "contact",
+          "flags": [
+            {
+              "bilateral": true,
+              "buffer": true,
+              "contact": true,
+              "kind": "contact",
+              "masks": [
+                3,
+                3,
+                3
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": []
+            },
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 4,
+              "transitions": []
+            }
+          ],
+          "grant": "0",
+          "predicted_ready": 5731145328798509,
+          "size": 2,
+          "swap_in": "1",
+          "ticks": [
+            5,
+            4
+          ],
+          "valid_buffers": true,
+          "windows": [
+            15,
+            15
+          ]
+        }
+      ]
+    },
+    {
+      "index": 36,
+      "name": "b0_n6_spread_fixed",
+      "pre_exit": true,
+      "records": [
+        {
+          "ages_ns": [
+            96339754,
+            13006420
+          ],
+          "cue": null,
+          "cue_type": null,
+          "flags": [
+            {
+              "bilateral": false,
+              "buffer": false,
+              "contact": true,
+              "kind": "contact",
+              "masks": [
+                1,
+                2,
+                3
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": []
+            },
+            {
+              "bilateral": true,
+              "buffer": true,
+              "contact": true,
+              "kind": "contact",
+              "masks": [
+                3,
+                3,
+                3
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 4,
+              "transitions": []
+            }
+          ],
+          "grant": "4",
+          "predicted_ready": 5731146033296078,
+          "size": 2,
+          "swap_in": "0",
+          "ticks": [
+            5,
+            4
+          ],
+          "valid_buffers": false,
+          "windows": [
+            17,
+            18
+          ]
+        },
+        {
+          "ages_ns": [
+            54673087,
+            13006420
+          ],
+          "cue": "B",
+          "cue_type": "contact",
+          "flags": [
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 4,
+              "transitions": []
+            },
+            {
+              "bilateral": true,
+              "buffer": true,
+              "contact": true,
+              "kind": "contact",
+              "masks": [
+                3,
+                3,
+                3
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 4,
+              "transitions": []
+            }
+          ],
+          "grant": "5",
+          "predicted_ready": 5731146033296078,
+          "size": 2,
+          "swap_in": "0",
+          "ticks": [
+            4,
+            4
+          ],
+          "valid_buffers": true,
+          "windows": [
+            17,
+            18
+          ]
+        }
+      ]
+    },
+    {
+      "index": 38,
+      "name": "b0_n6_spread_fixed",
+      "pre_exit": true,
+      "records": [
+        {
+          "ages_ns": [
+            99544299,
+            16210965
+          ],
+          "cue": null,
+          "cue_type": null,
+          "flags": [
+            {
+              "bilateral": true,
+              "buffer": true,
+              "contact": true,
+              "kind": "contact",
+              "masks": [
+                3,
+                3,
+                3
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": [
+                {
+                  "kind": "open",
+                  "offset": 0
+                }
+              ]
+            },
+            {
+              "bilateral": true,
+              "buffer": false,
+              "contact": true,
+              "kind": "contact",
+              "masks": [
+                3,
+                3,
+                3
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 4,
+              "transitions": []
+            }
+          ],
+          "grant": "4",
+          "predicted_ready": 5731146286500623,
+          "size": 2,
+          "swap_in": "0",
+          "ticks": [
+            5,
+            4
+          ],
+          "valid_buffers": false,
+          "windows": [
+            18,
+            19
+          ]
+        },
+        {
+          "ages_ns": [
+            57877632,
+            16210965
+          ],
+          "cue": null,
+          "cue_type": null,
+          "flags": [
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": []
+            },
+            {
+              "bilateral": true,
+              "buffer": false,
+              "contact": true,
+              "kind": "contact",
+              "masks": [
+                3,
+                3,
+                3
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 4,
+              "transitions": []
+            }
+          ],
+          "grant": "5",
+          "predicted_ready": 5731146286500623,
+          "size": 2,
+          "swap_in": "0",
+          "ticks": [
+            5,
+            4
+          ],
+          "valid_buffers": false,
+          "windows": [
+            18,
+            19
+          ]
+        }
+      ]
+    },
+    {
+      "index": 42,
+      "name": "b0_n6_spread_fixed",
+      "pre_exit": true,
+      "records": [
+        {
+          "ages_ns": [
+            101643343,
+            18310009
+          ],
+          "cue": null,
+          "cue_type": null,
+          "flags": [
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": true,
+              "kind": "contact",
+              "masks": [
+                1,
+                1,
+                1
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": [
+                {
+                  "kind": "close",
+                  "offset": 0
+                }
+              ]
+            },
+            {
+              "bilateral": true,
+              "buffer": true,
+              "contact": true,
+              "kind": "contact",
+              "masks": [
+                3,
+                3,
+                3
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 4,
+              "transitions": []
+            }
+          ],
+          "grant": "4",
+          "predicted_ready": 5731146788599667,
+          "size": 2,
+          "swap_in": "0",
+          "ticks": [
+            5,
+            4
+          ],
+          "valid_buffers": true,
+          "windows": [
+            20,
+            21
+          ]
+        },
+        {
+          "ages_ns": [
+            59976676,
+            18310009
+          ],
+          "cue": "B",
+          "cue_type": "contact",
+          "flags": [
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": []
+            },
+            {
+              "bilateral": true,
+              "buffer": true,
+              "contact": true,
+              "kind": "contact",
+              "masks": [
+                3,
+                3,
+                3
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 4,
+              "transitions": []
+            }
+          ],
+          "grant": "5",
+          "predicted_ready": 5731146788599667,
+          "size": 2,
+          "swap_in": "0",
+          "ticks": [
+            5,
+            4
+          ],
+          "valid_buffers": true,
+          "windows": [
+            20,
+            21
+          ]
+        }
+      ]
+    },
+    {
+      "index": 46,
+      "name": "b0_n6_spread_fixed",
+      "pre_exit": true,
+      "records": [
+        {
+          "ages_ns": [
+            105024003,
+            21690670
+          ],
+          "cue": null,
+          "cue_type": null,
+          "flags": [
+            {
+              "bilateral": true,
+              "buffer": false,
+              "contact": true,
+              "kind": "contact",
+              "masks": [
+                3,
+                3,
+                3
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": []
+            },
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                2
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 4,
+              "transitions": []
+            }
+          ],
+          "grant": "3",
+          "predicted_ready": 5731147250313661,
+          "size": 2,
+          "swap_in": "5",
+          "ticks": [
+            5,
+            4
+          ],
+          "valid_buffers": false,
+          "windows": [
+            22,
+            22
+          ]
+        },
+        {
+          "ages_ns": [
+            63357337,
+            21690670
+          ],
+          "cue": null,
+          "cue_type": null,
+          "flags": [
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": []
+            },
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                2
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 4,
+              "transitions": []
+            }
+          ],
+          "grant": "4",
+          "predicted_ready": 5731147250313661,
+          "size": 2,
+          "swap_in": "5",
+          "ticks": [
+            5,
+            4
+          ],
+          "valid_buffers": true,
+          "windows": [
+            22,
+            22
+          ]
+        }
+      ]
+    },
+    {
+      "index": 49,
+      "name": "b0_n6_spread_fixed",
+      "pre_exit": true,
+      "records": [
+        {
+          "ages_ns": [
+            98391236,
+            15057903
+          ],
+          "cue": null,
+          "cue_type": null,
+          "flags": [
+            {
+              "bilateral": true,
+              "buffer": true,
+              "contact": true,
+              "kind": "contact",
+              "masks": [
+                3,
+                3,
+                3
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": []
+            },
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": true,
+              "kind": "contact",
+              "masks": [
+                1,
+                1,
+                1
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 4,
+              "transitions": []
+            }
+          ],
+          "grant": "0",
+          "predicted_ready": 5731147618680894,
+          "size": 2,
+          "swap_in": "2",
+          "ticks": [
+            5,
+            4
+          ],
+          "valid_buffers": true,
+          "windows": [
+            24,
+            24
+          ]
+        },
+        {
+          "ages_ns": [
+            56724570,
+            15057903
+          ],
+          "cue": null,
+          "cue_type": null,
+          "flags": [
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": true,
+              "kind": "contact",
+              "masks": [
+                2,
+                2,
+                2
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": []
+            },
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": true,
+              "kind": "contact",
+              "masks": [
+                1,
+                1,
+                1
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 4,
+              "transitions": []
+            }
+          ],
+          "grant": "1",
+          "predicted_ready": 5731147618680894,
+          "size": 2,
+          "swap_in": "2",
+          "ticks": [
+            5,
+            4
+          ],
+          "valid_buffers": true,
+          "windows": [
+            24,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "index": 53,
+      "name": "b0_n6_spread_fixed",
+      "pre_exit": false,
+      "records": [
+        {
+          "ages_ns": [
+            106758101,
+            65091434
+          ],
+          "cue": null,
+          "cue_type": null,
+          "flags": [
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": true,
+              "kind": "contact",
+              "masks": [
+                1,
+                1,
+                1
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": []
+            },
+            {
+              "bilateral": true,
+              "buffer": true,
+              "contact": true,
+              "kind": "contact",
+              "masks": [
+                3,
+                3,
+                3
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 4,
+              "transitions": []
+            }
+          ],
+          "grant": "5",
+          "predicted_ready": 5731148052406837,
+          "size": 1,
+          "swap_in": "0",
+          "ticks": [
+            5,
+            4
+          ],
+          "valid_buffers": true,
+          "windows": [
+            25,
+            26
+          ]
+        }
+      ]
+    },
+    {
+      "index": 55,
+      "name": "b0_n6_spread_fixed",
+      "pre_exit": false,
+      "records": [
+        {
+          "ages_ns": [
+            101371417,
+            18038083
+          ],
+          "cue": null,
+          "cue_type": null,
+          "flags": [
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": true,
+              "kind": "contact",
+              "masks": [
+                1,
+                1,
+                1
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": []
+            },
+            {
+              "bilateral": true,
+              "buffer": false,
+              "contact": true,
+              "kind": "contact",
+              "masks": [
+                3,
+                3,
+                3
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 4,
+              "transitions": []
+            }
+          ],
+          "grant": "4",
+          "predicted_ready": 5731148288327741,
+          "size": 2,
+          "swap_in": "0",
+          "ticks": [
+            5,
+            4
+          ],
+          "valid_buffers": false,
+          "windows": [
+            26,
+            27
+          ]
+        },
+        {
+          "ages_ns": [
+            59704750,
+            18038083
+          ],
+          "cue": null,
+          "cue_type": null,
+          "flags": [
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": true,
+              "kind": "contact",
+              "masks": [
+                1,
+                1,
+                1
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": []
+            },
+            {
+              "bilateral": true,
+              "buffer": false,
+              "contact": true,
+              "kind": "contact",
+              "masks": [
+                3,
+                3,
+                3
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 4,
+              "transitions": []
+            }
+          ],
+          "grant": "5",
+          "predicted_ready": 5731148288327741,
+          "size": 2,
+          "swap_in": "0",
+          "ticks": [
+            5,
+            4
+          ],
+          "valid_buffers": false,
+          "windows": [
+            26,
+            27
+          ]
+        }
+      ]
+    },
+    {
+      "index": 60,
+      "name": "b0_n6_spread_fixed",
+      "pre_exit": false,
+      "records": [
+        {
+          "ages_ns": [
+            105985687,
+            64319020
+          ],
+          "cue": null,
+          "cue_type": null,
+          "flags": [
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": true,
+              "kind": "contact",
+              "masks": [
+                3,
+                1,
+                3
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": []
+            },
+            {
+              "bilateral": true,
+              "buffer": true,
+              "contact": true,
+              "kind": "contact",
+              "masks": [
+                3,
+                3,
+                3
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 4,
+              "transitions": []
+            }
+          ],
+          "grant": "5",
+          "predicted_ready": 5731148801634423,
+          "size": 1,
+          "swap_in": "0",
+          "ticks": [
+            5,
+            4
+          ],
+          "valid_buffers": true,
+          "windows": [
+            28,
+            29
+          ]
+        }
+      ]
+    },
+    {
+      "index": 63,
+      "name": "b0_n6_spread_fixed",
+      "pre_exit": false,
+      "records": [
+        {
+          "ages_ns": [
+            127701718,
+            44368385
+          ],
+          "cue": null,
+          "cue_type": null,
+          "flags": [
+            {
+              "bilateral": true,
+              "buffer": false,
+              "contact": true,
+              "kind": "contact",
+              "masks": [
+                3,
+                3,
+                3
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": []
+            },
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": true,
+              "kind": "contact",
+              "masks": [
+                1,
+                1,
+                1
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 4,
+              "transitions": []
+            }
+          ],
+          "grant": "0",
+          "predicted_ready": 5731149115017121,
+          "size": 1,
+          "swap_in": "2",
+          "ticks": [
+            5,
+            4
+          ],
+          "valid_buffers": false,
+          "windows": [
+            30,
+            30
+          ]
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "b1_n6_spread_fixed",
+      "pre_exit": true,
+      "records": [
+        {
+          "ages_ns": [
+            103530470,
+            20197137
+          ],
+          "cue": null,
+          "cue_type": null,
+          "flags": [
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": []
+            },
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 4,
+              "transitions": []
+            }
+          ],
+          "grant": "3",
+          "predicted_ready": 5731197185621045,
+          "size": 2,
+          "swap_in": "5",
+          "ticks": [
+            5,
+            4
+          ],
+          "valid_buffers": true,
+          "windows": [
+            1,
+            1
+          ]
+        },
+        {
+          "ages_ns": [
+            61863804,
+            20197137
+          ],
+          "cue": null,
+          "cue_type": null,
+          "flags": [
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": []
+            },
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 4,
+              "transitions": []
+            }
+          ],
+          "grant": "4",
+          "predicted_ready": 5731197185621045,
+          "size": 2,
+          "swap_in": "5",
+          "ticks": [
+            5,
+            4
+          ],
+          "valid_buffers": true,
+          "windows": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "b1_n6_spread_fixed",
+      "pre_exit": true,
+      "records": [
+        {
+          "ages_ns": [
+            100242388,
+            16909055
+          ],
+          "cue": null,
+          "cue_type": null,
+          "flags": [
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": []
+            },
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 4,
+              "transitions": []
+            }
+          ],
+          "grant": "0",
+          "predicted_ready": 5731197307332963,
+          "size": 2,
+          "swap_in": "2",
+          "ticks": [
+            5,
+            4
+          ],
+          "valid_buffers": true,
+          "windows": [
+            2,
+            2
+          ]
+        },
+        {
+          "ages_ns": [
+            58575722,
+            16909055
+          ],
+          "cue": null,
+          "cue_type": null,
+          "flags": [
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": []
+            },
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 4,
+              "transitions": []
+            }
+          ],
+          "grant": "1",
+          "predicted_ready": 5731197307332963,
+          "size": 2,
+          "swap_in": "2",
+          "ticks": [
+            5,
+            4
+          ],
+          "valid_buffers": true,
+          "windows": [
+            2,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "name": "b1_n6_spread_fixed",
+      "pre_exit": true,
+      "records": [
+        {
+          "ages_ns": [
+            101486848,
+            18153515
+          ],
+          "cue": null,
+          "cue_type": null,
+          "flags": [
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": []
+            },
+            {
+              "bilateral": false,
+              "buffer": false,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 4,
+              "transitions": []
+            }
+          ],
+          "grant": "3",
+          "predicted_ready": 5731197433577423,
+          "size": 2,
+          "swap_in": "5",
+          "ticks": [
+            5,
+            4
+          ],
+          "valid_buffers": false,
+          "windows": [
+            2,
+            2
+          ]
+        },
+        {
+          "ages_ns": [
+            59820182,
+            18153515
+          ],
+          "cue": null,
+          "cue_type": null,
+          "flags": [
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": []
+            },
+            {
+              "bilateral": false,
+              "buffer": false,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 4,
+              "transitions": []
+            }
+          ],
+          "grant": "4",
+          "predicted_ready": 5731197433577423,
+          "size": 2,
+          "swap_in": "5",
+          "ticks": [
+            5,
+            4
+          ],
+          "valid_buffers": false,
+          "windows": [
+            2,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "name": "b1_n6_spread_fixed",
+      "pre_exit": true,
+      "records": [
+        {
+          "ages_ns": [
+            96202087,
+            12868754
+          ],
+          "cue": null,
+          "cue_type": null,
+          "flags": [
+            {
+              "bilateral": false,
+              "buffer": false,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": []
+            },
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 4,
+              "transitions": []
+            }
+          ],
+          "grant": "5",
+          "predicted_ready": 5731197761625995,
+          "size": 2,
+          "swap_in": "1",
+          "ticks": [
+            5,
+            4
+          ],
+          "valid_buffers": false,
+          "windows": [
+            3,
+            4
+          ]
+        },
+        {
+          "ages_ns": [
+            54535420,
+            12868754
+          ],
+          "cue": null,
+          "cue_type": null,
+          "flags": [
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 4,
+              "transitions": []
+            },
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 4,
+              "transitions": []
+            }
+          ],
+          "grant": "0",
+          "predicted_ready": 5731197761625995,
+          "size": 2,
+          "swap_in": "1",
+          "ticks": [
+            4,
+            4
+          ],
+          "valid_buffers": true,
+          "windows": [
+            4,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "name": "b1_n6_spread_fixed",
+      "pre_exit": true,
+      "records": [
+        {
+          "ages_ns": [
+            97805205,
+            14471872
+          ],
+          "cue": null,
+          "cue_type": null,
+          "flags": [
+            {
+              "bilateral": false,
+              "buffer": false,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": []
+            },
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 4,
+              "transitions": []
+            }
+          ],
+          "grant": "2",
+          "predicted_ready": 5731199138229113,
+          "size": 2,
+          "swap_in": "4",
+          "ticks": [
+            5,
+            4
+          ],
+          "valid_buffers": false,
+          "windows": [
+            9,
+            9
+          ]
+        },
+        {
+          "ages_ns": [
+            56138538,
+            14471872
+          ],
+          "cue": null,
+          "cue_type": null,
+          "flags": [
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": [
+                {
+                  "kind": "close",
+                  "offset": 0
+                }
+              ]
+            },
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 4,
+              "transitions": []
+            }
+          ],
+          "grant": "3",
+          "predicted_ready": 5731199138229113,
+          "size": 2,
+          "swap_in": "4",
+          "ticks": [
+            5,
+            4
+          ],
+          "valid_buffers": true,
+          "windows": [
+            9,
+            9
+          ]
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "name": "b1_n6_spread_fixed",
+      "pre_exit": true,
+      "records": [
+        {
+          "ages_ns": [
+            97492054,
+            14158720
+          ],
+          "cue": null,
+          "cue_type": null,
+          "flags": [
+            {
+              "bilateral": true,
+              "buffer": true,
+              "contact": true,
+              "kind": "contact",
+              "masks": [
+                3,
+                3,
+                3
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": []
+            },
+            {
+              "bilateral": true,
+              "buffer": true,
+              "contact": true,
+              "kind": "contact",
+              "masks": [
+                3,
+                3,
+                3
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 4,
+              "transitions": []
+            }
+          ],
+          "grant": "1",
+          "predicted_ready": 5731199346249295,
+          "size": 2,
+          "swap_in": "3",
+          "ticks": [
+            5,
+            4
+          ],
+          "valid_buffers": true,
+          "windows": [
+            10,
+            10
+          ]
+        },
+        {
+          "ages_ns": [
+            55825387,
+            14158720
+          ],
+          "cue": "B",
+          "cue_type": "contact",
+          "flags": [
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": []
+            },
+            {
+              "bilateral": true,
+              "buffer": true,
+              "contact": true,
+              "kind": "contact",
+              "masks": [
+                3,
+                3,
+                3
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 4,
+              "transitions": []
+            }
+          ],
+          "grant": "2",
+          "predicted_ready": 5731199346249295,
+          "size": 2,
+          "swap_in": "3",
+          "ticks": [
+            5,
+            4
+          ],
+          "valid_buffers": true,
+          "windows": [
+            10,
+            10
+          ]
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "name": "b1_n6_spread_fixed",
+      "pre_exit": true,
+      "records": [
+        {
+          "ages_ns": [
+            103664847,
+            20331514
+          ],
+          "cue": null,
+          "cue_type": null,
+          "flags": [
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": []
+            },
+            {
+              "bilateral": false,
+              "buffer": false,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 4,
+              "transitions": []
+            }
+          ],
+          "grant": "0",
+          "predicted_ready": 5731200310755422,
+          "size": 2,
+          "swap_in": "2",
+          "ticks": [
+            5,
+            4
+          ],
+          "valid_buffers": false,
+          "windows": [
+            14,
+            14
+          ]
+        },
+        {
+          "ages_ns": [
+            61998181,
+            20331514
+          ],
+          "cue": null,
+          "cue_type": null,
+          "flags": [
+            {
+              "bilateral": true,
+              "buffer": true,
+              "contact": true,
+              "kind": "contact",
+              "masks": [
+                3,
+                3,
+                3
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": []
+            },
+            {
+              "bilateral": false,
+              "buffer": false,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 4,
+              "transitions": []
+            }
+          ],
+          "grant": "1",
+          "predicted_ready": 5731200310755422,
+          "size": 2,
+          "swap_in": "2",
+          "ticks": [
+            5,
+            4
+          ],
+          "valid_buffers": false,
+          "windows": [
+            14,
+            14
+          ]
+        }
+      ]
+    },
+    {
+      "index": 45,
+      "name": "b1_n6_spread_fixed",
+      "pre_exit": true,
+      "records": [
+        {
+          "ages_ns": [
+            98256094,
+            14922761
+          ],
+          "cue": null,
+          "cue_type": null,
+          "flags": [
+            {
+              "bilateral": true,
+              "buffer": true,
+              "contact": true,
+              "kind": "contact",
+              "masks": [
+                3,
+                3,
+                3
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": []
+            },
+            {
+              "bilateral": true,
+              "buffer": true,
+              "contact": true,
+              "kind": "contact",
+              "masks": [
+                3,
+                3,
+                3
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 4,
+              "transitions": []
+            }
+          ],
+          "grant": "3",
+          "predicted_ready": 5731202180346669,
+          "size": 2,
+          "swap_in": "5",
+          "ticks": [
+            5,
+            4
+          ],
+          "valid_buffers": true,
+          "windows": [
+            21,
+            21
+          ]
+        },
+        {
+          "ages_ns": [
+            56589428,
+            14922761
+          ],
+          "cue": "B",
+          "cue_type": "contact",
+          "flags": [
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": []
+            },
+            {
+              "bilateral": true,
+              "buffer": true,
+              "contact": true,
+              "kind": "contact",
+              "masks": [
+                3,
+                3,
+                3
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 4,
+              "transitions": []
+            }
+          ],
+          "grant": "4",
+          "predicted_ready": 5731202180346669,
+          "size": 2,
+          "swap_in": "5",
+          "ticks": [
+            5,
+            4
+          ],
+          "valid_buffers": true,
+          "windows": [
+            21,
+            21
+          ]
+        }
+      ]
+    },
+    {
+      "index": 48,
+      "name": "b1_n6_spread_fixed",
+      "pre_exit": true,
+      "records": [
+        {
+          "ages_ns": [
+            97497781,
+            14164448
+          ],
+          "cue": null,
+          "cue_type": null,
+          "flags": [
+            {
+              "bilateral": false,
+              "buffer": false,
+              "contact": true,
+              "kind": "contact",
+              "masks": [
+                1,
+                1,
+                1
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": []
+            },
+            {
+              "bilateral": true,
+              "buffer": true,
+              "contact": true,
+              "kind": "contact",
+              "masks": [
+                3,
+                3,
+                3
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 4,
+              "transitions": []
+            }
+          ],
+          "grant": "5",
+          "predicted_ready": 5731202512921689,
+          "size": 2,
+          "swap_in": "1",
+          "ticks": [
+            5,
+            4
+          ],
+          "valid_buffers": false,
+          "windows": [
+            22,
+            23
+          ]
+        },
+        {
+          "ages_ns": [
+            55831114,
+            14164448
+          ],
+          "cue": null,
+          "cue_type": null,
+          "flags": [
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": true,
+              "kind": "contact",
+              "masks": [
+                2,
+                2,
+                2
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": []
+            },
+            {
+              "bilateral": true,
+              "buffer": true,
+              "contact": true,
+              "kind": "contact",
+              "masks": [
+                3,
+                3,
+                3
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 4,
+              "transitions": []
+            }
+          ],
+          "grant": "0",
+          "predicted_ready": 5731202512921689,
+          "size": 2,
+          "swap_in": "1",
+          "ticks": [
+            5,
+            4
+          ],
+          "valid_buffers": true,
+          "windows": [
+            23,
+            23
+          ]
+        }
+      ]
+    },
+    {
+      "index": 60,
+      "name": "b1_n6_spread_fixed",
+      "pre_exit": false,
+      "records": [
+        {
+          "ages_ns": [
+            101636653,
+            18303320
+          ],
+          "cue": null,
+          "cue_type": null,
+          "flags": [
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": true,
+              "kind": "contact",
+              "masks": [
+                2,
+                2,
+                2
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": []
+            },
+            {
+              "bilateral": true,
+              "buffer": true,
+              "contact": true,
+              "kind": "contact",
+              "masks": [
+                3,
+                3,
+                3
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 4,
+              "transitions": []
+            }
+          ],
+          "grant": "0",
+          "predicted_ready": 5731203808727228,
+          "size": 2,
+          "swap_in": "2",
+          "ticks": [
+            5,
+            4
+          ],
+          "valid_buffers": true,
+          "windows": [
+            28,
+            28
+          ]
+        },
+        {
+          "ages_ns": [
+            59969987,
+            18303320
+          ],
+          "cue": null,
+          "cue_type": null,
+          "flags": [
+            {
+              "bilateral": true,
+              "buffer": true,
+              "contact": true,
+              "kind": "contact",
+              "masks": [
+                3,
+                3,
+                3
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": []
+            },
+            {
+              "bilateral": true,
+              "buffer": true,
+              "contact": true,
+              "kind": "contact",
+              "masks": [
+                3,
+                3,
+                3
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 4,
+              "transitions": []
+            }
+          ],
+          "grant": "1",
+          "predicted_ready": 5731203808727228,
+          "size": 2,
+          "swap_in": "2",
+          "ticks": [
+            5,
+            4
+          ],
+          "valid_buffers": true,
+          "windows": [
+            28,
+            28
+          ]
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "name": "b2_n6_spread_fixed",
+      "pre_exit": true,
+      "records": [
+        {
+          "ages_ns": [
+            99247030,
+            15913697
+          ],
+          "cue": null,
+          "cue_type": null,
+          "flags": [
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": []
+            },
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 4,
+              "transitions": []
+            }
+          ],
+          "grant": "3",
+          "predicted_ready": 5731246284527441,
+          "size": 2,
+          "swap_in": "5",
+          "ticks": [
+            5,
+            4
+          ],
+          "valid_buffers": true,
+          "windows": [
+            4,
+            4
+          ]
+        },
+        {
+          "ages_ns": [
+            57580364,
+            15913697
+          ],
+          "cue": null,
+          "cue_type": null,
+          "flags": [
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": []
+            },
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 4,
+              "transitions": []
+            }
+          ],
+          "grant": "4",
+          "predicted_ready": 5731246284527441,
+          "size": 2,
+          "swap_in": "5",
+          "ticks": [
+            5,
+            4
+          ],
+          "valid_buffers": true,
+          "windows": [
+            4,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "name": "b2_n6_spread_fixed",
+      "pre_exit": true,
+      "records": [
+        {
+          "ages_ns": [
+            104143039,
+            20809706
+          ],
+          "cue": null,
+          "cue_type": null,
+          "flags": [
+            {
+              "bilateral": false,
+              "buffer": false,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": []
+            },
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 4,
+              "transitions": []
+            }
+          ],
+          "grant": "5",
+          "predicted_ready": 5731246622756783,
+          "size": 2,
+          "swap_in": "1",
+          "ticks": [
+            5,
+            4
+          ],
+          "valid_buffers": false,
+          "windows": [
+            5,
+            6
+          ]
+        },
+        {
+          "ages_ns": [
+            62476372,
+            20809706
+          ],
+          "cue": null,
+          "cue_type": null,
+          "flags": [
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": []
+            },
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 4,
+              "transitions": []
+            }
+          ],
+          "grant": "0",
+          "predicted_ready": 5731246622756783,
+          "size": 2,
+          "swap_in": "1",
+          "ticks": [
+            5,
+            4
+          ],
+          "valid_buffers": true,
+          "windows": [
+            6,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "name": "b2_n6_spread_fixed",
+      "pre_exit": true,
+      "records": [
+        {
+          "ages_ns": [
+            97959269,
+            14625935
+          ],
+          "cue": null,
+          "cue_type": null,
+          "flags": [
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": []
+            },
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 4,
+              "transitions": []
+            }
+          ],
+          "grant": "4",
+          "predicted_ready": 5731247074906346,
+          "size": 2,
+          "swap_in": "0",
+          "ticks": [
+            5,
+            4
+          ],
+          "valid_buffers": true,
+          "windows": [
+            7,
+            8
+          ]
+        },
+        {
+          "ages_ns": [
+            56292602,
+            14625935
+          ],
+          "cue": null,
+          "cue_type": null,
+          "flags": [
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": []
+            },
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 4,
+              "transitions": []
+            }
+          ],
+          "grant": "5",
+          "predicted_ready": 5731247074906346,
+          "size": 2,
+          "swap_in": "0",
+          "ticks": [
+            5,
+            4
+          ],
+          "valid_buffers": true,
+          "windows": [
+            7,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "name": "b2_n6_spread_fixed",
+      "pre_exit": true,
+      "records": [
+        {
+          "ages_ns": [
+            97881757,
+            14548424
+          ],
+          "cue": null,
+          "cue_type": null,
+          "flags": [
+            {
+              "bilateral": false,
+              "buffer": false,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": []
+            },
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 4,
+              "transitions": []
+            }
+          ],
+          "grant": "3",
+          "predicted_ready": 5731247533162168,
+          "size": 2,
+          "swap_in": "5",
+          "ticks": [
+            5,
+            4
+          ],
+          "valid_buffers": false,
+          "windows": [
+            9,
+            9
+          ]
+        },
+        {
+          "ages_ns": [
+            56215091,
+            14548424
+          ],
+          "cue": null,
+          "cue_type": null,
+          "flags": [
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": []
+            },
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 4,
+              "transitions": []
+            }
+          ],
+          "grant": "4",
+          "predicted_ready": 5731247533162168,
+          "size": 2,
+          "swap_in": "5",
+          "ticks": [
+            5,
+            4
+          ],
+          "valid_buffers": true,
+          "windows": [
+            9,
+            9
+          ]
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "name": "b2_n6_spread_fixed",
+      "pre_exit": true,
+      "records": [
+        {
+          "ages_ns": [
+            102346475,
+            19013142
+          ],
+          "cue": null,
+          "cue_type": null,
+          "flags": [
+            {
+              "bilateral": false,
+              "buffer": false,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": []
+            },
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 4,
+              "transitions": []
+            }
+          ],
+          "grant": "5",
+          "predicted_ready": 5731247870960219,
+          "size": 2,
+          "swap_in": "1",
+          "ticks": [
+            5,
+            4
+          ],
+          "valid_buffers": false,
+          "windows": [
+            10,
+            11
+          ]
+        },
+        {
+          "ages_ns": [
+            60679808,
+            19013142
+          ],
+          "cue": null,
+          "cue_type": null,
+          "flags": [
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": []
+            },
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 4,
+              "transitions": []
+            }
+          ],
+          "grant": "0",
+          "predicted_ready": 5731247870960219,
+          "size": 2,
+          "swap_in": "1",
+          "ticks": [
+            5,
+            4
+          ],
+          "valid_buffers": true,
+          "windows": [
+            11,
+            11
+          ]
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "name": "b2_n6_spread_fixed",
+      "pre_exit": true,
+      "records": [
+        {
+          "ages_ns": [
+            105274133,
+            21940799
+          ],
+          "cue": null,
+          "cue_type": null,
+          "flags": [
+            {
+              "bilateral": false,
+              "buffer": false,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": []
+            },
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 4,
+              "transitions": []
+            }
+          ],
+          "grant": "1",
+          "predicted_ready": 5731248207221210,
+          "size": 2,
+          "swap_in": "3",
+          "ticks": [
+            5,
+            4
+          ],
+          "valid_buffers": false,
+          "windows": [
+            12,
+            12
+          ]
+        },
+        {
+          "ages_ns": [
+            63607466,
+            21940799
+          ],
+          "cue": "A",
+          "cue_type": "contact",
+          "flags": [
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": true,
+              "kind": "contact",
+              "masks": [
+                2,
+                2,
+                3
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": []
+            },
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 4,
+              "transitions": []
+            }
+          ],
+          "grant": "2",
+          "predicted_ready": 5731248207221210,
+          "size": 2,
+          "swap_in": "3",
+          "ticks": [
+            5,
+            4
+          ],
+          "valid_buffers": true,
+          "windows": [
+            12,
+            12
+          ]
+        }
+      ]
+    },
+    {
+      "index": 37,
+      "name": "b2_n6_spread_fixed",
+      "pre_exit": true,
+      "records": [
+        {
+          "ages_ns": [
+            104681337,
+            21348003
+          ],
+          "cue": null,
+          "cue_type": null,
+          "flags": [
+            {
+              "bilateral": true,
+              "buffer": true,
+              "contact": true,
+              "kind": "contact",
+              "masks": [
+                3,
+                3,
+                3
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": []
+            },
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": true,
+              "kind": "contact",
+              "masks": [
+                1,
+                1,
+                1
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 4,
+              "transitions": []
+            }
+          ],
+          "grant": "4",
+          "predicted_ready": 5731249581628414,
+          "size": 2,
+          "swap_in": "0",
+          "ticks": [
+            5,
+            4
+          ],
+          "valid_buffers": true,
+          "windows": [
+            17,
+            18
+          ]
+        },
+        {
+          "ages_ns": [
+            63014670,
+            21348003
+          ],
+          "cue": "B",
+          "cue_type": "contact",
+          "flags": [
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": []
+            },
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": true,
+              "kind": "contact",
+              "masks": [
+                1,
+                1,
+                1
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 4,
+              "transitions": []
+            }
+          ],
+          "grant": "5",
+          "predicted_ready": 5731249581628414,
+          "size": 2,
+          "swap_in": "0",
+          "ticks": [
+            5,
+            4
+          ],
+          "valid_buffers": true,
+          "windows": [
+            17,
+            18
+          ]
+        }
+      ]
+    },
+    {
+      "index": 40,
+      "name": "b2_n6_spread_fixed",
+      "pre_exit": true,
+      "records": [
+        {
+          "ages_ns": [
+            96610628,
+            13277295
+          ],
+          "cue": null,
+          "cue_type": null,
+          "flags": [
+            {
+              "bilateral": false,
+              "buffer": false,
+              "contact": true,
+              "kind": "contact",
+              "masks": [
+                1,
+                1,
+                1
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": []
+            },
+            {
+              "bilateral": true,
+              "buffer": true,
+              "contact": true,
+              "kind": "contact",
+              "masks": [
+                3,
+                3,
+                3
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 4,
+              "transitions": []
+            }
+          ],
+          "grant": "0",
+          "predicted_ready": 5731249906891039,
+          "size": 2,
+          "swap_in": "2",
+          "ticks": [
+            5,
+            4
+          ],
+          "valid_buffers": false,
+          "windows": [
+            19,
+            19
+          ]
+        },
+        {
+          "ages_ns": [
+            54943962,
+            13277295
+          ],
+          "cue": "B",
+          "cue_type": "contact",
+          "flags": [
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                1
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 4,
+              "transitions": []
+            },
+            {
+              "bilateral": true,
+              "buffer": true,
+              "contact": true,
+              "kind": "contact",
+              "masks": [
+                3,
+                3,
+                3
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 4,
+              "transitions": []
+            }
+          ],
+          "grant": "1",
+          "predicted_ready": 5731249906891039,
+          "size": 2,
+          "swap_in": "2",
+          "ticks": [
+            4,
+            4
+          ],
+          "valid_buffers": true,
+          "windows": [
+            19,
+            19
+          ]
+        }
+      ]
+    },
+    {
+      "index": 42,
+      "name": "b2_n6_spread_fixed",
+      "pre_exit": true,
+      "records": [
+        {
+          "ages_ns": [
+            102373200,
+            19039867
+          ],
+          "cue": null,
+          "cue_type": null,
+          "flags": [
+            {
+              "bilateral": true,
+              "buffer": true,
+              "contact": true,
+              "kind": "contact",
+              "masks": [
+                3,
+                3,
+                3
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": []
+            },
+            {
+              "bilateral": true,
+              "buffer": true,
+              "contact": true,
+              "kind": "contact",
+              "masks": [
+                3,
+                3,
+                3
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 4,
+              "transitions": []
+            }
+          ],
+          "grant": "5",
+          "predicted_ready": 5731250120986944,
+          "size": 2,
+          "swap_in": "1",
+          "ticks": [
+            5,
+            4
+          ],
+          "valid_buffers": true,
+          "windows": [
+            19,
+            20
+          ]
+        },
+        {
+          "ages_ns": [
+            60706533,
+            19039867
+          ],
+          "cue": null,
+          "cue_type": null,
+          "flags": [
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": true,
+              "kind": "contact",
+              "masks": [
+                1,
+                1,
+                1
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": []
+            },
+            {
+              "bilateral": true,
+              "buffer": true,
+              "contact": true,
+              "kind": "contact",
+              "masks": [
+                3,
+                3,
+                3
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 4,
+              "transitions": []
+            }
+          ],
+          "grant": "0",
+          "predicted_ready": 5731250120986944,
+          "size": 2,
+          "swap_in": "1",
+          "ticks": [
+            5,
+            4
+          ],
+          "valid_buffers": true,
+          "windows": [
+            20,
+            20
+          ]
+        }
+      ]
+    },
+    {
+      "index": 47,
+      "name": "b2_n6_spread_fixed",
+      "pre_exit": true,
+      "records": [
+        {
+          "ages_ns": [
+            99489024,
+            16155691
+          ],
+          "cue": "B",
+          "cue_type": "contact",
+          "flags": [
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": []
+            },
+            {
+              "bilateral": true,
+              "buffer": true,
+              "contact": true,
+              "kind": "contact",
+              "masks": [
+                3,
+                3,
+                3
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 4,
+              "transitions": []
+            }
+          ],
+          "grant": "0",
+          "predicted_ready": 5731250659769435,
+          "size": 2,
+          "swap_in": "2",
+          "ticks": [
+            5,
+            4
+          ],
+          "valid_buffers": true,
+          "windows": [
+            22,
+            22
+          ]
+        },
+        {
+          "ages_ns": [
+            57822358,
+            16155691
+          ],
+          "cue": null,
+          "cue_type": null,
+          "flags": [
+            {
+              "bilateral": true,
+              "buffer": true,
+              "contact": true,
+              "kind": "contact",
+              "masks": [
+                3,
+                3,
+                3
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": []
+            },
+            {
+              "bilateral": true,
+              "buffer": true,
+              "contact": true,
+              "kind": "contact",
+              "masks": [
+                3,
+                3,
+                3
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 4,
+              "transitions": []
+            }
+          ],
+          "grant": "1",
+          "predicted_ready": 5731250659769435,
+          "size": 2,
+          "swap_in": "2",
+          "ticks": [
+            5,
+            4
+          ],
+          "valid_buffers": true,
+          "windows": [
+            22,
+            22
+          ]
+        }
+      ]
+    },
+    {
+      "index": 49,
+      "name": "b2_n6_spread_fixed",
+      "pre_exit": true,
+      "records": [
+        {
+          "ages_ns": [
+            102489304,
+            19155971
+          ],
+          "cue": null,
+          "cue_type": null,
+          "flags": [
+            {
+              "bilateral": true,
+              "buffer": true,
+              "contact": true,
+              "kind": "contact",
+              "masks": [
+                3,
+                3,
+                3
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": []
+            },
+            {
+              "bilateral": true,
+              "buffer": true,
+              "contact": true,
+              "kind": "contact",
+              "masks": [
+                3,
+                3,
+                3
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 4,
+              "transitions": []
+            }
+          ],
+          "grant": "5",
+          "predicted_ready": 5731250871103048,
+          "size": 2,
+          "swap_in": "1",
+          "ticks": [
+            5,
+            4
+          ],
+          "valid_buffers": true,
+          "windows": [
+            22,
+            23
+          ]
+        },
+        {
+          "ages_ns": [
+            60822637,
+            19155971
+          ],
+          "cue": "B",
+          "cue_type": "contact",
+          "flags": [
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": []
+            },
+            {
+              "bilateral": true,
+              "buffer": true,
+              "contact": true,
+              "kind": "contact",
+              "masks": [
+                3,
+                3,
+                3
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 4,
+              "transitions": []
+            }
+          ],
+          "grant": "0",
+          "predicted_ready": 5731250871103048,
+          "size": 2,
+          "swap_in": "1",
+          "ticks": [
+            5,
+            4
+          ],
+          "valid_buffers": true,
+          "windows": [
+            23,
+            23
+          ]
+        }
+      ]
+    },
+    {
+      "index": 54,
+      "name": "b2_n6_spread_fixed",
+      "pre_exit": true,
+      "records": [
+        {
+          "ages_ns": [
+            98165369,
+            14832035
+          ],
+          "cue": null,
+          "cue_type": null,
+          "flags": [
+            {
+              "bilateral": true,
+              "buffer": true,
+              "contact": true,
+              "kind": "contact",
+              "masks": [
+                3,
+                3,
+                3
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": []
+            },
+            {
+              "bilateral": true,
+              "buffer": false,
+              "contact": true,
+              "kind": "contact",
+              "masks": [
+                3,
+                3,
+                3
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 4,
+              "transitions": []
+            }
+          ],
+          "grant": "1",
+          "predicted_ready": 5731251450112446,
+          "size": 2,
+          "swap_in": "3",
+          "ticks": [
+            5,
+            4
+          ],
+          "valid_buffers": false,
+          "windows": [
+            25,
+            25
+          ]
+        },
+        {
+          "ages_ns": [
+            56498702,
+            14832035
+          ],
+          "cue": null,
+          "cue_type": null,
+          "flags": [
+            {
+              "bilateral": true,
+              "buffer": true,
+              "contact": true,
+              "kind": "contact",
+              "masks": [
+                3,
+                3,
+                3
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": []
+            },
+            {
+              "bilateral": true,
+              "buffer": false,
+              "contact": true,
+              "kind": "contact",
+              "masks": [
+                3,
+                3,
+                3
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 4,
+              "transitions": []
+            }
+          ],
+          "grant": "2",
+          "predicted_ready": 5731251450112446,
+          "size": 2,
+          "swap_in": "3",
+          "ticks": [
+            5,
+            4
+          ],
+          "valid_buffers": false,
+          "windows": [
+            25,
+            25
+          ]
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "name": "b0_n6_groups_fixed",
+      "pre_exit": true,
+      "records": [
+        {
+          "ages_ns": [
+            98833674,
+            98833674
+          ],
+          "cue": null,
+          "cue_type": null,
+          "flags": [
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": []
+            },
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": []
+            }
+          ],
+          "grant": "4",
+          "predicted_ready": 5731154660203956,
+          "size": 2,
+          "swap_in": "3",
+          "ticks": [
+            5,
+            5
+          ],
+          "valid_buffers": true,
+          "windows": [
+            1,
+            1
+          ]
+        },
+        {
+          "ages_ns": [
+            98833674,
+            98833674
+          ],
+          "cue": null,
+          "cue_type": null,
+          "flags": [
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": []
+            },
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": []
+            }
+          ],
+          "grant": "5",
+          "predicted_ready": 5731154660203956,
+          "size": 2,
+          "swap_in": "3",
+          "ticks": [
+            5,
+            5
+          ],
+          "valid_buffers": true,
+          "windows": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "name": "b0_n6_groups_fixed",
+      "pre_exit": true,
+      "records": [
+        {
+          "ages_ns": [
+            101208839,
+            101208839
+          ],
+          "cue": null,
+          "cue_type": null,
+          "flags": [
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": []
+            },
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": []
+            }
+          ],
+          "grant": "3",
+          "predicted_ready": 5731155412579121,
+          "size": 2,
+          "swap_in": "4",
+          "ticks": [
+            5,
+            5
+          ],
+          "valid_buffers": true,
+          "windows": [
+            4,
+            4
+          ]
+        },
+        {
+          "ages_ns": [
+            101208839,
+            101208839
+          ],
+          "cue": null,
+          "cue_type": null,
+          "flags": [
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": []
+            },
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": []
+            }
+          ],
+          "grant": "5",
+          "predicted_ready": 5731155412579121,
+          "size": 2,
+          "swap_in": "4",
+          "ticks": [
+            5,
+            5
+          ],
+          "valid_buffers": true,
+          "windows": [
+            4,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "name": "b0_n6_groups_fixed",
+      "pre_exit": true,
+      "records": [
+        {
+          "ages_ns": [
+            97672304,
+            97672304
+          ],
+          "cue": null,
+          "cue_type": null,
+          "flags": [
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": []
+            },
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": []
+            }
+          ],
+          "grant": "5",
+          "predicted_ready": 5731156659042586,
+          "size": 2,
+          "swap_in": "3",
+          "ticks": [
+            5,
+            5
+          ],
+          "valid_buffers": true,
+          "windows": [
+            9,
+            9
+          ]
+        },
+        {
+          "ages_ns": [
+            97672304,
+            97672304
+          ],
+          "cue": null,
+          "cue_type": null,
+          "flags": [
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": [
+                {
+                  "kind": "close",
+                  "offset": 4
+                }
+              ]
+            },
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": []
+            }
+          ],
+          "grant": "4",
+          "predicted_ready": 5731156659042586,
+          "size": 2,
+          "swap_in": "3",
+          "ticks": [
+            5,
+            5
+          ],
+          "valid_buffers": true,
+          "windows": [
+            9,
+            9
+          ]
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "name": "b0_n6_groups_fixed",
+      "pre_exit": true,
+      "records": [
+        {
+          "ages_ns": [
+            99987436,
+            99987436
+          ],
+          "cue": null,
+          "cue_type": null,
+          "flags": [
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": []
+            },
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": []
+            }
+          ],
+          "grant": "3",
+          "predicted_ready": 5731157411357718,
+          "size": 2,
+          "swap_in": "5",
+          "ticks": [
+            5,
+            5
+          ],
+          "valid_buffers": true,
+          "windows": [
+            12,
+            12
+          ]
+        },
+        {
+          "ages_ns": [
+            99987436,
+            99987436
+          ],
+          "cue": null,
+          "cue_type": null,
+          "flags": [
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": []
+            },
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": []
+            }
+          ],
+          "grant": "4",
+          "predicted_ready": 5731157411357718,
+          "size": 2,
+          "swap_in": "5",
+          "ticks": [
+            5,
+            5
+          ],
+          "valid_buffers": true,
+          "windows": [
+            12,
+            12
+          ]
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "name": "b0_n6_groups_fixed",
+      "pre_exit": true,
+      "records": [
+        {
+          "ages_ns": [
+            100547027,
+            100547027
+          ],
+          "cue": null,
+          "cue_type": null,
+          "flags": [
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": []
+            },
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": []
+            }
+          ],
+          "grant": "5",
+          "predicted_ready": 5731158161917309,
+          "size": 2,
+          "swap_in": "4",
+          "ticks": [
+            5,
+            5
+          ],
+          "valid_buffers": true,
+          "windows": [
+            15,
+            15
+          ]
+        },
+        {
+          "ages_ns": [
+            100547027,
+            100547027
+          ],
+          "cue": null,
+          "cue_type": null,
+          "flags": [
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": [
+                {
+                  "kind": "open",
+                  "offset": 0
+                },
+                {
+                  "kind": "close",
+                  "offset": 1
+                }
+              ]
+            },
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": []
+            }
+          ],
+          "grant": "3",
+          "predicted_ready": 5731158161917309,
+          "size": 2,
+          "swap_in": "4",
+          "ticks": [
+            5,
+            5
+          ],
+          "valid_buffers": true,
+          "windows": [
+            15,
+            15
+          ]
+        }
+      ]
+    },
+    {
+      "index": 45,
+      "name": "b0_n6_groups_fixed",
+      "pre_exit": true,
+      "records": [
+        {
+          "ages_ns": [
+            96312632,
+            96312632
+          ],
+          "cue": "B",
+          "cue_type": "contact",
+          "flags": [
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": []
+            },
+            {
+              "bilateral": true,
+              "buffer": true,
+              "contact": true,
+              "kind": "contact",
+              "masks": [
+                3,
+                3,
+                3
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": []
+            }
+          ],
+          "grant": "5",
+          "predicted_ready": 5731160157682914,
+          "size": 2,
+          "swap_in": "3",
+          "ticks": [
+            5,
+            5
+          ],
+          "valid_buffers": true,
+          "windows": [
+            23,
+            23
+          ]
+        },
+        {
+          "ages_ns": [
+            96312632,
+            96312632
+          ],
+          "cue": "B",
+          "cue_type": "contact",
+          "flags": [
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": [
+                {
+                  "kind": "open",
+                  "offset": 1
+                }
+              ]
+            },
+            {
+              "bilateral": true,
+              "buffer": true,
+              "contact": true,
+              "kind": "contact",
+              "masks": [
+                3,
+                3,
+                3
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": []
+            }
+          ],
+          "grant": "4",
+          "predicted_ready": 5731160157682914,
+          "size": 2,
+          "swap_in": "3",
+          "ticks": [
+            5,
+            5
+          ],
+          "valid_buffers": true,
+          "windows": [
+            23,
+            23
+          ]
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "name": "b1_n6_groups_fixed",
+      "pre_exit": true,
+      "records": [
+        {
+          "ages_ns": [
+            103806293,
+            103806293
+          ],
+          "cue": "B",
+          "cue_type": "contact",
+          "flags": [
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": []
+            },
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": true,
+              "kind": "contact",
+              "masks": [
+                2,
+                3,
+                3
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": []
+            }
+          ],
+          "grant": "4",
+          "predicted_ready": 5731212974106656,
+          "size": 2,
+          "swap_in": "5",
+          "ticks": [
+            5,
+            5
+          ],
+          "valid_buffers": true,
+          "windows": [
+            14,
+            14
+          ]
+        },
+        {
+          "ages_ns": [
+            103806293,
+            103806293
+          ],
+          "cue": null,
+          "cue_type": null,
+          "flags": [
+            {
+              "bilateral": true,
+              "buffer": true,
+              "contact": true,
+              "kind": "contact",
+              "masks": [
+                3,
+                3,
+                3
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": []
+            },
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": true,
+              "kind": "contact",
+              "masks": [
+                2,
+                3,
+                3
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": []
+            }
+          ],
+          "grant": "3",
+          "predicted_ready": 5731212974106656,
+          "size": 2,
+          "swap_in": "5",
+          "ticks": [
+            5,
+            5
+          ],
+          "valid_buffers": true,
+          "windows": [
+            14,
+            14
+          ]
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "name": "b1_n6_groups_fixed",
+      "pre_exit": true,
+      "records": [
+        {
+          "ages_ns": [
+            99656423,
+            99656423
+          ],
+          "cue": null,
+          "cue_type": null,
+          "flags": [
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                1,
+                3,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": []
+            },
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": []
+            }
+          ],
+          "grant": "5",
+          "predicted_ready": 5731213469956786,
+          "size": 2,
+          "swap_in": "4",
+          "ticks": [
+            5,
+            5
+          ],
+          "valid_buffers": true,
+          "windows": [
+            16,
+            16
+          ]
+        },
+        {
+          "ages_ns": [
+            99656423,
+            99656423
+          ],
+          "cue": "A",
+          "cue_type": "contact",
+          "flags": [
+            {
+              "bilateral": true,
+              "buffer": true,
+              "contact": true,
+              "kind": "contact",
+              "masks": [
+                3,
+                3,
+                3
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": []
+            },
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": []
+            }
+          ],
+          "grant": "3",
+          "predicted_ready": 5731213469956786,
+          "size": 2,
+          "swap_in": "4",
+          "ticks": [
+            5,
+            5
+          ],
+          "valid_buffers": true,
+          "windows": [
+            16,
+            16
+          ]
+        }
+      ]
+    },
+    {
+      "index": 35,
+      "name": "b1_n6_groups_fixed",
+      "pre_exit": true,
+      "records": [
+        {
+          "ages_ns": [
+            101768357,
+            101768357
+          ],
+          "cue": "A",
+          "cue_type": "contact",
+          "flags": [
+            {
+              "bilateral": true,
+              "buffer": true,
+              "contact": true,
+              "kind": "contact",
+              "masks": [
+                3,
+                3,
+                3
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": []
+            },
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": []
+            }
+          ],
+          "grant": "3",
+          "predicted_ready": 5731213972068720,
+          "size": 2,
+          "swap_in": "4",
+          "ticks": [
+            5,
+            5
+          ],
+          "valid_buffers": true,
+          "windows": [
+            18,
+            18
+          ]
+        },
+        {
+          "ages_ns": [
+            101768357,
+            101768357
+          ],
+          "cue": "A",
+          "cue_type": "contact",
+          "flags": [
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": true,
+              "kind": "contact",
+              "masks": [
+                1,
+                1,
+                1
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": []
+            },
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": false,
+              "kind": null,
+              "masks": [
+                0,
+                0,
+                0
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": []
+            }
+          ],
+          "grant": "5",
+          "predicted_ready": 5731213972068720,
+          "size": 2,
+          "swap_in": "4",
+          "ticks": [
+            5,
+            5
+          ],
+          "valid_buffers": true,
+          "windows": [
+            18,
+            18
+          ]
+        }
+      ]
+    },
+    {
+      "index": 45,
+      "name": "b1_n6_groups_fixed",
+      "pre_exit": true,
+      "records": [
+        {
+          "ages_ns": [
+            105911651,
+            105911651
+          ],
+          "cue": null,
+          "cue_type": null,
+          "flags": [
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": true,
+              "kind": "contact",
+              "masks": [
+                2,
+                2,
+                2
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": []
+            },
+            {
+              "bilateral": true,
+              "buffer": true,
+              "contact": true,
+              "kind": "contact",
+              "masks": [
+                3,
+                3,
+                3
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": []
+            }
+          ],
+          "grant": "4",
+          "predicted_ready": 5731215193237759,
+          "size": 1,
+          "swap_in": "3",
+          "ticks": [
+            5,
+            5
+          ],
+          "valid_buffers": true,
+          "windows": [
+            23,
+            23
+          ]
+        },
+        {
+          "ages_ns": [
+            105911651,
+            105911651
+          ],
+          "cue": null,
+          "cue_type": null,
+          "flags": [
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": true,
+              "kind": "contact",
+              "masks": [
+                2,
+                2,
+                2
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": []
+            },
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": true,
+              "kind": "contact",
+              "masks": [
+                1,
+                1,
+                1
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": []
+            }
+          ],
+          "grant": "4",
+          "predicted_ready": 5731215193237759,
+          "size": 1,
+          "swap_in": "5",
+          "ticks": [
+            5,
+            5
+          ],
+          "valid_buffers": true,
+          "windows": [
+            23,
+            23
+          ]
+        }
+      ]
+    },
+    {
+      "index": 49,
+      "name": "b1_n6_groups_fixed",
+      "pre_exit": false,
+      "records": [
+        {
+          "ages_ns": [
+            105720919,
+            105720919
+          ],
+          "cue": null,
+          "cue_type": null,
+          "flags": [
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": true,
+              "kind": "contact",
+              "masks": [
+                1,
+                1,
+                1
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": []
+            },
+            {
+              "bilateral": false,
+              "buffer": true,
+              "contact": true,
+              "kind": "contact",
+              "masks": [
+                2,
+                2,
+                2
+              ],
+              "reachable": [],
+              "stale_steps": 0,
+              "tick": 5,
+              "transitions": []
+            }
+          ],
+          "grant": "5",
+          "predicted_ready": 5731215693047027,
+          "size": 1,
+          "swap_in": "4",
+          "ticks": [
+            5,
+            5
+          ],
+          "valid_buffers": true,
+          "windows": [
+            25,
+            25
+          ]
+        }
+      ]
+    }
+  ],
+  "pilot": [
+    {
+      "ages_ns": [
+        54818245,
+        4818245
+      ],
+      "block": 1,
+      "cue": "A",
+      "cue_type": "contact",
+      "flags": [
+        {
+          "bilateral": true,
+          "buffer": true,
+          "contact": true,
+          "kind": "contact",
+          "masks": [
+            3,
+            3,
+            3
+          ],
+          "reachable": [],
+          "stale_steps": 0,
+          "tick": 4,
+          "transitions": []
+        },
+        {
+          "bilateral": false,
+          "buffer": true,
+          "contact": false,
+          "kind": null,
+          "masks": [
+            0,
+            0,
+            0
+          ],
+          "reachable": [],
+          "stale_steps": 0,
+          "tick": 3,
+          "transitions": []
+        }
+      ],
+      "grant": "1",
+      "index": 21,
+      "name": "b1_n5_spread_calendar",
+      "predicted_ready": 5731191192101529,
+      "same_pair_size_cue": {
+        "0": true,
+        "1": false
+      },
+      "sha256": "a6f880b173c763d4bc2ce28a47bb13cd08d303d84963b700e6d2416419d324c7",
+      "size": 2,
+      "swap_in": "2",
+      "ticks": [
+        4,
+        3
+      ],
+      "valid_buffers": true,
+      "windows": [
+        10,
+        10
+      ]
+    },
+    {
+      "ages_ns": [
+        92971893,
+        42971893
+      ],
+      "block": 0,
+      "cue": "A",
+      "cue_type": "contact",
+      "flags": [
+        {
+          "bilateral": true,
+          "buffer": true,
+          "contact": true,
+          "kind": "contact",
+          "masks": [
+            3,
+            3,
+            3
+          ],
+          "reachable": [],
+          "stale_steps": 0,
+          "tick": 5,
+          "transitions": []
+        },
+        {
+          "bilateral": false,
+          "buffer": true,
+          "contact": false,
+          "kind": null,
+          "masks": [
+            0,
+            0,
+            1
+          ],
+          "reachable": [],
+          "stale_steps": 0,
+          "tick": 4,
+          "transitions": []
+        }
+      ],
+      "grant": "0",
+      "index": 31,
+      "name": "b0_n5_groups_fixed",
+      "predicted_ready": 5731129319035125,
+      "same_pair_size_cue": {
+        "0": true,
+        "1": true
+      },
+      "sha256": "67cf34823839063078ad291b48042fe9e73be53749571d4883bcd94bdd6db8b6",
+      "size": 3,
+      "swap_in": "3",
+      "ticks": [
+        5,
+        4
+      ],
+      "valid_buffers": true,
+      "windows": [
+        16,
+        16
+      ]
+    },
+    {
+      "ages_ns": [
+        61918750,
+        20252083
+      ],
+      "block": 0,
+      "cue": "A",
+      "cue_type": "contact",
+      "flags": [
+        {
+          "bilateral": false,
+          "buffer": true,
+          "contact": true,
+          "kind": "contact",
+          "masks": [
+            2,
+            2,
+            2
+          ],
+          "reachable": [],
+          "stale_steps": 0,
+          "tick": 5,
+          "transitions": []
+        },
+        {
+          "bilateral": false,
+          "buffer": true,
+          "contact": false,
+          "kind": null,
+          "masks": [
+            0,
+            0,
+            0
+          ],
+          "reachable": [],
+          "stale_steps": 0,
+          "tick": 4,
+          "transitions": []
+        }
+      ],
+      "grant": "4",
+      "index": 21,
+      "name": "b0_n6_spread_fixed",
+      "predicted_ready": 5731144248875074,
+      "same_pair_size_cue": {
+        "0": true,
+        "1": true
+      },
+      "sha256": "80403a4fe7bdac1126f6fa78e11cbbcd7c019fad7210ed8fc1e36bb7d82c1007",
+      "size": 2,
+      "swap_in": "5",
+      "ticks": [
+        5,
+        4
+      ],
+      "valid_buffers": true,
+      "windows": [
+        10,
+        10
+      ]
+    },
+    {
+      "ages_ns": [
+        55825387,
+        14158720
+      ],
+      "block": 1,
+      "cue": "B",
+      "cue_type": "contact",
+      "flags": [
+        {
+          "bilateral": false,
+          "buffer": true,
+          "contact": false,
+          "kind": null,
+          "masks": [
+            0,
+            0,
+            0
+          ],
+          "reachable": [],
+          "stale_steps": 0,
+          "tick": 5,
+          "transitions": []
+        },
+        {
+          "bilateral": true,
+          "buffer": true,
+          "contact": true,
+          "kind": "contact",
+          "masks": [
+            3,
+            3,
+            3
+          ],
+          "reachable": [],
+          "stale_steps": 0,
+          "tick": 4,
+          "transitions": []
+        }
+      ],
+      "grant": "2",
+      "index": 21,
+      "name": "b1_n6_spread_fixed",
+      "predicted_ready": 5731199346249295,
+      "same_pair_size_cue": {
+        "0": false,
+        "1": true
+      },
+      "sha256": "b8b4f1d054a33febf353e23bf1359f0622d96cfe665d37aba8830a1d13d33d6b",
+      "size": 2,
+      "swap_in": "3",
+      "ticks": [
+        5,
+        4
+      ],
+      "valid_buffers": true,
+      "windows": [
+        10,
+        10
+      ]
+    },
+    {
+      "ages_ns": [
+        63607466,
+        21940799
+      ],
+      "block": 2,
+      "cue": "A",
+      "cue_type": "contact",
+      "flags": [
+        {
+          "bilateral": false,
+          "buffer": true,
+          "contact": true,
+          "kind": "contact",
+          "masks": [
+            2,
+            2,
+            3
+          ],
+          "reachable": [],
+          "stale_steps": 0,
+          "tick": 5,
+          "transitions": []
+        },
+        {
+          "bilateral": false,
+          "buffer": true,
+          "contact": false,
+          "kind": null,
+          "masks": [
+            0,
+            0,
+            0
+          ],
+          "reachable": [],
+          "stale_steps": 0,
+          "tick": 4,
+          "transitions": []
+        }
+      ],
+      "grant": "2",
+      "index": 25,
+      "name": "b2_n6_spread_fixed",
+      "predicted_ready": 5731248207221210,
+      "same_pair_size_cue": {
+        "0": true,
+        "1": false
+      },
+      "sha256": "fea671f6c6ecc4f2caa8ec2c9aff5bdbe70cb26af2ea77bf1271818411b273f5",
+      "size": 2,
+      "swap_in": "3",
+      "ticks": [
+        5,
+        4
+      ],
+      "valid_buffers": true,
+      "windows": [
+        12,
+        12
+      ]
+    },
+    {
+      "ages_ns": [
+        96312632,
+        96312632
+      ],
+      "block": 0,
+      "cue": "B",
+      "cue_type": "contact",
+      "flags": [
+        {
+          "bilateral": false,
+          "buffer": true,
+          "contact": false,
+          "kind": null,
+          "masks": [
+            0,
+            0,
+            0
+          ],
+          "reachable": [],
+          "stale_steps": 0,
+          "tick": 5,
+          "transitions": []
+        },
+        {
+          "bilateral": true,
+          "buffer": true,
+          "contact": true,
+          "kind": "contact",
+          "masks": [
+            3,
+            3,
+            3
+          ],
+          "reachable": [],
+          "stale_steps": 0,
+          "tick": 5,
+          "transitions": []
+        }
+      ],
+      "grant": "5",
+      "index": 45,
+      "name": "b0_n6_groups_fixed",
+      "predicted_ready": 5731160157682914,
+      "same_pair_size_cue": {
+        "0": false,
+        "1": true
+      },
+      "sha256": "b279fdebd924251e5b4c7d8e7ebfc16e7187595ae20dd97b2807b262095285ce",
+      "size": 2,
+      "swap_in": "3",
+      "ticks": [
+        5,
+        5
+      ],
+      "valid_buffers": true,
+      "windows": [
+        23,
+        23
+      ]
+    },
+    {
+      "ages_ns": [
+        103806293,
+        103806293
+      ],
+      "block": 1,
+      "cue": "B",
+      "cue_type": "contact",
+      "flags": [
+        {
+          "bilateral": false,
+          "buffer": true,
+          "contact": false,
+          "kind": null,
+          "masks": [
+            0,
+            0,
+            0
+          ],
+          "reachable": [],
+          "stale_steps": 0,
+          "tick": 5,
+          "transitions": []
+        },
+        {
+          "bilateral": false,
+          "buffer": true,
+          "contact": true,
+          "kind": "contact",
+          "masks": [
+            2,
+            3,
+            3
+          ],
+          "reachable": [],
+          "stale_steps": 0,
+          "tick": 5,
+          "transitions": []
+        }
+      ],
+      "grant": "4",
+      "index": 27,
+      "name": "b1_n6_groups_fixed",
+      "predicted_ready": 5731212974106656,
+      "same_pair_size_cue": {
+        "0": true,
+        "1": true
+      },
+      "sha256": "a4605b75c98641e26d460592de2bfacd39a2368f7db6780b471f53b0814fa2a5",
+      "size": 2,
+      "swap_in": "5",
+      "ticks": [
+        5,
+        5
+      ],
+      "valid_buffers": true,
+      "windows": [
+        14,
+        14
+      ]
+    }
+  ],
+  "post_exit": {
+    "both_cued_pairs": 5,
+    "buffered_bilateral_pairs": 4,
+    "buffered_contact_pairs": 5,
+    "buffered_pairs": 5,
+    "buffered_reachable_pairs": 0,
+    "buffered_transition_pairs": 0,
+    "decisions": 261,
+    "decisions_with_buffers": 4,
+    "decisions_with_swaps": 6,
+    "eligible_decisions": 0,
+    "multiple_pending": 111,
+    "neither_cued_pairs": 0,
+    "no_buffer_pairs": 3,
+    "raw_contact_pairs": 8,
+    "raw_pairs": 8,
+    "redirect_decisions": 0
+  },
+  "pre_exit": {
+    "both_cued_pairs": 15,
+    "buffered_bilateral_pairs": 30,
+    "buffered_contact_pairs": 37,
+    "buffered_pairs": 69,
+    "buffered_reachable_pairs": 0,
+    "buffered_transition_pairs": 6,
+    "cue_A_pairs": 10,
+    "cue_B_pairs": 12,
+    "decisions": 953,
+    "decisions_with_buffers": 40,
+    "decisions_with_swaps": 46,
+    "eligible_decisions": 18,
+    "equal_tick_single_cue": 10,
+    "multiple_pending": 817,
+    "neither_cued_pairs": 32,
+    "no_buffer_pairs": 24,
+    "raw_contact_pairs": 46,
+    "raw_pairs": 93,
+    "redirect_decisions": 11,
+    "single_cue_contact": 22,
+    "single_cue_pairs": 22
+  },
+  "scope": "Exposure includes every issued request. The primary swap census ends at first client exit. Counts of pairs are dependent options at a decision. Alternate budgets only replan snapshots.",
+  "trial_summary": [
+    {
+      "block": 0,
+      "clients": 4,
+      "counts": {
+        "decisions": 24,
+        "multiple_pending": 23
+      },
+      "exposure": {
+        "bilateral": 45,
+        "bilateral_loss": 0,
+        "bilateral_loss_after_loss": 0,
+        "closing": 3,
+        "closing_loss": 0,
+        "closing_loss_after_loss": 0,
+        "issued": 116,
+        "loss": 1,
+        "no_buffer": 1,
+        "opening": 1,
+        "opening_loss": 0,
+        "opening_loss_after_loss": 0,
+        "stale_capture": 0,
+        "sustained": 54,
+        "sustained_loss": 0,
+        "sustained_loss_after_loss": 0,
+        "transition": 4,
+        "transition_loss": 0,
+        "transition_loss_after_loss": 0
+      },
+      "mode": "fixed",
+      "name": "b0_n4_sync_fixed",
+      "phase": "sync",
+      "selected": null
+    },
+    {
+      "block": 0,
+      "clients": 4,
+      "counts": {
+        "decisions": 60,
+        "multiple_pending": 34
+      },
+      "exposure": {
+        "bilateral": 33,
+        "bilateral_loss": 0,
+        "bilateral_loss_after_loss": 0,
+        "closing": 3,
+        "closing_loss": 0,
+        "closing_loss_after_loss": 0,
+        "issued": 102,
+        "loss": 0,
+        "no_buffer": 0,
+        "opening": 2,
+        "opening_loss": 0,
+        "opening_loss_after_loss": 0,
+        "stale_capture": 0,
+        "sustained": 45,
+        "sustained_loss": 0,
+        "sustained_loss_after_loss": 0,
+        "transition": 5,
+        "transition_loss": 0,
+        "transition_loss_after_loss": 0
+      },
+      "mode": "calendar",
+      "name": "b0_n4_spread_calendar",
+      "phase": "spread",
+      "selected": null
+    },
+    {
+      "block": 1,
+      "clients": 4,
+      "counts": {
+        "decisions": 62,
+        "multiple_pending": 30
+      },
+      "exposure": {
+        "bilateral": 37,
+        "bilateral_loss": 0,
+        "bilateral_loss_after_loss": 0,
+        "closing": 3,
+        "closing_loss": 0,
+        "closing_loss_after_loss": 0,
+        "issued": 99,
+        "loss": 0,
+        "no_buffer": 0,
+        "stale_capture": 0,
+        "sustained": 46,
+        "sustained_loss": 0,
+        "sustained_loss_after_loss": 0,
+        "transition": 3,
+        "transition_loss": 0,
+        "transition_loss_after_loss": 0
+      },
+      "mode": "calendar",
+      "name": "b1_n4_spread_calendar",
+      "phase": "spread",
+      "selected": null
+    },
+    {
+      "block": 2,
+      "clients": 4,
+      "counts": {
+        "decisions": 59,
+        "multiple_pending": 30
+      },
+      "exposure": {
+        "bilateral": 38,
+        "bilateral_loss": 0,
+        "bilateral_loss_after_loss": 0,
+        "closing": 2,
+        "closing_loss": 0,
+        "closing_loss_after_loss": 0,
+        "issued": 97,
+        "loss": 0,
+        "no_buffer": 0,
+        "opening": 1,
+        "opening_loss": 0,
+        "opening_loss_after_loss": 0,
+        "stale_capture": 0,
+        "sustained": 47,
+        "sustained_loss": 0,
+        "sustained_loss_after_loss": 0,
+        "transition": 3,
+        "transition_loss": 0,
+        "transition_loss_after_loss": 0
+      },
+      "mode": "calendar",
+      "name": "b2_n4_spread_calendar",
+      "phase": "spread",
+      "selected": null
+    },
+    {
+      "block": 0,
+      "clients": 4,
+      "counts": {
+        "decisions": 39,
+        "multiple_pending": 23
+      },
+      "exposure": {
+        "bilateral": 46,
+        "bilateral_loss": 0,
+        "bilateral_loss_after_loss": 0,
+        "closing": 3,
+        "closing_loss": 0,
+        "closing_loss_after_loss": 0,
+        "issued": 114,
+        "loss": 2,
+        "no_buffer": 2,
+        "opening": 3,
+        "opening_loss": 0,
+        "opening_loss_after_loss": 0,
+        "stale_capture": 0,
+        "sustained": 54,
+        "sustained_loss": 0,
+        "sustained_loss_after_loss": 0,
+        "transition": 5,
+        "transition_loss": 0,
+        "transition_loss_after_loss": 0
+      },
+      "mode": "calendar",
+      "name": "b0_n4_groups_calendar",
+      "phase": "groups",
+      "selected": null
+    },
+    {
+      "block": 1,
+      "clients": 4,
+      "counts": {
+        "decisions": 37,
+        "multiple_pending": 23
+      },
+      "exposure": {
+        "bilateral": 41,
+        "bilateral_loss": 0,
+        "bilateral_loss_after_loss": 0,
+        "closing": 2,
+        "closing_loss": 0,
+        "closing_loss_after_loss": 0,
+        "issued": 98,
+        "loss": 1,
+        "no_buffer": 1,
+        "opening": 1,
+        "opening_loss": 0,
+        "opening_loss_after_loss": 0,
+        "stale_capture": 0,
+        "sustained": 45,
+        "sustained_loss": 0,
+        "sustained_loss_after_loss": 0,
+        "transition": 3,
+        "transition_loss": 0,
+        "transition_loss_after_loss": 0
+      },
+      "mode": "calendar",
+      "name": "b1_n4_groups_calendar",
+      "phase": "groups",
+      "selected": null
+    },
+    {
+      "block": 2,
+      "clients": 4,
+      "counts": {
+        "decisions": 35,
+        "multiple_pending": 22
+      },
+      "exposure": {
+        "bilateral": 38,
+        "bilateral_loss": 0,
+        "bilateral_loss_after_loss": 0,
+        "closing": 2,
+        "closing_loss": 0,
+        "closing_loss_after_loss": 0,
+        "issued": 97,
+        "loss": 0,
+        "no_buffer": 0,
+        "opening": 2,
+        "opening_loss": 0,
+        "opening_loss_after_loss": 0,
+        "stale_capture": 0,
+        "sustained": 47,
+        "sustained_loss": 0,
+        "sustained_loss_after_loss": 0,
+        "transition": 4,
+        "transition_loss": 0,
+        "transition_loss_after_loss": 0
+      },
+      "mode": "calendar",
+      "name": "b2_n4_groups_calendar",
+      "phase": "groups",
+      "selected": null
+    },
+    {
+      "block": 1,
+      "clients": 5,
+      "counts": {
+        "decisions": 23,
+        "multiple_pending": 23
+      },
+      "exposure": {
+        "bilateral": 46,
+        "bilateral_loss": 0,
+        "bilateral_loss_after_loss": 0,
+        "closing": 2,
+        "closing_loss": 0,
+        "closing_loss_after_loss": 0,
+        "issued": 125,
+        "loss": 0,
+        "no_buffer": 0,
+        "stale_capture": 0,
+        "sustained": 51,
+        "sustained_loss": 0,
+        "sustained_loss_after_loss": 0,
+        "transition": 2,
+        "transition_loss": 0,
+        "transition_loss_after_loss": 0
+      },
+      "mode": "calendar",
+      "name": "b1_n5_sync_calendar",
+      "phase": "sync",
+      "selected": null
+    },
+    {
+      "block": 0,
+      "clients": 5,
+      "counts": {
+        "decisions": 56,
+        "multiple_pending": 56
+      },
+      "exposure": {
+        "bilateral": 51,
+        "bilateral_loss": 4,
+        "bilateral_loss_after_loss": 0,
+        "closing": 6,
+        "closing_loss": 1,
+        "closing_loss_after_loss": 0,
+        "issued": 137,
+        "loss": 11,
+        "no_buffer": 11,
+        "opening": 1,
+        "opening_loss": 0,
+        "opening_loss_after_loss": 0,
+        "stale_capture": 0,
+        "sustained": 65,
+        "sustained_loss": 5,
+        "sustained_loss_after_loss": 0,
+        "transition": 7,
+        "transition_loss": 1,
+        "transition_loss_after_loss": 0
+      },
+      "mode": "calendar",
+      "name": "b0_n5_spread_calendar",
+      "phase": "spread",
+      "selected": null
+    },
+    {
+      "block": 1,
+      "clients": 5,
+      "counts": {
+        "both_cued_pairs": 1,
+        "buffered_bilateral_pairs": 3,
+        "buffered_contact_pairs": 3,
+        "buffered_pairs": 4,
+        "buffered_reachable_pairs": 0,
+        "buffered_transition_pairs": 0,
+        "cue_A_pairs": 1,
+        "cue_B_pairs": 1,
+        "decisions": 53,
+        "decisions_with_buffers": 2,
+        "decisions_with_swaps": 2,
+        "eligible_decisions": 2,
+        "equal_tick_single_cue": 0,
+        "multiple_pending": 53,
+        "neither_cued_pairs": 1,
+        "raw_contact_pairs": 3,
+        "raw_pairs": 4,
+        "redirect_decisions": 1,
+        "single_cue_contact": 2,
+        "single_cue_pairs": 2
+      },
+      "exposure": {
+        "bilateral": 40,
+        "bilateral_loss": 5,
+        "bilateral_loss_after_loss": 0,
+        "closing": 2,
+        "closing_loss": 0,
+        "closing_loss_after_loss": 0,
+        "issued": 133,
+        "loss": 10,
+        "no_buffer": 10,
+        "opening": 1,
+        "opening_loss": 0,
+        "opening_loss_after_loss": 0,
+        "stale_capture": 0,
+        "sustained": 57,
+        "sustained_loss": 5,
+        "sustained_loss_after_loss": 0,
+        "transition": 3,
+        "transition_loss": 0,
+        "transition_loss_after_loss": 0
+      },
+      "mode": "calendar",
+      "name": "b1_n5_spread_calendar",
+      "phase": "spread",
+      "selected": {
+        "ages_ns": [
+          54818245,
+          4818245
+        ],
+        "block": 1,
+        "cue": "A",
+        "cue_type": "contact",
+        "flags": [
+          {
+            "bilateral": true,
+            "buffer": true,
+            "contact": true,
+            "kind": "contact",
+            "masks": [
+              3,
+              3,
+              3
+            ],
+            "reachable": [],
+            "stale_steps": 0,
+            "tick": 4,
+            "transitions": []
+          },
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "kind": null,
+            "masks": [
+              0,
+              0,
+              0
+            ],
+            "reachable": [],
+            "stale_steps": 0,
+            "tick": 3,
+            "transitions": []
+          }
+        ],
+        "grant": "1",
+        "index": 21,
+        "name": "b1_n5_spread_calendar",
+        "predicted_ready": 5731191192101529,
+        "same_pair_size_cue": {
+          "0": true,
+          "1": false
+        },
+        "sha256": "a6f880b173c763d4bc2ce28a47bb13cd08d303d84963b700e6d2416419d324c7",
+        "size": 2,
+        "swap_in": "2",
+        "ticks": [
+          4,
+          3
+        ],
+        "valid_buffers": true,
+        "windows": [
+          10,
+          10
+        ]
+      }
+    },
+    {
+      "block": 2,
+      "clients": 5,
+      "counts": {
+        "decisions": 51,
+        "multiple_pending": 51
+      },
+      "exposure": {
+        "bilateral": 45,
+        "bilateral_loss": 2,
+        "bilateral_loss_after_loss": 0,
+        "closing": 5,
+        "closing_loss": 0,
+        "closing_loss_after_loss": 0,
+        "issued": 125,
+        "loss": 9,
+        "no_buffer": 9,
+        "opening": 2,
+        "opening_loss": 0,
+        "opening_loss_after_loss": 0,
+        "stale_capture": 1,
+        "sustained": 61,
+        "sustained_loss": 4,
+        "sustained_loss_after_loss": 0,
+        "transition": 7,
+        "transition_loss": 0,
+        "transition_loss_after_loss": 0
+      },
+      "mode": "calendar",
+      "name": "b2_n5_spread_calendar",
+      "phase": "spread",
+      "selected": null
+    },
+    {
+      "block": 0,
+      "clients": 5,
+      "counts": {
+        "both_cued_pairs": 0,
+        "buffered_bilateral_pairs": 3,
+        "buffered_contact_pairs": 3,
+        "buffered_pairs": 3,
+        "buffered_reachable_pairs": 0,
+        "buffered_transition_pairs": 0,
+        "cue_A_pairs": 3,
+        "decisions": 45,
+        "decisions_with_buffers": 1,
+        "decisions_with_swaps": 1,
+        "eligible_decisions": 1,
+        "equal_tick_single_cue": 2,
+        "multiple_pending": 44,
+        "neither_cued_pairs": 0,
+        "raw_contact_pairs": 3,
+        "raw_pairs": 3,
+        "redirect_decisions": 0,
+        "single_cue_contact": 3,
+        "single_cue_pairs": 3
+      },
+      "exposure": {
+        "bilateral": 46,
+        "bilateral_loss": 0,
+        "bilateral_loss_after_loss": 0,
+        "closing": 3,
+        "closing_loss": 0,
+        "closing_loss_after_loss": 0,
+        "issued": 123,
+        "loss": 1,
+        "no_buffer": 1,
+        "opening": 1,
+        "opening_loss": 0,
+        "opening_loss_after_loss": 0,
+        "stale_capture": 0,
+        "sustained": 60,
+        "sustained_loss": 0,
+        "sustained_loss_after_loss": 0,
+        "transition": 4,
+        "transition_loss": 0,
+        "transition_loss_after_loss": 0
+      },
+      "mode": "fixed",
+      "name": "b0_n5_groups_fixed",
+      "phase": "groups",
+      "selected": {
+        "ages_ns": [
+          92971893,
+          42971893
+        ],
+        "block": 0,
+        "cue": "A",
+        "cue_type": "contact",
+        "flags": [
+          {
+            "bilateral": true,
+            "buffer": true,
+            "contact": true,
+            "kind": "contact",
+            "masks": [
+              3,
+              3,
+              3
+            ],
+            "reachable": [],
+            "stale_steps": 0,
+            "tick": 5,
+            "transitions": []
+          },
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "kind": null,
+            "masks": [
+              0,
+              0,
+              1
+            ],
+            "reachable": [],
+            "stale_steps": 0,
+            "tick": 4,
+            "transitions": []
+          }
+        ],
+        "grant": "0",
+        "index": 31,
+        "name": "b0_n5_groups_fixed",
+        "predicted_ready": 5731129319035125,
+        "same_pair_size_cue": {
+          "0": true,
+          "1": true
+        },
+        "sha256": "67cf34823839063078ad291b48042fe9e73be53749571d4883bcd94bdd6db8b6",
+        "size": 3,
+        "swap_in": "3",
+        "ticks": [
+          5,
+          4
+        ],
+        "valid_buffers": true,
+        "windows": [
+          16,
+          16
+        ]
+      }
+    },
+    {
+      "block": 1,
+      "clients": 5,
+      "counts": {
+        "decisions": 47,
+        "multiple_pending": 47
+      },
+      "exposure": {
+        "bilateral": 44,
+        "bilateral_loss": 0,
+        "bilateral_loss_after_loss": 0,
+        "closing": 2,
+        "closing_loss": 0,
+        "closing_loss_after_loss": 0,
+        "issued": 129,
+        "loss": 0,
+        "no_buffer": 0,
+        "opening": 1,
+        "opening_loss": 0,
+        "opening_loss_after_loss": 0,
+        "stale_capture": 0,
+        "sustained": 54,
+        "sustained_loss": 0,
+        "sustained_loss_after_loss": 0,
+        "transition": 3,
+        "transition_loss": 0,
+        "transition_loss_after_loss": 0
+      },
+      "mode": "fixed",
+      "name": "b1_n5_groups_fixed",
+      "phase": "groups",
+      "selected": null
+    },
+    {
+      "block": 2,
+      "clients": 5,
+      "counts": {
+        "decisions": 43,
+        "multiple_pending": 43
+      },
+      "exposure": {
+        "bilateral": 47,
+        "bilateral_loss": 0,
+        "bilateral_loss_after_loss": 0,
+        "closing": 2,
+        "closing_loss": 0,
+        "closing_loss_after_loss": 0,
+        "issued": 123,
+        "loss": 0,
+        "no_buffer": 0,
+        "opening": 2,
+        "opening_loss": 0,
+        "opening_loss_after_loss": 0,
+        "stale_capture": 0,
+        "sustained": 63,
+        "sustained_loss": 0,
+        "sustained_loss_after_loss": 0,
+        "transition": 4,
+        "transition_loss": 0,
+        "transition_loss_after_loss": 0
+      },
+      "mode": "fixed",
+      "name": "b2_n5_groups_fixed",
+      "phase": "groups",
+      "selected": null
+    },
+    {
+      "block": 2,
+      "clients": 6,
+      "counts": {
+        "decisions": 22,
+        "multiple_pending": 21
+      },
+      "exposure": {
+        "bilateral": 54,
+        "bilateral_loss": 1,
+        "bilateral_loss_after_loss": 0,
+        "closing": 4,
+        "closing_loss": 0,
+        "closing_loss_after_loss": 0,
+        "issued": 146,
+        "loss": 1,
+        "no_buffer": 1,
+        "opening": 1,
+        "opening_loss": 0,
+        "opening_loss_after_loss": 0,
+        "stale_capture": 1,
+        "sustained": 71,
+        "sustained_loss": 1,
+        "sustained_loss_after_loss": 0,
+        "transition": 5,
+        "transition_loss": 0,
+        "transition_loss_after_loss": 0
+      },
+      "mode": "calendar",
+      "name": "b2_n6_sync_calendar",
+      "phase": "sync",
+      "selected": null
+    },
+    {
+      "block": 0,
+      "clients": 6,
+      "counts": {
+        "both_cued_pairs": 3,
+        "buffered_bilateral_pairs": 5,
+        "buffered_contact_pairs": 7,
+        "buffered_pairs": 14,
+        "buffered_reachable_pairs": 0,
+        "buffered_transition_pairs": 2,
+        "cue_A_pairs": 2,
+        "cue_B_pairs": 2,
+        "decisions": 51,
+        "decisions_with_buffers": 9,
+        "decisions_with_swaps": 12,
+        "eligible_decisions": 4,
+        "equal_tick_single_cue": 1,
+        "multiple_pending": 50,
+        "neither_cued_pairs": 7,
+        "no_buffer_pairs": 10,
+        "raw_contact_pairs": 11,
+        "raw_pairs": 24,
+        "redirect_decisions": 2,
+        "single_cue_contact": 4,
+        "single_cue_pairs": 4
+      },
+      "exposure": {
+        "bilateral": 49,
+        "bilateral_loss": 9,
+        "bilateral_loss_after_loss": 3,
+        "closing": 9,
+        "closing_loss": 0,
+        "closing_loss_after_loss": 0,
+        "issued": 195,
+        "loss": 27,
+        "no_buffer": 26,
+        "opening": 5,
+        "opening_loss": 0,
+        "opening_loss_after_loss": 0,
+        "stale_capture": 0,
+        "sustained": 77,
+        "sustained_loss": 12,
+        "sustained_loss_after_loss": 3,
+        "transition": 13,
+        "transition_loss": 0,
+        "transition_loss_after_loss": 0
+      },
+      "mode": "fixed",
+      "name": "b0_n6_spread_fixed",
+      "phase": "spread",
+      "selected": {
+        "ages_ns": [
+          61918750,
+          20252083
+        ],
+        "block": 0,
+        "cue": "A",
+        "cue_type": "contact",
+        "flags": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": true,
+            "kind": "contact",
+            "masks": [
+              2,
+              2,
+              2
+            ],
+            "reachable": [],
+            "stale_steps": 0,
+            "tick": 5,
+            "transitions": []
+          },
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "kind": null,
+            "masks": [
+              0,
+              0,
+              0
+            ],
+            "reachable": [],
+            "stale_steps": 0,
+            "tick": 4,
+            "transitions": []
+          }
+        ],
+        "grant": "4",
+        "index": 21,
+        "name": "b0_n6_spread_fixed",
+        "predicted_ready": 5731144248875074,
+        "same_pair_size_cue": {
+          "0": true,
+          "1": true
+        },
+        "sha256": "80403a4fe7bdac1126f6fa78e11cbbcd7c019fad7210ed8fc1e36bb7d82c1007",
+        "size": 2,
+        "swap_in": "5",
+        "ticks": [
+          5,
+          4
+        ],
+        "valid_buffers": true,
+        "windows": [
+          10,
+          10
+        ]
+      }
+    },
+    {
+      "block": 1,
+      "clients": 6,
+      "counts": {
+        "both_cued_pairs": 3,
+        "buffered_bilateral_pairs": 5,
+        "buffered_contact_pairs": 5,
+        "buffered_pairs": 11,
+        "buffered_reachable_pairs": 0,
+        "buffered_transition_pairs": 1,
+        "cue_B_pairs": 2,
+        "decisions": 53,
+        "decisions_with_buffers": 7,
+        "decisions_with_swaps": 9,
+        "eligible_decisions": 2,
+        "equal_tick_single_cue": 0,
+        "multiple_pending": 52,
+        "neither_cued_pairs": 6,
+        "no_buffer_pairs": 7,
+        "raw_contact_pairs": 7,
+        "raw_pairs": 18,
+        "redirect_decisions": 2,
+        "single_cue_contact": 2,
+        "single_cue_pairs": 2
+      },
+      "exposure": {
+        "bilateral": 65,
+        "bilateral_loss": 7,
+        "bilateral_loss_after_loss": 0,
+        "closing": 2,
+        "closing_loss": 0,
+        "closing_loss_after_loss": 0,
+        "issued": 185,
+        "loss": 22,
+        "no_buffer": 22,
+        "stale_capture": 0,
+        "sustained": 83,
+        "sustained_loss": 9,
+        "sustained_loss_after_loss": 0,
+        "transition": 2,
+        "transition_loss": 0,
+        "transition_loss_after_loss": 0
+      },
+      "mode": "fixed",
+      "name": "b1_n6_spread_fixed",
+      "phase": "spread",
+      "selected": {
+        "ages_ns": [
+          55825387,
+          14158720
+        ],
+        "block": 1,
+        "cue": "B",
+        "cue_type": "contact",
+        "flags": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "kind": null,
+            "masks": [
+              0,
+              0,
+              0
+            ],
+            "reachable": [],
+            "stale_steps": 0,
+            "tick": 5,
+            "transitions": []
+          },
+          {
+            "bilateral": true,
+            "buffer": true,
+            "contact": true,
+            "kind": "contact",
+            "masks": [
+              3,
+              3,
+              3
+            ],
+            "reachable": [],
+            "stale_steps": 0,
+            "tick": 4,
+            "transitions": []
+          }
+        ],
+        "grant": "2",
+        "index": 21,
+        "name": "b1_n6_spread_fixed",
+        "predicted_ready": 5731199346249295,
+        "same_pair_size_cue": {
+          "0": false,
+          "1": true
+        },
+        "sha256": "b8b4f1d054a33febf353e23bf1359f0622d96cfe665d37aba8830a1d13d33d6b",
+        "size": 2,
+        "swap_in": "3",
+        "ticks": [
+          5,
+          4
+        ],
+        "valid_buffers": true,
+        "windows": [
+          10,
+          10
+        ]
+      }
+    },
+    {
+      "block": 2,
+      "clients": 6,
+      "counts": {
+        "both_cued_pairs": 5,
+        "buffered_bilateral_pairs": 8,
+        "buffered_contact_pairs": 10,
+        "buffered_pairs": 17,
+        "buffered_reachable_pairs": 0,
+        "buffered_transition_pairs": 0,
+        "cue_A_pairs": 1,
+        "cue_B_pairs": 4,
+        "decisions": 55,
+        "decisions_with_buffers": 11,
+        "decisions_with_swaps": 12,
+        "eligible_decisions": 5,
+        "equal_tick_single_cue": 1,
+        "multiple_pending": 54,
+        "neither_cued_pairs": 7,
+        "no_buffer_pairs": 7,
+        "raw_contact_pairs": 13,
+        "raw_pairs": 24,
+        "redirect_decisions": 4,
+        "single_cue_contact": 5,
+        "single_cue_pairs": 5
+      },
+      "exposure": {
+        "bilateral": 68,
+        "bilateral_loss": 8,
+        "bilateral_loss_after_loss": 1,
+        "closing": 3,
+        "closing_loss": 2,
+        "closing_loss_after_loss": 0,
+        "issued": 181,
+        "loss": 29,
+        "no_buffer": 28,
+        "opening": 3,
+        "opening_loss": 0,
+        "opening_loss_after_loss": 0,
+        "stale_capture": 0,
+        "sustained": 89,
+        "sustained_loss": 11,
+        "sustained_loss_after_loss": 1,
+        "transition": 6,
+        "transition_loss": 2,
+        "transition_loss_after_loss": 0
+      },
+      "mode": "fixed",
+      "name": "b2_n6_spread_fixed",
+      "phase": "spread",
+      "selected": {
+        "ages_ns": [
+          63607466,
+          21940799
+        ],
+        "block": 2,
+        "cue": "A",
+        "cue_type": "contact",
+        "flags": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": true,
+            "kind": "contact",
+            "masks": [
+              2,
+              2,
+              3
+            ],
+            "reachable": [],
+            "stale_steps": 0,
+            "tick": 5,
+            "transitions": []
+          },
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "kind": null,
+            "masks": [
+              0,
+              0,
+              0
+            ],
+            "reachable": [],
+            "stale_steps": 0,
+            "tick": 4,
+            "transitions": []
+          }
+        ],
+        "grant": "2",
+        "index": 25,
+        "name": "b2_n6_spread_fixed",
+        "predicted_ready": 5731248207221210,
+        "same_pair_size_cue": {
+          "0": true,
+          "1": false
+        },
+        "sha256": "fea671f6c6ecc4f2caa8ec2c9aff5bdbe70cb26af2ea77bf1271818411b273f5",
+        "size": 2,
+        "swap_in": "3",
+        "ticks": [
+          5,
+          4
+        ],
+        "valid_buffers": true,
+        "windows": [
+          12,
+          12
+        ]
+      }
+    },
+    {
+      "block": 0,
+      "clients": 6,
+      "counts": {
+        "both_cued_pairs": 0,
+        "buffered_bilateral_pairs": 2,
+        "buffered_contact_pairs": 2,
+        "buffered_pairs": 12,
+        "buffered_reachable_pairs": 0,
+        "buffered_transition_pairs": 3,
+        "cue_B_pairs": 2,
+        "decisions": 46,
+        "decisions_with_buffers": 6,
+        "decisions_with_swaps": 6,
+        "eligible_decisions": 1,
+        "equal_tick_single_cue": 2,
+        "multiple_pending": 46,
+        "neither_cued_pairs": 10,
+        "raw_contact_pairs": 2,
+        "raw_pairs": 12,
+        "redirect_decisions": 1,
+        "single_cue_contact": 2,
+        "single_cue_pairs": 2
+      },
+      "exposure": {
+        "bilateral": 47,
+        "bilateral_loss": 1,
+        "bilateral_loss_after_loss": 0,
+        "closing": 6,
+        "closing_loss": 0,
+        "closing_loss_after_loss": 0,
+        "issued": 200,
+        "loss": 6,
+        "no_buffer": 6,
+        "opening": 6,
+        "opening_loss": 0,
+        "opening_loss_after_loss": 0,
+        "stale_capture": 0,
+        "sustained": 67,
+        "sustained_loss": 1,
+        "sustained_loss_after_loss": 0,
+        "transition": 11,
+        "transition_loss": 0,
+        "transition_loss_after_loss": 0
+      },
+      "mode": "fixed",
+      "name": "b0_n6_groups_fixed",
+      "phase": "groups",
+      "selected": {
+        "ages_ns": [
+          96312632,
+          96312632
+        ],
+        "block": 0,
+        "cue": "B",
+        "cue_type": "contact",
+        "flags": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "kind": null,
+            "masks": [
+              0,
+              0,
+              0
+            ],
+            "reachable": [],
+            "stale_steps": 0,
+            "tick": 5,
+            "transitions": []
+          },
+          {
+            "bilateral": true,
+            "buffer": true,
+            "contact": true,
+            "kind": "contact",
+            "masks": [
+              3,
+              3,
+              3
+            ],
+            "reachable": [],
+            "stale_steps": 0,
+            "tick": 5,
+            "transitions": []
+          }
+        ],
+        "grant": "5",
+        "index": 45,
+        "name": "b0_n6_groups_fixed",
+        "predicted_ready": 5731160157682914,
+        "same_pair_size_cue": {
+          "0": false,
+          "1": true
+        },
+        "sha256": "b279fdebd924251e5b4c7d8e7ebfc16e7187595ae20dd97b2807b262095285ce",
+        "size": 2,
+        "swap_in": "3",
+        "ticks": [
+          5,
+          5
+        ],
+        "valid_buffers": true,
+        "windows": [
+          23,
+          23
+        ]
+      }
+    },
+    {
+      "block": 1,
+      "clients": 6,
+      "counts": {
+        "both_cued_pairs": 3,
+        "buffered_bilateral_pairs": 4,
+        "buffered_contact_pairs": 7,
+        "buffered_pairs": 8,
+        "buffered_reachable_pairs": 0,
+        "buffered_transition_pairs": 0,
+        "cue_A_pairs": 3,
+        "cue_B_pairs": 1,
+        "decisions": 46,
+        "decisions_with_buffers": 4,
+        "decisions_with_swaps": 4,
+        "eligible_decisions": 3,
+        "equal_tick_single_cue": 4,
+        "multiple_pending": 46,
+        "neither_cued_pairs": 1,
+        "raw_contact_pairs": 7,
+        "raw_pairs": 8,
+        "redirect_decisions": 1,
+        "single_cue_contact": 4,
+        "single_cue_pairs": 4
+      },
+      "exposure": {
+        "bilateral": 44,
+        "bilateral_loss": 2,
+        "bilateral_loss_after_loss": 0,
+        "closing": 2,
+        "closing_loss": 0,
+        "closing_loss_after_loss": 0,
+        "issued": 155,
+        "loss": 7,
+        "no_buffer": 6,
+        "stale_capture": 1,
+        "sustained": 67,
+        "sustained_loss": 5,
+        "sustained_loss_after_loss": 0,
+        "transition": 2,
+        "transition_loss": 0,
+        "transition_loss_after_loss": 0
+      },
+      "mode": "fixed",
+      "name": "b1_n6_groups_fixed",
+      "phase": "groups",
+      "selected": {
+        "ages_ns": [
+          103806293,
+          103806293
+        ],
+        "block": 1,
+        "cue": "B",
+        "cue_type": "contact",
+        "flags": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "kind": null,
+            "masks": [
+              0,
+              0,
+              0
+            ],
+            "reachable": [],
+            "stale_steps": 0,
+            "tick": 5,
+            "transitions": []
+          },
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": true,
+            "kind": "contact",
+            "masks": [
+              2,
+              3,
+              3
+            ],
+            "reachable": [],
+            "stale_steps": 0,
+            "tick": 5,
+            "transitions": []
+          }
+        ],
+        "grant": "4",
+        "index": 27,
+        "name": "b1_n6_groups_fixed",
+        "predicted_ready": 5731212974106656,
+        "same_pair_size_cue": {
+          "0": true,
+          "1": true
+        },
+        "sha256": "a4605b75c98641e26d460592de2bfacd39a2368f7db6780b471f53b0814fa2a5",
+        "size": 2,
+        "swap_in": "5",
+        "ticks": [
+          5,
+          5
+        ],
+        "valid_buffers": true,
+        "windows": [
+          14,
+          14
+        ]
+      }
+    },
+    {
+      "block": 2,
+      "clients": 6,
+      "counts": {
+        "decisions": 46,
+        "multiple_pending": 46
+      },
+      "exposure": {
+        "bilateral": 53,
+        "bilateral_loss": 1,
+        "bilateral_loss_after_loss": 0,
+        "closing": 4,
+        "closing_loss": 0,
+        "closing_loss_after_loss": 0,
+        "issued": 150,
+        "loss": 2,
+        "no_buffer": 2,
+        "opening": 2,
+        "opening_loss": 0,
+        "opening_loss_after_loss": 0,
+        "stale_capture": 0,
+        "sustained": 75,
+        "sustained_loss": 1,
+        "sustained_loss_after_loss": 0,
+        "transition": 6,
+        "transition_loss": 0,
+        "transition_loss_after_loss": 0
+      },
+      "mode": "fixed",
+      "name": "b2_n6_groups_fixed",
+      "phase": "groups",
+      "selected": null
+    }
+  ],
+  "trials": [
+    {
+      "cue": null,
+      "name": "b0_n4_sync_fixed"
+    },
+    {
+      "cue": null,
+      "name": "b0_n4_spread_calendar"
+    },
+    {
+      "cue": null,
+      "name": "b1_n4_spread_calendar"
+    },
+    {
+      "cue": null,
+      "name": "b2_n4_spread_calendar"
+    },
+    {
+      "cue": null,
+      "name": "b0_n4_groups_calendar"
+    },
+    {
+      "cue": null,
+      "name": "b1_n4_groups_calendar"
+    },
+    {
+      "cue": null,
+      "name": "b2_n4_groups_calendar"
+    },
+    {
+      "cue": null,
+      "name": "b1_n5_sync_calendar"
+    },
+    {
+      "cue": null,
+      "name": "b0_n5_spread_calendar"
+    },
+    {
+      "cue": "A",
+      "name": "b1_n5_spread_calendar"
+    },
+    {
+      "cue": null,
+      "name": "b2_n5_spread_calendar"
+    },
+    {
+      "cue": "A",
+      "name": "b0_n5_groups_fixed"
+    },
+    {
+      "cue": null,
+      "name": "b1_n5_groups_fixed"
+    },
+    {
+      "cue": null,
+      "name": "b2_n5_groups_fixed"
+    },
+    {
+      "cue": null,
+      "name": "b2_n6_sync_calendar"
+    },
+    {
+      "cue": "A",
+      "name": "b0_n6_spread_fixed"
+    },
+    {
+      "cue": "B",
+      "name": "b1_n6_spread_fixed"
+    },
+    {
+      "cue": "A",
+      "name": "b2_n6_spread_fixed"
+    },
+    {
+      "cue": "B",
+      "name": "b0_n6_groups_fixed"
+    },
+    {
+      "cue": "B",
+      "name": "b1_n6_groups_fixed"
+    },
+    {
+      "cue": null,
+      "name": "b2_n6_groups_fixed"
+    }
+  ],
+  "unscored": []
+}

@@ -1,0 +1,1037 @@
+{
+  "scope": "Sensitivity only. The original selection is fixed. Each block uses the other block's budget and the recorded visible queues. No alternate arrivals are simulated.",
+  "by_load": {
+    "fixed_4": {
+      "requests": 384,
+      "denied": 18,
+      "missed": 6,
+      "missed_or_denied": 24,
+      "decisions": 175,
+      "eligible": 5,
+      "pilot": 3,
+      "overruns": 34
+    },
+    "fixed_5": {
+      "requests": 480,
+      "denied": 43,
+      "missed": 8,
+      "missed_or_denied": 51,
+      "decisions": 161,
+      "eligible": 7,
+      "pilot": 3,
+      "overruns": 1
+    },
+    "fixed_6": {
+      "requests": 576,
+      "denied": 55,
+      "missed": 16,
+      "missed_or_denied": 71,
+      "decisions": 165,
+      "eligible": 6,
+      "pilot": 2,
+      "overruns": 2
+    },
+    "calendar_4": {
+      "requests": 384,
+      "denied": 1,
+      "missed": 2,
+      "missed_or_denied": 3,
+      "decisions": 149,
+      "eligible": 1,
+      "pilot": 0,
+      "overruns": 2
+    },
+    "calendar_5": {
+      "requests": 480,
+      "denied": 42,
+      "missed": 9,
+      "missed_or_denied": 51,
+      "decisions": 152,
+      "eligible": 0,
+      "pilot": 0,
+      "overruns": 0
+    },
+    "calendar_6": {
+      "requests": 576,
+      "denied": 91,
+      "missed": 13,
+      "missed_or_denied": 104,
+      "decisions": 159,
+      "eligible": 8,
+      "pilot": 0,
+      "overruns": 0
+    }
+  },
+  "by_size": {
+    "1": {
+      "n": 117,
+      "median_ns": 82791019,
+      "frozen_ns": 102662324,
+      "exceeded": 14
+    },
+    "2": {
+      "n": 352,
+      "median_ns": 116951608.0,
+      "frozen_ns": 136370933,
+      "exceeded": 42
+    },
+    "3": {
+      "n": 145,
+      "median_ns": 129086981,
+      "frozen_ns": 140669349,
+      "exceeded": 41
+    },
+    "4": {
+      "n": 146,
+      "median_ns": 156691541.0,
+      "frozen_ns": 171752815,
+      "exceeded": 39
+    },
+    "5": {
+      "n": 86,
+      "median_ns": 181203035.5,
+      "frozen_ns": 189791062,
+      "exceeded": 22
+    },
+    "6": {
+      "n": 60,
+      "median_ns": 207270145.0,
+      "frozen_ns": 209617365,
+      "exceeded": 24
+    }
+  },
+  "calendar_minus_fixed": {
+    "b0_n4_sync": 0,
+    "b0_n4_spread": -7,
+    "b0_n4_groups": -4,
+    "b0_n5_sync": -1,
+    "b0_n5_spread": 2,
+    "b0_n5_groups": 5,
+    "b0_n6_sync": -3,
+    "b0_n6_spread": 4,
+    "b0_n6_groups": 24,
+    "b1_n4_sync": 0,
+    "b1_n4_spread": -3,
+    "b1_n4_groups": -7,
+    "b1_n5_sync": 0,
+    "b1_n5_spread": -6,
+    "b1_n5_groups": 0,
+    "b1_n6_sync": 0,
+    "b1_n6_spread": 2,
+    "b1_n6_groups": 6
+  },
+  "fewer_failures": {
+    "fixed": 6,
+    "calendar": 7,
+    "tie": 5
+  },
+  "pilot": {
+    "observed_grant_within_ttl": 7,
+    "same_realized_tick": 7,
+    "same_both_stage_a_checks": 2,
+    "earliest_update_tick5": 8,
+    "both_updates_tick5": 4,
+    "focal_requests": 16,
+    "with_gripper_change": 1
+  },
+  "pilot_buffer_descriptors": [
+    {
+      "name": "b0_n4_groups_fixed",
+      "robot": 2,
+      "role": "A",
+      "capture_step": 10,
+      "initial_grip": -0.9988490255560278,
+      "final_grip": -0.998057514602065,
+      "sign_changes": 0,
+      "mean_position_command_norm": 0.9697549795300329
+    },
+    {
+      "name": "b0_n4_groups_fixed",
+      "robot": 3,
+      "role": "B",
+      "capture_step": 10,
+      "initial_grip": -0.9956341752749384,
+      "final_grip": -1.0024115995546579,
+      "sign_changes": 0,
+      "mean_position_command_norm": 0.0825949680555685
+    },
+    {
+      "name": "b0_n5_spread_fixed",
+      "robot": 2,
+      "role": "A",
+      "capture_step": 65,
+      "initial_grip": -1.0056403349473477,
+      "final_grip": -1.0002138188000917,
+      "sign_changes": 0,
+      "mean_position_command_norm": 0.93367115211542
+    },
+    {
+      "name": "b0_n5_spread_fixed",
+      "robot": 4,
+      "role": "B",
+      "capture_step": 65,
+      "initial_grip": 1.0003127758495807,
+      "final_grip": 0.9977569618310929,
+      "sign_changes": 0,
+      "mean_position_command_norm": 1.0448447884784797
+    },
+    {
+      "name": "b0_n5_groups_fixed",
+      "robot": 4,
+      "role": "A",
+      "capture_step": 10,
+      "initial_grip": -1.0003122660291195,
+      "final_grip": -0.9963870701245368,
+      "sign_changes": 0,
+      "mean_position_command_norm": 0.8694206553781086
+    },
+    {
+      "name": "b0_n5_groups_fixed",
+      "robot": 3,
+      "role": "B",
+      "capture_step": 10,
+      "initial_grip": -0.9946578075991571,
+      "final_grip": -1.0021675076357126,
+      "sign_changes": 0,
+      "mean_position_command_norm": 0.08108957529515984
+    },
+    {
+      "name": "b0_n6_spread_fixed",
+      "robot": 2,
+      "role": "A",
+      "capture_step": 50,
+      "initial_grip": -1.0100320825202465,
+      "final_grip": -1.0016906464210154,
+      "sign_changes": 0,
+      "mean_position_command_norm": 0.5966686185920491
+    },
+    {
+      "name": "b0_n6_spread_fixed",
+      "robot": 4,
+      "role": "B",
+      "capture_step": 50,
+      "initial_grip": 1.0013139341108799,
+      "final_grip": 1.0027977936767338,
+      "sign_changes": 0,
+      "mean_position_command_norm": 0.5133673731625419
+    },
+    {
+      "name": "b1_n4_spread_fixed",
+      "robot": 1,
+      "role": "A",
+      "capture_step": 55,
+      "initial_grip": -0.9999001225448847,
+      "final_grip": -1.0005575498031378,
+      "sign_changes": 0,
+      "mean_position_command_norm": 0.5899731508893541
+    },
+    {
+      "name": "b1_n4_spread_fixed",
+      "robot": 2,
+      "role": "B",
+      "capture_step": 55,
+      "initial_grip": -0.997718193462789,
+      "final_grip": -1.001549173223853,
+      "sign_changes": 0,
+      "mean_position_command_norm": 0.5925308543258783
+    },
+    {
+      "name": "b1_n4_groups_fixed",
+      "robot": 3,
+      "role": "A",
+      "capture_step": 55,
+      "initial_grip": -0.9992870322953462,
+      "final_grip": -0.9960398231490254,
+      "sign_changes": 0,
+      "mean_position_command_norm": 0.4470539686213537
+    },
+    {
+      "name": "b1_n4_groups_fixed",
+      "robot": 2,
+      "role": "B",
+      "capture_step": 55,
+      "initial_grip": -1.0023188732299804,
+      "final_grip": -1.0074073792785405,
+      "sign_changes": 0,
+      "mean_position_command_norm": 0.6968300683387619
+    },
+    {
+      "name": "b1_n5_groups_fixed",
+      "robot": 2,
+      "role": "A",
+      "capture_step": 25,
+      "initial_grip": -1.0016092427195311,
+      "final_grip": -0.9961463153997958,
+      "sign_changes": 0,
+      "mean_position_command_norm": 0.8711816576370097
+    },
+    {
+      "name": "b1_n5_groups_fixed",
+      "robot": 4,
+      "role": "B",
+      "capture_step": 25,
+      "initial_grip": -0.9975767202656269,
+      "final_grip": -0.9984755577689112,
+      "sign_changes": 0,
+      "mean_position_command_norm": 0.5759861036641932
+    },
+    {
+      "name": "b1_n6_spread_fixed",
+      "robot": 4,
+      "role": "A",
+      "capture_step": 60,
+      "initial_grip": -1.0092589261344076,
+      "final_grip": 1.0041770083671806,
+      "sign_changes": 1,
+      "mean_position_command_norm": 0.4159493888046197
+    },
+    {
+      "name": "b1_n6_spread_fixed",
+      "robot": 0,
+      "role": "B",
+      "capture_step": 65,
+      "initial_grip": 0.9939294384497404,
+      "final_grip": 0.9984462116197943,
+      "sign_changes": 0,
+      "mean_position_command_norm": 0.1279725945634155
+    }
+  ],
+  "frozen": {
+    "all": {
+      "n": 906,
+      "over": {
+        "service": 199,
+        "planning": 1,
+        "return_path": 13,
+        "total": 182
+      },
+      "rate": {
+        "service": 0.2196467991169978,
+        "planning": 0.0011037527593818985,
+        "return_path": 0.01434878587196468,
+        "total": 0.20088300220750552
+      }
+    },
+    "per_size": {
+      "1": {
+        "n": 117,
+        "over": {
+          "service": 18,
+          "planning": 0,
+          "return_path": 0,
+          "total": 14
+        },
+        "rate": {
+          "service": 0.15384615384615385,
+          "planning": 0.0,
+          "return_path": 0.0,
+          "total": 0.11965811965811966
+        }
+      },
+      "2": {
+        "n": 352,
+        "over": {
+          "service": 50,
+          "planning": 0,
+          "return_path": 2,
+          "total": 42
+        },
+        "rate": {
+          "service": 0.14204545454545456,
+          "planning": 0.0,
+          "return_path": 0.005681818181818182,
+          "total": 0.11931818181818182
+        }
+      },
+      "3": {
+        "n": 145,
+        "over": {
+          "service": 41,
+          "planning": 0,
+          "return_path": 4,
+          "total": 41
+        },
+        "rate": {
+          "service": 0.2827586206896552,
+          "planning": 0.0,
+          "return_path": 0.027586206896551724,
+          "total": 0.2827586206896552
+        }
+      },
+      "4": {
+        "n": 146,
+        "over": {
+          "service": 40,
+          "planning": 0,
+          "return_path": 4,
+          "total": 39
+        },
+        "rate": {
+          "service": 0.273972602739726,
+          "planning": 0.0,
+          "return_path": 0.0273972602739726,
+          "total": 0.2671232876712329
+        }
+      },
+      "5": {
+        "n": 86,
+        "over": {
+          "service": 23,
+          "planning": 1,
+          "return_path": 2,
+          "total": 22
+        },
+        "rate": {
+          "service": 0.26744186046511625,
+          "planning": 0.011627906976744186,
+          "return_path": 0.023255813953488372,
+          "total": 0.2558139534883721
+        }
+      },
+      "6": {
+        "n": 60,
+        "over": {
+          "service": 27,
+          "planning": 0,
+          "return_path": 1,
+          "total": 24
+        },
+        "rate": {
+          "service": 0.45,
+          "planning": 0.0,
+          "return_path": 0.016666666666666666,
+          "total": 0.4
+        }
+      }
+    }
+  },
+  "cross_block": {
+    "0": {
+      "budget_fit_on": 1,
+      "budget": {
+        "profile_ns": {
+          "1": 105586977,
+          "2": 143095922,
+          "3": 153591623,
+          "4": 182672580,
+          "5": 203787230,
+          "6": 216047728
+        },
+        "planning_ns": 500000,
+        "return_ns": 2327135,
+        "per_size": {
+          "1": {
+            "n": 55,
+            "weak_sample": false,
+            "source": "fleet",
+            "service_p95_ns": 105586977,
+            "planning_p95_ns": 158276,
+            "return_p95_ns": 1365977
+          },
+          "2": {
+            "n": 194,
+            "weak_sample": false,
+            "source": "fleet",
+            "service_p95_ns": 143095922,
+            "planning_p95_ns": 127854,
+            "return_p95_ns": 1382992
+          },
+          "3": {
+            "n": 50,
+            "weak_sample": false,
+            "source": "fleet",
+            "service_p95_ns": 153591623,
+            "planning_p95_ns": 115626,
+            "return_p95_ns": 2327135
+          },
+          "4": {
+            "n": 70,
+            "weak_sample": false,
+            "source": "fleet",
+            "service_p95_ns": 182672580,
+            "planning_p95_ns": 232961,
+            "return_p95_ns": 1785941
+          },
+          "5": {
+            "n": 48,
+            "weak_sample": false,
+            "source": "fleet",
+            "service_p95_ns": 203787230,
+            "planning_p95_ns": 424063,
+            "return_p95_ns": 1659798
+          },
+          "6": {
+            "n": 29,
+            "weak_sample": false,
+            "source": "fleet",
+            "service_p95_ns": 216047728,
+            "planning_p95_ns": 211579,
+            "return_p95_ns": 1889366
+          }
+        }
+      },
+      "frozen": {
+        "all": {
+          "n": 460,
+          "over": {
+            "service": 74,
+            "planning": 0,
+            "return_path": 7,
+            "total": 68
+          },
+          "rate": {
+            "service": 0.1608695652173913,
+            "planning": 0.0,
+            "return_path": 0.015217391304347827,
+            "total": 0.14782608695652175
+          }
+        },
+        "per_size": {
+          "1": {
+            "n": 62,
+            "over": {
+              "service": 9,
+              "planning": 0,
+              "return_path": 0,
+              "total": 7
+            },
+            "rate": {
+              "service": 0.14516129032258066,
+              "planning": 0.0,
+              "return_path": 0.0,
+              "total": 0.11290322580645161
+            }
+          },
+          "2": {
+            "n": 158,
+            "over": {
+              "service": 19,
+              "planning": 0,
+              "return_path": 2,
+              "total": 17
+            },
+            "rate": {
+              "service": 0.12025316455696203,
+              "planning": 0.0,
+              "return_path": 0.012658227848101266,
+              "total": 0.10759493670886076
+            }
+          },
+          "3": {
+            "n": 95,
+            "over": {
+              "service": 8,
+              "planning": 0,
+              "return_path": 1,
+              "total": 8
+            },
+            "rate": {
+              "service": 0.08421052631578947,
+              "planning": 0.0,
+              "return_path": 0.010526315789473684,
+              "total": 0.08421052631578947
+            }
+          },
+          "4": {
+            "n": 76,
+            "over": {
+              "service": 20,
+              "planning": 0,
+              "return_path": 2,
+              "total": 20
+            },
+            "rate": {
+              "service": 0.2631578947368421,
+              "planning": 0.0,
+              "return_path": 0.02631578947368421,
+              "total": 0.2631578947368421
+            }
+          },
+          "5": {
+            "n": 38,
+            "over": {
+              "service": 2,
+              "planning": 0,
+              "return_path": 1,
+              "total": 2
+            },
+            "rate": {
+              "service": 0.05263157894736842,
+              "planning": 0.0,
+              "return_path": 0.02631578947368421,
+              "total": 0.05263157894736842
+            }
+          },
+          "6": {
+            "n": 31,
+            "over": {
+              "service": 16,
+              "planning": 0,
+              "return_path": 1,
+              "total": 14
+            },
+            "rate": {
+              "service": 0.5161290322580645,
+              "planning": 0.0,
+              "return_path": 0.03225806451612903,
+              "total": 0.45161290322580644
+            }
+          }
+        }
+      },
+      "refitted": {
+        "all": {
+          "n": 460,
+          "over": {
+            "service": 31,
+            "planning": 0,
+            "return_path": 5,
+            "total": 27
+          },
+          "rate": {
+            "service": 0.06739130434782609,
+            "planning": 0.0,
+            "return_path": 0.010869565217391304,
+            "total": 0.058695652173913045
+          }
+        },
+        "per_size": {
+          "1": {
+            "n": 62,
+            "over": {
+              "service": 7,
+              "planning": 0,
+              "return_path": 0,
+              "total": 6
+            },
+            "rate": {
+              "service": 0.11290322580645161,
+              "planning": 0.0,
+              "return_path": 0.0,
+              "total": 0.0967741935483871
+            }
+          },
+          "2": {
+            "n": 158,
+            "over": {
+              "service": 7,
+              "planning": 0,
+              "return_path": 1,
+              "total": 7
+            },
+            "rate": {
+              "service": 0.04430379746835443,
+              "planning": 0.0,
+              "return_path": 0.006329113924050633,
+              "total": 0.04430379746835443
+            }
+          },
+          "3": {
+            "n": 95,
+            "over": {
+              "service": 3,
+              "planning": 0,
+              "return_path": 1,
+              "total": 3
+            },
+            "rate": {
+              "service": 0.031578947368421054,
+              "planning": 0.0,
+              "return_path": 0.010526315789473684,
+              "total": 0.031578947368421054
+            }
+          },
+          "4": {
+            "n": 76,
+            "over": {
+              "service": 6,
+              "planning": 0,
+              "return_path": 2,
+              "total": 5
+            },
+            "rate": {
+              "service": 0.07894736842105263,
+              "planning": 0.0,
+              "return_path": 0.02631578947368421,
+              "total": 0.06578947368421052
+            }
+          },
+          "5": {
+            "n": 38,
+            "over": {
+              "service": 1,
+              "planning": 0,
+              "return_path": 0,
+              "total": 1
+            },
+            "rate": {
+              "service": 0.02631578947368421,
+              "planning": 0.0,
+              "return_path": 0.0,
+              "total": 0.02631578947368421
+            }
+          },
+          "6": {
+            "n": 31,
+            "over": {
+              "service": 7,
+              "planning": 0,
+              "return_path": 1,
+              "total": 5
+            },
+            "rate": {
+              "service": 0.22580645161290322,
+              "planning": 0.0,
+              "return_path": 0.03225806451612903,
+              "total": 0.16129032258064516
+            }
+          }
+        }
+      },
+      "queues": {
+        "fixed": {
+          "eligible": 26,
+          "decisions": 253,
+          "pre_exit": 252,
+          "same_pair": 1
+        },
+        "calendar": {
+          "eligible": 17,
+          "decisions": 234,
+          "pre_exit": 233,
+          "same_pair": 0
+        }
+      }
+    },
+    "1": {
+      "budget_fit_on": 0,
+      "budget": {
+        "profile_ns": {
+          "1": 114804154,
+          "2": 140221007,
+          "3": 147053815,
+          "4": 184565518,
+          "5": 190794684,
+          "6": 223548697
+        },
+        "planning_ns": 500000,
+        "return_ns": 2000000,
+        "per_size": {
+          "1": {
+            "n": 62,
+            "weak_sample": false,
+            "source": "fleet",
+            "service_p95_ns": 114804154,
+            "planning_p95_ns": 148517,
+            "return_p95_ns": 1073572
+          },
+          "2": {
+            "n": 158,
+            "weak_sample": false,
+            "source": "fleet",
+            "service_p95_ns": 140221007,
+            "planning_p95_ns": 146158,
+            "return_p95_ns": 1528822
+          },
+          "3": {
+            "n": 95,
+            "weak_sample": false,
+            "source": "fleet",
+            "service_p95_ns": 147053815,
+            "planning_p95_ns": 133115,
+            "return_p95_ns": 1610418
+          },
+          "4": {
+            "n": 76,
+            "weak_sample": false,
+            "source": "fleet",
+            "service_p95_ns": 184565518,
+            "planning_p95_ns": 205741,
+            "return_p95_ns": 1810480
+          },
+          "5": {
+            "n": 38,
+            "weak_sample": false,
+            "source": "fleet",
+            "service_p95_ns": 190794684,
+            "planning_p95_ns": 291577,
+            "return_p95_ns": 1449397
+          },
+          "6": {
+            "n": 31,
+            "weak_sample": false,
+            "source": "fleet",
+            "service_p95_ns": 223548697,
+            "planning_p95_ns": 213838,
+            "return_p95_ns": 1891380
+          }
+        }
+      },
+      "frozen": {
+        "all": {
+          "n": 446,
+          "over": {
+            "service": 125,
+            "planning": 1,
+            "return_path": 6,
+            "total": 114
+          },
+          "rate": {
+            "service": 0.2802690582959641,
+            "planning": 0.002242152466367713,
+            "return_path": 0.013452914798206279,
+            "total": 0.2556053811659193
+          }
+        },
+        "per_size": {
+          "1": {
+            "n": 55,
+            "over": {
+              "service": 9,
+              "planning": 0,
+              "return_path": 0,
+              "total": 7
+            },
+            "rate": {
+              "service": 0.16363636363636364,
+              "planning": 0.0,
+              "return_path": 0.0,
+              "total": 0.12727272727272726
+            }
+          },
+          "2": {
+            "n": 194,
+            "over": {
+              "service": 31,
+              "planning": 0,
+              "return_path": 0,
+              "total": 25
+            },
+            "rate": {
+              "service": 0.15979381443298968,
+              "planning": 0.0,
+              "return_path": 0.0,
+              "total": 0.12886597938144329
+            }
+          },
+          "3": {
+            "n": 50,
+            "over": {
+              "service": 33,
+              "planning": 0,
+              "return_path": 3,
+              "total": 33
+            },
+            "rate": {
+              "service": 0.66,
+              "planning": 0.0,
+              "return_path": 0.06,
+              "total": 0.66
+            }
+          },
+          "4": {
+            "n": 70,
+            "over": {
+              "service": 20,
+              "planning": 0,
+              "return_path": 2,
+              "total": 19
+            },
+            "rate": {
+              "service": 0.2857142857142857,
+              "planning": 0.0,
+              "return_path": 0.02857142857142857,
+              "total": 0.2714285714285714
+            }
+          },
+          "5": {
+            "n": 48,
+            "over": {
+              "service": 21,
+              "planning": 1,
+              "return_path": 1,
+              "total": 20
+            },
+            "rate": {
+              "service": 0.4375,
+              "planning": 0.020833333333333332,
+              "return_path": 0.020833333333333332,
+              "total": 0.4166666666666667
+            }
+          },
+          "6": {
+            "n": 29,
+            "over": {
+              "service": 11,
+              "planning": 0,
+              "return_path": 0,
+              "total": 10
+            },
+            "rate": {
+              "service": 0.3793103448275862,
+              "planning": 0.0,
+              "return_path": 0.0,
+              "total": 0.3448275862068966
+            }
+          }
+        }
+      },
+      "refitted": {
+        "all": {
+          "n": 446,
+          "over": {
+            "service": 39,
+            "planning": 1,
+            "return_path": 8,
+            "total": 37
+          },
+          "rate": {
+            "service": 0.08744394618834081,
+            "planning": 0.002242152466367713,
+            "return_path": 0.017937219730941704,
+            "total": 0.08295964125560538
+          }
+        },
+        "per_size": {
+          "1": {
+            "n": 55,
+            "over": {
+              "service": 0,
+              "planning": 0,
+              "return_path": 0,
+              "total": 0
+            },
+            "rate": {
+              "service": 0.0,
+              "planning": 0.0,
+              "return_path": 0.0,
+              "total": 0.0
+            }
+          },
+          "2": {
+            "n": 194,
+            "over": {
+              "service": 11,
+              "planning": 0,
+              "return_path": 0,
+              "total": 11
+            },
+            "rate": {
+              "service": 0.05670103092783505,
+              "planning": 0.0,
+              "return_path": 0.0,
+              "total": 0.05670103092783505
+            }
+          },
+          "3": {
+            "n": 50,
+            "over": {
+              "service": 8,
+              "planning": 0,
+              "return_path": 3,
+              "total": 7
+            },
+            "rate": {
+              "service": 0.16,
+              "planning": 0.0,
+              "return_path": 0.06,
+              "total": 0.14
+            }
+          },
+          "4": {
+            "n": 70,
+            "over": {
+              "service": 3,
+              "planning": 0,
+              "return_path": 2,
+              "total": 3
+            },
+            "rate": {
+              "service": 0.04285714285714286,
+              "planning": 0.0,
+              "return_path": 0.02857142857142857,
+              "total": 0.04285714285714286
+            }
+          },
+          "5": {
+            "n": 48,
+            "over": {
+              "service": 17,
+              "planning": 1,
+              "return_path": 2,
+              "total": 16
+            },
+            "rate": {
+              "service": 0.3541666666666667,
+              "planning": 0.020833333333333332,
+              "return_path": 0.041666666666666664,
+              "total": 0.3333333333333333
+            }
+          },
+          "6": {
+            "n": 29,
+            "over": {
+              "service": 0,
+              "planning": 0,
+              "return_path": 1,
+              "total": 0
+            },
+            "rate": {
+              "service": 0.0,
+              "planning": 0.0,
+              "return_path": 0.034482758620689655,
+              "total": 0.0
+            }
+          }
+        }
+      },
+      "queues": {
+        "fixed": {
+          "eligible": 17,
+          "decisions": 248,
+          "pre_exit": 247,
+          "same_pair": 3
+        },
+        "calendar": {
+          "eligible": 6,
+          "decisions": 226,
+          "pre_exit": 224,
+          "same_pair": 0
+        }
+      }
+    }
+  },
+  "other_block_wait": {
+    "scope": "Exploratory choice per client count and phase. Ties keep the fixed rule. This does not change the primary screen.",
+    "rules": {
+      "b0_n4_sync": "fixed",
+      "b0_n4_spread": "calendar",
+      "b0_n4_groups": "calendar",
+      "b0_n5_sync": "fixed",
+      "b0_n5_spread": "calendar",
+      "b0_n5_groups": "fixed",
+      "b0_n6_sync": "fixed",
+      "b0_n6_spread": "fixed",
+      "b0_n6_groups": "fixed",
+      "b1_n4_sync": "fixed",
+      "b1_n4_spread": "calendar",
+      "b1_n4_groups": "calendar",
+      "b1_n5_sync": "calendar",
+      "b1_n5_spread": "fixed",
+      "b1_n5_groups": "fixed",
+      "b1_n6_sync": "calendar",
+      "b1_n6_spread": "fixed",
+      "b1_n6_groups": "fixed"
+    },
+    "totals": {
+      "fixed": 11,
+      "requests": 1440,
+      "missed_or_denied": 127,
+      "decisions": 472,
+      "eligible": 13,
+      "pilot": 4,
+      "overruns": 5,
+      "calendar": 7
+    }
+  }
+}

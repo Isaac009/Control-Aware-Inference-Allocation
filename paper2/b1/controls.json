@@ -1,0 +1,59 @@
+{
+  "passed": true,
+  "tasks": [
+    {
+      "name": "milk_1_main",
+      "steps": 280,
+      "observations": 56,
+      "target": 16,
+      "both": 0,
+      "clear": 264,
+      "sustained": 12,
+      "median_finger_joint_separation": {
+        "positive": 0.01679063412393106,
+        "nonpositive": 0.07833259012580682
+      }
+    },
+    {
+      "name": "wooden_cabinet_1_cabinet_middle",
+      "steps": 117,
+      "observations": 24,
+      "target": 31,
+      "both": 2,
+      "clear": 86,
+      "sustained": 29,
+      "median_finger_joint_separation": {
+        "positive": null,
+        "nonpositive": 0.07949094834321879
+      }
+    },
+    {
+      "name": "plate_1_main",
+      "steps": 140,
+      "observations": 28,
+      "target": 94,
+      "both": 58,
+      "clear": 46,
+      "sustained": 92,
+      "median_finger_joint_separation": {
+        "positive": null,
+        "nonpositive": 0.07739651317472312
+      }
+    },
+    {
+      "name": "wine_bottle_1_main",
+      "steps": 115,
+      "observations": 23,
+      "target": 45,
+      "both": 45,
+      "clear": 70,
+      "sustained": 43,
+      "median_finger_joint_separation": {
+        "positive": 0.0241465206704036,
+        "nonpositive": 0.07942094637702106
+      }
+    }
+  ],
+  "passes": 2,
+  "scope": "Each path replays the four interleaved B0 reference tasks. Finger contact is sampled once per control step."
+}

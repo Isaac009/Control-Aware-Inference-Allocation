@@ -1,0 +1,418 @@
+{
+  "exact_observation_replay": true,
+  "exact_reset_sources": true,
+  "workers": 3,
+  "paths": 36,
+  "recorded_steps": 55,
+  "trace": "cef7f9f3b043f32d545ecc4561eb847640e8675633121f4bdaf33aa10c4e3be3",
+  "initial": {
+    "n": 3,
+    "match_live": 0,
+    "live": "474ef1bb8978876b0c29f0200523ff77cae0277310a4ba02f849fa011884fef5",
+    "hashes": {
+      "8961d95dadbb3f014a77edcb4098a992ec394a1e3d230fe6271659b1c5829e35": 3
+    },
+    "exact_software": true
+  },
+  "prefix_windows_1_to_9": {
+    "1": {
+      "n": 12,
+      "match_live": 0,
+      "live": "d53525eda5f05f4e9e9fcd402378f5a3ce29e784ea5db84575a8d87fbbb5b4c8",
+      "hashes": {
+        "a8239deb6a80a1744d525a51017298ed5f7f36da8d6c2385f0fb012b9e1e7be2": 12
+      },
+      "exact_software": true
+    },
+    "2": {
+      "n": 12,
+      "match_live": 0,
+      "live": "918d461b80af8f1d3bd2371fa4915b99a01542b8f47205d1a58723a4c114b14d",
+      "hashes": {
+        "7dbeed3e221db3fc364ffc1bfafdc27ed8e81a03f4ce20d7535fffb5b24e2068": 12
+      },
+      "exact_software": true
+    },
+    "3": {
+      "n": 12,
+      "match_live": 0,
+      "live": "fac4a22593964897f291f2d4ba24fa2865950f6ccde818bb8b70576cb9a7d60d",
+      "hashes": {
+        "0d9171e463a79b37014c011c899079af94bf2eaa20064b84b277a4fa55fd683a": 12
+      },
+      "exact_software": true
+    },
+    "4": {
+      "n": 12,
+      "match_live": 0,
+      "live": "4349634a92badcb16de6eb64bd405c6576aa643196fe74b606652048b6a47613",
+      "hashes": {
+        "7abdc71904e0ee45072de0588c1c374e1774bbb2559d4f0de47c359ad193cfb3": 12
+      },
+      "exact_software": true
+    },
+    "5": {
+      "n": 12,
+      "match_live": 0,
+      "live": "2e358bc7c0b5e53eec981ccc9754531301c58f10ef1df62fb045e56bf53cc895",
+      "hashes": {
+        "c77c37cdd74f04ca4d1491aab301832ee7f3f5a4d732ea118ce5bd7991ce31b7": 12
+      },
+      "exact_software": true
+    },
+    "6": {
+      "n": 12,
+      "match_live": 0,
+      "live": "6c9a7cd1987cf6764027c74bb63eb4daf4075a1818392d5111df3b344fc93f9c",
+      "hashes": {
+        "a0e76002f113b7ccbbf9d597d8f8da533467c9905af81f1020d3c72d6a5c9e08": 12
+      },
+      "exact_software": true
+    },
+    "7": {
+      "n": 12,
+      "match_live": 0,
+      "live": "9a61315d8f3b258d19eb8ab1e3a9d7341b13423b277a3a501595d99e988cf5b9",
+      "hashes": {
+        "5a8e12269119d2a7c650b973dc7477a48a8b7cb60d63c82acccd174bb8d15dd0": 12
+      },
+      "exact_software": true
+    },
+    "8": {
+      "n": 12,
+      "match_live": 0,
+      "live": "a196fb159cc39deccaa6b053f2fc212f5c634e50f7a18bbe8da72cd70fbe3d77",
+      "hashes": {
+        "9572f929290678efe41fb53fef3e7c5b3af3e8bc10971c9040ba4e7319be9022": 12
+      },
+      "exact_software": true
+    },
+    "9": {
+      "n": 12,
+      "match_live": 0,
+      "live": "eb4e269fa9bbc947f30ab422077b8d974b718ac25ba6bd9ef71837d1a893b2e6",
+      "hashes": {
+        "3f3cf75cc3e5d69f2ba15bba721bba2558f0d48a5c11676e4ebc5071543a5c1d": 12
+      },
+      "exact_software": true
+    }
+  },
+  "windows": {
+    "10": {
+      "n": 36,
+      "match_live": 0,
+      "live": "8789d40442fca1d2212f84ef6f35b8cb7e3231f8203f169513c902c53afef339",
+      "variants": {
+        "7c1ba5e27bf705642c0c6d2bed8f8855545c07362c3bfdc26360086b465c6b98": {
+          "policy": {
+            "policy/observation/image": "99de0ab632a7a8f795586bd03011ce203e1bbd5de2c7261e2df46ff65be44b90",
+            "policy/observation/state": "aefd1eed00001e84c6325ba174dd7afb8862a5143f2ba6277468600130cb3f46",
+            "policy/observation/wrist_image": "ffcea618ee7d4a3ca17c7592bfbda1aaf575174e359543a2c37c6b1c0600294d"
+          },
+          "live": false,
+          "prior": null,
+          "by_route": {
+            "fleet": 12,
+            "prefix": 12,
+            "snapshot": 12
+          },
+          "by_worker": {
+            "0": 12,
+            "1": 12,
+            "2": 12
+          }
+        }
+      },
+      "by_route": {
+        "fleet": {
+          "7c1ba5e27bf705642c0c6d2bed8f8855545c07362c3bfdc26360086b465c6b98": 12
+        },
+        "prefix": {
+          "7c1ba5e27bf705642c0c6d2bed8f8855545c07362c3bfdc26360086b465c6b98": 12
+        },
+        "snapshot": {
+          "7c1ba5e27bf705642c0c6d2bed8f8855545c07362c3bfdc26360086b465c6b98": 12
+        }
+      },
+      "by_worker": {
+        "0": {
+          "7c1ba5e27bf705642c0c6d2bed8f8855545c07362c3bfdc26360086b465c6b98": 12
+        },
+        "1": {
+          "7c1ba5e27bf705642c0c6d2bed8f8855545c07362c3bfdc26360086b465c6b98": 12
+        },
+        "2": {
+          "7c1ba5e27bf705642c0c6d2bed8f8855545c07362c3bfdc26360086b465c6b98": 12
+        }
+      },
+      "changed_components": [],
+      "components": {
+        "policy/observation/image": {
+          "dtype": "uint8",
+          "shape": [
+            224,
+            224,
+            3
+          ],
+          "hashes": [
+            "99de0ab632a7a8f795586bd03011ce203e1bbd5de2c7261e2df46ff65be44b90"
+          ],
+          "comparisons": []
+        },
+        "policy/observation/state": {
+          "dtype": "float64",
+          "shape": [
+            8
+          ],
+          "hashes": [
+            "aefd1eed00001e84c6325ba174dd7afb8862a5143f2ba6277468600130cb3f46"
+          ],
+          "comparisons": []
+        },
+        "policy/observation/wrist_image": {
+          "dtype": "uint8",
+          "shape": [
+            224,
+            224,
+            3
+          ],
+          "hashes": [
+            "ffcea618ee7d4a3ca17c7592bfbda1aaf575174e359543a2c37c6b1c0600294d"
+          ],
+          "comparisons": []
+        },
+        "raw/agentview_image": {
+          "dtype": "uint8",
+          "shape": [
+            256,
+            256,
+            3
+          ],
+          "hashes": [
+            "bebad77113ed70cff8ee80810f07b6f46d545ae628cde85fd4a5c3a29f33f5af"
+          ],
+          "comparisons": []
+        },
+        "raw/robot0_eef_pos": {
+          "dtype": "float64",
+          "shape": [
+            3
+          ],
+          "hashes": [
+            "5702de0d8f5f00808979a81f9f8d43ef570d3940f855e07ce74659dd03780e7e"
+          ],
+          "comparisons": []
+        },
+        "raw/robot0_eef_quat": {
+          "dtype": "float64",
+          "shape": [
+            4
+          ],
+          "hashes": [
+            "71a187bb35a00ad657375842b4af00873d6dde6d2e697220f5323146f940b367"
+          ],
+          "comparisons": []
+        },
+        "raw/robot0_eye_in_hand_image": {
+          "dtype": "uint8",
+          "shape": [
+            256,
+            256,
+            3
+          ],
+          "hashes": [
+            "b6c14d80952ceb9f685caabb67b6e9f04f83eb6c11c0a3b2014fa7383cb60df5"
+          ],
+          "comparisons": []
+        },
+        "raw/robot0_gripper_qpos": {
+          "dtype": "float64",
+          "shape": [
+            2
+          ],
+          "hashes": [
+            "c080fafa0b657691d6fc144c999d8a42f5f27473898a51c95d58f163cc34f23d"
+          ],
+          "comparisons": []
+        }
+      },
+      "pairwise_ranges": {},
+      "reproduced_prior_differences": [],
+      "all_routes_equal_live": false,
+      "exact_software": true
+    },
+    "11": {
+      "n": 36,
+      "match_live": 0,
+      "live": "5a1d4bd0a1f61c2c8007b50929a5e5c84b053dc3002b87d96a5e674bd623cd5c",
+      "variants": {
+        "02ece513ac542aef14a67431ce01513ad1fb29d9574f0e29373a8eaeeacd3eb8": {
+          "policy": {
+            "policy/observation/image": "fc57893963275be9069603fffe2b91c35b784dd60a8af2a4445022aaa5c81d9f",
+            "policy/observation/state": "9a3420d967e6c41606ffb880ff2f6457dd454d05e1bd72516ff25aa7bf09272a",
+            "policy/observation/wrist_image": "960d02ff28778576e7541732e52cb090259055d1d878d2a35a325ad7e6740f59"
+          },
+          "live": false,
+          "prior": null,
+          "by_route": {
+            "fleet": 12,
+            "prefix": 12,
+            "snapshot": 12
+          },
+          "by_worker": {
+            "0": 12,
+            "1": 12,
+            "2": 12
+          }
+        }
+      },
+      "by_route": {
+        "fleet": {
+          "02ece513ac542aef14a67431ce01513ad1fb29d9574f0e29373a8eaeeacd3eb8": 12
+        },
+        "prefix": {
+          "02ece513ac542aef14a67431ce01513ad1fb29d9574f0e29373a8eaeeacd3eb8": 12
+        },
+        "snapshot": {
+          "02ece513ac542aef14a67431ce01513ad1fb29d9574f0e29373a8eaeeacd3eb8": 12
+        }
+      },
+      "by_worker": {
+        "0": {
+          "02ece513ac542aef14a67431ce01513ad1fb29d9574f0e29373a8eaeeacd3eb8": 12
+        },
+        "1": {
+          "02ece513ac542aef14a67431ce01513ad1fb29d9574f0e29373a8eaeeacd3eb8": 12
+        },
+        "2": {
+          "02ece513ac542aef14a67431ce01513ad1fb29d9574f0e29373a8eaeeacd3eb8": 12
+        }
+      },
+      "changed_components": [],
+      "components": {
+        "policy/observation/image": {
+          "dtype": "uint8",
+          "shape": [
+            224,
+            224,
+            3
+          ],
+          "hashes": [
+            "fc57893963275be9069603fffe2b91c35b784dd60a8af2a4445022aaa5c81d9f"
+          ],
+          "comparisons": []
+        },
+        "policy/observation/state": {
+          "dtype": "float64",
+          "shape": [
+            8
+          ],
+          "hashes": [
+            "9a3420d967e6c41606ffb880ff2f6457dd454d05e1bd72516ff25aa7bf09272a"
+          ],
+          "comparisons": []
+        },
+        "policy/observation/wrist_image": {
+          "dtype": "uint8",
+          "shape": [
+            224,
+            224,
+            3
+          ],
+          "hashes": [
+            "960d02ff28778576e7541732e52cb090259055d1d878d2a35a325ad7e6740f59"
+          ],
+          "comparisons": []
+        },
+        "raw/agentview_image": {
+          "dtype": "uint8",
+          "shape": [
+            256,
+            256,
+            3
+          ],
+          "hashes": [
+            "3038987d7cc379e6a5486cc57c1e8a36f3fdae3dd4e9b73c6722110910efb1fb"
+          ],
+          "comparisons": []
+        },
+        "raw/robot0_eef_pos": {
+          "dtype": "float64",
+          "shape": [
+            3
+          ],
+          "hashes": [
+            "f2045006d975aaffc52f62b7359432d1a89fdc07d524aeb791ec22e2fad67065"
+          ],
+          "comparisons": []
+        },
+        "raw/robot0_eef_quat": {
+          "dtype": "float64",
+          "shape": [
+            4
+          ],
+          "hashes": [
+            "2a7419e5d662b5776dd0af029c100f294871d3b35be58c4714c244f7e111ccb0"
+          ],
+          "comparisons": []
+        },
+        "raw/robot0_eye_in_hand_image": {
+          "dtype": "uint8",
+          "shape": [
+            256,
+            256,
+            3
+          ],
+          "hashes": [
+            "1f2d91f3a665f6447d7111c83c26122c9e29a37ccaebf7e42e91e08a03c73c2b"
+          ],
+          "comparisons": []
+        },
+        "raw/robot0_gripper_qpos": {
+          "dtype": "float64",
+          "shape": [
+            2
+          ],
+          "hashes": [
+            "51677df03e749cac3152bfb45dfb26f87e6e26c3e5d5ee28e05019ec29fe3ec3"
+          ],
+          "comparisons": []
+        }
+      },
+      "pairwise_ranges": {},
+      "reproduced_prior_differences": [],
+      "all_routes_equal_live": false,
+      "exact_software": true
+    }
+  },
+  "reset_sources": {
+    "episode": {
+      "b04f87dafd1c7cfbb25507f9fde99eac36e8eef9ac2bbc0c59cff6fb90ea612b": 6
+    },
+    "w10": {
+      "fe7620249f39f2b61d087a784e2d763180ff2294b13616f80506b0323e34b60e": 3
+    }
+  },
+  "egl_comparison": {
+    "comparisons": 180,
+    "matched": 0,
+    "differing_windows": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11"
+    ]
+  },
+  "scope": "Serialized single-threaded OSMesa, three separate workers, identical B1 command, state, contact and terminal traces. The first 50 commands are shared by a worker's four snapshot paths. Exactness compares software repeats. EGL comparisons use live whole-input hashes at windows 1\u201311, with the initial view separate. Renderer and concurrency both change. No policy calls or timings.",
+  "files": {
+    "manifest.json": "6fbc1fd21d6bb87dd8b8c9d534ec51a95e80bb8e7424c7fe2e2196bddfbcc433",
+    "observations.json": "06f4424379b7ead8155e1baa8b9cdc3b517e0762fb2eb171311b010b46de9372"
+  }
+}

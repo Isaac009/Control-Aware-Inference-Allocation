@@ -1,0 +1,1909 @@
+{
+  "cases": [
+    {
+      "block": 1,
+      "crossfit_larger_ms": 146.740496,
+      "cue": "A",
+      "grant": "1",
+      "index": 21,
+      "larger_fit_other_blocks": [
+        204,
+        209
+      ],
+      "larger_limit_ms": 145.181755,
+      "matched_load_phase_fit": [
+        0,
+        0
+      ],
+      "measured_tick": 4,
+      "name": "b1_n5_spread_calendar",
+      "sha256": "a6f880b173c763d4bc2ce28a47bb13cd08d303d84963b700e6d2416419d324c7",
+      "size": 2,
+      "supported": {
+        "b0_block0": true,
+        "b0_block1": false,
+        "b1_pooled": false,
+        "crossfit": false,
+        "frozen": true
+      },
+      "swap_in": "2",
+      "tasks": [
+        "push_the_plate_to_the_front_of_the_stove",
+        "put_the_wine_bottle_on_the_rack"
+      ],
+      "ticks": [
+        4,
+        3
+      ]
+    },
+    {
+      "block": 0,
+      "crossfit_larger_ms": 157.627356,
+      "cue": "A",
+      "grant": "0",
+      "index": 31,
+      "larger_fit_other_blocks": [
+        20,
+        22
+      ],
+      "larger_limit_ms": 157.028107,
+      "matched_load_phase_fit": [
+        0,
+        0
+      ],
+      "measured_tick": 5,
+      "name": "b0_n5_groups_fixed",
+      "sha256": "67cf34823839063078ad291b48042fe9e73be53749571d4883bcd94bdd6db8b6",
+      "size": 3,
+      "supported": {
+        "b0_block0": true,
+        "b0_block1": true,
+        "b1_pooled": true,
+        "crossfit": true,
+        "frozen": true
+      },
+      "swap_in": "3",
+      "tasks": [
+        "pick_up_the_milk_and_place_it_in_the_basket",
+        "put_the_wine_bottle_on_the_rack"
+      ],
+      "ticks": [
+        5,
+        4
+      ]
+    },
+    {
+      "block": 0,
+      "crossfit_larger_ms": 134.391677,
+      "cue": "A",
+      "grant": "4",
+      "index": 21,
+      "larger_fit_other_blocks": [
+        194,
+        194
+      ],
+      "larger_limit_ms": 146.414584,
+      "matched_load_phase_fit": [
+        30,
+        30
+      ],
+      "measured_tick": 4,
+      "name": "b0_n6_spread_fixed",
+      "sha256": "80403a4fe7bdac1126f6fa78e11cbbcd7c019fad7210ed8fc1e36bb7d82c1007",
+      "size": 2,
+      "supported": {
+        "b0_block0": true,
+        "b0_block1": true,
+        "b1_pooled": false,
+        "crossfit": false,
+        "frozen": true
+      },
+      "swap_in": "5",
+      "tasks": [
+        "pick_up_the_milk_and_place_it_in_the_basket",
+        "open_the_middle_drawer_of_the_cabinet"
+      ],
+      "ticks": [
+        5,
+        4
+      ]
+    },
+    {
+      "block": 1,
+      "crossfit_larger_ms": 146.740496,
+      "cue": "B",
+      "grant": "2",
+      "index": 21,
+      "larger_fit_other_blocks": [
+        207,
+        209
+      ],
+      "larger_limit_ms": 152.507946,
+      "matched_load_phase_fit": [
+        32,
+        32
+      ],
+      "measured_tick": 4,
+      "name": "b1_n6_spread_fixed",
+      "sha256": "b8b4f1d054a33febf353e23bf1359f0622d96cfe665d37aba8830a1d13d33d6b",
+      "size": 2,
+      "supported": {
+        "b0_block0": false,
+        "b0_block1": true,
+        "b1_pooled": false,
+        "crossfit": false,
+        "frozen": true
+      },
+      "swap_in": "3",
+      "tasks": [
+        "put_the_wine_bottle_on_the_rack",
+        "pick_up_the_milk_and_place_it_in_the_basket"
+      ],
+      "ticks": [
+        5,
+        4
+      ]
+    },
+    {
+      "block": 2,
+      "crossfit_larger_ms": 142.789826,
+      "cue": "A",
+      "grant": "2",
+      "index": 25,
+      "larger_fit_other_blocks": [
+        210,
+        215
+      ],
+      "larger_limit_ms": 144.725867,
+      "matched_load_phase_fit": [
+        40,
+        40
+      ],
+      "measured_tick": 4,
+      "name": "b2_n6_spread_fixed",
+      "sha256": "fea671f6c6ecc4f2caa8ec2c9aff5bdbe70cb26af2ea77bf1271818411b273f5",
+      "size": 2,
+      "supported": {
+        "b0_block0": true,
+        "b0_block1": false,
+        "b1_pooled": false,
+        "crossfit": false,
+        "frozen": true
+      },
+      "swap_in": "3",
+      "tasks": [
+        "pick_up_the_milk_and_place_it_in_the_basket",
+        "open_the_middle_drawer_of_the_cabinet"
+      ],
+      "ticks": [
+        5,
+        4
+      ]
+    },
+    {
+      "block": 0,
+      "crossfit_larger_ms": 134.391677,
+      "cue": "B",
+      "grant": "5",
+      "index": 45,
+      "larger_fit_other_blocks": [
+        194,
+        194
+      ],
+      "larger_limit_ms": 153.687368,
+      "matched_load_phase_fit": [
+        89,
+        89
+      ],
+      "measured_tick": 5,
+      "name": "b0_n6_groups_fixed",
+      "sha256": "b279fdebd924251e5b4c7d8e7ebfc16e7187595ae20dd97b2807b262095285ce",
+      "size": 2,
+      "supported": {
+        "b0_block0": false,
+        "b0_block1": true,
+        "b1_pooled": false,
+        "crossfit": false,
+        "frozen": true
+      },
+      "swap_in": "3",
+      "tasks": [
+        "open_the_middle_drawer_of_the_cabinet",
+        "put_the_wine_bottle_on_the_rack"
+      ],
+      "ticks": [
+        5,
+        5
+      ]
+    },
+    {
+      "block": 1,
+      "crossfit_larger_ms": 146.740496,
+      "cue": "B",
+      "grant": "4",
+      "index": 27,
+      "larger_fit_other_blocks": [
+        205,
+        209
+      ],
+      "larger_limit_ms": 146.193707,
+      "matched_load_phase_fit": [
+        94,
+        95
+      ],
+      "measured_tick": 5,
+      "name": "b1_n6_groups_fixed",
+      "sha256": "a4605b75c98641e26d460592de2bfacd39a2368f7db6780b471f53b0814fa2a5",
+      "size": 2,
+      "supported": {
+        "b0_block0": true,
+        "b0_block1": true,
+        "b1_pooled": false,
+        "crossfit": true,
+        "frozen": true
+      },
+      "swap_in": "5",
+      "tasks": [
+        "open_the_middle_drawer_of_the_cabinet",
+        "push_the_plate_to_the_front_of_the_stove"
+      ],
+      "ticks": [
+        5,
+        5
+      ]
+    }
+  ],
+  "challenge": {
+    "cells": {
+      "b3_n6_groups": {
+        "original": {
+          "first": "A",
+          "issued": 186,
+          "late": 0,
+          "lost": 11,
+          "lost_after_loss": 0,
+          "order": 0,
+          "overlap_loss": 11
+        },
+        "updated": {
+          "first": null,
+          "issued": 158,
+          "late": 0,
+          "lost": 0,
+          "lost_after_loss": 0,
+          "order": 1,
+          "overlap_loss": 0
+        }
+      },
+      "b3_n6_spread": {
+        "original": {
+          "first": "A",
+          "issued": 175,
+          "late": 0,
+          "lost": 25,
+          "lost_after_loss": 1,
+          "order": 1,
+          "overlap_loss": 25
+        },
+        "updated": {
+          "first": "B",
+          "issued": 163,
+          "late": 1,
+          "lost": 5,
+          "lost_after_loss": 1,
+          "order": 0,
+          "overlap_loss": 3
+        }
+      },
+      "b4_n6_groups": {
+        "original": {
+          "first": "B",
+          "issued": 151,
+          "late": 0,
+          "lost": 5,
+          "lost_after_loss": 0,
+          "order": 1,
+          "overlap_loss": 5
+        },
+        "updated": {
+          "first": "A",
+          "issued": 161,
+          "late": 0,
+          "lost": 13,
+          "lost_after_loss": 2,
+          "order": 0,
+          "overlap_loss": 12
+        }
+      },
+      "b4_n6_spread": {
+        "original": {
+          "first": "B",
+          "issued": 174,
+          "late": 0,
+          "lost": 21,
+          "lost_after_loss": 2,
+          "order": 0,
+          "overlap_loss": 21
+        },
+        "updated": {
+          "first": "A",
+          "issued": 163,
+          "late": 2,
+          "lost": 22,
+          "lost_after_loss": 5,
+          "order": 1,
+          "overlap_loss": 21
+        }
+      },
+      "b5_n6_groups": {
+        "original": {
+          "first": "A",
+          "issued": 143,
+          "late": 0,
+          "lost": 1,
+          "lost_after_loss": 0,
+          "order": 0,
+          "overlap_loss": 1
+        },
+        "updated": {
+          "first": null,
+          "issued": 142,
+          "late": 0,
+          "lost": 0,
+          "lost_after_loss": 0,
+          "order": 1,
+          "overlap_loss": 0
+        }
+      },
+      "b5_n6_spread": {
+        "original": {
+          "first": "B",
+          "issued": 160,
+          "late": 0,
+          "lost": 21,
+          "lost_after_loss": 2,
+          "order": 1,
+          "overlap_loss": 21
+        },
+        "updated": {
+          "first": "A",
+          "issued": 146,
+          "late": 0,
+          "lost": 4,
+          "lost_after_loss": 0,
+          "order": 0,
+          "overlap_loss": 4
+        }
+      }
+    },
+    "probes": [
+      {
+        "case": 1,
+        "changed_components": 122,
+        "joint": {
+          "maximum_ns": 23838177,
+          "minimum_ns": -3232106,
+          "passes": 11
+        },
+        "max_abs_change": 0.0048627688598633645,
+        "original": {
+          "maximum_ns": 40209964,
+          "minimum_ns": 14196039,
+          "passes": 12
+        },
+        "overruns": 0,
+        "ticks": 330
+      },
+      {
+        "case": 2,
+        "changed_components": 174,
+        "joint": {
+          "maximum_ns": 11573339,
+          "minimum_ns": -14315215,
+          "passes": 8
+        },
+        "max_abs_change": 0.004027516662597819,
+        "original": {
+          "maximum_ns": 41026939,
+          "minimum_ns": 10746522,
+          "passes": 12
+        },
+        "overruns": 0,
+        "ticks": 375
+      },
+      {
+        "case": 3,
+        "changed_components": 125,
+        "joint": {
+          "maximum_ns": 28698666,
+          "minimum_ns": 13725889,
+          "passes": 12
+        },
+        "max_abs_change": 0.003417286865234348,
+        "original": {
+          "maximum_ns": 46534016,
+          "minimum_ns": 32796440,
+          "passes": 12
+        },
+        "overruns": 2,
+        "ticks": 372
+      },
+      {
+        "case": 4,
+        "changed_components": 126,
+        "joint": {
+          "maximum_ns": 33203667,
+          "minimum_ns": -17771267,
+          "passes": 11
+        },
+        "max_abs_change": 0.005034395996093788,
+        "original": {
+          "maximum_ns": 44465527,
+          "minimum_ns": 21173054,
+          "passes": 12
+        },
+        "overruns": 3,
+        "ticks": 408
+      },
+      {
+        "case": 5,
+        "changed_components": 122,
+        "joint": {
+          "maximum_ns": 23069639,
+          "minimum_ns": -3863382,
+          "passes": 11
+        },
+        "max_abs_change": 0.003905470703124969,
+        "original": {
+          "maximum_ns": 39924595,
+          "minimum_ns": 18399399,
+          "passes": 12
+        },
+        "overruns": 0,
+        "ticks": 389
+      },
+      {
+        "case": 6,
+        "changed_components": 126,
+        "joint": {
+          "maximum_ns": 36907361,
+          "minimum_ns": 22872394,
+          "passes": 12
+        },
+        "max_abs_change": 0.004576723480224643,
+        "original": {
+          "maximum_ns": 53597341,
+          "minimum_ns": 40086939,
+          "passes": 12
+        },
+        "overruns": 0,
+        "ticks": 372
+      },
+      {
+        "case": 7,
+        "changed_components": 115,
+        "joint": {
+          "maximum_ns": 24046690,
+          "minimum_ns": 10848517,
+          "passes": 12
+        },
+        "max_abs_change": 0.0031733141317962232,
+        "original": {
+          "maximum_ns": 43916623,
+          "minimum_ns": 29977496,
+          "passes": 12
+        },
+        "overruns": 0,
+        "ticks": 378
+      }
+    ],
+    "totals": {
+      "original": {
+        "assignments": 36,
+        "bilateral": 359,
+        "both_cued_pairs": 12,
+        "buffered_bilateral_pairs": 26,
+        "buffered_contact_pairs": 32,
+        "buffered_pairs": 64,
+        "buffered_reachable_pairs": 0,
+        "buffered_stale_pairs": 0,
+        "buffered_transition_pairs": 3,
+        "censored": 1,
+        "consecutive": 5,
+        "contact_any": 2,
+        "contact_onset": 2,
+        "contact_throughout": 2,
+        "cue_A_pairs": 9,
+        "cue_B_pairs": 11,
+        "decisions": 291,
+        "decisions_with_buffers": 38,
+        "decisions_with_swaps": 38,
+        "denied": 84,
+        "dispatches": 404,
+        "eligible_decisions": 17,
+        "equal_tick_single_cue": 8,
+        "exceeded": 1,
+        "first_redirect": 3,
+        "issued": 989,
+        "late": 0,
+        "loss": 84,
+        "lost_immediately_after_loss": 5,
+        "neither_cued_pairs": 32,
+        "no_buffer": 83,
+        "overlap": 905,
+        "overlap_loss": 84,
+        "overruns": 1,
+        "qualified": 6,
+        "raw_pairs": 76,
+        "redirect_decisions": 10,
+        "reject_count": 78,
+        "single_cue_pairs": 20,
+        "singletons": 74,
+        "slots": 1728,
+        "stale_capture": 0,
+        "steps": 5074,
+        "streaks": 79,
+        "sustained": 467,
+        "sustained_loss": 37,
+        "terminals": 34,
+        "transition": 28,
+        "transition_loss": 3,
+        "trials": 6,
+        "unissued": 739
+      },
+      "updated": {
+        "assignments": 36,
+        "bilateral": 342,
+        "both_cued_pairs": 12,
+        "buffered_bilateral_pairs": 22,
+        "buffered_contact_pairs": 22,
+        "buffered_pairs": 37,
+        "buffered_reachable_pairs": 0,
+        "buffered_stale_pairs": 0,
+        "buffered_transition_pairs": 2,
+        "censored": 1,
+        "consecutive": 7,
+        "contact_any": 5,
+        "contact_onset": 4,
+        "contact_throughout": 4,
+        "cue_A_pairs": 4,
+        "cue_B_pairs": 6,
+        "decisions": 275,
+        "decisions_with_buffers": 22,
+        "decisions_with_swaps": 29,
+        "denied": 41,
+        "dispatches": 352,
+        "eligible_decisions": 9,
+        "equal_tick_single_cue": 7,
+        "exceeded": 16,
+        "first_redirect": 1,
+        "issued": 933,
+        "late": 3,
+        "loss": 44,
+        "lost_immediately_after_loss": 8,
+        "neither_cued_pairs": 15,
+        "no_buffer": 43,
+        "overlap": 905,
+        "overlap_loss": 40,
+        "overruns": 10,
+        "qualified": 4,
+        "raw_pairs": 58,
+        "redirect_decisions": 5,
+        "reject_count": 37,
+        "single_cue_pairs": 10,
+        "singletons": 29,
+        "slots": 1728,
+        "stale_capture": 1,
+        "steps": 4787,
+        "streaks": 36,
+        "sustained": 441,
+        "sustained_loss": 26,
+        "terminals": 36,
+        "transition": 39,
+        "transition_loss": 1,
+        "trials": 6,
+        "unissued": 795
+      }
+    }
+  },
+  "counts": {
+    "after_exit": {
+      "both_cued_pairs": 5,
+      "buffered_bilateral_pairs": 4,
+      "buffered_contact_pairs": 5,
+      "buffered_pairs": 5,
+      "buffered_reachable_pairs": 0,
+      "buffered_stale_pairs": 0,
+      "buffered_transition_pairs": 0,
+      "decisions": 261,
+      "decisions_with_buffers": 4,
+      "decisions_with_swaps": 6,
+      "eligible_decisions": 0,
+      "neither_cued_pairs": 0,
+      "raw_pairs": 8,
+      "redirect_decisions": 0,
+      "reject_count": 9
+    },
+    "b0_block0": {
+      "both_cued_pairs": 14,
+      "buffered_bilateral_pairs": 26,
+      "buffered_contact_pairs": 35,
+      "buffered_pairs": 60,
+      "buffered_reachable_pairs": 0,
+      "buffered_stale_pairs": 0,
+      "buffered_transition_pairs": 5,
+      "cue_A_pairs": 13,
+      "cue_B_pairs": 8,
+      "decisions": 953,
+      "decisions_with_buffers": 32,
+      "decisions_with_swaps": 35,
+      "eligible_decisions": 15,
+      "equal_tick_single_cue": 5,
+      "first_redirect": 2,
+      "neither_cued_pairs": 25,
+      "raw_pairs": 71,
+      "redirect_decisions": 7,
+      "reject_count": 103,
+      "same_first": 5,
+      "single_cue_pairs": 21,
+      "trials_with_choice": 6
+    },
+    "b0_block1": {
+      "both_cued_pairs": 16,
+      "buffered_bilateral_pairs": 39,
+      "buffered_contact_pairs": 44,
+      "buffered_pairs": 86,
+      "buffered_reachable_pairs": 0,
+      "buffered_stale_pairs": 0,
+      "buffered_transition_pairs": 6,
+      "cue_A_pairs": 11,
+      "cue_B_pairs": 17,
+      "decisions": 953,
+      "decisions_with_buffers": 51,
+      "decisions_with_swaps": 60,
+      "eligible_decisions": 21,
+      "equal_tick_single_cue": 16,
+      "first_redirect": 3,
+      "neither_cued_pairs": 42,
+      "raw_pairs": 120,
+      "redirect_decisions": 14,
+      "reject_count": 140,
+      "same_first": 4,
+      "single_cue_pairs": 28,
+      "trials_with_choice": 7
+    },
+    "b1_pooled": {
+      "both_cued_pairs": 5,
+      "buffered_bilateral_pairs": 18,
+      "buffered_contact_pairs": 18,
+      "buffered_pairs": 35,
+      "buffered_reachable_pairs": 0,
+      "buffered_stale_pairs": 0,
+      "buffered_transition_pairs": 3,
+      "cue_A_pairs": 6,
+      "cue_B_pairs": 7,
+      "decisions": 953,
+      "decisions_with_buffers": 18,
+      "decisions_with_swaps": 18,
+      "eligible_decisions": 10,
+      "equal_tick_single_cue": 7,
+      "first_redirect": 2,
+      "neither_cued_pairs": 17,
+      "raw_pairs": 37,
+      "redirect_decisions": 6,
+      "reject_count": 27,
+      "same_first": 1,
+      "single_cue_pairs": 13,
+      "trials_with_choice": 4
+    },
+    "crossfit": {
+      "both_cued_pairs": 11,
+      "buffered_bilateral_pairs": 23,
+      "buffered_contact_pairs": 27,
+      "buffered_pairs": 46,
+      "buffered_reachable_pairs": 0,
+      "buffered_stale_pairs": 0,
+      "buffered_transition_pairs": 3,
+      "cue_A_pairs": 9,
+      "cue_B_pairs": 7,
+      "decisions": 953,
+      "decisions_with_buffers": 24,
+      "decisions_with_swaps": 24,
+      "eligible_decisions": 12,
+      "equal_tick_single_cue": 9,
+      "first_redirect": 3,
+      "neither_cued_pairs": 19,
+      "raw_pairs": 49,
+      "redirect_decisions": 6,
+      "reject_count": 33,
+      "same_first": 2,
+      "single_cue_pairs": 16,
+      "trials_with_choice": 5
+    },
+    "exposure": {
+      "assignments": 105,
+      "bilateral": 977,
+      "censored": 3,
+      "consecutive": 13,
+      "contact_any": 4,
+      "contact_onset": 4,
+      "contact_throughout": 4,
+      "denied": 129,
+      "dispatches": 1209,
+      "exceeded": 2,
+      "issued": 2830,
+      "loss": 129,
+      "no_buffer": 126,
+      "singletons": 102,
+      "stale_capture": 3,
+      "streaks": 115,
+      "sustained": 1278,
+      "sustained_loss": 54,
+      "transition": 102,
+      "transition_loss": 3
+    },
+    "frozen": {
+      "both_cued_pairs": 15,
+      "buffered_bilateral_pairs": 30,
+      "buffered_contact_pairs": 37,
+      "buffered_pairs": 69,
+      "buffered_reachable_pairs": 0,
+      "buffered_stale_pairs": 0,
+      "buffered_transition_pairs": 6,
+      "cue_A_pairs": 10,
+      "cue_B_pairs": 12,
+      "decisions": 953,
+      "decisions_with_buffers": 40,
+      "decisions_with_swaps": 46,
+      "eligible_decisions": 18,
+      "equal_tick_single_cue": 10,
+      "first_redirect": 3,
+      "neither_cued_pairs": 32,
+      "raw_pairs": 93,
+      "redirect_decisions": 11,
+      "reject_count": 120,
+      "same_first": 7,
+      "single_cue_pairs": 22,
+      "trials_with_choice": 7
+    }
+  },
+  "paired": {
+    "audit": {
+      "branches": 168,
+      "changed_0_1": 56,
+      "changed_0_2": 56,
+      "changed_1_2": 56,
+      "completed": 160,
+      "live_B_next_tick5": 5,
+      "live_B_next_timely": 7,
+      "live_followups_checked": 120,
+      "live_followups_mismatched": 8,
+      "predifference_observation_checks": 288,
+      "steps": 13516
+    },
+    "observation_discrepancies": [
+      {
+        "case": 0,
+        "denials": [
+          1,
+          2
+        ],
+        "draw": 0,
+        "observations": [
+          "2c365335fb788962e808c023ec15ad5bd79886ecda360cc63cd18ccf9961745b",
+          "a3352562b11b94fdd8e2b4bace47a2cc503b6f90842ec03a773bd43f6607e8b5"
+        ],
+        "offset": 1,
+        "shared_commands": 8,
+        "side": "B",
+        "ticks": [
+          3,
+          null
+        ]
+      }
+    ],
+    "omitted_flagged_case_draw_gain": [
+      0,
+      3
+    ],
+    "primary": {
+      "cases": [
+        {
+          "alternative": 8,
+          "baseline": 8,
+          "effects": [
+            0,
+            0
+          ],
+          "gains": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "name": "b1_n5_spread_calendar",
+          "switch": {
+            "cue": false,
+            "earlier_tick": true,
+            "lower_id": false,
+            "task_only": false
+          }
+        },
+        {
+          "alternative": 8,
+          "baseline": 8,
+          "effects": [
+            0,
+            0
+          ],
+          "gains": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "name": "b0_n5_groups_fixed",
+          "switch": {
+            "cue": false,
+            "earlier_tick": true,
+            "lower_id": false,
+            "task_only": false
+          }
+        },
+        {
+          "alternative": 6,
+          "baseline": 8,
+          "effects": [
+            2,
+            0
+          ],
+          "gains": [
+            0,
+            -1,
+            -1,
+            0
+          ],
+          "name": "b0_n6_spread_fixed",
+          "switch": {
+            "cue": false,
+            "earlier_tick": true,
+            "lower_id": false,
+            "task_only": false
+          }
+        },
+        {
+          "alternative": 8,
+          "baseline": 8,
+          "effects": [
+            0,
+            0
+          ],
+          "gains": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "name": "b1_n6_spread_fixed",
+          "switch": {
+            "cue": true,
+            "earlier_tick": true,
+            "lower_id": false,
+            "task_only": true
+          }
+        },
+        {
+          "alternative": 8,
+          "baseline": 8,
+          "effects": [
+            0,
+            0
+          ],
+          "gains": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "name": "b2_n6_spread_fixed",
+          "switch": {
+            "cue": false,
+            "earlier_tick": true,
+            "lower_id": false,
+            "task_only": false
+          }
+        },
+        {
+          "alternative": 8,
+          "baseline": 8,
+          "effects": [
+            0,
+            0
+          ],
+          "gains": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "name": "b0_n6_groups_fixed",
+          "switch": {
+            "cue": true,
+            "earlier_tick": false,
+            "lower_id": true,
+            "task_only": false
+          }
+        },
+        {
+          "alternative": 8,
+          "baseline": 8,
+          "effects": [
+            0,
+            0
+          ],
+          "gains": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "name": "b1_n6_groups_fixed",
+          "switch": {
+            "cue": true,
+            "earlier_tick": false,
+            "lower_id": false,
+            "task_only": false
+          }
+        }
+      ],
+      "cohort_gain": 0.0,
+      "draw_totals": {
+        "cue": 56,
+        "cue_gain": 0,
+        "cue_losses": 0,
+        "cue_ties": 12,
+        "cue_wins": 0,
+        "deadline": 56,
+        "earlier_tick_gain": -2,
+        "equal_ticks_gain": 0,
+        "half_gain": 0,
+        "lower_id_gain": 0,
+        "swap": 54,
+        "swap_losses": 2,
+        "swap_wins": 0,
+        "task_only_gain": 0,
+        "ties": 26
+      },
+      "repeated_blocks": []
+    },
+    "stress": {
+      "cases": [
+        {
+          "alternative": 8,
+          "baseline": 8,
+          "effects": [
+            0,
+            0
+          ],
+          "gains": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "name": "b1_n5_spread_calendar",
+          "switch": {
+            "cue": false,
+            "earlier_tick": true,
+            "lower_id": false,
+            "task_only": false
+          }
+        },
+        {
+          "alternative": 8,
+          "baseline": 8,
+          "effects": [
+            0,
+            0
+          ],
+          "gains": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "name": "b0_n5_groups_fixed",
+          "switch": {
+            "cue": false,
+            "earlier_tick": true,
+            "lower_id": false,
+            "task_only": false
+          }
+        },
+        {
+          "alternative": 5,
+          "baseline": 8,
+          "effects": [
+            3,
+            0
+          ],
+          "gains": [
+            0,
+            -1,
+            -1,
+            -1
+          ],
+          "name": "b0_n6_spread_fixed",
+          "switch": {
+            "cue": false,
+            "earlier_tick": true,
+            "lower_id": false,
+            "task_only": false
+          }
+        },
+        {
+          "alternative": 8,
+          "baseline": 8,
+          "effects": [
+            0,
+            0
+          ],
+          "gains": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "name": "b1_n6_spread_fixed",
+          "switch": {
+            "cue": true,
+            "earlier_tick": true,
+            "lower_id": false,
+            "task_only": false
+          }
+        },
+        {
+          "alternative": 8,
+          "baseline": 8,
+          "effects": [
+            0,
+            0
+          ],
+          "gains": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "name": "b2_n6_spread_fixed",
+          "switch": {
+            "cue": false,
+            "earlier_tick": true,
+            "lower_id": false,
+            "task_only": false
+          }
+        },
+        {
+          "alternative": 8,
+          "baseline": 5,
+          "effects": [
+            0,
+            3
+          ],
+          "gains": [
+            1,
+            0,
+            1,
+            1
+          ],
+          "name": "b0_n6_groups_fixed",
+          "switch": {
+            "cue": true,
+            "earlier_tick": false,
+            "lower_id": true,
+            "task_only": false
+          }
+        },
+        {
+          "alternative": 8,
+          "baseline": 8,
+          "effects": [
+            0,
+            0
+          ],
+          "gains": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "name": "b1_n6_groups_fixed",
+          "switch": {
+            "cue": true,
+            "earlier_tick": false,
+            "lower_id": false,
+            "task_only": false
+          }
+        }
+      ],
+      "cohort_gain": 0.007142857142857143,
+      "draw_totals": {
+        "cue": 56,
+        "cue_gain": 3,
+        "cue_losses": 0,
+        "cue_ties": 9,
+        "cue_wins": 3,
+        "deadline": 53,
+        "earlier_tick_gain": -3,
+        "equal_ticks_gain": 3,
+        "half_gain": 3,
+        "lower_id_gain": 3,
+        "swap": 53,
+        "swap_losses": 3,
+        "swap_wins": 3,
+        "task_only_gain": 0,
+        "ties": 22
+      },
+      "repeated_blocks": [
+        0
+      ]
+    }
+  },
+  "repeat": {
+    "across": {
+      "branches": 168,
+      "first_chunk_change": 168,
+      "first_chunk_change_same_focal_input": 162,
+      "identical_commands": 0,
+      "identical_histories": 0,
+      "identical_proposals": 56,
+      "identical_success": 167,
+      "identical_terminal_step": 111,
+      "matched_active_batch_inputs": 24,
+      "matched_batch_any_recorded_chunk_changed": 24,
+      "primary_cue_contrast_changes": 0,
+      "primary_swap_contrast_changes": 0,
+      "proposals": 56,
+      "same_prefix_captures": 392,
+      "same_prefix_observation_change": 8,
+      "shared_followup_batches": 637,
+      "stress_cue_contrast_changes": 0,
+      "stress_swap_contrast_changes": 1
+    },
+    "by_case": [
+      {
+        "branches": 24,
+        "first_chunk_change": 24,
+        "first_chunk_change_same_focal_input": 18,
+        "identical_commands": 0,
+        "identical_histories": 0,
+        "identical_proposals": 8,
+        "identical_success": 24,
+        "identical_terminal_step": 12,
+        "primary_cue_contrast_changes": 0,
+        "primary_swap_contrast_changes": 0,
+        "proposals": 8,
+        "same_prefix_captures": 56,
+        "same_prefix_observation_change": 8,
+        "shared_followup_batches": 97,
+        "stress_cue_contrast_changes": 0,
+        "stress_swap_contrast_changes": 0
+      },
+      {
+        "branches": 24,
+        "first_chunk_change": 24,
+        "first_chunk_change_same_focal_input": 24,
+        "identical_commands": 0,
+        "identical_histories": 0,
+        "identical_proposals": 8,
+        "identical_success": 24,
+        "identical_terminal_step": 16,
+        "matched_active_batch_inputs": 4,
+        "matched_batch_any_recorded_chunk_changed": 4,
+        "primary_cue_contrast_changes": 0,
+        "primary_swap_contrast_changes": 0,
+        "proposals": 8,
+        "same_prefix_captures": 56,
+        "same_prefix_observation_change": 0,
+        "shared_followup_batches": 44,
+        "stress_cue_contrast_changes": 0,
+        "stress_swap_contrast_changes": 0
+      },
+      {
+        "branches": 24,
+        "first_chunk_change": 24,
+        "first_chunk_change_same_focal_input": 24,
+        "identical_commands": 0,
+        "identical_histories": 0,
+        "identical_proposals": 8,
+        "identical_success": 23,
+        "identical_terminal_step": 17,
+        "matched_active_batch_inputs": 4,
+        "matched_batch_any_recorded_chunk_changed": 4,
+        "primary_cue_contrast_changes": 0,
+        "primary_swap_contrast_changes": 0,
+        "proposals": 8,
+        "same_prefix_captures": 56,
+        "same_prefix_observation_change": 0,
+        "shared_followup_batches": 158,
+        "stress_cue_contrast_changes": 0,
+        "stress_swap_contrast_changes": 1
+      },
+      {
+        "branches": 24,
+        "first_chunk_change": 24,
+        "first_chunk_change_same_focal_input": 24,
+        "identical_commands": 0,
+        "identical_histories": 0,
+        "identical_proposals": 8,
+        "identical_success": 24,
+        "identical_terminal_step": 16,
+        "matched_active_batch_inputs": 4,
+        "matched_batch_any_recorded_chunk_changed": 4,
+        "primary_cue_contrast_changes": 0,
+        "primary_swap_contrast_changes": 0,
+        "proposals": 8,
+        "same_prefix_captures": 56,
+        "same_prefix_observation_change": 0,
+        "shared_followup_batches": 88,
+        "stress_cue_contrast_changes": 0,
+        "stress_swap_contrast_changes": 0
+      },
+      {
+        "branches": 24,
+        "first_chunk_change": 24,
+        "first_chunk_change_same_focal_input": 24,
+        "identical_commands": 0,
+        "identical_histories": 0,
+        "identical_proposals": 8,
+        "identical_success": 24,
+        "identical_terminal_step": 22,
+        "matched_active_batch_inputs": 4,
+        "matched_batch_any_recorded_chunk_changed": 4,
+        "primary_cue_contrast_changes": 0,
+        "primary_swap_contrast_changes": 0,
+        "proposals": 8,
+        "same_prefix_captures": 56,
+        "same_prefix_observation_change": 0,
+        "shared_followup_batches": 60,
+        "stress_cue_contrast_changes": 0,
+        "stress_swap_contrast_changes": 0
+      },
+      {
+        "branches": 24,
+        "first_chunk_change": 24,
+        "first_chunk_change_same_focal_input": 24,
+        "identical_commands": 0,
+        "identical_histories": 0,
+        "identical_proposals": 8,
+        "identical_success": 24,
+        "identical_terminal_step": 11,
+        "matched_active_batch_inputs": 4,
+        "matched_batch_any_recorded_chunk_changed": 4,
+        "primary_cue_contrast_changes": 0,
+        "primary_swap_contrast_changes": 0,
+        "proposals": 8,
+        "same_prefix_captures": 56,
+        "same_prefix_observation_change": 0,
+        "shared_followup_batches": 138,
+        "stress_cue_contrast_changes": 0,
+        "stress_swap_contrast_changes": 0
+      },
+      {
+        "branches": 24,
+        "first_chunk_change": 24,
+        "first_chunk_change_same_focal_input": 24,
+        "identical_commands": 0,
+        "identical_histories": 0,
+        "identical_proposals": 8,
+        "identical_success": 24,
+        "identical_terminal_step": 17,
+        "matched_active_batch_inputs": 4,
+        "matched_batch_any_recorded_chunk_changed": 4,
+        "primary_cue_contrast_changes": 0,
+        "primary_swap_contrast_changes": 0,
+        "proposals": 8,
+        "same_prefix_captures": 56,
+        "same_prefix_observation_change": 0,
+        "shared_followup_batches": 52,
+        "stress_cue_contrast_changes": 0,
+        "stress_swap_contrast_changes": 0
+      }
+    ],
+    "changed_success": [
+      {
+        "case": 3,
+        "denials": 2,
+        "draw": 3,
+        "new": 1,
+        "old": 0,
+        "shared_commands": 13,
+        "side": "A"
+      }
+    ],
+    "observation_discrepancies": [
+      {
+        "case": 0,
+        "denials": [
+          1,
+          2
+        ],
+        "draw": 0,
+        "observations": [
+          "2c365335fb788962e808c023ec15ad5bd79886ecda360cc63cd18ccf9961745b",
+          "a3352562b11b94fdd8e2b4bace47a2cc503b6f90842ec03a773bd43f6607e8b5"
+        ],
+        "offset": 1,
+        "shared_commands": 8,
+        "side": "B",
+        "ticks": [
+          3,
+          null
+        ]
+      },
+      {
+        "case": 0,
+        "denials": [
+          1,
+          2
+        ],
+        "draw": 1,
+        "observations": [
+          "a3352562b11b94fdd8e2b4bace47a2cc503b6f90842ec03a773bd43f6607e8b5",
+          "9449a513157799909a6538d275647271ca7d9d0f6e943b62bc2090c619ad798f"
+        ],
+        "offset": 1,
+        "shared_commands": 8,
+        "side": "B",
+        "ticks": [
+          3,
+          null
+        ]
+      },
+      {
+        "case": 0,
+        "denials": [
+          1,
+          2
+        ],
+        "draw": 3,
+        "observations": [
+          "a3352562b11b94fdd8e2b4bace47a2cc503b6f90842ec03a773bd43f6607e8b5",
+          "9449a513157799909a6538d275647271ca7d9d0f6e943b62bc2090c619ad798f"
+        ],
+        "offset": 1,
+        "shared_commands": 8,
+        "side": "B",
+        "ticks": [
+          3,
+          null
+        ]
+      }
+    ],
+    "primary": {
+      "cases": [
+        {
+          "alternative": 8,
+          "baseline": 8,
+          "effects": [
+            0,
+            0
+          ],
+          "gains": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "name": "b1_n5_spread_calendar",
+          "switch": {
+            "cue": false,
+            "earlier_tick": true,
+            "lower_id": false,
+            "task_only": false
+          }
+        },
+        {
+          "alternative": 8,
+          "baseline": 8,
+          "effects": [
+            0,
+            0
+          ],
+          "gains": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "name": "b0_n5_groups_fixed",
+          "switch": {
+            "cue": false,
+            "earlier_tick": true,
+            "lower_id": false,
+            "task_only": false
+          }
+        },
+        {
+          "alternative": 6,
+          "baseline": 8,
+          "effects": [
+            2,
+            0
+          ],
+          "gains": [
+            0,
+            -1,
+            -1,
+            0
+          ],
+          "name": "b0_n6_spread_fixed",
+          "switch": {
+            "cue": false,
+            "earlier_tick": true,
+            "lower_id": false,
+            "task_only": false
+          }
+        },
+        {
+          "alternative": 8,
+          "baseline": 8,
+          "effects": [
+            0,
+            0
+          ],
+          "gains": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "name": "b1_n6_spread_fixed",
+          "switch": {
+            "cue": true,
+            "earlier_tick": true,
+            "lower_id": false,
+            "task_only": true
+          }
+        },
+        {
+          "alternative": 8,
+          "baseline": 8,
+          "effects": [
+            0,
+            0
+          ],
+          "gains": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "name": "b2_n6_spread_fixed",
+          "switch": {
+            "cue": false,
+            "earlier_tick": true,
+            "lower_id": false,
+            "task_only": false
+          }
+        },
+        {
+          "alternative": 8,
+          "baseline": 8,
+          "effects": [
+            0,
+            0
+          ],
+          "gains": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "name": "b0_n6_groups_fixed",
+          "switch": {
+            "cue": true,
+            "earlier_tick": false,
+            "lower_id": true,
+            "task_only": false
+          }
+        },
+        {
+          "alternative": 8,
+          "baseline": 8,
+          "effects": [
+            0,
+            0
+          ],
+          "gains": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "name": "b1_n6_groups_fixed",
+          "switch": {
+            "cue": true,
+            "earlier_tick": false,
+            "lower_id": false,
+            "task_only": false
+          }
+        }
+      ],
+      "cohort_gain": 0.0,
+      "draw_totals": {
+        "cue": 56,
+        "cue_gain": 0,
+        "cue_losses": 0,
+        "cue_ties": 12,
+        "cue_wins": 0,
+        "deadline": 56,
+        "earlier_tick_gain": -2,
+        "equal_ticks_gain": 0,
+        "half_gain": 0,
+        "lower_id_gain": 0,
+        "swap": 54,
+        "swap_losses": 2,
+        "swap_wins": 0,
+        "task_only_gain": 0,
+        "ties": 26
+      },
+      "repeated_blocks": []
+    },
+    "stress": {
+      "cases": [
+        {
+          "alternative": 8,
+          "baseline": 8,
+          "effects": [
+            0,
+            0
+          ],
+          "gains": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "name": "b1_n5_spread_calendar",
+          "switch": {
+            "cue": false,
+            "earlier_tick": true,
+            "lower_id": false,
+            "task_only": false
+          }
+        },
+        {
+          "alternative": 8,
+          "baseline": 8,
+          "effects": [
+            0,
+            0
+          ],
+          "gains": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "name": "b0_n5_groups_fixed",
+          "switch": {
+            "cue": false,
+            "earlier_tick": true,
+            "lower_id": false,
+            "task_only": false
+          }
+        },
+        {
+          "alternative": 6,
+          "baseline": 8,
+          "effects": [
+            2,
+            0
+          ],
+          "gains": [
+            0,
+            -1,
+            0,
+            -1
+          ],
+          "name": "b0_n6_spread_fixed",
+          "switch": {
+            "cue": false,
+            "earlier_tick": true,
+            "lower_id": false,
+            "task_only": false
+          }
+        },
+        {
+          "alternative": 8,
+          "baseline": 8,
+          "effects": [
+            0,
+            0
+          ],
+          "gains": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "name": "b1_n6_spread_fixed",
+          "switch": {
+            "cue": true,
+            "earlier_tick": true,
+            "lower_id": false,
+            "task_only": false
+          }
+        },
+        {
+          "alternative": 8,
+          "baseline": 8,
+          "effects": [
+            0,
+            0
+          ],
+          "gains": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "name": "b2_n6_spread_fixed",
+          "switch": {
+            "cue": false,
+            "earlier_tick": true,
+            "lower_id": false,
+            "task_only": false
+          }
+        },
+        {
+          "alternative": 8,
+          "baseline": 5,
+          "effects": [
+            0,
+            3
+          ],
+          "gains": [
+            1,
+            0,
+            1,
+            1
+          ],
+          "name": "b0_n6_groups_fixed",
+          "switch": {
+            "cue": true,
+            "earlier_tick": false,
+            "lower_id": true,
+            "task_only": false
+          }
+        },
+        {
+          "alternative": 8,
+          "baseline": 8,
+          "effects": [
+            0,
+            0
+          ],
+          "gains": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "name": "b1_n6_groups_fixed",
+          "switch": {
+            "cue": true,
+            "earlier_tick": false,
+            "lower_id": false,
+            "task_only": false
+          }
+        }
+      ],
+      "cohort_gain": 0.007142857142857143,
+      "draw_totals": {
+        "cue": 56,
+        "cue_gain": 3,
+        "cue_losses": 0,
+        "cue_ties": 9,
+        "cue_wins": 3,
+        "deadline": 53,
+        "earlier_tick_gain": -2,
+        "equal_ticks_gain": 3,
+        "half_gain": 3,
+        "lower_id_gain": 3,
+        "swap": 54,
+        "swap_losses": 2,
+        "swap_wins": 3,
+        "task_only_gain": 0,
+        "ties": 23
+      },
+      "repeated_blocks": [
+        0
+      ]
+    },
+    "within": {
+      "branches": 168,
+      "changed_0_1": 56,
+      "changed_0_2": 56,
+      "changed_1_2": 56,
+      "completed": 161,
+      "live_followups_checked": 120,
+      "live_followups_mismatched": 8,
+      "predifference_observation_checks": 288,
+      "steps": 13427
+    }
+  },
+  "replay": {
+    "audit": {
+      "branches": 24,
+      "changed_0_1": 8,
+      "changed_0_2": 8,
+      "changed_1_2": 8,
+      "changed_despite_same_focal_input": 17,
+      "changed_first_delivered_followup": 24,
+      "completed": 24,
+      "identical_commands": 0,
+      "identical_histories": 0,
+      "identical_initial_followup": 17,
+      "identical_proposals": 8,
+      "identical_success": 24,
+      "identical_terminal_step": 10,
+      "live_followups_checked": 8,
+      "live_followups_mismatched": 7,
+      "predifference_observation_checks": 32,
+      "steps": 2314
+    },
+    "persistent_discrepancies": [
+      {
+        "case": 0,
+        "denials": [
+          1,
+          2
+        ],
+        "draw": 1,
+        "observations": [
+          "a3352562b11b94fdd8e2b4bace47a2cc503b6f90842ec03a773bd43f6607e8b5",
+          "2c365335fb788962e808c023ec15ad5bd79886ecda360cc63cd18ccf9961745b"
+        ],
+        "offset": 1,
+        "shared_commands": 8,
+        "side": "B",
+        "ticks": [
+          3,
+          null
+        ]
+      },
+      {
+        "case": 0,
+        "denials": [
+          1,
+          2
+        ],
+        "draw": 2,
+        "observations": [
+          "5a1d4bd0a1f61c2c8007b50929a5e5c84b053dc3002b87d96a5e674bd623cd5c",
+          "a3352562b11b94fdd8e2b4bace47a2cc503b6f90842ec03a773bd43f6607e8b5"
+        ],
+        "offset": 1,
+        "shared_commands": 8,
+        "side": "B",
+        "ticks": [
+          3,
+          null
+        ]
+      }
+    ],
+    "terminal_flags": [
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    ]
+  },
+  "timing": {
+    "all": {
+      "fitting_sizes": {
+        "1": 286,
+        "2": 517,
+        "3": 309,
+        "4": 51,
+        "5": 26,
+        "6": 20
+      },
+      "overhead_ns": 2500000,
+      "service_ns": [
+        97582655,
+        121889862,
+        137710745,
+        162332356,
+        180308043,
+        194499399
+      ]
+    },
+    "held_out_0": {
+      "fitting_sizes": {
+        "1": 170,
+        "2": 336,
+        "3": 194,
+        "4": 22,
+        "5": 26,
+        "6": 20
+      },
+      "overhead_ns": 2500000,
+      "service_ns": [
+        94023490,
+        121193038,
+        131891677,
+        155127356,
+        180308043,
+        194499399
+      ]
+    },
+    "held_out_1": {
+      "fitting_sizes": {
+        "1": 197,
+        "2": 349,
+        "3": 209,
+        "4": 40,
+        "5": 3,
+        "6": 20
+      },
+      "overhead_ns": 5563123,
+      "service_ns": [
+        99762531,
+        122311471,
+        141177373,
+        162332356,
+        206910573,
+        206910573
+      ]
+    },
+    "held_out_2": {
+      "fitting_sizes": {
+        "1": 205,
+        "2": 349,
+        "3": 215,
+        "4": 40,
+        "5": 23
+      },
+      "overhead_ns": 2500000,
+      "service_ns": [
+        98142583,
+        122209750,
+        140289826,
+        162332356,
+        178685922,
+        219999382
+      ]
+    }
+  }
+}

@@ -1,0 +1,7572 @@
+{
+  "cells": {
+    "r1_b13_groups": {
+      "arms": [
+        "guarded",
+        "proactive",
+        "fixed",
+        "single"
+      ],
+      "block": 13,
+      "calls_3": 137,
+      "half": "lower12",
+      "phase": "groups",
+      "pooled_ns": 123603523.0,
+      "pre_ns": 123792102,
+      "rank": 9,
+      "repeat": 1,
+      "speed": "fast",
+      "speed20": "fast20",
+      "triple_ns": 124138912
+    },
+    "r1_b13_spread": {
+      "arms": [
+        "fixed",
+        "guarded",
+        "single",
+        "proactive"
+      ],
+      "block": 13,
+      "calls_3": 161,
+      "half": "lower12",
+      "phase": "spread",
+      "pooled_ns": 124602769.0,
+      "pre_ns": 119617665,
+      "rank": 3,
+      "repeat": 1,
+      "speed": "fast",
+      "speed20": "fast20",
+      "triple_ns": 125219540
+    },
+    "r1_b14_groups": {
+      "arms": [
+        "proactive",
+        "single",
+        "guarded",
+        "fixed"
+      ],
+      "block": 14,
+      "calls_3": 132,
+      "half": "lower12",
+      "phase": "groups",
+      "pooled_ns": 122571399.0,
+      "pre_ns": 119438457,
+      "rank": 2,
+      "repeat": 1,
+      "speed": "fast",
+      "speed20": "fast20",
+      "triple_ns": 123737042.5
+    },
+    "r1_b14_spread": {
+      "arms": [
+        "single",
+        "fixed",
+        "proactive",
+        "guarded"
+      ],
+      "block": 14,
+      "calls_3": 152,
+      "half": "upper12",
+      "phase": "spread",
+      "pooled_ns": 124813951.0,
+      "pre_ns": 124574647,
+      "rank": 13,
+      "repeat": 1,
+      "speed": "fast",
+      "speed20": "fast20",
+      "triple_ns": 125890351.5
+    },
+    "r1_b15_groups": {
+      "arms": [
+        "single",
+        "fixed",
+        "proactive",
+        "guarded"
+      ],
+      "block": 15,
+      "calls_3": 136,
+      "half": "lower12",
+      "phase": "groups",
+      "pooled_ns": 121722782.0,
+      "pre_ns": 124227509,
+      "rank": 11,
+      "repeat": 1,
+      "speed": "fast",
+      "speed20": "fast20",
+      "triple_ns": 124798283.5
+    },
+    "r1_b15_spread": {
+      "arms": [
+        "proactive",
+        "single",
+        "guarded",
+        "fixed"
+      ],
+      "block": 15,
+      "calls_3": 154,
+      "half": "lower12",
+      "phase": "spread",
+      "pooled_ns": 119495300.0,
+      "pre_ns": 112506851,
+      "rank": 1,
+      "repeat": 1,
+      "speed": "fast",
+      "speed20": "fast20",
+      "triple_ns": 117966054.5
+    },
+    "r2_b13_groups": {
+      "arms": [
+        "single",
+        "fixed",
+        "proactive",
+        "guarded"
+      ],
+      "block": 13,
+      "calls_3": 126,
+      "half": "upper12",
+      "phase": "groups",
+      "pooled_ns": 123102007.5,
+      "pre_ns": 124642250,
+      "rank": 14,
+      "repeat": 2,
+      "speed": "fast",
+      "speed20": "fast20",
+      "triple_ns": 123937549.0
+    },
+    "r2_b13_spread": {
+      "arms": [
+        "proactive",
+        "single",
+        "guarded",
+        "fixed"
+      ],
+      "block": 13,
+      "calls_3": 161,
+      "half": "upper12",
+      "phase": "spread",
+      "pooled_ns": 124404100.0,
+      "pre_ns": 125687750,
+      "rank": 19,
+      "repeat": 2,
+      "speed": "slow",
+      "speed20": "fast20",
+      "triple_ns": 124674661
+    },
+    "r2_b16_groups": {
+      "arms": [
+        "proactive",
+        "single",
+        "guarded",
+        "fixed"
+      ],
+      "block": 16,
+      "calls_3": 107,
+      "half": "lower12",
+      "phase": "groups",
+      "pooled_ns": 127267061.5,
+      "pre_ns": 123793923,
+      "rank": 10,
+      "repeat": 2,
+      "speed": "fast",
+      "speed20": "slow20",
+      "triple_ns": 127831759
+    },
+    "r2_b16_spread": {
+      "arms": [
+        "guarded",
+        "proactive",
+        "fixed",
+        "single"
+      ],
+      "block": 16,
+      "calls_3": 164,
+      "half": "upper12",
+      "phase": "spread",
+      "pooled_ns": 125181458.5,
+      "pre_ns": 125386707,
+      "rank": 16,
+      "repeat": 2,
+      "speed": "slow",
+      "speed20": "slow20",
+      "triple_ns": 125908570.0
+    },
+    "r2_b17_groups": {
+      "arms": [
+        "single",
+        "fixed",
+        "proactive",
+        "guarded"
+      ],
+      "block": 17,
+      "calls_3": 130,
+      "half": "lower12",
+      "phase": "groups",
+      "pooled_ns": 124513418.5,
+      "pre_ns": 122069663,
+      "rank": 5,
+      "repeat": 2,
+      "speed": "fast",
+      "speed20": "fast20",
+      "triple_ns": 125498456.0
+    },
+    "r2_b17_spread": {
+      "arms": [
+        "fixed",
+        "guarded",
+        "single",
+        "proactive"
+      ],
+      "block": 17,
+      "calls_3": 149,
+      "half": "upper12",
+      "phase": "spread",
+      "pooled_ns": 125693755.5,
+      "pre_ns": 127258070,
+      "rank": 22,
+      "repeat": 2,
+      "speed": "slow",
+      "speed20": "slow20",
+      "triple_ns": 126095556
+    },
+    "r3_b14_groups": {
+      "arms": [
+        "fixed",
+        "guarded",
+        "single",
+        "proactive"
+      ],
+      "block": 14,
+      "calls_3": 125,
+      "half": "lower12",
+      "phase": "groups",
+      "pooled_ns": 132842263.0,
+      "pre_ns": 121581639,
+      "rank": 4,
+      "repeat": 3,
+      "speed": "fast",
+      "speed20": "slow20",
+      "triple_ns": 126435708
+    },
+    "r3_b14_spread": {
+      "arms": [
+        "guarded",
+        "proactive",
+        "fixed",
+        "single"
+      ],
+      "block": 14,
+      "calls_3": 154,
+      "half": "lower12",
+      "phase": "spread",
+      "pooled_ns": 127083662.0,
+      "pre_ns": 124536428,
+      "rank": 12,
+      "repeat": 3,
+      "speed": "fast",
+      "speed20": "slow20",
+      "triple_ns": 126371347.0
+    },
+    "r3_b16_groups": {
+      "arms": [
+        "fixed",
+        "guarded",
+        "single",
+        "proactive"
+      ],
+      "block": 16,
+      "calls_3": 118,
+      "half": "lower12",
+      "phase": "groups",
+      "pooled_ns": 123770366.0,
+      "pre_ns": 123176588,
+      "rank": 8,
+      "repeat": 3,
+      "speed": "fast",
+      "speed20": "fast20",
+      "triple_ns": 125161297.5
+    },
+    "r3_b16_spread": {
+      "arms": [
+        "single",
+        "fixed",
+        "proactive",
+        "guarded"
+      ],
+      "block": 16,
+      "calls_3": 161,
+      "half": "upper12",
+      "phase": "spread",
+      "pooled_ns": 125279209.0,
+      "pre_ns": 125597121,
+      "rank": 17,
+      "repeat": 3,
+      "speed": "slow",
+      "speed20": "slow20",
+      "triple_ns": 126022028
+    },
+    "r3_b18_groups": {
+      "arms": [
+        "proactive",
+        "single",
+        "guarded",
+        "fixed"
+      ],
+      "block": 18,
+      "calls_3": 126,
+      "half": "upper12",
+      "phase": "groups",
+      "pooled_ns": 125018714.5,
+      "pre_ns": 125233176,
+      "rank": 15,
+      "repeat": 3,
+      "speed": "slow",
+      "speed20": "slow20",
+      "triple_ns": 125638107.5
+    },
+    "r3_b18_spread": {
+      "arms": [
+        "guarded",
+        "proactive",
+        "fixed",
+        "single"
+      ],
+      "block": 18,
+      "calls_3": 166,
+      "half": "upper12",
+      "phase": "spread",
+      "pooled_ns": 123625910.0,
+      "pre_ns": 125995007,
+      "rank": 20,
+      "repeat": 3,
+      "speed": "slow",
+      "speed20": "fast20",
+      "triple_ns": 124657107.0
+    },
+    "r4_b15_groups": {
+      "arms": [
+        "guarded",
+        "proactive",
+        "fixed",
+        "single"
+      ],
+      "block": 15,
+      "calls_3": 113,
+      "half": "upper12",
+      "phase": "groups",
+      "pooled_ns": 130235651.0,
+      "pre_ns": 125622352,
+      "rank": 18,
+      "repeat": 4,
+      "speed": "slow",
+      "speed20": "slow20",
+      "triple_ns": 127829338
+    },
+    "r4_b15_spread": {
+      "arms": [
+        "fixed",
+        "guarded",
+        "single",
+        "proactive"
+      ],
+      "block": 15,
+      "calls_3": 142,
+      "half": "upper12",
+      "phase": "spread",
+      "pooled_ns": 128246905.5,
+      "pre_ns": 127545017,
+      "rank": 23,
+      "repeat": 4,
+      "speed": "slow",
+      "speed20": "slow20",
+      "triple_ns": 127552650.5
+    },
+    "r4_b17_groups": {
+      "arms": [
+        "guarded",
+        "proactive",
+        "fixed",
+        "single"
+      ],
+      "block": 17,
+      "calls_3": 100,
+      "half": "lower12",
+      "phase": "groups",
+      "pooled_ns": 131118903.0,
+      "pre_ns": 122631369,
+      "rank": 6,
+      "repeat": 4,
+      "speed": "fast",
+      "speed20": "slow20",
+      "triple_ns": 130634113.5
+    },
+    "r4_b17_spread": {
+      "arms": [
+        "proactive",
+        "single",
+        "guarded",
+        "fixed"
+      ],
+      "block": 17,
+      "calls_3": 93,
+      "half": "upper12",
+      "phase": "spread",
+      "pooled_ns": 132186850.5,
+      "pre_ns": 126322494,
+      "rank": 21,
+      "repeat": 4,
+      "speed": "slow",
+      "speed20": "slow20",
+      "triple_ns": 131736030
+    },
+    "r4_b18_groups": {
+      "arms": [
+        "fixed",
+        "guarded",
+        "single",
+        "proactive"
+      ],
+      "block": 18,
+      "calls_3": 113,
+      "half": "upper12",
+      "phase": "groups",
+      "pooled_ns": 129310613.5,
+      "pre_ns": 127737953,
+      "rank": 24,
+      "repeat": 4,
+      "speed": "slow",
+      "speed20": "slow20",
+      "triple_ns": 126042469
+    },
+    "r4_b18_spread": {
+      "arms": [
+        "single",
+        "fixed",
+        "proactive",
+        "guarded"
+      ],
+      "block": 18,
+      "calls_3": 144,
+      "half": "lower12",
+      "phase": "spread",
+      "pooled_ns": 130144621.5,
+      "pre_ns": 122845543,
+      "rank": 7,
+      "repeat": 4,
+      "speed": "fast",
+      "speed20": "slow20",
+      "triple_ns": 126018597.0
+    }
+  },
+  "input_hashes": {
+    "ORDER.json": "ebad54d9d2cd0bbb8c6e7920585e69c5dafba126c5e9b4ab3a0bfd97bcb866e9",
+    "PROTOCOL.md": "011c5492f8e4d06f7b5cd46c80f60a1ffaf16bc63cc7a8257b63cd5a53b6263c",
+    "profiles.json": "19725c1212b1cb71002be227501c17e603eda3e3fd31d16e8b517d9abc0cd2df"
+  },
+  "missing_triples": 0,
+  "probe_shifts": 7,
+  "scope": "Each cell uses the first five calls before any arm for classification. The 20-call median includes probes after earlier arms. Observed width-three calls depend on scheduling. Durations after the trial base exclude load, setup, probes and shared first chunk.",
+  "service_shifts": 11,
+  "sha256": {
+    "1": {
+      "b13_n6_groups_fixed.json": "910fe07314872307aafc61cc7ebdbd762fff636b98f4d449664948fdef7e8c3c",
+      "b13_n6_groups_guarded.json": "e0a4428f8cc12a30721c4471cf47ccd2e561b5293ec4ccb472de1fa68098faa4",
+      "b13_n6_groups_proactive.json": "fa6457e1d475d48a1d87e9091343d6a78dbf8ae6c5c464471c60455537ea2b30",
+      "b13_n6_groups_single.json": "f482df078b2b66906dc1dfa59def5300775410b466bcc8f93fdd3821ea861845",
+      "b13_n6_spread_fixed.json": "27a542e992f67b139adc883ce1470bb93998723eb83223a8f3adfbb9afc9e150",
+      "b13_n6_spread_guarded.json": "6858b579cc01d04439e7c651d5c673d87bde0d82b3065b5b4f2ec69c212fd867",
+      "b13_n6_spread_proactive.json": "b29b10e74f6c4667dcccd5a4eb9be137d460a3c600b6428d201dbc8c8623c0ea",
+      "b13_n6_spread_single.json": "cc5bb2e652bd79d59eeeec43943b96943b2c676ef5be0c0b5c2ebb5ce058958c",
+      "b14_n6_groups_fixed.json": "f92ed60a8b4dfd3ea75be7093fea88b18d259cb8dcb4b2764890c78c41c45af8",
+      "b14_n6_groups_guarded.json": "1e447b41c049962fff66af55eca3968e7bc188162ab1e4910e8e767c2f492d39",
+      "b14_n6_groups_proactive.json": "804b063e0f3c6407a4c6dcaef813e093319b81e625f5ddeb5adb3d9025e9fa42",
+      "b14_n6_groups_single.json": "4d30875b02e40b8909b816d53af7ddb3622d3f6e5dbfa9cdc04eee373ffe0f78",
+      "b14_n6_spread_fixed.json": "06a678661e3229e328f2e35f4640aad3661ffdc26172fa5dd1c267916ed3008a",
+      "b14_n6_spread_guarded.json": "b699aa5ee9d9a76124e2100e456f944ba242965fb63528c1aed7606cd218dce4",
+      "b14_n6_spread_proactive.json": "02d9ec56b024aedcf354a6d05b025074d3930f856a55f45a0ed0718f122e32ab",
+      "b14_n6_spread_single.json": "7e21eb54ff4b76883bc0596829c7b0c03d8b0b56f51e3d0e6b2fed82e648b430",
+      "b15_n6_groups_fixed.json": "cbc3014a212b69c4a0d64d18d3eaec6be0d57a17f8514780b54e8295cb07e375",
+      "b15_n6_groups_guarded.json": "cc012a3e3faeae49a5d2a7c370afc667a99719a5953d379b83284bbfd8ce80c8",
+      "b15_n6_groups_proactive.json": "538b65b843f114fc1defd62c9f761a50dcb6f252706431607bbcf40d6ff6cc17",
+      "b15_n6_groups_single.json": "dc2a41c2d5c51b973c135b671f14f33856b4cd797c21f827f63dc91cb420b51d",
+      "b15_n6_spread_fixed.json": "824da45f94c0e16e03612b25134d7da1c11f9ad931c1697056032af850e7f92f",
+      "b15_n6_spread_guarded.json": "2ced660b882ebd034d429c2fd5e2783dc4b445784f363b7b56a901fc5f74381d",
+      "b15_n6_spread_proactive.json": "8c4cc74e270b9022a9accc7742b00cde9068fc384a9df763900ccbc5d70563ac",
+      "b15_n6_spread_single.json": "a77577d3b5ef4005bda854e10db41dd4655f72b52e46c0b10733bb2dedb70894",
+      "clients_13.json": "e30c33b62a4453bccd25c66badd3b961e79c789b47cb63b5a4cbab357259cf96",
+      "clients_14.json": "1b515382cb16ebe8baf6615bfd7cf6f25be4c548ee107145f7f66bcec7350c5a",
+      "clients_15.json": "2826a05a7b5d057b04f88b612daa601082a86aacd4c435b4f942da506a295f6a",
+      "initial_13.json": "dcadbf9c3d6ea8e8279ad693aba9655ff991d21cf2198845866ecf6d42bd6454",
+      "initial_14.json": "1267348c475d3064fc1c9792dc4b2b217b21adf6182ddb237c9918db24c341b0",
+      "initial_15.json": "fe225c7993fe627feaed4aea91a8f238ad4a4606768044560f4dd9464c68befa",
+      "manifest.json": "7fec9c30bd04c36895cd661a6df43d8da4730d72293e58c4abd9253ba133fee4"
+    },
+    "2": {
+      "b13_n6_groups_fixed.json": "57cb005f169ec14dacb78cdcce1ced6206726cdc1f8f0ccc5dce04b441b6baa9",
+      "b13_n6_groups_guarded.json": "e35c024243b772ce7ddedbe5481e7a407c56103df41be3ab1013e40b5bb61628",
+      "b13_n6_groups_proactive.json": "c40f6d3c3f471d89d7bf4b1ce5123c20837e119ee739eca4d9ea5fa31b811f44",
+      "b13_n6_groups_single.json": "2c540f6e3c344075755c307a16e34b5fa7ca248874f64eb39fb6eb62a750f371",
+      "b13_n6_spread_fixed.json": "3612a66e9fc29c04515c3bdef643e592ae0f8280816899fa759abbacf2b0c1fb",
+      "b13_n6_spread_guarded.json": "8cd26b64069f7d9825129fd00efb549bf995e4c828ff62bdcf223f886521927d",
+      "b13_n6_spread_proactive.json": "46d220fe8891d6f4bca767f8090e478b59e7f71e958d3d97ba39503db3118e02",
+      "b13_n6_spread_single.json": "100c7812ebd9252d96edfb8b0ed5d4d124c01dce2aa0bf0908111410a5351037",
+      "b16_n6_groups_fixed.json": "05d5f92a047bedbf1bd05e5ca5bed81e1383bd427e637bddd7d63587f6b1f13b",
+      "b16_n6_groups_guarded.json": "fb71db837341487f4d3bb25dc078e25a4d74dc6bd7e8343346a9371182954ea9",
+      "b16_n6_groups_proactive.json": "6fc0821c06bcab87c3d93c44e8671bb4125fcf0dab61297123c8c232b086b87e",
+      "b16_n6_groups_single.json": "d5a74c673e53a1cc8966a36603c4e66326cea15bef6cac284035ba8b2a4c69c3",
+      "b16_n6_spread_fixed.json": "3eeadee447b04b45d7ce9667fe78c933126422253b27ec57a48cf5859368492c",
+      "b16_n6_spread_guarded.json": "0cc21ea7185c6dedfb871d78b4d0dfba0193d26ad4e73e3d530f2de3e494e8a7",
+      "b16_n6_spread_proactive.json": "c76a2108b0cf7d6fed58719b9cfd639e0e3c5ac8128b7f11aa10990b8c54b816",
+      "b16_n6_spread_single.json": "a9c9621ad6fec8b585bd73e1f93cfc993dcec11adebf1624ed6410e5d72ecf1e",
+      "b17_n6_groups_fixed.json": "9827bbdf8a9d756580b6ca328414344dd97211aed1b92c57d141c31ef5fb08d3",
+      "b17_n6_groups_guarded.json": "699e937da50146f482e0112095e5699f2a05a6c9287055be838682c8af88da7c",
+      "b17_n6_groups_proactive.json": "049d039833bdfe8f9c1982afd2d2df310ef624291efa60825998a0db38e8df13",
+      "b17_n6_groups_single.json": "216490bb0ace5a3bf3e8a00fdecf3d6e15ae5290c5478a182f440fc3e92acf2d",
+      "b17_n6_spread_fixed.json": "436b0b71a3e6e6fee459a7378c2f49ccc8678b1ba70da0119036fadb082a16f3",
+      "b17_n6_spread_guarded.json": "bd184a87756acb89ed17c3e9fd56c00b5b6ad5da4f23805a59f2d35002436f3f",
+      "b17_n6_spread_proactive.json": "44e68837dae9db8d977b1da628028fcb33bb2827ec27d9fa8e325f44552b8545",
+      "b17_n6_spread_single.json": "cbffd69bb92a99f59574b4cce862cc23a2f6f8a521389923cbe2aa82aae43997",
+      "clients_13.json": "e30c33b62a4453bccd25c66badd3b961e79c789b47cb63b5a4cbab357259cf96",
+      "clients_16.json": "1a1833a5d2f6a207e7b3dc90bb99d32e323d5b82a576b2fe70aaf3a7b0185768",
+      "clients_17.json": "1cc85712f0ca26adaab7bb6d3ec247a033ead53a0dee00f35b390bcbb4839b17",
+      "initial_13.json": "9d58d97fc93a9e6c510117a9877e8d04823357f844f1715187be25da3786e691",
+      "initial_16.json": "c7c1bce2be0203d8a39974dd1a7a3cc84b6e152e8ebf4e3e6db1ed6e525543e5",
+      "initial_17.json": "e360aedb23fc1e77c062576b7747d049e54fd90c604f1fd272c1f12f1d740151",
+      "manifest.json": "d6b68dc4adac68019ab7e56e3ff786e0422203527778f6697f407e1569469074"
+    },
+    "3": {
+      "b14_n6_groups_fixed.json": "74b242001c1b7388d7dbf5ae39846a18f6f3fb4b14b4f519b3d9bd37554735ef",
+      "b14_n6_groups_guarded.json": "ede3a44d24d82956a25dcc5e049c3b7ab5481aaa7e55a9612ba7ce88bf4035e3",
+      "b14_n6_groups_proactive.json": "e4de4a55bbf7336037c93032dd7d7e6634387f3d87b95d34de7a896638564f67",
+      "b14_n6_groups_single.json": "2469165c1170587fb9f185a3bffcaa032ef0a26066c66919a338182981d7e984",
+      "b14_n6_spread_fixed.json": "261de6488ef0d3bb09236cefe1ca53539196999f544e1c56682d19d92fdc961b",
+      "b14_n6_spread_guarded.json": "fc999c616ccfcab56bc46bf61b8903bae28f8134f1f87cc8ae815405cf48f689",
+      "b14_n6_spread_proactive.json": "09c64c292766c4238390ffd8cb598e15639f9c0618f47b45e360a48bc91790f2",
+      "b14_n6_spread_single.json": "40b266e7ec5fb27e449038f0e4c65d5c90ffa17b2069ab482c686c2cfe39bca0",
+      "b16_n6_groups_fixed.json": "2ac96e6de961b6c72ac3298fccc1ada087a01d40f821cea6150e5a2e154b6b52",
+      "b16_n6_groups_guarded.json": "6d984ced999815193d781ac703b011b7d5d1a719259e3407f19fa6a984aaa91d",
+      "b16_n6_groups_proactive.json": "6caaa268ce4090e66a242f586a57b2c2bffe8b65ceeaf26e6df0d51b2b04c362",
+      "b16_n6_groups_single.json": "11058c60948954857eeecfa8c71c90f22ac6ce92be06c673c17ae172861156e9",
+      "b16_n6_spread_fixed.json": "c09b63f0361b9a9693b9da69519a176a301f460efabc408adb56c2b64e7efa37",
+      "b16_n6_spread_guarded.json": "e3b7127561e4647cb54dbb323ea4f9d5d01fb2528b49f1c6b0aa6d2df12c5d70",
+      "b16_n6_spread_proactive.json": "bb3c1bdaca5b5becf49d9b0a587bf599cacde1dde09eed5049b335b4865b553d",
+      "b16_n6_spread_single.json": "8d7b76c05514d96e3043bf8cf5507a500e2fba335d294d301a0e746e89ab47df",
+      "b18_n6_groups_fixed.json": "98c028174b7a49853ecf1449a22eea73255072fb37286742c9e507d46d53df65",
+      "b18_n6_groups_guarded.json": "057427c121aaa42faa1fb24fef15b5d4be8b11ec4eca25a08643dd35343e0624",
+      "b18_n6_groups_proactive.json": "138a065e97013c0f6f9631a0fe396865a1c7a23e829eac86b21fb2ea6e9f8a07",
+      "b18_n6_groups_single.json": "3e4946eefba64acba699faef09a24808d534b7958650a8954a188aa005701bbc",
+      "b18_n6_spread_fixed.json": "522e5ab61ada7c41f657d153f86eac8855fe6fa64e0a5dc503f4abecfbeecbb2",
+      "b18_n6_spread_guarded.json": "9245a37ccf3ed643a835a667651e548f31d433a6c50a1c268332a4e654257dc7",
+      "b18_n6_spread_proactive.json": "c67149f53812d07e14b849a31d2f635c371acaa309fd9a15a3647e3177adb04e",
+      "b18_n6_spread_single.json": "f5e55a7bb2d3c0475db195f7a4641b85bfcb1234eb570d66d003d9fed2b6f190",
+      "clients_14.json": "1b515382cb16ebe8baf6615bfd7cf6f25be4c548ee107145f7f66bcec7350c5a",
+      "clients_16.json": "1a1833a5d2f6a207e7b3dc90bb99d32e323d5b82a576b2fe70aaf3a7b0185768",
+      "clients_18.json": "92d87b5317abd131d439081dd9019e43b23df98127f68a2ad407d89783bc06ee",
+      "initial_14.json": "7d95c672d3aa24604b74d54cb5328146348fc0758a8d7ba68e221b33b84d2204",
+      "initial_16.json": "16af3052459f7b6f56b320416dd8a686a166d39213615fd2cee52c5f17591d44",
+      "initial_18.json": "d4cedc0e7cb463534ab62cef144a8cada62bf88b820ac8161ef35df781515ec8",
+      "manifest.json": "684ca53744e437189985a2c05ff22506af01f84e6659c68a9c184f5f1e921a2c"
+    },
+    "4": {
+      "b15_n6_groups_fixed.json": "aa108b9543f91278733bb74d490f7f6ad6bd3bfc881181df9f4d1621b7cd5ff8",
+      "b15_n6_groups_guarded.json": "e7e5d868761292e40bd58f259e89d24e8098c7156cf243041ec471e1dee3c1e0",
+      "b15_n6_groups_proactive.json": "6b900f73265baaf97b2bdee7d70759c6b063f89effbe1c56cc088f08e2de2ff6",
+      "b15_n6_groups_single.json": "a0d50291dd526123ef393c6bf3d29e78686a4b57ec5004b34d211b606858bc5b",
+      "b15_n6_spread_fixed.json": "b8f49a100cbe98e11d15eb3c5515861425ca1d05ca86c3ebe4728d84ae0362a6",
+      "b15_n6_spread_guarded.json": "5f0328bf80354056fc8a86e1501e61322a48e41496aa20402b2756e5ffdd1fe6",
+      "b15_n6_spread_proactive.json": "b3b1f3531219a3d30ef76b13c9db03598fe2bdd02f833b325aec54be0bfad48a",
+      "b15_n6_spread_single.json": "7c252dfe29dcb2480be1190f861fac468e889492b2eff01f63ad0d9756d8b545",
+      "b17_n6_groups_fixed.json": "cb35429bd75ffa54d0b9625f8eba18c8282e10fa5d03e893567919d669fc0436",
+      "b17_n6_groups_guarded.json": "524cca44c5c876f8d5c19a999d12df70650a2cb96c9c59af3c3a4a22554e6254",
+      "b17_n6_groups_proactive.json": "fe0806c3a9f099364b0600a0c2a8d26482ced9a1a41976dc2efee1e6b8a03066",
+      "b17_n6_groups_single.json": "49e4fd813f2d996925d37d945efca59036b94f68b9e2fe55de7682d0c5edcb46",
+      "b17_n6_spread_fixed.json": "b6603bdf9e6fcbfe8d6c3d7214a2c2e8073a4a82128d422cf9edb87f87f53135",
+      "b17_n6_spread_guarded.json": "e39ef043615ff8ced2421e1db8cd125d6c87d06e234520385820e5f89442e127",
+      "b17_n6_spread_proactive.json": "8a5dad474232876d956fb362405b857e78810d303d10f396a6944bca2d1eb790",
+      "b17_n6_spread_single.json": "2fad7e9d4e9b2070b6803d2c42dce92a9837319309f0617c539ae09108a7b211",
+      "b18_n6_groups_fixed.json": "4d45aa9c07fd37c5eba00152cbc9b1752bf4b388cb7f0f6e624c5c61bae485b7",
+      "b18_n6_groups_guarded.json": "1ca0b96ad77fb20b7927cb7c7b7b58abd9bed97d273b6964163f258f339920ca",
+      "b18_n6_groups_proactive.json": "084ad26f0be535601171a99087e0bf80f63102f464b38b57d40ba9fd7939258e",
+      "b18_n6_groups_single.json": "51770c30b7987d4410cda6914d01bc55239b7990f08a1cc3edec6888375ce3e7",
+      "b18_n6_spread_fixed.json": "8faab06cb79d7d4507b76ec81341a85cebe11523466e4fe5fdf2a0f7a360ff9e",
+      "b18_n6_spread_guarded.json": "6825e8593688afa598551857e6ba0d370d7b9cfbfc7f65e94aaf17b0bc2f4401",
+      "b18_n6_spread_proactive.json": "c8fe3430a5a45af39cd44ba553237502e9299fe7a538feb13ea9238436b10606",
+      "b18_n6_spread_single.json": "f2a12a0fbffbe54a8f856d286a5fa7ab150cd3e81a945ecc9c69cd6388bc0b52",
+      "clients_15.json": "2826a05a7b5d057b04f88b612daa601082a86aacd4c435b4f942da506a295f6a",
+      "clients_17.json": "1cc85712f0ca26adaab7bb6d3ec247a033ead53a0dee00f35b390bcbb4839b17",
+      "clients_18.json": "92d87b5317abd131d439081dd9019e43b23df98127f68a2ad407d89783bc06ee",
+      "initial_15.json": "c43e13c6922f32bc879a479956f56ab71d43f1eba086cbad66555968d0c0126c",
+      "initial_17.json": "ef5b8a9c8a5dbb9275cb9ce3a812171d0655a5e0879d45d8ee6697b92ad68a53",
+      "initial_18.json": "2a7cd0a44e3d1fe3a528605b1022a76d7423ffcf756604afe99ff1388f0a296d",
+      "manifest.json": "4a1355a4b80700889b309965f7e8bf044254b8c13880c9704b865b6b158c0f4f"
+    }
+  },
+  "support": {
+    "fast": {
+      "blocks": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "cells": 14,
+      "processes": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "spread": 5
+    },
+    "fast20": {
+      "blocks": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "cells": 11,
+      "processes": [
+        1,
+        2,
+        3
+      ],
+      "spread": 5
+    },
+    "lower12": {
+      "blocks": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "cells": 12,
+      "processes": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "spread": 4
+    },
+    "slow": {
+      "blocks": [
+        13,
+        15,
+        16,
+        17,
+        18
+      ],
+      "cells": 10,
+      "processes": [
+        2,
+        3,
+        4
+      ],
+      "spread": 7
+    },
+    "slow20": {
+      "blocks": [
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "cells": 13,
+      "processes": [
+        2,
+        3,
+        4
+      ],
+      "spread": 7
+    },
+    "upper12": {
+      "blocks": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "cells": 12,
+      "processes": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "spread": 8
+    }
+  },
+  "timing": {
+    "fixed": {
+      "decode_ns": {
+        "max_ns": 2808677,
+        "n": 907,
+        "p50_ns": 317267,
+        "p95_ns": 442499,
+        "p99_ns": 824270,
+        "sum_ns": 304890182
+      },
+      "sample_ns": {
+        "max_ns": 95420731,
+        "n": 907,
+        "p50_ns": 87758031,
+        "p95_ns": 89471026,
+        "p99_ns": 90530682,
+        "sum_ns": 79582754130
+      },
+      "total_ns": {
+        "max_ns": 153892105,
+        "n": 907,
+        "p50_ns": 126426674,
+        "p95_ns": 134136740,
+        "p99_ns": 142799549,
+        "sum_ns": 114756370965
+      },
+      "transform_ns": {
+        "max_ns": 65390907,
+        "n": 907,
+        "p50_ns": 38400136,
+        "p95_ns": 45663634,
+        "p99_ns": 54517763,
+        "sum_ns": 34868726653
+      }
+    },
+    "guarded": {
+      "decode_ns": {
+        "max_ns": 1811533,
+        "n": 911,
+        "p50_ns": 309779,
+        "p95_ns": 429743,
+        "p99_ns": 591106,
+        "sum_ns": 292850815
+      },
+      "sample_ns": {
+        "max_ns": 93199589,
+        "n": 911,
+        "p50_ns": 87810545,
+        "p95_ns": 89193522,
+        "p99_ns": 90090784,
+        "sum_ns": 79936215474
+      },
+      "total_ns": {
+        "max_ns": 159812276,
+        "n": 911,
+        "p50_ns": 125729359,
+        "p95_ns": 135001350,
+        "p99_ns": 145150852,
+        "sum_ns": 114882486686
+      },
+      "transform_ns": {
+        "max_ns": 73583080,
+        "n": 911,
+        "p50_ns": 37624067,
+        "p95_ns": 46708237,
+        "p99_ns": 56334591,
+        "sum_ns": 34653420397
+      }
+    },
+    "pre": {
+      "decode_ns": {
+        "max_ns": 1019251,
+        "n": 120,
+        "p50_ns": 418594,
+        "p95_ns": 539235,
+        "p99_ns": 609308,
+        "sum_ns": 50737056
+      },
+      "sample_ns": {
+        "max_ns": 90050745,
+        "n": 120,
+        "p50_ns": 86604962,
+        "p95_ns": 87730256,
+        "p99_ns": 89347526,
+        "sum_ns": 10408323983
+      },
+      "total_ns": {
+        "max_ns": 165621007,
+        "n": 120,
+        "p50_ns": 124642250,
+        "p95_ns": 133269978,
+        "p99_ns": 139479808,
+        "sum_ns": 14966540170
+      },
+      "transform_ns": {
+        "max_ns": 77475046,
+        "n": 120,
+        "p50_ns": 37450191,
+        "p95_ns": 45415677,
+        "p99_ns": 51750599,
+        "sum_ns": 4507479131
+      }
+    },
+    "proactive": {
+      "decode_ns": {
+        "max_ns": 4452212,
+        "n": 917,
+        "p50_ns": 304308,
+        "p95_ns": 428295,
+        "p99_ns": 714777,
+        "sum_ns": 296449373
+      },
+      "sample_ns": {
+        "max_ns": 92623886,
+        "n": 917,
+        "p50_ns": 87741081,
+        "p95_ns": 89200026,
+        "p99_ns": 90339982,
+        "sum_ns": 80422384536
+      },
+      "total_ns": {
+        "max_ns": 154862931,
+        "n": 917,
+        "p50_ns": 125251588,
+        "p95_ns": 133699207,
+        "p99_ns": 141602583,
+        "sum_ns": 114886401226
+      },
+      "transform_ns": {
+        "max_ns": 66024046,
+        "n": 917,
+        "p50_ns": 37183662,
+        "p95_ns": 45099952,
+        "p99_ns": 54330821,
+        "sum_ns": 34167567317
+      }
+    },
+    "probe": {
+      "decode_ns": {
+        "max_ns": 1102537,
+        "n": 480,
+        "p50_ns": 427318,
+        "p95_ns": 611972,
+        "p99_ns": 937122,
+        "sum_ns": 212899132
+      },
+      "sample_ns": {
+        "max_ns": 95219142,
+        "n": 480,
+        "p50_ns": 86697875,
+        "p95_ns": 88599907,
+        "p99_ns": 90559109,
+        "sum_ns": 41725003035
+      },
+      "total_ns": {
+        "max_ns": 168656032,
+        "n": 480,
+        "p50_ns": 125602949,
+        "p95_ns": 141088201,
+        "p99_ns": 160559504,
+        "sum_ns": 61017889877
+      },
+      "transform_ns": {
+        "max_ns": 79091348,
+        "n": 480,
+        "p50_ns": 38379933,
+        "p95_ns": 53033339,
+        "p99_ns": 72891827,
+        "sum_ns": 19079987710
+      }
+    },
+    "r1_fixed": {
+      "decode_ns": {
+        "max_ns": 960009,
+        "n": 231,
+        "p50_ns": 310195,
+        "p95_ns": 392407,
+        "p99_ns": 533995,
+        "sum_ns": 73323405
+      },
+      "sample_ns": {
+        "max_ns": 95420731,
+        "n": 231,
+        "p50_ns": 87928944,
+        "p95_ns": 89771084,
+        "p99_ns": 91064883,
+        "sum_ns": 20302865425
+      },
+      "total_ns": {
+        "max_ns": 145549572,
+        "n": 231,
+        "p50_ns": 125512971,
+        "p95_ns": 133888715,
+        "p99_ns": 143788485,
+        "sum_ns": 28980063670
+      },
+      "transform_ns": {
+        "max_ns": 55779516,
+        "n": 231,
+        "p50_ns": 37304349,
+        "p95_ns": 44769909,
+        "p99_ns": 54517763,
+        "sum_ns": 8603874840
+      }
+    },
+    "r1_guarded": {
+      "decode_ns": {
+        "max_ns": 1152925,
+        "n": 257,
+        "p50_ns": 292126,
+        "p95_ns": 367244,
+        "p99_ns": 517688,
+        "sum_ns": 76537115
+      },
+      "sample_ns": {
+        "max_ns": 93199589,
+        "n": 257,
+        "p50_ns": 87866705,
+        "p95_ns": 88998574,
+        "p99_ns": 89620781,
+        "sum_ns": 22530504657
+      },
+      "total_ns": {
+        "max_ns": 159812276,
+        "n": 257,
+        "p50_ns": 124594932,
+        "p95_ns": 131270563,
+        "p99_ns": 144671038,
+        "sum_ns": 32042233024
+      },
+      "transform_ns": {
+        "max_ns": 73583080,
+        "n": 257,
+        "p50_ns": 36503898,
+        "p95_ns": 42806057,
+        "p99_ns": 54162309,
+        "sum_ns": 9435191252
+      }
+    },
+    "r1_proactive": {
+      "decode_ns": {
+        "max_ns": 1678551,
+        "n": 247,
+        "p50_ns": 291733,
+        "p95_ns": 366327,
+        "p99_ns": 711074,
+        "sum_ns": 72927947
+      },
+      "sample_ns": {
+        "max_ns": 92623886,
+        "n": 247,
+        "p50_ns": 87739661,
+        "p95_ns": 88946010,
+        "p99_ns": 90649279,
+        "sum_ns": 21647150008
+      },
+      "total_ns": {
+        "max_ns": 141048102,
+        "n": 247,
+        "p50_ns": 123761138,
+        "p95_ns": 129447698,
+        "p99_ns": 133383127,
+        "sum_ns": 30280669597
+      },
+      "transform_ns": {
+        "max_ns": 51495424,
+        "n": 247,
+        "p50_ns": 35904648,
+        "p95_ns": 40709875,
+        "p99_ns": 45749091,
+        "sum_ns": 8560591642
+      }
+    },
+    "r1_single": {
+      "decode_ns": {
+        "max_ns": 1575987,
+        "n": 137,
+        "p50_ns": 281724,
+        "p95_ns": 361021,
+        "p99_ns": 693045,
+        "sum_ns": 39435248
+      },
+      "sample_ns": {
+        "max_ns": 90524730,
+        "n": 137,
+        "p50_ns": 87835899,
+        "p95_ns": 88618544,
+        "p99_ns": 89403638,
+        "sum_ns": 12042764035
+      },
+      "total_ns": {
+        "max_ns": 147207762,
+        "n": 137,
+        "p50_ns": 123576933,
+        "p95_ns": 131732872,
+        "p99_ns": 135302059,
+        "sum_ns": 16701322874
+      },
+      "transform_ns": {
+        "max_ns": 56363645,
+        "n": 137,
+        "p50_ns": 35640431,
+        "p95_ns": 42630905,
+        "p99_ns": 47178713,
+        "sum_ns": 4619123591
+      }
+    },
+    "r2_fixed": {
+      "decode_ns": {
+        "max_ns": 1022491,
+        "n": 228,
+        "p50_ns": 316181,
+        "p95_ns": 422343,
+        "p99_ns": 764780,
+        "sum_ns": 73945920
+      },
+      "sample_ns": {
+        "max_ns": 89533888,
+        "n": 228,
+        "p50_ns": 87545538,
+        "p95_ns": 88979349,
+        "p99_ns": 89275609,
+        "sum_ns": 19934278394
+      },
+      "total_ns": {
+        "max_ns": 153491455,
+        "n": 228,
+        "p50_ns": 126559671,
+        "p95_ns": 133370174,
+        "p99_ns": 141964451,
+        "sum_ns": 28841418464
+      },
+      "transform_ns": {
+        "max_ns": 65390907,
+        "n": 228,
+        "p50_ns": 38799981,
+        "p95_ns": 45335404,
+        "p99_ns": 53647083,
+        "sum_ns": 8833194150
+      }
+    },
+    "r2_guarded": {
+      "decode_ns": {
+        "max_ns": 741815,
+        "n": 222,
+        "p50_ns": 319640,
+        "p95_ns": 415277,
+        "p99_ns": 557333,
+        "sum_ns": 72419485
+      },
+      "sample_ns": {
+        "max_ns": 90824026,
+        "n": 222,
+        "p50_ns": 87624044,
+        "p95_ns": 89400095,
+        "p99_ns": 90090784,
+        "sum_ns": 19452804563
+      },
+      "total_ns": {
+        "max_ns": 146106812,
+        "n": 222,
+        "p50_ns": 125439932,
+        "p95_ns": 138740906,
+        "p99_ns": 145459407,
+        "sum_ns": 28032590115
+      },
+      "transform_ns": {
+        "max_ns": 58175422,
+        "n": 222,
+        "p50_ns": 37615388,
+        "p95_ns": 50085140,
+        "p99_ns": 55395172,
+        "sum_ns": 8507366067
+      }
+    },
+    "r2_proactive": {
+      "decode_ns": {
+        "max_ns": 1928605,
+        "n": 246,
+        "p50_ns": 294520,
+        "p95_ns": 363268,
+        "p99_ns": 514582,
+        "sum_ns": 75844407
+      },
+      "sample_ns": {
+        "max_ns": 91114810,
+        "n": 246,
+        "p50_ns": 87462476,
+        "p95_ns": 88633125,
+        "p99_ns": 89354266,
+        "sum_ns": 21505376848
+      },
+      "total_ns": {
+        "max_ns": 144063303,
+        "n": 246,
+        "p50_ns": 124715582,
+        "p95_ns": 130206625,
+        "p99_ns": 133699207,
+        "sum_ns": 30642149458
+      },
+      "transform_ns": {
+        "max_ns": 56650040,
+        "n": 246,
+        "p50_ns": 36985981,
+        "p95_ns": 42861151,
+        "p99_ns": 45046899,
+        "sum_ns": 9060928203
+      }
+    },
+    "r2_single": {
+      "decode_ns": {
+        "max_ns": 613299,
+        "n": 141,
+        "p50_ns": 308962,
+        "p95_ns": 421487,
+        "p99_ns": 541984,
+        "sum_ns": 43967563
+      },
+      "sample_ns": {
+        "max_ns": 90042451,
+        "n": 141,
+        "p50_ns": 87607663,
+        "p95_ns": 88355941,
+        "p99_ns": 88673555,
+        "sum_ns": 12356859076
+      },
+      "total_ns": {
+        "max_ns": 155846165,
+        "n": 141,
+        "p50_ns": 125044627,
+        "p95_ns": 143362831,
+        "p99_ns": 155539858,
+        "sum_ns": 17794760282
+      },
+      "transform_ns": {
+        "max_ns": 67883955,
+        "n": 141,
+        "p50_ns": 37351254,
+        "p95_ns": 54635131,
+        "p99_ns": 66324319,
+        "sum_ns": 5393933643
+      }
+    },
+    "r3_fixed": {
+      "decode_ns": {
+        "max_ns": 2724643,
+        "n": 241,
+        "p50_ns": 310144,
+        "p95_ns": 391899,
+        "p99_ns": 636823,
+        "sum_ns": 77632366
+      },
+      "sample_ns": {
+        "max_ns": 91473413,
+        "n": 241,
+        "p50_ns": 87829972,
+        "p95_ns": 89256716,
+        "p99_ns": 89523749,
+        "sum_ns": 21152294338
+      },
+      "total_ns": {
+        "max_ns": 135874157,
+        "n": 241,
+        "p50_ns": 126139847,
+        "p95_ns": 130956692,
+        "p99_ns": 134400660,
+        "sum_ns": 30296774415
+      },
+      "transform_ns": {
+        "max_ns": 47405435,
+        "n": 241,
+        "p50_ns": 38065241,
+        "p95_ns": 43140946,
+        "p99_ns": 44790195,
+        "sum_ns": 9066847711
+      }
+    },
+    "r3_guarded": {
+      "decode_ns": {
+        "max_ns": 1811533,
+        "n": 230,
+        "p50_ns": 304239,
+        "p95_ns": 382945,
+        "p99_ns": 935565,
+        "sum_ns": 73808313
+      },
+      "sample_ns": {
+        "max_ns": 89796031,
+        "n": 230,
+        "p50_ns": 87809554,
+        "p95_ns": 89029980,
+        "p99_ns": 89444040,
+        "sum_ns": 20193970111
+      },
+      "total_ns": {
+        "max_ns": 154696065,
+        "n": 230,
+        "p50_ns": 125688337,
+        "p95_ns": 133157591,
+        "p99_ns": 144539771,
+        "sum_ns": 28985225886
+      },
+      "transform_ns": {
+        "max_ns": 65313669,
+        "n": 230,
+        "p50_ns": 37584318,
+        "p95_ns": 44604976,
+        "p99_ns": 57453905,
+        "sum_ns": 8717447462
+      }
+    },
+    "r3_proactive": {
+      "decode_ns": {
+        "max_ns": 1899591,
+        "n": 244,
+        "p50_ns": 300494,
+        "p95_ns": 386995,
+        "p99_ns": 532950,
+        "sum_ns": 76699490
+      },
+      "sample_ns": {
+        "max_ns": 91270432,
+        "n": 244,
+        "p50_ns": 87858377,
+        "p95_ns": 88865023,
+        "p99_ns": 89989222,
+        "sum_ns": 21411552368
+      },
+      "total_ns": {
+        "max_ns": 152825258,
+        "n": 244,
+        "p50_ns": 125522767,
+        "p95_ns": 131249232,
+        "p99_ns": 134399825,
+        "sum_ns": 30645518007
+      },
+      "transform_ns": {
+        "max_ns": 61155005,
+        "n": 244,
+        "p50_ns": 37380670,
+        "p95_ns": 43286575,
+        "p99_ns": 45427218,
+        "sum_ns": 9157266149
+      }
+    },
+    "r3_single": {
+      "decode_ns": {
+        "max_ns": 456656,
+        "n": 135,
+        "p50_ns": 298207,
+        "p95_ns": 355560,
+        "p99_ns": 387111,
+        "sum_ns": 40007360
+      },
+      "sample_ns": {
+        "max_ns": 89509772,
+        "n": 135,
+        "p50_ns": 87810584,
+        "p95_ns": 88701475,
+        "p99_ns": 89025941,
+        "sum_ns": 11861043745
+      },
+      "total_ns": {
+        "max_ns": 135606006,
+        "n": 135,
+        "p50_ns": 125416970,
+        "p95_ns": 131883407,
+        "p99_ns": 135272017,
+        "sum_ns": 16908795042
+      },
+      "transform_ns": {
+        "max_ns": 47116158,
+        "n": 135,
+        "p50_ns": 37310743,
+        "p95_ns": 43777277,
+        "p99_ns": 46399901,
+        "sum_ns": 5007743937
+      }
+    },
+    "r4_fixed": {
+      "decode_ns": {
+        "max_ns": 2808677,
+        "n": 207,
+        "p50_ns": 345066,
+        "p95_ns": 583077,
+        "p99_ns": 1018528,
+        "sum_ns": 79988491
+      },
+      "sample_ns": {
+        "max_ns": 91557635,
+        "n": 207,
+        "p50_ns": 87901996,
+        "p95_ns": 89996015,
+        "p99_ns": 91200943,
+        "sum_ns": 18193315973
+      },
+      "total_ns": {
+        "max_ns": 153892105,
+        "n": 207,
+        "p50_ns": 128024268,
+        "p95_ns": 138139223,
+        "p99_ns": 144693942,
+        "sum_ns": 26638114416
+      },
+      "transform_ns": {
+        "max_ns": 64753824,
+        "n": 207,
+        "p50_ns": 40039614,
+        "p95_ns": 48954860,
+        "p99_ns": 55354371,
+        "sum_ns": 8364809952
+      }
+    },
+    "r4_guarded": {
+      "decode_ns": {
+        "max_ns": 1006338,
+        "n": 202,
+        "p50_ns": 329071,
+        "p95_ns": 535484,
+        "p99_ns": 591106,
+        "sum_ns": 70085902
+      },
+      "sample_ns": {
+        "max_ns": 90866519,
+        "n": 202,
+        "p50_ns": 87985541,
+        "p95_ns": 89471985,
+        "p99_ns": 90744042,
+        "sum_ns": 17758936143
+      },
+      "total_ns": {
+        "max_ns": 153496036,
+        "n": 202,
+        "p50_ns": 127338391,
+        "p95_ns": 137414917,
+        "p99_ns": 144958086,
+        "sum_ns": 25822437661
+      },
+      "transform_ns": {
+        "max_ns": 64127434,
+        "n": 202,
+        "p50_ns": 38975795,
+        "p95_ns": 48982638,
+        "p99_ns": 56334591,
+        "sum_ns": 7993415616
+      }
+    },
+    "r4_proactive": {
+      "decode_ns": {
+        "max_ns": 4452212,
+        "n": 180,
+        "p50_ns": 349605,
+        "p95_ns": 510246,
+        "p99_ns": 1196147,
+        "sum_ns": 70977529
+      },
+      "sample_ns": {
+        "max_ns": 92382058,
+        "n": 180,
+        "p50_ns": 88092929,
+        "p95_ns": 89959810,
+        "p99_ns": 92053777,
+        "sum_ns": 15858305312
+      },
+      "total_ns": {
+        "max_ns": 154862931,
+        "n": 180,
+        "p50_ns": 129001004,
+        "p95_ns": 140060539,
+        "p99_ns": 154851011,
+        "sum_ns": 23318064164
+      },
+      "transform_ns": {
+        "max_ns": 66024046,
+        "n": 180,
+        "p50_ns": 40371715,
+        "p95_ns": 50570341,
+        "p99_ns": 62163461,
+        "sum_ns": 7388781323
+      }
+    },
+    "r4_single": {
+      "decode_ns": {
+        "max_ns": 2301210,
+        "n": 116,
+        "p50_ns": 342209,
+        "p95_ns": 526933,
+        "p99_ns": 797980,
+        "sum_ns": 42926920
+      },
+      "sample_ns": {
+        "max_ns": 91975437,
+        "n": 116,
+        "p50_ns": 88034337,
+        "p95_ns": 88996895,
+        "p99_ns": 89413304,
+        "sum_ns": 10221709971
+      },
+      "total_ns": {
+        "max_ns": 182285331,
+        "n": 116,
+        "p50_ns": 127210308,
+        "p95_ns": 141335790,
+        "p99_ns": 149642259,
+        "sum_ns": 14881995928
+      },
+      "transform_ns": {
+        "max_ns": 89534600,
+        "n": 116,
+        "p50_ns": 38955179,
+        "p95_ns": 53088180,
+        "p99_ns": 60079845,
+        "sum_ns": 4617359037
+      }
+    },
+    "single": {
+      "decode_ns": {
+        "max_ns": 2301210,
+        "n": 529,
+        "p50_ns": 307612,
+        "p95_ns": 414284,
+        "p99_ns": 693045,
+        "sum_ns": 166337091
+      },
+      "sample_ns": {
+        "max_ns": 91975437,
+        "n": 529,
+        "p50_ns": 87792453,
+        "p95_ns": 88736251,
+        "p99_ns": 89403638,
+        "sum_ns": 46482376827
+      },
+      "total_ns": {
+        "max_ns": 182285331,
+        "n": 529,
+        "p50_ns": 125472006,
+        "p95_ns": 134480017,
+        "p99_ns": 147954436,
+        "sum_ns": 66286874126
+      },
+      "transform_ns": {
+        "max_ns": 89534600,
+        "n": 529,
+        "p50_ns": 37392904,
+        "p95_ns": 46143647,
+        "p99_ns": 60130039,
+        "sum_ns": 19638160208
+      }
+    }
+  },
+  "trials": {
+    "r1_b13_groups_fixed": {
+      "block": 13,
+      "common_issued": 146,
+      "common_loss": 1,
+      "drain_ns": 12280036451,
+      "full_issued": 129,
+      "full_loss": 1,
+      "half": "lower12",
+      "initial_ns": 181701695,
+      "last_command_ns": 12267228030,
+      "last_model_ns": 12145713981,
+      "last_receipt_ns": 12146370593,
+      "last_send_ns": 12145991738,
+      "mode": "fixed",
+      "order": 2,
+      "phase": "groups",
+      "pre_ns": 123792102,
+      "probe_ns": [
+        126021221,
+        124203173,
+        118846493,
+        124873575,
+        125816902
+      ],
+      "repeat": 1,
+      "reserved_ns": 12300000000,
+      "service_3": {
+        "decode_ns": {
+          "max_ns": 466526,
+          "n": 45,
+          "p50_ns": 307809,
+          "p95_ns": 368840,
+          "p99_ns": 466526,
+          "sum_ns": 13757031
+        },
+        "sample_ns": {
+          "max_ns": 89954780,
+          "n": 45,
+          "p50_ns": 87915069,
+          "p95_ns": 89167642,
+          "p99_ns": 89954780,
+          "sum_ns": 3940091943
+        },
+        "total_ns": {
+          "max_ns": 142060504,
+          "n": 45,
+          "p50_ns": 123044795,
+          "p95_ns": 128615740,
+          "p99_ns": 142060504,
+          "sum_ns": 5551768244
+        },
+        "transform_ns": {
+          "max_ns": 52625223,
+          "n": 45,
+          "p50_ns": 34754916,
+          "p95_ns": 40951975,
+          "p99_ns": 52625223,
+          "sum_ns": 1597919270
+        }
+      },
+      "speed": "fast",
+      "speed20": "fast20",
+      "spill_ns": 0
+    },
+    "r1_b13_groups_guarded": {
+      "block": 13,
+      "common_issued": 146,
+      "common_loss": 0,
+      "drain_ns": 7601390421,
+      "full_issued": 129,
+      "full_loss": 0,
+      "half": "lower12",
+      "initial_ns": 181701695,
+      "last_command_ns": 7565012057,
+      "last_model_ns": 7595865441,
+      "last_receipt_ns": 7596512187,
+      "last_send_ns": 7596065928,
+      "mode": "guarded",
+      "order": 0,
+      "phase": "groups",
+      "pre_ns": 123792102,
+      "probe_ns": [
+        128832249,
+        123414944,
+        127284233,
+        119863844,
+        123792102
+      ],
+      "repeat": 1,
+      "reserved_ns": 12300000000,
+      "service_3": {
+        "decode_ns": {
+          "max_ns": 673523,
+          "n": 48,
+          "p50_ns": 286053,
+          "p95_ns": 346644,
+          "p99_ns": 673523,
+          "sum_ns": 14265040
+        },
+        "sample_ns": {
+          "max_ns": 89391133,
+          "n": 48,
+          "p50_ns": 86818020,
+          "p95_ns": 89055547,
+          "p99_ns": 89391133,
+          "sum_ns": 4193872777
+        },
+        "total_ns": {
+          "max_ns": 131270563,
+          "n": 48,
+          "p50_ns": 123136610,
+          "p95_ns": 129328751,
+          "p99_ns": 131270563,
+          "sum_ns": 5919991312
+        },
+        "transform_ns": {
+          "max_ns": 44653200,
+          "n": 48,
+          "p50_ns": 36054712,
+          "p95_ns": 40970648,
+          "p99_ns": 44653200,
+          "sum_ns": 1711853495
+        }
+      },
+      "speed": "fast",
+      "speed20": "fast20",
+      "spill_ns": 0
+    },
+    "r1_b13_groups_proactive": {
+      "block": 13,
+      "common_issued": 146,
+      "common_loss": 2,
+      "drain_ns": 7623214173,
+      "full_issued": 129,
+      "full_loss": 2,
+      "half": "lower12",
+      "initial_ns": 181701695,
+      "last_command_ns": 7616734210,
+      "last_model_ns": 7607568894,
+      "last_receipt_ns": 7608292251,
+      "last_send_ns": 7607952232,
+      "mode": "proactive",
+      "order": 1,
+      "phase": "groups",
+      "pre_ns": 123792102,
+      "probe_ns": [
+        128107435,
+        116163207,
+        120822599,
+        114879461,
+        130018765
+      ],
+      "repeat": 1,
+      "reserved_ns": 12300000000,
+      "service_3": {
+        "decode_ns": {
+          "max_ns": 711074,
+          "n": 43,
+          "p50_ns": 307173,
+          "p95_ns": 454191,
+          "p99_ns": 711074,
+          "sum_ns": 13880899
+        },
+        "sample_ns": {
+          "max_ns": 90829944,
+          "n": 43,
+          "p50_ns": 86843314,
+          "p95_ns": 89573182,
+          "p99_ns": 90829944,
+          "sum_ns": 3761865567
+        },
+        "total_ns": {
+          "max_ns": 135432505,
+          "n": 43,
+          "p50_ns": 125163399,
+          "p95_ns": 131307926,
+          "p99_ns": 135432505,
+          "sum_ns": 5364368618
+        },
+        "transform_ns": {
+          "max_ns": 45756438,
+          "n": 43,
+          "p50_ns": 36984265,
+          "p95_ns": 41307765,
+          "p99_ns": 45756438,
+          "sum_ns": 1588622152
+        }
+      },
+      "speed": "fast",
+      "speed20": "fast20",
+      "spill_ns": 0
+    },
+    "r1_b13_groups_single": {
+      "block": 13,
+      "common_issued": 146,
+      "common_loss": 23,
+      "drain_ns": 12274382690,
+      "full_issued": 129,
+      "full_loss": 21,
+      "half": "lower12",
+      "initial_ns": 181701695,
+      "last_command_ns": 12266292133,
+      "last_model_ns": 12149145940,
+      "last_receipt_ns": 12149813466,
+      "last_send_ns": 12149463753,
+      "mode": "single",
+      "order": 3,
+      "phase": "groups",
+      "pre_ns": 123792102,
+      "probe_ns": [
+        121928183,
+        122205352,
+        125844101,
+        119130461,
+        123014362
+      ],
+      "repeat": 1,
+      "reserved_ns": 12300000000,
+      "service_3": {
+        "decode_ns": {
+          "max_ns": 693045,
+          "n": 1,
+          "p50_ns": 693045,
+          "p95_ns": 693045,
+          "p99_ns": 693045,
+          "sum_ns": 693045
+        },
+        "sample_ns": {
+          "max_ns": 87430301,
+          "n": 1,
+          "p50_ns": 87430301,
+          "p95_ns": 87430301,
+          "p99_ns": 87430301,
+          "sum_ns": 87430301
+        },
+        "total_ns": {
+          "max_ns": 135302059,
+          "n": 1,
+          "p50_ns": 135302059,
+          "p95_ns": 135302059,
+          "p99_ns": 135302059,
+          "sum_ns": 135302059
+        },
+        "transform_ns": {
+          "max_ns": 47178713,
+          "n": 1,
+          "p50_ns": 47178713,
+          "p95_ns": 47178713,
+          "p99_ns": 47178713,
+          "sum_ns": 47178713
+        }
+      },
+      "speed": "fast",
+      "speed20": "fast20",
+      "spill_ns": 0
+    },
+    "r1_b13_spread_fixed": {
+      "block": 13,
+      "common_issued": 147,
+      "common_loss": 7,
+      "drain_ns": 7980582254,
+      "full_issued": 127,
+      "full_loss": 5,
+      "half": "lower12",
+      "initial_ns": 181701695,
+      "last_command_ns": 7891441799,
+      "last_model_ns": 7972616159,
+      "last_receipt_ns": 7973344813,
+      "last_send_ns": 7972986117,
+      "mode": "fixed",
+      "order": 0,
+      "phase": "spread",
+      "pre_ns": 119617665,
+      "probe_ns": [
+        119617665,
+        119288632,
+        122110078,
+        117522793,
+        119658691
+      ],
+      "repeat": 1,
+      "reserved_ns": 12458333333,
+      "service_3": {
+        "decode_ns": {
+          "max_ns": 415719,
+          "n": 36,
+          "p50_ns": 299154,
+          "p95_ns": 371612,
+          "p99_ns": 415719,
+          "sum_ns": 10537444
+        },
+        "sample_ns": {
+          "max_ns": 89771084,
+          "n": 36,
+          "p50_ns": 88031840,
+          "p95_ns": 88692895,
+          "p99_ns": 89771084,
+          "sum_ns": 3169704052
+        },
+        "total_ns": {
+          "max_ns": 133684163,
+          "n": 36,
+          "p50_ns": 125073364,
+          "p95_ns": 130040737,
+          "p99_ns": 133684163,
+          "sum_ns": 4500743652
+        },
+        "transform_ns": {
+          "max_ns": 45663634,
+          "n": 36,
+          "p50_ns": 36684017,
+          "p95_ns": 41966485,
+          "p99_ns": 45663634,
+          "sum_ns": 1320502156
+        }
+      },
+      "speed": "fast",
+      "speed20": "fast20",
+      "spill_ns": 0
+    },
+    "r1_b13_spread_guarded": {
+      "block": 13,
+      "common_issued": 147,
+      "common_loss": 3,
+      "drain_ns": 7692944869,
+      "full_issued": 127,
+      "full_loss": 3,
+      "half": "lower12",
+      "initial_ns": 181701695,
+      "last_command_ns": 7606944359,
+      "last_model_ns": 7687167551,
+      "last_receipt_ns": 7687747953,
+      "last_send_ns": 7687468281,
+      "mode": "guarded",
+      "order": 1,
+      "phase": "spread",
+      "pre_ns": 119617665,
+      "probe_ns": [
+        137825038,
+        124212468,
+        125006047,
+        125619143,
+        128072936
+      ],
+      "repeat": 1,
+      "reserved_ns": 12458333333,
+      "service_3": {
+        "decode_ns": {
+          "max_ns": 369443,
+          "n": 42,
+          "p50_ns": 295004,
+          "p95_ns": 364368,
+          "p99_ns": 369443,
+          "sum_ns": 12246292
+        },
+        "sample_ns": {
+          "max_ns": 91734255,
+          "n": 42,
+          "p50_ns": 88007738,
+          "p95_ns": 88638080,
+          "p99_ns": 91734255,
+          "sum_ns": 3698942784
+        },
+        "total_ns": {
+          "max_ns": 131729911,
+          "n": 42,
+          "p50_ns": 123555438,
+          "p95_ns": 131333651,
+          "p99_ns": 131729911,
+          "sum_ns": 5238495714
+        },
+        "transform_ns": {
+          "max_ns": 42836851,
+          "n": 42,
+          "p50_ns": 35344519,
+          "p95_ns": 41368658,
+          "p99_ns": 42836851,
+          "sum_ns": 1527306638
+        }
+      },
+      "speed": "fast",
+      "speed20": "fast20",
+      "spill_ns": 0
+    },
+    "r1_b13_spread_proactive": {
+      "block": 13,
+      "common_issued": 147,
+      "common_loss": 5,
+      "drain_ns": 9079507420,
+      "full_issued": 127,
+      "full_loss": 5,
+      "half": "lower12",
+      "initial_ns": 181701695,
+      "last_command_ns": 9074529868,
+      "last_model_ns": 9059627402,
+      "last_receipt_ns": 9060581505,
+      "last_send_ns": 9060056323,
+      "mode": "proactive",
+      "order": 3,
+      "phase": "spread",
+      "pre_ns": 119617665,
+      "probe_ns": [
+        136107690,
+        122558592,
+        127534293,
+        124993070,
+        122438472
+      ],
+      "repeat": 1,
+      "reserved_ns": 12458333333,
+      "service_3": {
+        "decode_ns": {
+          "max_ns": 374389,
+          "n": 40,
+          "p50_ns": 301118,
+          "p95_ns": 344615,
+          "p99_ns": 374389,
+          "sum_ns": 11673024
+        },
+        "sample_ns": {
+          "max_ns": 89160613,
+          "n": 40,
+          "p50_ns": 87941550,
+          "p95_ns": 88623996,
+          "p99_ns": 89160613,
+          "sum_ns": 3521354432
+        },
+        "total_ns": {
+          "max_ns": 131221776,
+          "n": 40,
+          "p50_ns": 125206670,
+          "p95_ns": 129472879,
+          "p99_ns": 131221776,
+          "sum_ns": 4996933194
+        },
+        "transform_ns": {
+          "max_ns": 42769465,
+          "n": 40,
+          "p50_ns": 37089443,
+          "p95_ns": 41132259,
+          "p99_ns": 42769465,
+          "sum_ns": 1463905738
+        }
+      },
+      "speed": "fast",
+      "speed20": "fast20",
+      "spill_ns": 0
+    },
+    "r1_b13_spread_single": {
+      "block": 13,
+      "common_issued": 147,
+      "common_loss": 2,
+      "drain_ns": 7954291303,
+      "full_issued": 127,
+      "full_loss": 2,
+      "half": "lower12",
+      "initial_ns": 181701695,
+      "last_command_ns": 7948707316,
+      "last_model_ns": 7931096729,
+      "last_receipt_ns": 7931758058,
+      "last_send_ns": 7931405628,
+      "mode": "single",
+      "order": 2,
+      "phase": "spread",
+      "pre_ns": 119617665,
+      "probe_ns": [
+        131444433,
+        126844553,
+        115439628,
+        121015410,
+        125197790
+      ],
+      "repeat": 1,
+      "reserved_ns": 12458333333,
+      "service_3": {
+        "decode_ns": {
+          "max_ns": 431044,
+          "n": 43,
+          "p50_ns": 302429,
+          "p95_ns": 354422,
+          "p99_ns": 431044,
+          "sum_ns": 13110738
+        },
+        "sample_ns": {
+          "max_ns": 89044161,
+          "n": 43,
+          "p50_ns": 88107893,
+          "p95_ns": 88618544,
+          "p99_ns": 89044161,
+          "sum_ns": 3789601677
+        },
+        "total_ns": {
+          "max_ns": 134709801,
+          "n": 43,
+          "p50_ns": 125748947,
+          "p95_ns": 131174115,
+          "p99_ns": 134709801,
+          "sum_ns": 5389564815
+        },
+        "transform_ns": {
+          "max_ns": 46399527,
+          "n": 43,
+          "p50_ns": 37454789,
+          "p95_ns": 42360232,
+          "p99_ns": 46399527,
+          "sum_ns": 1586852400
+        }
+      },
+      "speed": "fast",
+      "speed20": "fast20",
+      "spill_ns": 0
+    },
+    "r1_b14_groups_fixed": {
+      "block": 14,
+      "common_issued": 145,
+      "common_loss": 5,
+      "drain_ns": 7104666742,
+      "full_issued": 132,
+      "full_loss": 5,
+      "half": "lower12",
+      "initial_ns": 205892296,
+      "last_command_ns": 7019692251,
+      "last_model_ns": 7097651996,
+      "last_receipt_ns": 7098314179,
+      "last_send_ns": 7097929083,
+      "mode": "fixed",
+      "order": 3,
+      "phase": "groups",
+      "pre_ns": 119438457,
+      "probe_ns": [
+        130502489,
+        118095481,
+        131427433,
+        122241153,
+        119900176
+      ],
+      "repeat": 1,
+      "reserved_ns": 12300000000,
+      "service_3": {
+        "decode_ns": {
+          "max_ns": 413344,
+          "n": 42,
+          "p50_ns": 313923,
+          "p95_ns": 373511,
+          "p99_ns": 413344,
+          "sum_ns": 13474353
+        },
+        "sample_ns": {
+          "max_ns": 91064883,
+          "n": 42,
+          "p50_ns": 87183416,
+          "p95_ns": 90274482,
+          "p99_ns": 91064883,
+          "sum_ns": 3689421440
+        },
+        "total_ns": {
+          "max_ns": 133071140,
+          "n": 42,
+          "p50_ns": 125551701,
+          "p95_ns": 131592293,
+          "p99_ns": 133071140,
+          "sum_ns": 5276751544
+        },
+        "transform_ns": {
+          "max_ns": 44320737,
+          "n": 42,
+          "p50_ns": 37515894,
+          "p95_ns": 43285159,
+          "p99_ns": 44320737,
+          "sum_ns": 1573855751
+        }
+      },
+      "speed": "fast",
+      "speed20": "fast20",
+      "spill_ns": 0
+    },
+    "r1_b14_groups_guarded": {
+      "block": 14,
+      "common_issued": 145,
+      "common_loss": 2,
+      "drain_ns": 7098784404,
+      "full_issued": 132,
+      "full_loss": 2,
+      "half": "lower12",
+      "initial_ns": 205892296,
+      "last_command_ns": 7016702896,
+      "last_model_ns": 7093443376,
+      "last_receipt_ns": 7093996424,
+      "last_send_ns": 7093647037,
+      "mode": "guarded",
+      "order": 2,
+      "phase": "groups",
+      "pre_ns": 119438457,
+      "probe_ns": [
+        126422328,
+        119257969,
+        128047406,
+        119907202,
+        127711276
+      ],
+      "repeat": 1,
+      "reserved_ns": 12300000000,
+      "service_3": {
+        "decode_ns": {
+          "max_ns": 1152925,
+          "n": 46,
+          "p50_ns": 248764,
+          "p95_ns": 324688,
+          "p99_ns": 1152925,
+          "sum_ns": 12778381
+        },
+        "sample_ns": {
+          "max_ns": 89456982,
+          "n": 46,
+          "p50_ns": 87593994,
+          "p95_ns": 89134503,
+          "p99_ns": 89456982,
+          "sum_ns": 4018322387
+        },
+        "total_ns": {
+          "max_ns": 159812276,
+          "n": 46,
+          "p50_ns": 122909619,
+          "p95_ns": 129332461,
+          "p99_ns": 159812276,
+          "sum_ns": 5693816358
+        },
+        "transform_ns": {
+          "max_ns": 73583080,
+          "n": 46,
+          "p50_ns": 35015285,
+          "p95_ns": 41218188,
+          "p99_ns": 73583080,
+          "sum_ns": 1662715590
+        }
+      },
+      "speed": "fast",
+      "speed20": "fast20",
+      "spill_ns": 0
+    },
+    "r1_b14_groups_proactive": {
+      "block": 14,
+      "common_issued": 145,
+      "common_loss": 1,
+      "drain_ns": 6984760936,
+      "full_issued": 132,
+      "full_loss": 1,
+      "half": "lower12",
+      "initial_ns": 205892296,
+      "last_command_ns": 6980468563,
+      "last_model_ns": 6850061031,
+      "last_receipt_ns": 6850598388,
+      "last_send_ns": 6850271671,
+      "mode": "proactive",
+      "order": 0,
+      "phase": "groups",
+      "pre_ns": 119438457,
+      "probe_ns": [
+        125221194,
+        119438457,
+        119219964,
+        118523268,
+        120193769
+      ],
+      "repeat": 1,
+      "reserved_ns": 12300000000,
+      "service_3": {
+        "decode_ns": {
+          "max_ns": 714777,
+          "n": 44,
+          "p50_ns": 269817,
+          "p95_ns": 347706,
+          "p99_ns": 714777,
+          "sum_ns": 12273912
+        },
+        "sample_ns": {
+          "max_ns": 92623886,
+          "n": 44,
+          "p50_ns": 87549715,
+          "p95_ns": 89777638,
+          "p99_ns": 92623886,
+          "sum_ns": 3856008570
+        },
+        "total_ns": {
+          "max_ns": 141048102,
+          "n": 44,
+          "p50_ns": 123473935,
+          "p95_ns": 127426089,
+          "p99_ns": 141048102,
+          "sum_ns": 5446803417
+        },
+        "transform_ns": {
+          "max_ns": 51495424,
+          "n": 44,
+          "p50_ns": 35829473,
+          "p95_ns": 38878415,
+          "p99_ns": 51495424,
+          "sum_ns": 1578520935
+        }
+      },
+      "speed": "fast",
+      "speed20": "fast20",
+      "spill_ns": 0
+    },
+    "r1_b14_groups_single": {
+      "block": 14,
+      "common_issued": 145,
+      "common_loss": 23,
+      "drain_ns": 8521331827,
+      "full_issued": 132,
+      "full_loss": 22,
+      "half": "lower12",
+      "initial_ns": 205892296,
+      "last_command_ns": 8515736789,
+      "last_model_ns": 8390132252,
+      "last_receipt_ns": 8390660626,
+      "last_send_ns": 8390313979,
+      "mode": "single",
+      "order": 1,
+      "phase": "groups",
+      "pre_ns": 119438457,
+      "probe_ns": [
+        131259278,
+        123780185,
+        123533655,
+        122901645,
+        121992621
+      ],
+      "repeat": 1,
+      "reserved_ns": 12300000000,
+      "service_3": {
+        "decode_ns": {
+          "n": 0,
+          "sum_ns": 0
+        },
+        "sample_ns": {
+          "n": 0,
+          "sum_ns": 0
+        },
+        "total_ns": {
+          "n": 0,
+          "sum_ns": 0
+        },
+        "transform_ns": {
+          "n": 0,
+          "sum_ns": 0
+        }
+      },
+      "speed": "fast",
+      "speed20": "fast20",
+      "spill_ns": 0
+    },
+    "r1_b14_spread_fixed": {
+      "block": 14,
+      "common_issued": 147,
+      "common_loss": 25,
+      "drain_ns": 7880572692,
+      "full_issued": 133,
+      "full_loss": 24,
+      "half": "upper12",
+      "initial_ns": 205892296,
+      "last_command_ns": 7872519083,
+      "last_model_ns": 7808607836,
+      "last_receipt_ns": 7809276715,
+      "last_send_ns": 7808899547,
+      "mode": "fixed",
+      "order": 1,
+      "phase": "spread",
+      "pre_ns": 124574647,
+      "probe_ns": [
+        166478360,
+        160172636,
+        152715156,
+        151943007,
+        159349333
+      ],
+      "repeat": 1,
+      "reserved_ns": 12458333333,
+      "service_3": {
+        "decode_ns": {
+          "max_ns": 587844,
+          "n": 29,
+          "p50_ns": 339825,
+          "p95_ns": 493081,
+          "p99_ns": 587844,
+          "sum_ns": 10052920
+        },
+        "sample_ns": {
+          "max_ns": 95420731,
+          "n": 29,
+          "p50_ns": 88361383,
+          "p95_ns": 91244026,
+          "p99_ns": 95420731,
+          "sum_ns": 2572572493
+        },
+        "total_ns": {
+          "max_ns": 145549572,
+          "n": 29,
+          "p50_ns": 130340184,
+          "p95_ns": 144856831,
+          "p99_ns": 145549572,
+          "sum_ns": 3802116960
+        },
+        "transform_ns": {
+          "max_ns": 55779516,
+          "n": 29,
+          "p50_ns": 41465453,
+          "p95_ns": 55454472,
+          "p99_ns": 55779516,
+          "sum_ns": 1219491547
+        }
+      },
+      "speed": "fast",
+      "speed20": "fast20",
+      "spill_ns": 0
+    },
+    "r1_b14_spread_guarded": {
+      "block": 14,
+      "common_issued": 147,
+      "common_loss": 11,
+      "drain_ns": 7060607716,
+      "full_issued": 133,
+      "full_loss": 8,
+      "half": "upper12",
+      "initial_ns": 205892296,
+      "last_command_ns": 7051339963,
+      "last_model_ns": 6947736055,
+      "last_receipt_ns": 6949107435,
+      "last_send_ns": 6948198237,
+      "mode": "guarded",
+      "order": 3,
+      "phase": "spread",
+      "pre_ns": 124574647,
+      "probe_ns": [
+        116246574,
+        123293004,
+        121532632,
+        125921059,
+        120177309
+      ],
+      "repeat": 1,
+      "reserved_ns": 12458333333,
+      "service_3": {
+        "decode_ns": {
+          "max_ns": 517688,
+          "n": 37,
+          "p50_ns": 310385,
+          "p95_ns": 422102,
+          "p99_ns": 517688,
+          "sum_ns": 11739067
+        },
+        "sample_ns": {
+          "max_ns": 93199589,
+          "n": 37,
+          "p50_ns": 88057066,
+          "p95_ns": 89340812,
+          "p99_ns": 93199589,
+          "sum_ns": 3263765639
+        },
+        "total_ns": {
+          "max_ns": 144671038,
+          "n": 37,
+          "p50_ns": 126662369,
+          "p95_ns": 132751638,
+          "p99_ns": 144671038,
+          "sum_ns": 4708443605
+        },
+        "transform_ns": {
+          "max_ns": 51095639,
+          "n": 37,
+          "p50_ns": 38434821,
+          "p95_ns": 43820481,
+          "p99_ns": 51095639,
+          "sum_ns": 1432938899
+        }
+      },
+      "speed": "fast",
+      "speed20": "fast20",
+      "spill_ns": 0
+    },
+    "r1_b14_spread_proactive": {
+      "block": 14,
+      "common_issued": 147,
+      "common_loss": 4,
+      "drain_ns": 7022816681,
+      "full_issued": 133,
+      "full_loss": 3,
+      "half": "upper12",
+      "initial_ns": 205892296,
+      "last_command_ns": 6982684134,
+      "last_model_ns": 7017249511,
+      "last_receipt_ns": 7017803478,
+      "last_send_ns": 7017491249,
+      "mode": "proactive",
+      "order": 2,
+      "phase": "spread",
+      "pre_ns": 124574647,
+      "probe_ns": [
+        120673983,
+        118146043,
+        128622504,
+        117871100,
+        125053255
+      ],
+      "repeat": 1,
+      "reserved_ns": 12458333333,
+      "service_3": {
+        "decode_ns": {
+          "max_ns": 378146,
+          "n": 41,
+          "p50_ns": 291811,
+          "p95_ns": 350124,
+          "p99_ns": 378146,
+          "sum_ns": 11995145
+        },
+        "sample_ns": {
+          "max_ns": 88946010,
+          "n": 41,
+          "p50_ns": 88035317,
+          "p95_ns": 88683518,
+          "p99_ns": 88946010,
+          "sum_ns": 3610193755
+        },
+        "total_ns": {
+          "max_ns": 133305494,
+          "n": 41,
+          "p50_ns": 123471483,
+          "p95_ns": 128861636,
+          "p99_ns": 133305494,
+          "sum_ns": 5075723283
+        },
+        "transform_ns": {
+          "max_ns": 44556800,
+          "n": 41,
+          "p50_ns": 35335319,
+          "p95_ns": 40112991,
+          "p99_ns": 44556800,
+          "sum_ns": 1453534383
+        }
+      },
+      "speed": "fast",
+      "speed20": "fast20",
+      "spill_ns": 0
+    },
+    "r1_b14_spread_single": {
+      "block": 14,
+      "common_issued": 147,
+      "common_loss": 6,
+      "drain_ns": 7142035615,
+      "full_issued": 133,
+      "full_loss": 6,
+      "half": "upper12",
+      "initial_ns": 205892296,
+      "last_command_ns": 7061364729,
+      "last_model_ns": 7130504341,
+      "last_receipt_ns": 7131488181,
+      "last_send_ns": 7130772075,
+      "mode": "single",
+      "order": 0,
+      "phase": "spread",
+      "pre_ns": 124574647,
+      "probe_ns": [
+        133631499,
+        121215053,
+        119194534,
+        124574647,
+        127488677
+      ],
+      "repeat": 1,
+      "reserved_ns": 12458333333,
+      "service_3": {
+        "decode_ns": {
+          "max_ns": 1575987,
+          "n": 45,
+          "p50_ns": 296903,
+          "p95_ns": 375585,
+          "p99_ns": 1575987,
+          "sum_ns": 14715461
+        },
+        "sample_ns": {
+          "max_ns": 90524730,
+          "n": 45,
+          "p50_ns": 87773237,
+          "p95_ns": 89111510,
+          "p99_ns": 90524730,
+          "sum_ns": 3956109274
+        },
+        "total_ns": {
+          "max_ns": 147207762,
+          "n": 45,
+          "p50_ns": 125884815,
+          "p95_ns": 132486319,
+          "p99_ns": 147207762,
+          "sum_ns": 5649551747
+        },
+        "transform_ns": {
+          "max_ns": 56363645,
+          "n": 45,
+          "p50_ns": 37856123,
+          "p95_ns": 43822159,
+          "p99_ns": 56363645,
+          "sum_ns": 1678727012
+        }
+      },
+      "speed": "fast",
+      "speed20": "fast20",
+      "spill_ns": 0
+    },
+    "r1_b15_groups_fixed": {
+      "block": 15,
+      "common_issued": 148,
+      "common_loss": 7,
+      "drain_ns": 12276931115,
+      "full_issued": 132,
+      "full_loss": 6,
+      "half": "lower12",
+      "initial_ns": 185898641,
+      "last_command_ns": 12268841706,
+      "last_model_ns": 12148087634,
+      "last_receipt_ns": 12148753140,
+      "last_send_ns": 12148397129,
+      "mode": "fixed",
+      "order": 1,
+      "phase": "groups",
+      "pre_ns": 124227509,
+      "probe_ns": [
+        123837354,
+        121375651,
+        127312199,
+        125596512,
+        115041093
+      ],
+      "repeat": 1,
+      "reserved_ns": 12300000000,
+      "service_3": {
+        "decode_ns": {
+          "max_ns": 960009,
+          "n": 43,
+          "p50_ns": 313041,
+          "p95_ns": 377474,
+          "p99_ns": 960009,
+          "sum_ns": 14152561
+        },
+        "sample_ns": {
+          "max_ns": 89927001,
+          "n": 43,
+          "p50_ns": 86906061,
+          "p95_ns": 89757823,
+          "p99_ns": 89927001,
+          "sum_ns": 3765737490
+        },
+        "total_ns": {
+          "max_ns": 135260751,
+          "n": 43,
+          "p50_ns": 127226047,
+          "p95_ns": 133839174,
+          "p99_ns": 135260751,
+          "sum_ns": 5433421905
+        },
+        "transform_ns": {
+          "max_ns": 47833642,
+          "n": 43,
+          "p50_ns": 38556725,
+          "p95_ns": 44171143,
+          "p99_ns": 47833642,
+          "sum_ns": 1653531854
+        }
+      },
+      "speed": "fast",
+      "speed20": "fast20",
+      "spill_ns": 0
+    },
+    "r1_b15_groups_guarded": {
+      "block": 15,
+      "common_issued": 148,
+      "common_loss": 0,
+      "drain_ns": 6714783180,
+      "full_issued": 132,
+      "full_loss": 0,
+      "half": "lower12",
+      "initial_ns": 185898641,
+      "last_command_ns": 6567698192,
+      "last_model_ns": 6691867900,
+      "last_receipt_ns": 6692727161,
+      "last_send_ns": 6692270091,
+      "mode": "guarded",
+      "order": 3,
+      "phase": "groups",
+      "pre_ns": 124227509,
+      "probe_ns": [
+        122649206,
+        122069913,
+        119437845,
+        119244311,
+        115750383
+      ],
+      "repeat": 1,
+      "reserved_ns": 12300000000,
+      "service_3": {
+        "decode_ns": {
+          "max_ns": 360177,
+          "n": 46,
+          "p50_ns": 298559,
+          "p95_ns": 340494,
+          "p99_ns": 360177,
+          "sum_ns": 13831141
+        },
+        "sample_ns": {
+          "max_ns": 89620781,
+          "n": 46,
+          "p50_ns": 87264806,
+          "p95_ns": 88990621,
+          "p99_ns": 89620781,
+          "sum_ns": 4009298741
+        },
+        "total_ns": {
+          "max_ns": 146856657,
+          "n": 46,
+          "p50_ns": 123329876,
+          "p95_ns": 127992062,
+          "p99_ns": 146856657,
+          "sum_ns": 5652697281
+        },
+        "transform_ns": {
+          "max_ns": 60200222,
+          "n": 46,
+          "p50_ns": 35693399,
+          "p95_ns": 40060887,
+          "p99_ns": 60200222,
+          "sum_ns": 1629567399
+        }
+      },
+      "speed": "fast",
+      "speed20": "fast20",
+      "spill_ns": 0
+    },
+    "r1_b15_groups_proactive": {
+      "block": 15,
+      "common_issued": 148,
+      "common_loss": 1,
+      "drain_ns": 6898061061,
+      "full_issued": 132,
+      "full_loss": 1,
+      "half": "lower12",
+      "initial_ns": 185898641,
+      "last_command_ns": 6819461756,
+      "last_model_ns": 6893328168,
+      "last_receipt_ns": 6893957014,
+      "last_send_ns": 6893592119,
+      "mode": "proactive",
+      "order": 2,
+      "phase": "groups",
+      "pre_ns": 124227509,
+      "probe_ns": [
+        124576711,
+        121273838,
+        121343522,
+        123471240,
+        121229167
+      ],
+      "repeat": 1,
+      "reserved_ns": 12300000000,
+      "service_3": {
+        "decode_ns": {
+          "max_ns": 1678551,
+          "n": 46,
+          "p50_ns": 313741,
+          "p95_ns": 369505,
+          "p99_ns": 1678551,
+          "sum_ns": 15798647
+        },
+        "sample_ns": {
+          "max_ns": 90111066,
+          "n": 46,
+          "p50_ns": 87172599,
+          "p95_ns": 88731938,
+          "p99_ns": 90111066,
+          "sum_ns": 4021260539
+        },
+        "total_ns": {
+          "max_ns": 130049467,
+          "n": 46,
+          "p50_ns": 124763594,
+          "p95_ns": 128937848,
+          "p99_ns": 130049467,
+          "sum_ns": 5694045537
+        },
+        "transform_ns": {
+          "max_ns": 41994156,
+          "n": 46,
+          "p50_ns": 36356208,
+          "p95_ns": 40447878,
+          "p99_ns": 41994156,
+          "sum_ns": 1656986351
+        }
+      },
+      "speed": "fast",
+      "speed20": "fast20",
+      "spill_ns": 0
+    },
+    "r1_b15_groups_single": {
+      "block": 15,
+      "common_issued": 148,
+      "common_loss": 24,
+      "drain_ns": 12275737276,
+      "full_issued": 132,
+      "full_loss": 22,
+      "half": "lower12",
+      "initial_ns": 185898641,
+      "last_command_ns": 12267131936,
+      "last_model_ns": 12148289461,
+      "last_receipt_ns": 12148928081,
+      "last_send_ns": 12148581074,
+      "mode": "single",
+      "order": 0,
+      "phase": "groups",
+      "pre_ns": 124227509,
+      "probe_ns": [
+        127017211,
+        119638401,
+        119790959,
+        127736079,
+        124227509
+      ],
+      "repeat": 1,
+      "reserved_ns": 12300000000,
+      "service_3": {
+        "decode_ns": {
+          "max_ns": 350506,
+          "n": 1,
+          "p50_ns": 350506,
+          "p95_ns": 350506,
+          "p99_ns": 350506,
+          "sum_ns": 350506
+        },
+        "sample_ns": {
+          "max_ns": 87185063,
+          "n": 1,
+          "p50_ns": 87185063,
+          "p95_ns": 87185063,
+          "p99_ns": 87185063,
+          "sum_ns": 87185063
+        },
+        "total_ns": {
+          "max_ns": 131732872,
+          "n": 1,
+          "p50_ns": 131732872,
+          "p95_ns": 131732872,
+          "p99_ns": 131732872,
+          "sum_ns": 131732872
+        },
+        "transform_ns": {
+          "max_ns": 44197303,
+          "n": 1,
+          "p50_ns": 44197303,
+          "p95_ns": 44197303,
+          "p99_ns": 44197303,
+          "sum_ns": 44197303
+        }
+      },
+      "speed": "fast",
+      "speed20": "fast20",
+      "spill_ns": 0
+    },
+    "r1_b15_spread_fixed": {
+      "block": 15,
+      "common_issued": 146,
+      "common_loss": 6,
+      "drain_ns": 7226374674,
+      "full_issued": 134,
+      "full_loss": 6,
+      "half": "lower12",
+      "initial_ns": 185898641,
+      "last_command_ns": 7189410893,
+      "last_model_ns": 7221101280,
+      "last_receipt_ns": 7221805797,
+      "last_send_ns": 7221433965,
+      "mode": "fixed",
+      "order": 3,
+      "phase": "spread",
+      "pre_ns": 112506851,
+      "probe_ns": [
+        126369428,
+        126240250,
+        124921914,
+        127142362,
+        125711411
+      ],
+      "repeat": 1,
+      "reserved_ns": 12458333333,
+      "service_3": {
+        "decode_ns": {
+          "max_ns": 533995,
+          "n": 36,
+          "p50_ns": 309692,
+          "p95_ns": 373004,
+          "p99_ns": 533995,
+          "sum_ns": 11349096
+        },
+        "sample_ns": {
+          "max_ns": 88643270,
+          "n": 36,
+          "p50_ns": 87866609,
+          "p95_ns": 88640615,
+          "p99_ns": 88643270,
+          "sum_ns": 3165338007
+        },
+        "total_ns": {
+          "max_ns": 130839222,
+          "n": 36,
+          "p50_ns": 122511574,
+          "p95_ns": 129192452,
+          "p99_ns": 130839222,
+          "sum_ns": 4415261365
+        },
+        "transform_ns": {
+          "max_ns": 42640419,
+          "n": 36,
+          "p50_ns": 34183440,
+          "p95_ns": 41067640,
+          "p99_ns": 42640419,
+          "sum_ns": 1238574262
+        }
+      },
+      "speed": "fast",
+      "speed20": "fast20",
+      "spill_ns": 0
+    },
+    "r1_b15_spread_guarded": {
+      "block": 15,
+      "common_issued": 146,
+      "common_loss": 10,
+      "drain_ns": 9478893065,
+      "full_issued": 134,
+      "full_loss": 9,
+      "half": "lower12",
+      "initial_ns": 185898641,
+      "last_command_ns": 9392956518,
+      "last_model_ns": 9473513356,
+      "last_receipt_ns": 9474157795,
+      "last_send_ns": 9473800411,
+      "mode": "guarded",
+      "order": 2,
+      "phase": "spread",
+      "pre_ns": 112506851,
+      "probe_ns": [
+        140601472,
+        142619244,
+        136093879,
+        129538100,
+        125089649
+      ],
+      "repeat": 1,
+      "reserved_ns": 12458333333,
+      "service_3": {
+        "decode_ns": {
+          "max_ns": 462175,
+          "n": 38,
+          "p50_ns": 300542,
+          "p95_ns": 400395,
+          "p99_ns": 462175,
+          "sum_ns": 11677194
+        },
+        "sample_ns": {
+          "max_ns": 88924451,
+          "n": 38,
+          "p50_ns": 88087252,
+          "p95_ns": 88537379,
+          "p99_ns": 88924451,
+          "sum_ns": 3346302329
+        },
+        "total_ns": {
+          "max_ns": 132703534,
+          "n": 38,
+          "p50_ns": 126856093,
+          "p95_ns": 132373025,
+          "p99_ns": 132703534,
+          "sum_ns": 4828788754
+        },
+        "transform_ns": {
+          "max_ns": 44238122,
+          "n": 38,
+          "p50_ns": 38459274,
+          "p95_ns": 43721048,
+          "p99_ns": 44238122,
+          "sum_ns": 1470809231
+        }
+      },
+      "speed": "fast",
+      "speed20": "fast20",
+      "spill_ns": 0
+    },
+    "r1_b15_spread_proactive": {
+      "block": 15,
+      "common_issued": 146,
+      "common_loss": 0,
+      "drain_ns": 7090726260,
+      "full_issued": 134,
+      "full_loss": 0,
+      "half": "lower12",
+      "initial_ns": 185898641,
+      "last_command_ns": 7041017915,
+      "last_model_ns": 7080868387,
+      "last_receipt_ns": 7081429426,
+      "last_send_ns": 7081102498,
+      "mode": "proactive",
+      "order": 0,
+      "phase": "spread",
+      "pre_ns": 112506851,
+      "probe_ns": [
+        112506851,
+        113931091,
+        112726649,
+        110967306,
+        112262537
+      ],
+      "repeat": 1,
+      "reserved_ns": 12458333333,
+      "service_3": {
+        "decode_ns": {
+          "max_ns": 259965,
+          "n": 33,
+          "p50_ns": 219844,
+          "p95_ns": 259601,
+          "p99_ns": 259965,
+          "sum_ns": 7306320
+        },
+        "sample_ns": {
+          "max_ns": 87710142,
+          "n": 33,
+          "p50_ns": 87266932,
+          "p95_ns": 87657619,
+          "p99_ns": 87710142,
+          "sum_ns": 2876467145
+        },
+        "total_ns": {
+          "max_ns": 122785221,
+          "n": 33,
+          "p50_ns": 111880155,
+          "p95_ns": 118931844,
+          "p99_ns": 122785221,
+          "sum_ns": 3702795548
+        },
+        "transform_ns": {
+          "max_ns": 35073244,
+          "n": 33,
+          "p50_ns": 24482645,
+          "p95_ns": 32720503,
+          "p99_ns": 35073244,
+          "sum_ns": 819022083
+        }
+      },
+      "speed": "fast",
+      "speed20": "fast20",
+      "spill_ns": 0
+    },
+    "r1_b15_spread_single": {
+      "block": 15,
+      "common_issued": 146,
+      "common_loss": 0,
+      "drain_ns": 6822558514,
+      "full_issued": 134,
+      "full_loss": 0,
+      "half": "lower12",
+      "initial_ns": 185898641,
+      "last_command_ns": 6781855037,
+      "last_model_ns": 6807373550,
+      "last_receipt_ns": 6807887612,
+      "last_send_ns": 6807610309,
+      "mode": "single",
+      "order": 1,
+      "phase": "spread",
+      "pre_ns": 112506851,
+      "probe_ns": [
+        114068686,
+        109380428,
+        113839993,
+        111907497,
+        111821782
+      ],
+      "repeat": 1,
+      "reserved_ns": 12458333333,
+      "service_3": {
+        "decode_ns": {
+          "max_ns": 281911,
+          "n": 47,
+          "p50_ns": 224918,
+          "p95_ns": 257149,
+          "p99_ns": 281911,
+          "sum_ns": 10565498
+        },
+        "sample_ns": {
+          "max_ns": 88137569,
+          "n": 47,
+          "p50_ns": 87755610,
+          "p95_ns": 88031856,
+          "p99_ns": 88137569,
+          "sum_ns": 4122437720
+        },
+        "total_ns": {
+          "max_ns": 124939248,
+          "n": 47,
+          "p50_ns": 114685631,
+          "p95_ns": 119254831,
+          "p99_ns": 124939248,
+          "sum_ns": 5395171381
+        },
+        "transform_ns": {
+          "max_ns": 37634211,
+          "n": 47,
+          "p50_ns": 26746313,
+          "p95_ns": 31736471,
+          "p99_ns": 37634211,
+          "sum_ns": 1262168163
+        }
+      },
+      "speed": "fast",
+      "speed20": "fast20",
+      "spill_ns": 0
+    },
+    "r2_b13_groups_fixed": {
+      "block": 13,
+      "common_issued": 146,
+      "common_loss": 0,
+      "drain_ns": 7477361548,
+      "full_issued": 126,
+      "full_loss": 0,
+      "half": "upper12",
+      "initial_ns": 184331071,
+      "last_command_ns": 7468159399,
+      "last_model_ns": 7344626466,
+      "last_receipt_ns": 7345273183,
+      "last_send_ns": 7344856558,
+      "mode": "fixed",
+      "order": 1,
+      "phase": "groups",
+      "pre_ns": 124642250,
+      "probe_ns": [
+        126079565,
+        118643944,
+        119708355,
+        120575877,
+        116732152
+      ],
+      "repeat": 2,
+      "reserved_ns": 12300000000,
+      "service_3": {
+        "decode_ns": {
+          "max_ns": 1022491,
+          "n": 46,
+          "p50_ns": 318079,
+          "p95_ns": 764780,
+          "p99_ns": 1022491,
+          "sum_ns": 16229896
+        },
+        "sample_ns": {
+          "max_ns": 89229829,
+          "n": 46,
+          "p50_ns": 87319034,
+          "p95_ns": 88922657,
+          "p99_ns": 89229829,
+          "sum_ns": 4014668484
+        },
+        "total_ns": {
+          "max_ns": 131923564,
+          "n": 46,
+          "p50_ns": 122232179,
+          "p95_ns": 129401951,
+          "p99_ns": 131923564,
+          "sum_ns": 5630343444
+        },
+        "transform_ns": {
+          "max_ns": 42525554,
+          "n": 46,
+          "p50_ns": 34562157,
+          "p95_ns": 41788337,
+          "p99_ns": 42525554,
+          "sum_ns": 1599445064
+        }
+      },
+      "speed": "fast",
+      "speed20": "fast20",
+      "spill_ns": 0
+    },
+    "r2_b13_groups_guarded": {
+      "block": 13,
+      "common_issued": 146,
+      "common_loss": 2,
+      "drain_ns": 7473799153,
+      "full_issued": 126,
+      "full_loss": 2,
+      "half": "upper12",
+      "initial_ns": 184331071,
+      "last_command_ns": 7467631072,
+      "last_model_ns": 7347138113,
+      "last_receipt_ns": 7347632669,
+      "last_send_ns": 7347327859,
+      "mode": "guarded",
+      "order": 3,
+      "phase": "groups",
+      "pre_ns": 124642250,
+      "probe_ns": [
+        119973696,
+        123124108,
+        130137420,
+        123079907,
+        124421957
+      ],
+      "repeat": 2,
+      "reserved_ns": 12300000000,
+      "service_3": {
+        "decode_ns": {
+          "max_ns": 526305,
+          "n": 43,
+          "p50_ns": 316118,
+          "p95_ns": 376703,
+          "p99_ns": 526305,
+          "sum_ns": 13555518
+        },
+        "sample_ns": {
+          "max_ns": 89618564,
+          "n": 43,
+          "p50_ns": 87059739,
+          "p95_ns": 88626033,
+          "p99_ns": 89618564,
+          "sum_ns": 3749939724
+        },
+        "total_ns": {
+          "max_ns": 133085213,
+          "n": 43,
+          "p50_ns": 124218325,
+          "p95_ns": 131228988,
+          "p99_ns": 133085213,
+          "sum_ns": 5347190188
+        },
+        "transform_ns": {
+          "max_ns": 44476951,
+          "n": 43,
+          "p50_ns": 37145730,
+          "p95_ns": 42331349,
+          "p99_ns": 44476951,
+          "sum_ns": 1583694946
+        }
+      },
+      "speed": "fast",
+      "speed20": "fast20",
+      "spill_ns": 0
+    },
+    "r2_b13_groups_proactive": {
+      "block": 13,
+      "common_issued": 146,
+      "common_loss": 4,
+      "drain_ns": 7353898342,
+      "full_issued": 126,
+      "full_loss": 4,
+      "half": "upper12",
+      "initial_ns": 184331071,
+      "last_command_ns": 7315537356,
+      "last_model_ns": 7348986356,
+      "last_receipt_ns": 7349436073,
+      "last_send_ns": 7349210902,
+      "mode": "proactive",
+      "order": 2,
+      "phase": "groups",
+      "pre_ns": 124642250,
+      "probe_ns": [
+        124835707,
+        121834243,
+        123054688,
+        119580073,
+        123535256
+      ],
+      "repeat": 2,
+      "reserved_ns": 12300000000,
+      "service_3": {
+        "decode_ns": {
+          "max_ns": 1928605,
+          "n": 36,
+          "p50_ns": 307744,
+          "p95_ns": 354396,
+          "p99_ns": 1928605,
+          "sum_ns": 12621554
+        },
+        "sample_ns": {
+          "max_ns": 89471334,
+          "n": 36,
+          "p50_ns": 87268336,
+          "p95_ns": 89072808,
+          "p99_ns": 89471334,
+          "sum_ns": 3147181337
+        },
+        "total_ns": {
+          "max_ns": 132666332,
+          "n": 36,
+          "p50_ns": 125636296,
+          "p95_ns": 130565323,
+          "p99_ns": 132666332,
+          "sum_ns": 4527801782
+        },
+        "transform_ns": {
+          "max_ns": 43682279,
+          "n": 36,
+          "p50_ns": 37173418,
+          "p95_ns": 43029106,
+          "p99_ns": 43682279,
+          "sum_ns": 1367998891
+        }
+      },
+      "speed": "fast",
+      "speed20": "fast20",
+      "spill_ns": 0
+    },
+    "r2_b13_groups_single": {
+      "block": 13,
+      "common_issued": 146,
+      "common_loss": 23,
+      "drain_ns": 11653283035,
+      "full_issued": 126,
+      "full_loss": 21,
+      "half": "upper12",
+      "initial_ns": 184331071,
+      "last_command_ns": 11612572708,
+      "last_model_ns": 11647662097,
+      "last_receipt_ns": 11648106097,
+      "last_send_ns": 11647926210,
+      "mode": "single",
+      "order": 0,
+      "phase": "groups",
+      "pre_ns": 124642250,
+      "probe_ns": [
+        122179541,
+        123497921,
+        125243718,
+        124642250,
+        124917776
+      ],
+      "repeat": 2,
+      "reserved_ns": 12300000000,
+      "service_3": {
+        "decode_ns": {
+          "max_ns": 286897,
+          "n": 1,
+          "p50_ns": 286897,
+          "p95_ns": 286897,
+          "p99_ns": 286897,
+          "sum_ns": 286897
+        },
+        "sample_ns": {
+          "max_ns": 87314462,
+          "n": 1,
+          "p50_ns": 87314462,
+          "p95_ns": 87314462,
+          "p99_ns": 87314462,
+          "sum_ns": 87314462
+        },
+        "total_ns": {
+          "max_ns": 133930345,
+          "n": 1,
+          "p50_ns": 133930345,
+          "p95_ns": 133930345,
+          "p99_ns": 133930345,
+          "sum_ns": 133930345
+        },
+        "transform_ns": {
+          "max_ns": 46328986,
+          "n": 1,
+          "p50_ns": 46328986,
+          "p95_ns": 46328986,
+          "p99_ns": 46328986,
+          "sum_ns": 46328986
+        }
+      },
+      "speed": "fast",
+      "speed20": "fast20",
+      "spill_ns": 0
+    },
+    "r2_b13_spread_fixed": {
+      "block": 13,
+      "common_issued": 146,
+      "common_loss": 7,
+      "drain_ns": 7503301323,
+      "full_issued": 127,
+      "full_loss": 6,
+      "half": "upper12",
+      "initial_ns": 184331071,
+      "last_command_ns": 7497419934,
+      "last_model_ns": 7433817455,
+      "last_receipt_ns": 7434470989,
+      "last_send_ns": 7434113066,
+      "mode": "fixed",
+      "order": 3,
+      "phase": "spread",
+      "pre_ns": 125687750,
+      "probe_ns": [
+        127799868,
+        122746859,
+        124998005,
+        127352873,
+        123036798
+      ],
+      "repeat": 2,
+      "reserved_ns": 12458333333,
+      "service_3": {
+        "decode_ns": {
+          "max_ns": 368998,
+          "n": 36,
+          "p50_ns": 303273,
+          "p95_ns": 359149,
+          "p99_ns": 368998,
+          "sum_ns": 10626586
+        },
+        "sample_ns": {
+          "max_ns": 88058876,
+          "n": 36,
+          "p50_ns": 87497291,
+          "p95_ns": 87882679,
+          "p99_ns": 88058876,
+          "sum_ns": 3149996681
+        },
+        "total_ns": {
+          "max_ns": 133653697,
+          "n": 36,
+          "p50_ns": 126559671,
+          "p95_ns": 130570189,
+          "p99_ns": 133653697,
+          "sum_ns": 4540992675
+        },
+        "transform_ns": {
+          "max_ns": 45959253,
+          "n": 36,
+          "p50_ns": 38618617,
+          "p95_ns": 42642915,
+          "p99_ns": 45959253,
+          "sum_ns": 1380369408
+        }
+      },
+      "speed": "slow",
+      "speed20": "fast20",
+      "spill_ns": 0
+    },
+    "r2_b13_spread_guarded": {
+      "block": 13,
+      "common_issued": 146,
+      "common_loss": 4,
+      "drain_ns": 12388349982,
+      "full_issued": 127,
+      "full_loss": 4,
+      "half": "upper12",
+      "initial_ns": 184331071,
+      "last_command_ns": 12381256692,
+      "last_model_ns": 12267431510,
+      "last_receipt_ns": 12268622776,
+      "last_send_ns": 12267772364,
+      "mode": "guarded",
+      "order": 2,
+      "phase": "spread",
+      "pre_ns": 125687750,
+      "probe_ns": [
+        124047556,
+        120543642,
+        119041033,
+        118211308,
+        114279232
+      ],
+      "repeat": 2,
+      "reserved_ns": 12458333333,
+      "service_3": {
+        "decode_ns": {
+          "max_ns": 366923,
+          "n": 38,
+          "p50_ns": 301491,
+          "p95_ns": 349284,
+          "p99_ns": 366923,
+          "sum_ns": 11340360
+        },
+        "sample_ns": {
+          "max_ns": 88589704,
+          "n": 38,
+          "p50_ns": 87563558,
+          "p95_ns": 88396776,
+          "p99_ns": 88589704,
+          "sum_ns": 3331147883
+        },
+        "total_ns": {
+          "max_ns": 131456626,
+          "n": 38,
+          "p50_ns": 122395868,
+          "p95_ns": 129280191,
+          "p99_ns": 131456626,
+          "sum_ns": 4661909144
+        },
+        "transform_ns": {
+          "max_ns": 43231896,
+          "n": 38,
+          "p50_ns": 34191416,
+          "p95_ns": 40537658,
+          "p99_ns": 43231896,
+          "sum_ns": 1319420901
+        }
+      },
+      "speed": "slow",
+      "speed20": "fast20",
+      "spill_ns": 0
+    },
+    "r2_b13_spread_proactive": {
+      "block": 13,
+      "common_issued": 146,
+      "common_loss": 3,
+      "drain_ns": 7254716606,
+      "full_issued": 127,
+      "full_loss": 3,
+      "half": "upper12",
+      "initial_ns": 184331071,
+      "last_command_ns": 7249057752,
+      "last_model_ns": 7178329390,
+      "last_receipt_ns": 7178838383,
+      "last_send_ns": 7178593060,
+      "mode": "proactive",
+      "order": 0,
+      "phase": "spread",
+      "pre_ns": 125687750,
+      "probe_ns": [
+        133269978,
+        129093135,
+        125687750,
+        123448859,
+        124760644
+      ],
+      "repeat": 2,
+      "reserved_ns": 12458333333,
+      "service_3": {
+        "decode_ns": {
+          "max_ns": 430195,
+          "n": 41,
+          "p50_ns": 293762,
+          "p95_ns": 363268,
+          "p99_ns": 430195,
+          "sum_ns": 12014380
+        },
+        "sample_ns": {
+          "max_ns": 88509848,
+          "n": 41,
+          "p50_ns": 87595183,
+          "p95_ns": 87880457,
+          "p99_ns": 88509848,
+          "sum_ns": 3591133367
+        },
+        "total_ns": {
+          "max_ns": 130491225,
+          "n": 41,
+          "p50_ns": 124584707,
+          "p95_ns": 128508086,
+          "p99_ns": 130491225,
+          "sum_ns": 5107890165
+        },
+        "transform_ns": {
+          "max_ns": 42468934,
+          "n": 41,
+          "p50_ns": 36529172,
+          "p95_ns": 40874202,
+          "p99_ns": 42468934,
+          "sum_ns": 1504742418
+        }
+      },
+      "speed": "slow",
+      "speed20": "fast20",
+      "spill_ns": 0
+    },
+    "r2_b13_spread_single": {
+      "block": 13,
+      "common_issued": 146,
+      "common_loss": 0,
+      "drain_ns": 7504956706,
+      "full_issued": 127,
+      "full_loss": 0,
+      "half": "upper12",
+      "initial_ns": 184331071,
+      "last_command_ns": 7498661003,
+      "last_model_ns": 7432630142,
+      "last_receipt_ns": 7433287767,
+      "last_send_ns": 7432902440,
+      "mode": "single",
+      "order": 1,
+      "phase": "spread",
+      "pre_ns": 125687750,
+      "probe_ns": [
+        126523493,
+        125774633,
+        119851765,
+        121897394,
+        125225111
+      ],
+      "repeat": 2,
+      "reserved_ns": 12458333333,
+      "service_3": {
+        "decode_ns": {
+          "max_ns": 358856,
+          "n": 46,
+          "p50_ns": 293998,
+          "p95_ns": 347509,
+          "p99_ns": 358856,
+          "sum_ns": 13398525
+        },
+        "sample_ns": {
+          "max_ns": 88475936,
+          "n": 46,
+          "p50_ns": 87511746,
+          "p95_ns": 87933389,
+          "p99_ns": 88475936,
+          "sum_ns": 4027783229
+        },
+        "total_ns": {
+          "max_ns": 130353551,
+          "n": 46,
+          "p50_ns": 124624636,
+          "p95_ns": 129627869,
+          "p99_ns": 130353551,
+          "sum_ns": 5737530668
+        },
+        "transform_ns": {
+          "max_ns": 41857895,
+          "n": 46,
+          "p50_ns": 36942391,
+          "p95_ns": 41563541,
+          "p99_ns": 41857895,
+          "sum_ns": 1696348914
+        }
+      },
+      "speed": "slow",
+      "speed20": "fast20",
+      "spill_ns": 0
+    },
+    "r2_b16_groups_fixed": {
+      "block": 16,
+      "common_issued": 149,
+      "common_loss": 18,
+      "drain_ns": 8403273019,
+      "full_issued": 129,
+      "full_loss": 13,
+      "half": "lower12",
+      "initial_ns": 202160132,
+      "last_command_ns": 8366719037,
+      "last_model_ns": 8396246675,
+      "last_receipt_ns": 8396969853,
+      "last_send_ns": 8396646905,
+      "mode": "fixed",
+      "order": 3,
+      "phase": "groups",
+      "pre_ns": 123793923,
+      "probe_ns": [
+        145958033,
+        139273097,
+        135468305,
+        130466958,
+        127435479
+      ],
+      "repeat": 2,
+      "reserved_ns": 12300000000,
+      "service_3": {
+        "decode_ns": {
+          "max_ns": 529837,
+          "n": 36,
+          "p50_ns": 351506,
+          "p95_ns": 494126,
+          "p99_ns": 529837,
+          "sum_ns": 12897109
+        },
+        "sample_ns": {
+          "max_ns": 89533888,
+          "n": 36,
+          "p50_ns": 87081356,
+          "p95_ns": 89290762,
+          "p99_ns": 89533888,
+          "sum_ns": 3146406083
+        },
+        "total_ns": {
+          "max_ns": 153491455,
+          "n": 36,
+          "p50_ns": 128580239,
+          "p95_ns": 144334275,
+          "p99_ns": 153491455,
+          "sum_ns": 4679123255
+        },
+        "transform_ns": {
+          "max_ns": 65390907,
+          "n": 36,
+          "p50_ns": 41069712,
+          "p95_ns": 56132075,
+          "p99_ns": 65390907,
+          "sum_ns": 1519820063
+        }
+      },
+      "speed": "fast",
+      "speed20": "slow20",
+      "spill_ns": 0
+    },
+    "r2_b16_groups_guarded": {
+      "block": 16,
+      "common_issued": 149,
+      "common_loss": 16,
+      "drain_ns": 7973591087,
+      "full_issued": 129,
+      "full_loss": 15,
+      "half": "lower12",
+      "initial_ns": 202160132,
+      "last_command_ns": 7965186660,
+      "last_model_ns": 7899147015,
+      "last_receipt_ns": 7900183685,
+      "last_send_ns": 7899854283,
+      "mode": "guarded",
+      "order": 2,
+      "phase": "groups",
+      "pre_ns": 123793923,
+      "probe_ns": [
+        128110764,
+        116572486,
+        127498508,
+        118586283,
+        126444107
+      ],
+      "repeat": 2,
+      "reserved_ns": 12300000000,
+      "service_3": {
+        "decode_ns": {
+          "max_ns": 557333,
+          "n": 26,
+          "p50_ns": 369020,
+          "p95_ns": 530416,
+          "p99_ns": 557333,
+          "sum_ns": 10051716
+        },
+        "sample_ns": {
+          "max_ns": 90824026,
+          "n": 26,
+          "p50_ns": 88189187,
+          "p95_ns": 90090784,
+          "p99_ns": 90824026,
+          "sum_ns": 2293178261
+        },
+        "total_ns": {
+          "max_ns": 146106812,
+          "n": 26,
+          "p50_ns": 137237388,
+          "p95_ns": 145971564,
+          "p99_ns": 146106812,
+          "sum_ns": 3522523104
+        },
+        "transform_ns": {
+          "max_ns": 58175422,
+          "n": 26,
+          "p50_ns": 48068814,
+          "p95_ns": 56713839,
+          "p99_ns": 58175422,
+          "sum_ns": 1219293127
+        }
+      },
+      "speed": "fast",
+      "speed20": "slow20",
+      "spill_ns": 0
+    },
+    "r2_b16_groups_proactive": {
+      "block": 16,
+      "common_issued": 149,
+      "common_loss": 2,
+      "drain_ns": 6870381083,
+      "full_issued": 129,
+      "full_loss": 2,
+      "half": "lower12",
+      "initial_ns": 202160132,
+      "last_command_ns": 6865805248,
+      "last_model_ns": 6849681625,
+      "last_receipt_ns": 6850571847,
+      "last_send_ns": 6849918499,
+      "mode": "proactive",
+      "order": 0,
+      "phase": "groups",
+      "pre_ns": 123793923,
+      "probe_ns": [
+        132003799,
+        126047384,
+        123400684,
+        122030734,
+        123793923
+      ],
+      "repeat": 2,
+      "reserved_ns": 12300000000,
+      "service_3": {
+        "decode_ns": {
+          "max_ns": 1871216,
+          "n": 44,
+          "p50_ns": 287570,
+          "p95_ns": 365466,
+          "p99_ns": 1871216,
+          "sum_ns": 14542199
+        },
+        "sample_ns": {
+          "max_ns": 89338218,
+          "n": 44,
+          "p50_ns": 86881248,
+          "p95_ns": 88629508,
+          "p99_ns": 89338218,
+          "sum_ns": 3837971208
+        },
+        "total_ns": {
+          "max_ns": 131212625,
+          "n": 44,
+          "p50_ns": 124904787,
+          "p95_ns": 129908429,
+          "p99_ns": 131212625,
+          "sum_ns": 5508606799
+        },
+        "transform_ns": {
+          "max_ns": 43937680,
+          "n": 44,
+          "p50_ns": 37964273,
+          "p95_ns": 43010527,
+          "p99_ns": 43937680,
+          "sum_ns": 1656093392
+        }
+      },
+      "speed": "fast",
+      "speed20": "slow20",
+      "spill_ns": 0
+    },
+    "r2_b16_groups_single": {
+      "block": 16,
+      "common_issued": 149,
+      "common_loss": 25,
+      "drain_ns": 10272979855,
+      "full_issued": 129,
+      "full_loss": 21,
+      "half": "lower12",
+      "initial_ns": 202160132,
+      "last_command_ns": 10266309171,
+      "last_model_ns": 10150560692,
+      "last_receipt_ns": 10151319582,
+      "last_send_ns": 10150823370,
+      "mode": "single",
+      "order": 1,
+      "phase": "groups",
+      "pre_ns": 123793923,
+      "probe_ns": [
+        129990209,
+        123157966,
+        127141330,
+        119863284,
+        127392793
+      ],
+      "repeat": 2,
+      "reserved_ns": 12300000000,
+      "service_3": {
+        "decode_ns": {
+          "max_ns": 335527,
+          "n": 1,
+          "p50_ns": 335527,
+          "p95_ns": 335527,
+          "p99_ns": 335527,
+          "sum_ns": 335527
+        },
+        "sample_ns": {
+          "max_ns": 86631128,
+          "n": 1,
+          "p50_ns": 86631128,
+          "p95_ns": 86631128,
+          "p99_ns": 86631128,
+          "sum_ns": 86631128
+        },
+        "total_ns": {
+          "max_ns": 132526698,
+          "n": 1,
+          "p50_ns": 132526698,
+          "p95_ns": 132526698,
+          "p99_ns": 132526698,
+          "sum_ns": 132526698
+        },
+        "transform_ns": {
+          "max_ns": 45560043,
+          "n": 1,
+          "p50_ns": 45560043,
+          "p95_ns": 45560043,
+          "p99_ns": 45560043,
+          "sum_ns": 45560043
+        }
+      },
+      "speed": "fast",
+      "speed20": "slow20",
+      "spill_ns": 0
+    },
+    "r2_b16_spread_fixed": {
+      "block": 16,
+      "common_issued": 149,
+      "common_loss": 4,
+      "drain_ns": 9105417293,
+      "full_issued": 128,
+      "full_loss": 3,
+      "half": "upper12",
+      "initial_ns": 202160132,
+      "last_command_ns": 9063013246,
+      "last_model_ns": 9099650154,
+      "last_receipt_ns": 9100239370,
+      "last_send_ns": 9099885248,
+      "mode": "fixed",
+      "order": 2,
+      "phase": "spread",
+      "pre_ns": 125386707,
+      "probe_ns": [
+        123701588,
+        118985239,
+        121561523,
+        125112262,
+        122974687
+      ],
+      "repeat": 2,
+      "reserved_ns": 12458333333,
+      "service_3": {
+        "decode_ns": {
+          "max_ns": 457835,
+          "n": 40,
+          "p50_ns": 288894,
+          "p95_ns": 342624,
+          "p99_ns": 457835,
+          "sum_ns": 11668948
+        },
+        "sample_ns": {
+          "max_ns": 88874779,
+          "n": 40,
+          "p50_ns": 87569035,
+          "p95_ns": 88126208,
+          "p99_ns": 88874779,
+          "sum_ns": 3505711596
+        },
+        "total_ns": {
+          "max_ns": 131777463,
+          "n": 40,
+          "p50_ns": 124852090,
+          "p95_ns": 128562426,
+          "p99_ns": 131777463,
+          "sum_ns": 4975633750
+        },
+        "transform_ns": {
+          "max_ns": 44006503,
+          "n": 40,
+          "p50_ns": 36955272,
+          "p95_ns": 40891095,
+          "p99_ns": 44006503,
+          "sum_ns": 1458253206
+        }
+      },
+      "speed": "slow",
+      "speed20": "slow20",
+      "spill_ns": 0
+    },
+    "r2_b16_spread_guarded": {
+      "block": 16,
+      "common_issued": 149,
+      "common_loss": 9,
+      "drain_ns": 7507205715,
+      "full_issued": 128,
+      "full_loss": 8,
+      "half": "upper12",
+      "initial_ns": 202160132,
+      "last_command_ns": 7440666286,
+      "last_model_ns": 7497292029,
+      "last_receipt_ns": 7497883636,
+      "last_send_ns": 7497541845,
+      "mode": "guarded",
+      "order": 0,
+      "phase": "spread",
+      "pre_ns": 125386707,
+      "probe_ns": [
+        129271246,
+        124998836,
+        125386707,
+        127795543,
+        125250655
+      ],
+      "repeat": 2,
+      "reserved_ns": 12458333333,
+      "service_3": {
+        "decode_ns": {
+          "max_ns": 415277,
+          "n": 38,
+          "p50_ns": 325731,
+          "p95_ns": 387429,
+          "p99_ns": 415277,
+          "sum_ns": 12306471
+        },
+        "sample_ns": {
+          "max_ns": 88555145,
+          "n": 38,
+          "p50_ns": 87675235,
+          "p95_ns": 88394656,
+          "p99_ns": 88555145,
+          "sum_ns": 3333746567
+        },
+        "total_ns": {
+          "max_ns": 132558595,
+          "n": 38,
+          "p50_ns": 127077324,
+          "p95_ns": 131167274,
+          "p99_ns": 132558595,
+          "sum_ns": 4821637131
+        },
+        "transform_ns": {
+          "max_ns": 44049321,
+          "n": 38,
+          "p50_ns": 39037023,
+          "p95_ns": 43255332,
+          "p99_ns": 44049321,
+          "sum_ns": 1475584093
+        }
+      },
+      "speed": "slow",
+      "speed20": "slow20",
+      "spill_ns": 0
+    },
+    "r2_b16_spread_proactive": {
+      "block": 16,
+      "common_issued": 149,
+      "common_loss": 2,
+      "drain_ns": 7436860978,
+      "full_issued": 128,
+      "full_loss": 2,
+      "half": "upper12",
+      "initial_ns": 202160132,
+      "last_command_ns": 7398139121,
+      "last_model_ns": 7431651630,
+      "last_receipt_ns": 7432226549,
+      "last_send_ns": 7431909129,
+      "mode": "proactive",
+      "order": 1,
+      "phase": "spread",
+      "pre_ns": 125386707,
+      "probe_ns": [
+        126686079,
+        124160352,
+        125933085,
+        124096210,
+        125925244
+      ],
+      "repeat": 2,
+      "reserved_ns": 12458333333,
+      "service_3": {
+        "decode_ns": {
+          "max_ns": 380584,
+          "n": 46,
+          "p50_ns": 297752,
+          "p95_ns": 348578,
+          "p99_ns": 380584,
+          "sum_ns": 13388057
+        },
+        "sample_ns": {
+          "max_ns": 88189825,
+          "n": 46,
+          "p50_ns": 87462476,
+          "p95_ns": 88115677,
+          "p99_ns": 88189825,
+          "sum_ns": 4026909184
+        },
+        "total_ns": {
+          "max_ns": 131459475,
+          "n": 46,
+          "p50_ns": 124683369,
+          "p95_ns": 128798166,
+          "p99_ns": 131459475,
+          "sum_ns": 5743264116
+        },
+        "transform_ns": {
+          "max_ns": 43040613,
+          "n": 46,
+          "p50_ns": 36985981,
+          "p95_ns": 40927597,
+          "p99_ns": 43040613,
+          "sum_ns": 1702966875
+        }
+      },
+      "speed": "slow",
+      "speed20": "slow20",
+      "spill_ns": 0
+    },
+    "r2_b16_spread_single": {
+      "block": 16,
+      "common_issued": 149,
+      "common_loss": 7,
+      "drain_ns": 7453760799,
+      "full_issued": 128,
+      "full_loss": 6,
+      "half": "upper12",
+      "initial_ns": 202160132,
+      "last_command_ns": 7448980496,
+      "last_model_ns": 7433148746,
+      "last_receipt_ns": 7434165353,
+      "last_send_ns": 7433469472,
+      "mode": "single",
+      "order": 3,
+      "phase": "spread",
+      "pre_ns": 125386707,
+      "probe_ns": [
+        128832086,
+        125712141,
+        125904864,
+        124999817,
+        120124870
+      ],
+      "repeat": 2,
+      "reserved_ns": 12458333333,
+      "service_3": {
+        "decode_ns": {
+          "max_ns": 541984,
+          "n": 40,
+          "p50_ns": 325532,
+          "p95_ns": 353698,
+          "p99_ns": 541984,
+          "sum_ns": 12802229
+        },
+        "sample_ns": {
+          "max_ns": 88673555,
+          "n": 40,
+          "p50_ns": 87647834,
+          "p95_ns": 88310969,
+          "p99_ns": 88673555,
+          "sum_ns": 3508783521
+        },
+        "total_ns": {
+          "max_ns": 155539858,
+          "n": 40,
+          "p50_ns": 126221196,
+          "p95_ns": 130210853,
+          "p99_ns": 155539858,
+          "sum_ns": 5043190029
+        },
+        "transform_ns": {
+          "max_ns": 66324319,
+          "n": 40,
+          "p50_ns": 38008805,
+          "p95_ns": 42351564,
+          "p99_ns": 66324319,
+          "sum_ns": 1521604279
+        }
+      },
+      "speed": "slow",
+      "speed20": "slow20",
+      "spill_ns": 0
+    },
+    "r2_b17_groups_fixed": {
+      "block": 17,
+      "common_issued": 149,
+      "common_loss": 13,
+      "drain_ns": 9731263317,
+      "full_issued": 126,
+      "full_loss": 10,
+      "half": "lower12",
+      "initial_ns": 227587300,
+      "last_command_ns": 9717480754,
+      "last_model_ns": 9600145028,
+      "last_receipt_ns": 9601244724,
+      "last_send_ns": 9600832169,
+      "mode": "fixed",
+      "order": 1,
+      "phase": "groups",
+      "pre_ns": 122069663,
+      "probe_ns": [
+        133222716,
+        130355359,
+        126592807,
+        122052188,
+        125602949
+      ],
+      "repeat": 2,
+      "reserved_ns": 12300000000,
+      "service_3": {
+        "decode_ns": {
+          "max_ns": 449100,
+          "n": 38,
+          "p50_ns": 306926,
+          "p95_ns": 398696,
+          "p99_ns": 449100,
+          "sum_ns": 11957214
+        },
+        "sample_ns": {
+          "max_ns": 89275609,
+          "n": 38,
+          "p50_ns": 86464796,
+          "p95_ns": 88997031,
+          "p99_ns": 89275609,
+          "sum_ns": 3310939046
+        },
+        "total_ns": {
+          "max_ns": 136308441,
+          "n": 38,
+          "p50_ns": 127992177,
+          "p95_ns": 133450566,
+          "p99_ns": 136308441,
+          "sum_ns": 4883520283
+        },
+        "transform_ns": {
+          "max_ns": 47479686,
+          "n": 38,
+          "p50_ns": 40228398,
+          "p95_ns": 46449079,
+          "p99_ns": 47479686,
+          "sum_ns": 1560624023
+        }
+      },
+      "speed": "fast",
+      "speed20": "fast20",
+      "spill_ns": 0
+    },
+    "r2_b17_groups_guarded": {
+      "block": 17,
+      "common_issued": 149,
+      "common_loss": 0,
+      "drain_ns": 6929672103,
+      "full_issued": 126,
+      "full_loss": 0,
+      "half": "lower12",
+      "initial_ns": 227587300,
+      "last_command_ns": 6916240763,
+      "last_model_ns": 6922299490,
+      "last_receipt_ns": 6923015348,
+      "last_send_ns": 6922639040,
+      "mode": "guarded",
+      "order": 3,
+      "phase": "groups",
+      "pre_ns": 122069663,
+      "probe_ns": [
+        132305208,
+        123876802,
+        123992286,
+        121797167,
+        122056897
+      ],
+      "repeat": 2,
+      "reserved_ns": 12300000000,
+      "service_3": {
+        "decode_ns": {
+          "max_ns": 371744,
+          "n": 44,
+          "p50_ns": 304143,
+          "p95_ns": 348587,
+          "p99_ns": 371744,
+          "sum_ns": 13174408
+        },
+        "sample_ns": {
+          "max_ns": 89756146,
+          "n": 44,
+          "p50_ns": 87421073,
+          "p95_ns": 88986902,
+          "p99_ns": 89756146,
+          "sum_ns": 3842507570
+        },
+        "total_ns": {
+          "max_ns": 135494217,
+          "n": 44,
+          "p50_ns": 123898738,
+          "p95_ns": 129005052,
+          "p99_ns": 135494217,
+          "sum_ns": 5458965887
+        },
+        "transform_ns": {
+          "max_ns": 47724511,
+          "n": 44,
+          "p50_ns": 36392924,
+          "p95_ns": 40092789,
+          "p99_ns": 47724511,
+          "sum_ns": 1603283909
+        }
+      },
+      "speed": "fast",
+      "speed20": "fast20",
+      "spill_ns": 0
+    },
+    "r2_b17_groups_proactive": {
+      "block": 17,
+      "common_issued": 149,
+      "common_loss": 5,
+      "drain_ns": 8974763918,
+      "full_issued": 126,
+      "full_loss": 3,
+      "half": "lower12",
+      "initial_ns": 227587300,
+      "last_command_ns": 8969390542,
+      "last_model_ns": 8849865404,
+      "last_receipt_ns": 8850697940,
+      "last_send_ns": 8850147423,
+      "mode": "proactive",
+      "order": 2,
+      "phase": "groups",
+      "pre_ns": 122069663,
+      "probe_ns": [
+        138957146,
+        126083057,
+        128390005,
+        125034551,
+        123903189
+      ],
+      "repeat": 2,
+      "reserved_ns": 12300000000,
+      "service_3": {
+        "decode_ns": {
+          "max_ns": 514582,
+          "n": 41,
+          "p50_ns": 290116,
+          "p95_ns": 348682,
+          "p99_ns": 514582,
+          "sum_ns": 12186413
+        },
+        "sample_ns": {
+          "max_ns": 89354266,
+          "n": 41,
+          "p50_ns": 87290721,
+          "p95_ns": 88979261,
+          "p99_ns": 89354266,
+          "sum_ns": 3576780693
+        },
+        "total_ns": {
+          "max_ns": 144063303,
+          "n": 41,
+          "p50_ns": 124842270,
+          "p95_ns": 132102680,
+          "p99_ns": 144063303,
+          "sum_ns": 5141093006
+        },
+        "transform_ns": {
+          "max_ns": 56650040,
+          "n": 41,
+          "p50_ns": 37267629,
+          "p95_ns": 44070275,
+          "p99_ns": 56650040,
+          "sum_ns": 1552125900
+        }
+      },
+      "speed": "fast",
+      "speed20": "fast20",
+      "spill_ns": 0
+    },
+    "r2_b17_groups_single": {
+      "block": 17,
+      "common_issued": 149,
+      "common_loss": 23,
+      "drain_ns": 11668263071,
+      "full_issued": 126,
+      "full_loss": 21,
+      "half": "lower12",
+      "initial_ns": 227587300,
+      "last_command_ns": 11616362463,
+      "last_model_ns": 11659537727,
+      "last_receipt_ns": 11660152803,
+      "last_send_ns": 11659819082,
+      "mode": "single",
+      "order": 0,
+      "phase": "groups",
+      "pre_ns": 122069663,
+      "probe_ns": [
+        123201303,
+        122069663,
+        118855887,
+        126404169,
+        120963479
+      ],
+      "repeat": 2,
+      "reserved_ns": 12300000000,
+      "service_3": {
+        "decode_ns": {
+          "max_ns": 613299,
+          "n": 7,
+          "p50_ns": 428936,
+          "p95_ns": 613299,
+          "p99_ns": 613299,
+          "sum_ns": 3103476
+        },
+        "sample_ns": {
+          "max_ns": 90042451,
+          "n": 7,
+          "p50_ns": 87421887,
+          "p95_ns": 90042451,
+          "p99_ns": 90042451,
+          "sum_ns": 613810271
+        },
+        "total_ns": {
+          "max_ns": 155846165,
+          "n": 7,
+          "p50_ns": 147648429,
+          "p95_ns": 155846165,
+          "p99_ns": 155846165,
+          "sum_ns": 1037626701
+        },
+        "transform_ns": {
+          "max_ns": 67883955,
+          "n": 7,
+          "p50_ns": 60130039,
+          "p95_ns": 67883955,
+          "p99_ns": 67883955,
+          "sum_ns": 420712954
+        }
+      },
+      "speed": "fast",
+      "speed20": "fast20",
+      "spill_ns": 0
+    },
+    "r2_b17_spread_fixed": {
+      "block": 17,
+      "common_issued": 150,
+      "common_loss": 17,
+      "drain_ns": 11385141633,
+      "full_issued": 129,
+      "full_loss": 16,
+      "half": "upper12",
+      "initial_ns": 227587300,
+      "last_command_ns": 11373559574,
+      "last_model_ns": 11312735574,
+      "last_receipt_ns": 11313721612,
+      "last_send_ns": 11313044863,
+      "mode": "fixed",
+      "order": 0,
+      "phase": "spread",
+      "pre_ns": 127258070,
+      "probe_ns": [
+        137991571,
+        121159081,
+        129151760,
+        125265846,
+        127258070
+      ],
+      "repeat": 2,
+      "reserved_ns": 12458333333,
+      "service_3": {
+        "decode_ns": {
+          "max_ns": 422343,
+          "n": 32,
+          "p50_ns": 333005,
+          "p95_ns": 387978,
+          "p99_ns": 422343,
+          "sum_ns": 10566167
+        },
+        "sample_ns": {
+          "max_ns": 88694106,
+          "n": 32,
+          "p50_ns": 87731013,
+          "p95_ns": 87983836,
+          "p99_ns": 88694106,
+          "sum_ns": 2806556504
+        },
+        "total_ns": {
+          "max_ns": 141964451,
+          "n": 32,
+          "p50_ns": 128938289,
+          "p95_ns": 133370174,
+          "p99_ns": 141964451,
+          "sum_ns": 4131805057
+        },
+        "transform_ns": {
+          "max_ns": 53647083,
+          "n": 32,
+          "p50_ns": 40761237,
+          "p95_ns": 45239431,
+          "p99_ns": 53647083,
+          "sum_ns": 1314682386
+        }
+      },
+      "speed": "slow",
+      "speed20": "slow20",
+      "spill_ns": 0
+    },
+    "r2_b17_spread_guarded": {
+      "block": 17,
+      "common_issued": 150,
+      "common_loss": 16,
+      "drain_ns": 7427048080,
+      "full_issued": 129,
+      "full_loss": 15,
+      "half": "upper12",
+      "initial_ns": 227587300,
+      "last_command_ns": 7406860442,
+      "last_model_ns": 7415241653,
+      "last_receipt_ns": 7416306871,
+      "last_send_ns": 7415567609,
+      "mode": "guarded",
+      "order": 1,
+      "phase": "spread",
+      "pre_ns": 127258070,
+      "probe_ns": [
+        132011687,
+        125408967,
+        127362276,
+        125978544,
+        129190871
+      ],
+      "repeat": 2,
+      "reserved_ns": 12458333333,
+      "service_3": {
+        "decode_ns": {
+          "max_ns": 741815,
+          "n": 33,
+          "p50_ns": 351359,
+          "p95_ns": 573828,
+          "p99_ns": 741815,
+          "sum_ns": 11991012
+        },
+        "sample_ns": {
+          "max_ns": 90571273,
+          "n": 33,
+          "p50_ns": 87771798,
+          "p95_ns": 89402712,
+          "p99_ns": 90571273,
+          "sum_ns": 2902284558
+        },
+        "total_ns": {
+          "max_ns": 134270860,
+          "n": 33,
+          "p50_ns": 128045207,
+          "p95_ns": 133739096,
+          "p99_ns": 134270860,
+          "sum_ns": 4220364661
+        },
+        "transform_ns": {
+          "max_ns": 46254188,
+          "n": 33,
+          "p50_ns": 39926811,
+          "p95_ns": 44446920,
+          "p99_ns": 46254188,
+          "sum_ns": 1306089091
+        }
+      },
+      "speed": "slow",
+      "speed20": "slow20",
+      "spill_ns": 0
+    },
+    "r2_b17_spread_proactive": {
+      "block": 17,
+      "common_issued": 150,
+      "common_loss": 3,
+      "drain_ns": 10463224006,
+      "full_issued": 129,
+      "full_loss": 3,
+      "half": "upper12",
+      "initial_ns": 227587300,
+      "last_command_ns": 10458151236,
+      "last_model_ns": 10390411521,
+      "last_receipt_ns": 10391077973,
+      "last_send_ns": 10390701874,
+      "mode": "proactive",
+      "order": 3,
+      "phase": "spread",
+      "pre_ns": 127258070,
+      "probe_ns": [
+        133228181,
+        121015644,
+        125233479,
+        121302389,
+        119339782
+      ],
+      "repeat": 2,
+      "reserved_ns": 12458333333,
+      "service_3": {
+        "decode_ns": {
+          "max_ns": 376325,
+          "n": 38,
+          "p50_ns": 290395,
+          "p95_ns": 368204,
+          "p99_ns": 376325,
+          "sum_ns": 11091804
+        },
+        "sample_ns": {
+          "max_ns": 91114810,
+          "n": 38,
+          "p50_ns": 87389458,
+          "p95_ns": 88162714,
+          "p99_ns": 91114810,
+          "sum_ns": 3325401059
+        },
+        "total_ns": {
+          "max_ns": 141575600,
+          "n": 38,
+          "p50_ns": 121931644,
+          "p95_ns": 133198426,
+          "p99_ns": 141575600,
+          "sum_ns": 4613493590
+        },
+        "transform_ns": {
+          "max_ns": 54386347,
+          "n": 38,
+          "p50_ns": 34267695,
+          "p95_ns": 45046899,
+          "p99_ns": 54386347,
+          "sum_ns": 1277000727
+        }
+      },
+      "speed": "slow",
+      "speed20": "slow20",
+      "spill_ns": 0
+    },
+    "r2_b17_spread_single": {
+      "block": 17,
+      "common_issued": 150,
+      "common_loss": 1,
+      "drain_ns": 9964735161,
+      "full_issued": 129,
+      "full_loss": 1,
+      "half": "upper12",
+      "initial_ns": 227587300,
+      "last_command_ns": 9957123926,
+      "last_model_ns": 9890621293,
+      "last_receipt_ns": 9891303732,
+      "last_send_ns": 9890925952,
+      "mode": "single",
+      "order": 2,
+      "phase": "spread",
+      "pre_ns": 127258070,
+      "probe_ns": [
+        128500705,
+        129368354,
+        118036194,
+        124795540,
+        115842682
+      ],
+      "repeat": 2,
+      "reserved_ns": 12458333333,
+      "service_3": {
+        "decode_ns": {
+          "max_ns": 459831,
+          "n": 46,
+          "p50_ns": 307385,
+          "p95_ns": 378397,
+          "p99_ns": 459831,
+          "sum_ns": 14040909
+        },
+        "sample_ns": {
+          "max_ns": 88627975,
+          "n": 46,
+          "p50_ns": 87638389,
+          "p95_ns": 88269381,
+          "p99_ns": 88627975,
+          "sum_ns": 4032536465
+        },
+        "total_ns": {
+          "max_ns": 131679275,
+          "n": 46,
+          "p50_ns": 124924269,
+          "p95_ns": 128733567,
+          "p99_ns": 131679275,
+          "sum_ns": 5709955841
+        },
+        "transform_ns": {
+          "max_ns": 43279167,
+          "n": 46,
+          "p50_ns": 37113659,
+          "p95_ns": 40848769,
+          "p99_ns": 43279167,
+          "sum_ns": 1663378467
+        }
+      },
+      "speed": "slow",
+      "speed20": "slow20",
+      "spill_ns": 0
+    },
+    "r3_b14_groups_fixed": {
+      "block": 14,
+      "common_issued": 145,
+      "common_loss": 5,
+      "drain_ns": 6977237118,
+      "full_issued": 129,
+      "full_loss": 4,
+      "half": "lower12",
+      "initial_ns": 195658457,
+      "last_command_ns": 6968359802,
+      "last_model_ns": 6929241994,
+      "last_receipt_ns": 6929836955,
+      "last_send_ns": 6929440000,
+      "mode": "fixed",
+      "order": 0,
+      "phase": "groups",
+      "pre_ns": 121581639,
+      "probe_ns": [
+        128931531,
+        120709865,
+        126518423,
+        121581639,
+        115714142
+      ],
+      "repeat": 3,
+      "reserved_ns": 12300000000,
+      "service_3": {
+        "decode_ns": {
+          "max_ns": 2724643,
+          "n": 42,
+          "p50_ns": 311018,
+          "p95_ns": 535239,
+          "p99_ns": 2724643,
+          "sum_ns": 16012986
+        },
+        "sample_ns": {
+          "max_ns": 89456092,
+          "n": 42,
+          "p50_ns": 86798527,
+          "p95_ns": 89366200,
+          "p99_ns": 89456092,
+          "sum_ns": 3673889369
+        },
+        "total_ns": {
+          "max_ns": 132119081,
+          "n": 42,
+          "p50_ns": 126293411,
+          "p95_ns": 130686277,
+          "p99_ns": 132119081,
+          "sum_ns": 5295179072
+        },
+        "transform_ns": {
+          "max_ns": 44690450,
+          "n": 42,
+          "p50_ns": 38387485,
+          "p95_ns": 43730988,
+          "p99_ns": 44690450,
+          "sum_ns": 1605276717
+        }
+      },
+      "speed": "fast",
+      "speed20": "slow20",
+      "spill_ns": 0
+    },
+    "r3_b14_groups_guarded": {
+      "block": 14,
+      "common_issued": 145,
+      "common_loss": 5,
+      "drain_ns": 6856502676,
+      "full_issued": 129,
+      "full_loss": 5,
+      "half": "lower12",
+      "initial_ns": 195658457,
+      "last_command_ns": 6769748675,
+      "last_model_ns": 6847406599,
+      "last_receipt_ns": 6848230968,
+      "last_send_ns": 6847733663,
+      "mode": "guarded",
+      "order": 1,
+      "phase": "groups",
+      "pre_ns": 121581639,
+      "probe_ns": [
+        143404187,
+        132634435,
+        137729972,
+        129547609,
+        118825592
+      ],
+      "repeat": 3,
+      "reserved_ns": 12300000000,
+      "service_3": {
+        "decode_ns": {
+          "max_ns": 1762758,
+          "n": 38,
+          "p50_ns": 308090,
+          "p95_ns": 397481,
+          "p99_ns": 1762758,
+          "sum_ns": 13060282
+        },
+        "sample_ns": {
+          "max_ns": 89444040,
+          "n": 38,
+          "p50_ns": 87661273,
+          "p95_ns": 89099605,
+          "p99_ns": 89444040,
+          "sum_ns": 3331844808
+        },
+        "total_ns": {
+          "max_ns": 135736406,
+          "n": 38,
+          "p50_ns": 127256993,
+          "p95_ns": 130940944,
+          "p99_ns": 135736406,
+          "sum_ns": 4823616720
+        },
+        "transform_ns": {
+          "max_ns": 47751781,
+          "n": 38,
+          "p50_ns": 39087030,
+          "p95_ns": 43967683,
+          "p99_ns": 47751781,
+          "sum_ns": 1478711630
+        }
+      },
+      "speed": "fast",
+      "speed20": "slow20",
+      "spill_ns": 0
+    },
+    "r3_b14_groups_proactive": {
+      "block": 14,
+      "common_issued": 145,
+      "common_loss": 2,
+      "drain_ns": 6916979691,
+      "full_issued": 129,
+      "full_loss": 2,
+      "half": "lower12",
+      "initial_ns": 195658457,
+      "last_command_ns": 6817126165,
+      "last_model_ns": 6909679266,
+      "last_receipt_ns": 6910378580,
+      "last_send_ns": 6909979169,
+      "mode": "proactive",
+      "order": 3,
+      "phase": "groups",
+      "pre_ns": 121581639,
+      "probe_ns": [
+        133050091,
+        126583900,
+        125456841,
+        138819999,
+        139012069
+      ],
+      "repeat": 3,
+      "reserved_ns": 12300000000,
+      "service_3": {
+        "decode_ns": {
+          "max_ns": 443405,
+          "n": 44,
+          "p50_ns": 292575,
+          "p95_ns": 399821,
+          "p99_ns": 443405,
+          "sum_ns": 13432898
+        },
+        "sample_ns": {
+          "max_ns": 91270432,
+          "n": 44,
+          "p50_ns": 87674863,
+          "p95_ns": 89458078,
+          "p99_ns": 91270432,
+          "sum_ns": 3857429950
+        },
+        "total_ns": {
+          "max_ns": 152825258,
+          "n": 44,
+          "p50_ns": 125861040,
+          "p95_ns": 132285724,
+          "p99_ns": 152825258,
+          "sum_ns": 5544581072
+        },
+        "transform_ns": {
+          "max_ns": 61155005,
+          "n": 44,
+          "p50_ns": 37710942,
+          "p95_ns": 43286575,
+          "p99_ns": 61155005,
+          "sum_ns": 1673718224
+        }
+      },
+      "speed": "fast",
+      "speed20": "slow20",
+      "spill_ns": 0
+    },
+    "r3_b14_groups_single": {
+      "block": 14,
+      "common_issued": 145,
+      "common_loss": 23,
+      "drain_ns": 10527348591,
+      "full_issued": 129,
+      "full_loss": 21,
+      "half": "lower12",
+      "initial_ns": 195658457,
+      "last_command_ns": 10519648145,
+      "last_model_ns": 10409504627,
+      "last_receipt_ns": 10410518458,
+      "last_send_ns": 10410081677,
+      "mode": "single",
+      "order": 2,
+      "phase": "groups",
+      "pre_ns": 121581639,
+      "probe_ns": [
+        145620238,
+        142948627,
+        138535218,
+        137044605,
+        160559504
+      ],
+      "repeat": 3,
+      "reserved_ns": 12300000000,
+      "service_3": {
+        "decode_ns": {
+          "max_ns": 311518,
+          "n": 1,
+          "p50_ns": 311518,
+          "p95_ns": 311518,
+          "p99_ns": 311518,
+          "sum_ns": 311518
+        },
+        "sample_ns": {
+          "max_ns": 87382329,
+          "n": 1,
+          "p50_ns": 87382329,
+          "p95_ns": 87382329,
+          "p99_ns": 87382329,
+          "sum_ns": 87382329
+        },
+        "total_ns": {
+          "max_ns": 133623113,
+          "n": 1,
+          "p50_ns": 133623113,
+          "p95_ns": 133623113,
+          "p99_ns": 133623113,
+          "sum_ns": 133623113
+        },
+        "transform_ns": {
+          "max_ns": 45929266,
+          "n": 1,
+          "p50_ns": 45929266,
+          "p95_ns": 45929266,
+          "p99_ns": 45929266,
+          "sum_ns": 45929266
+        }
+      },
+      "speed": "fast",
+      "speed20": "slow20",
+      "spill_ns": 0
+    },
+    "r3_b14_spread_fixed": {
+      "block": 14,
+      "common_issued": 142,
+      "common_loss": 13,
+      "drain_ns": 7560953970,
+      "full_issued": 128,
+      "full_loss": 12,
+      "half": "lower12",
+      "initial_ns": 195658457,
+      "last_command_ns": 7550345409,
+      "last_model_ns": 7430779626,
+      "last_receipt_ns": 7431427397,
+      "last_send_ns": 7431029004,
+      "mode": "fixed",
+      "order": 2,
+      "phase": "spread",
+      "pre_ns": 124536428,
+      "probe_ns": [
+        168656032,
+        131337411,
+        122316192,
+        132043177,
+        133974228
+      ],
+      "repeat": 3,
+      "reserved_ns": 12458333333,
+      "service_3": {
+        "decode_ns": {
+          "max_ns": 466219,
+          "n": 32,
+          "p50_ns": 310144,
+          "p95_ns": 385152,
+          "p99_ns": 466219,
+          "sum_ns": 9933495
+        },
+        "sample_ns": {
+          "max_ns": 91473413,
+          "n": 32,
+          "p50_ns": 87972049,
+          "p95_ns": 90324928,
+          "p99_ns": 91473413,
+          "sum_ns": 2821587428
+        },
+        "total_ns": {
+          "max_ns": 135874157,
+          "n": 32,
+          "p50_ns": 128897642,
+          "p95_ns": 133030914,
+          "p99_ns": 135874157,
+          "sum_ns": 4111079167
+        },
+        "transform_ns": {
+          "max_ns": 47405435,
+          "n": 32,
+          "p50_ns": 39833359,
+          "p95_ns": 44790195,
+          "p99_ns": 47405435,
+          "sum_ns": 1279558244
+        }
+      },
+      "speed": "fast",
+      "speed20": "slow20",
+      "spill_ns": 0
+    },
+    "r3_b14_spread_guarded": {
+      "block": 14,
+      "common_issued": 142,
+      "common_loss": 7,
+      "drain_ns": 7260031899,
+      "full_issued": 128,
+      "full_loss": 7,
+      "half": "lower12",
+      "initial_ns": 195658457,
+      "last_command_ns": 7247124180,
+      "last_model_ns": 7176846303,
+      "last_receipt_ns": 7177577230,
+      "last_send_ns": 7177134680,
+      "mode": "guarded",
+      "order": 0,
+      "phase": "spread",
+      "pre_ns": 124536428,
+      "probe_ns": [
+        124536428,
+        126403112,
+        123398225,
+        125222333,
+        124020652
+      ],
+      "repeat": 3,
+      "reserved_ns": 12458333333,
+      "service_3": {
+        "decode_ns": {
+          "max_ns": 935565,
+          "n": 38,
+          "p50_ns": 319592,
+          "p95_ns": 382945,
+          "p99_ns": 935565,
+          "sum_ns": 12359582
+        },
+        "sample_ns": {
+          "max_ns": 89067821,
+          "n": 38,
+          "p50_ns": 87810545,
+          "p95_ns": 88809285,
+          "p99_ns": 89067821,
+          "sum_ns": 3339340758
+        },
+        "total_ns": {
+          "max_ns": 154696065,
+          "n": 38,
+          "p50_ns": 123966011,
+          "p95_ns": 131523277,
+          "p99_ns": 154696065,
+          "sum_ns": 4737073696
+        },
+        "transform_ns": {
+          "max_ns": 65313669,
+          "n": 38,
+          "p50_ns": 35883010,
+          "p95_ns": 43404429,
+          "p99_ns": 65313669,
+          "sum_ns": 1385373356
+        }
+      },
+      "speed": "fast",
+      "speed20": "slow20",
+      "spill_ns": 0
+    },
+    "r3_b14_spread_proactive": {
+      "block": 14,
+      "common_issued": 142,
+      "common_loss": 8,
+      "drain_ns": 10616829300,
+      "full_issued": 128,
+      "full_loss": 7,
+      "half": "lower12",
+      "initial_ns": 195658457,
+      "last_command_ns": 10570509822,
+      "last_model_ns": 10605883543,
+      "last_receipt_ns": 10606763509,
+      "last_send_ns": 10606234715,
+      "mode": "proactive",
+      "order": 1,
+      "phase": "spread",
+      "pre_ns": 124536428,
+      "probe_ns": [
+        139325052,
+        128797006,
+        125448905,
+        123651945,
+        121577647
+      ],
+      "repeat": 3,
+      "reserved_ns": 12458333333,
+      "service_3": {
+        "decode_ns": {
+          "max_ns": 1350137,
+          "n": 39,
+          "p50_ns": 310965,
+          "p95_ns": 532950,
+          "p99_ns": 1350137,
+          "sum_ns": 13151658
+        },
+        "sample_ns": {
+          "max_ns": 88730434,
+          "n": 39,
+          "p50_ns": 88007225,
+          "p95_ns": 88490040,
+          "p99_ns": 88730434,
+          "sum_ns": 3432994850
+        },
+        "total_ns": {
+          "max_ns": 134399825,
+          "n": 39,
+          "p50_ns": 127794875,
+          "p95_ns": 132450859,
+          "p99_ns": 134399825,
+          "sum_ns": 4967237440
+        },
+        "transform_ns": {
+          "max_ns": 45637550,
+          "n": 39,
+          "p50_ns": 39508638,
+          "p95_ns": 44090416,
+          "p99_ns": 45637550,
+          "sum_ns": 1521090932
+        }
+      },
+      "speed": "fast",
+      "speed20": "slow20",
+      "spill_ns": 0
+    },
+    "r3_b14_spread_single": {
+      "block": 14,
+      "common_issued": 142,
+      "common_loss": 1,
+      "drain_ns": 6958430223,
+      "full_issued": 128,
+      "full_loss": 1,
+      "half": "lower12",
+      "initial_ns": 195658457,
+      "last_command_ns": 6950902405,
+      "last_model_ns": 6929107944,
+      "last_receipt_ns": 6929745532,
+      "last_send_ns": 6929406469,
+      "mode": "single",
+      "order": 3,
+      "phase": "spread",
+      "pre_ns": 124536428,
+      "probe_ns": [
+        129550211,
+        127764212,
+        123778389,
+        128354931,
+        129276376
+      ],
+      "repeat": 3,
+      "reserved_ns": 12458333333,
+      "service_3": {
+        "decode_ns": {
+          "max_ns": 456656,
+          "n": 45,
+          "p50_ns": 297568,
+          "p95_ns": 355560,
+          "p99_ns": 456656,
+          "sum_ns": 13245468
+        },
+        "sample_ns": {
+          "max_ns": 89509772,
+          "n": 45,
+          "p50_ns": 87928171,
+          "p95_ns": 88704847,
+          "p99_ns": 89509772,
+          "sum_ns": 3959907547
+        },
+        "total_ns": {
+          "max_ns": 135606006,
+          "n": 45,
+          "p50_ns": 125236884,
+          "p95_ns": 130845437,
+          "p99_ns": 135606006,
+          "sum_ns": 5632725893
+        },
+        "transform_ns": {
+          "max_ns": 47116158,
+          "n": 45,
+          "p50_ns": 36919060,
+          "p95_ns": 42843466,
+          "p99_ns": 47116158,
+          "sum_ns": 1659572878
+        }
+      },
+      "speed": "fast",
+      "speed20": "slow20",
+      "spill_ns": 0
+    },
+    "r3_b16_groups_fixed": {
+      "block": 16,
+      "common_issued": 148,
+      "common_loss": 2,
+      "drain_ns": 10233740930,
+      "full_issued": 126,
+      "full_loss": 2,
+      "half": "lower12",
+      "initial_ns": 183961525,
+      "last_command_ns": 10220159278,
+      "last_model_ns": 10101169668,
+      "last_receipt_ns": 10102230729,
+      "last_send_ns": 10101480357,
+      "mode": "fixed",
+      "order": 0,
+      "phase": "groups",
+      "pre_ns": 123176588,
+      "probe_ns": [
+        123176588,
+        118936815,
+        124364144,
+        121395375,
+        124758745
+      ],
+      "repeat": 3,
+      "reserved_ns": 12300000000,
+      "service_3": {
+        "decode_ns": {
+          "max_ns": 636823,
+          "n": 44,
+          "p50_ns": 309686,
+          "p95_ns": 381946,
+          "p99_ns": 636823,
+          "sum_ns": 13720288
+        },
+        "sample_ns": {
+          "max_ns": 89474712,
+          "n": 44,
+          "p50_ns": 87262421,
+          "p95_ns": 89300499,
+          "p99_ns": 89474712,
+          "sum_ns": 3854992300
+        },
+        "total_ns": {
+          "max_ns": 134400660,
+          "n": 44,
+          "p50_ns": 124744323,
+          "p95_ns": 129756219,
+          "p99_ns": 134400660,
+          "sum_ns": 5500662781
+        },
+        "transform_ns": {
+          "max_ns": 44768601,
+          "n": 44,
+          "p50_ns": 37074060,
+          "p95_ns": 41295600,
+          "p99_ns": 44768601,
+          "sum_ns": 1631950193
+        }
+      },
+      "speed": "fast",
+      "speed20": "fast20",
+      "spill_ns": 0
+    },
+    "r3_b16_groups_guarded": {
+      "block": 16,
+      "common_issued": 148,
+      "common_loss": 11,
+      "drain_ns": 7474792208,
+      "full_issued": 126,
+      "full_loss": 11,
+      "half": "lower12",
+      "initial_ns": 183961525,
+      "last_command_ns": 7464454660,
+      "last_model_ns": 7399822409,
+      "last_receipt_ns": 7400764677,
+      "last_send_ns": 7400131909,
+      "mode": "guarded",
+      "order": 1,
+      "phase": "groups",
+      "pre_ns": 123176588,
+      "probe_ns": [
+        141088201,
+        138888965,
+        132599550,
+        144051749,
+        131928922
+      ],
+      "repeat": 3,
+      "reserved_ns": 12300000000,
+      "service_3": {
+        "decode_ns": {
+          "max_ns": 1811533,
+          "n": 36,
+          "p50_ns": 320049,
+          "p95_ns": 554870,
+          "p99_ns": 1811533,
+          "sum_ns": 13430124
+        },
+        "sample_ns": {
+          "max_ns": 89796031,
+          "n": 36,
+          "p50_ns": 87891274,
+          "p95_ns": 89794341,
+          "p99_ns": 89796031,
+          "sum_ns": 3161624453
+        },
+        "total_ns": {
+          "max_ns": 148011388,
+          "n": 36,
+          "p50_ns": 126826934,
+          "p95_ns": 144539771,
+          "p99_ns": 148011388,
+          "sum_ns": 4602389350
+        },
+        "transform_ns": {
+          "max_ns": 57685517,
+          "n": 36,
+          "p50_ns": 38289122,
+          "p95_ns": 57453905,
+          "p99_ns": 57685517,
+          "sum_ns": 1427334773
+        }
+      },
+      "speed": "fast",
+      "speed20": "fast20",
+      "spill_ns": 0
+    },
+    "r3_b16_groups_proactive": {
+      "block": 16,
+      "common_issued": 148,
+      "common_loss": 4,
+      "drain_ns": 7227273058,
+      "full_issued": 126,
+      "full_loss": 4,
+      "half": "lower12",
+      "initial_ns": 183961525,
+      "last_command_ns": 7218791539,
+      "last_model_ns": 7168809865,
+      "last_receipt_ns": 7169408642,
+      "last_send_ns": 7169110607,
+      "mode": "proactive",
+      "order": 3,
+      "phase": "groups",
+      "pre_ns": 123176588,
+      "probe_ns": [
+        121285103,
+        120289221,
+        126422217,
+        120535507,
+        124709885
+      ],
+      "repeat": 3,
+      "reserved_ns": 12300000000,
+      "service_3": {
+        "decode_ns": {
+          "max_ns": 1899591,
+          "n": 37,
+          "p50_ns": 319805,
+          "p95_ns": 446851,
+          "p99_ns": 1899591,
+          "sum_ns": 13340231
+        },
+        "sample_ns": {
+          "max_ns": 90186718,
+          "n": 37,
+          "p50_ns": 87885340,
+          "p95_ns": 89779756,
+          "p99_ns": 90186718,
+          "sum_ns": 3246914414
+        },
+        "total_ns": {
+          "max_ns": 133781960,
+          "n": 37,
+          "p50_ns": 125041619,
+          "p95_ns": 131451731,
+          "p99_ns": 133781960,
+          "sum_ns": 4643708379
+        },
+        "transform_ns": {
+          "max_ns": 43683578,
+          "n": 37,
+          "p50_ns": 36748403,
+          "p95_ns": 43648130,
+          "p99_ns": 43683578,
+          "sum_ns": 1383453734
+        }
+      },
+      "speed": "fast",
+      "speed20": "fast20",
+      "spill_ns": 0
+    },
+    "r3_b16_groups_single": {
+      "block": 16,
+      "common_issued": 148,
+      "common_loss": 23,
+      "drain_ns": 9033984738,
+      "full_issued": 126,
+      "full_loss": 21,
+      "half": "lower12",
+      "initial_ns": 183961525,
+      "last_command_ns": 9021244221,
+      "last_model_ns": 8898579876,
+      "last_receipt_ns": 8899317447,
+      "last_send_ns": 8898915142,
+      "mode": "single",
+      "order": 2,
+      "phase": "groups",
+      "pre_ns": 123176588,
+      "probe_ns": [
+        130444980,
+        122199263,
+        119990045,
+        119715802,
+        118738044
+      ],
+      "repeat": 3,
+      "reserved_ns": 12300000000,
+      "service_3": {
+        "decode_ns": {
+          "max_ns": 307634,
+          "n": 1,
+          "p50_ns": 307634,
+          "p95_ns": 307634,
+          "p99_ns": 307634,
+          "sum_ns": 307634
+        },
+        "sample_ns": {
+          "max_ns": 86885599,
+          "n": 1,
+          "p50_ns": 86885599,
+          "p95_ns": 86885599,
+          "p99_ns": 86885599,
+          "sum_ns": 86885599
+        },
+        "total_ns": {
+          "max_ns": 133336880,
+          "n": 1,
+          "p50_ns": 133336880,
+          "p95_ns": 133336880,
+          "p99_ns": 133336880,
+          "sum_ns": 133336880
+        },
+        "transform_ns": {
+          "max_ns": 46143647,
+          "n": 1,
+          "p50_ns": 46143647,
+          "p95_ns": 46143647,
+          "p99_ns": 46143647,
+          "sum_ns": 46143647
+        }
+      },
+      "speed": "fast",
+      "speed20": "fast20",
+      "spill_ns": 0
+    },
+    "r3_b16_spread_fixed": {
+      "block": 16,
+      "common_issued": 149,
+      "common_loss": 6,
+      "drain_ns": 9957520751,
+      "full_issued": 129,
+      "full_loss": 5,
+      "half": "upper12",
+      "initial_ns": 183961525,
+      "last_command_ns": 9949176763,
+      "last_model_ns": 9930566288,
+      "last_receipt_ns": 9931102471,
+      "last_send_ns": 9930831039,
+      "mode": "fixed",
+      "order": 1,
+      "phase": "spread",
+      "pre_ns": 125597121,
+      "probe_ns": [
+        129685133,
+        125787605,
+        125948833,
+        126412108,
+        125935573
+      ],
+      "repeat": 3,
+      "reserved_ns": 12458333333,
+      "service_3": {
+        "decode_ns": {
+          "max_ns": 407322,
+          "n": 39,
+          "p50_ns": 292871,
+          "p95_ns": 377201,
+          "p99_ns": 407322,
+          "sum_ns": 11515165
+        },
+        "sample_ns": {
+          "max_ns": 88857884,
+          "n": 39,
+          "p50_ns": 87754322,
+          "p95_ns": 88337216,
+          "p99_ns": 88857884,
+          "sum_ns": 3424179168
+        },
+        "total_ns": {
+          "max_ns": 131779153,
+          "n": 39,
+          "p50_ns": 126088538,
+          "p95_ns": 129808421,
+          "p99_ns": 131779153,
+          "sum_ns": 4896165229
+        },
+        "transform_ns": {
+          "max_ns": 43617276,
+          "n": 39,
+          "p50_ns": 38167458,
+          "p95_ns": 41637423,
+          "p99_ns": 43617276,
+          "sum_ns": 1460470896
+        }
+      },
+      "speed": "slow",
+      "speed20": "slow20",
+      "spill_ns": 0
+    },
+    "r3_b16_spread_guarded": {
+      "block": 16,
+      "common_issued": 149,
+      "common_loss": 7,
+      "drain_ns": 8496655280,
+      "full_issued": 129,
+      "full_loss": 5,
+      "half": "upper12",
+      "initial_ns": 183961525,
+      "last_command_ns": 8491516861,
+      "last_model_ns": 8469248369,
+      "last_receipt_ns": 8469823198,
+      "last_send_ns": 8469486660,
+      "mode": "guarded",
+      "order": 3,
+      "phase": "spread",
+      "pre_ns": 125597121,
+      "probe_ns": [
+        123229618,
+        124360372,
+        124961297,
+        124295409,
+        120902239
+      ],
+      "repeat": 3,
+      "reserved_ns": 12458333333,
+      "service_3": {
+        "decode_ns": {
+          "max_ns": 720252,
+          "n": 40,
+          "p50_ns": 292442,
+          "p95_ns": 345838,
+          "p99_ns": 720252,
+          "sum_ns": 11918269
+        },
+        "sample_ns": {
+          "max_ns": 88824724,
+          "n": 40,
+          "p50_ns": 87849813,
+          "p95_ns": 88353013,
+          "p99_ns": 88824724,
+          "sum_ns": 3514691658
+        },
+        "total_ns": {
+          "max_ns": 134494485,
+          "n": 40,
+          "p50_ns": 126138029,
+          "p95_ns": 131923209,
+          "p99_ns": 134494485,
+          "sum_ns": 5040068735
+        },
+        "transform_ns": {
+          "max_ns": 46424034,
+          "n": 40,
+          "p50_ns": 37973966,
+          "p95_ns": 43293335,
+          "p99_ns": 46424034,
+          "sum_ns": 1513458808
+        }
+      },
+      "speed": "slow",
+      "speed20": "slow20",
+      "spill_ns": 0
+    },
+    "r3_b16_spread_proactive": {
+      "block": 16,
+      "common_issued": 149,
+      "common_loss": 8,
+      "drain_ns": 7688425584,
+      "full_issued": 129,
+      "full_loss": 7,
+      "half": "upper12",
+      "initial_ns": 183961525,
+      "last_command_ns": 7648487912,
+      "last_model_ns": 7682057475,
+      "last_receipt_ns": 7682662943,
+      "last_send_ns": 7682286424,
+      "mode": "proactive",
+      "order": 2,
+      "phase": "spread",
+      "pre_ns": 125597121,
+      "probe_ns": [
+        131252580,
+        124846135,
+        128971252,
+        124292985,
+        123768406
+      ],
+      "repeat": 3,
+      "reserved_ns": 12458333333,
+      "service_3": {
+        "decode_ns": {
+          "max_ns": 359035,
+          "n": 38,
+          "p50_ns": 303670,
+          "p95_ns": 353967,
+          "p99_ns": 359035,
+          "sum_ns": 11294037
+        },
+        "sample_ns": {
+          "max_ns": 89453631,
+          "n": 38,
+          "p50_ns": 87757282,
+          "p95_ns": 88509007,
+          "p99_ns": 89453631,
+          "sum_ns": 3339577868
+        },
+        "total_ns": {
+          "max_ns": 135234816,
+          "n": 38,
+          "p50_ns": 126853022,
+          "p95_ns": 132551580,
+          "p99_ns": 135234816,
+          "sum_ns": 4802165329
+        },
+        "transform_ns": {
+          "max_ns": 45427218,
+          "n": 38,
+          "p50_ns": 38533306,
+          "p95_ns": 44872213,
+          "p99_ns": 45427218,
+          "sum_ns": 1451293424
+        }
+      },
+      "speed": "slow",
+      "speed20": "slow20",
+      "spill_ns": 0
+    },
+    "r3_b16_spread_single": {
+      "block": 16,
+      "common_issued": 149,
+      "common_loss": 3,
+      "drain_ns": 7190254235,
+      "full_issued": 129,
+      "full_loss": 3,
+      "half": "upper12",
+      "initial_ns": 183961525,
+      "last_command_ns": 7147635353,
+      "last_model_ns": 7182476810,
+      "last_receipt_ns": 7183109339,
+      "last_send_ns": 7182713740,
+      "mode": "single",
+      "order": 0,
+      "phase": "spread",
+      "pre_ns": 125597121,
+      "probe_ns": [
+        127351620,
+        128060951,
+        117731809,
+        125597121,
+        120306354
+      ],
+      "repeat": 3,
+      "reserved_ns": 12458333333,
+      "service_3": {
+        "decode_ns": {
+          "max_ns": 387111,
+          "n": 44,
+          "p50_ns": 302525,
+          "p95_ns": 355208,
+          "p99_ns": 387111,
+          "sum_ns": 13303541
+        },
+        "sample_ns": {
+          "max_ns": 89025941,
+          "n": 44,
+          "p50_ns": 87738783,
+          "p95_ns": 88887928,
+          "p99_ns": 89025941,
+          "sum_ns": 3863092682
+        },
+        "total_ns": {
+          "max_ns": 134874017,
+          "n": 44,
+          "p50_ns": 125156185,
+          "p95_ns": 131674778,
+          "p99_ns": 134874017,
+          "sum_ns": 5485974547
+        },
+        "transform_ns": {
+          "max_ns": 46153320,
+          "n": 44,
+          "p50_ns": 37207376,
+          "p95_ns": 43138889,
+          "p99_ns": 46153320,
+          "sum_ns": 1609578324
+        }
+      },
+      "speed": "slow",
+      "speed20": "slow20",
+      "spill_ns": 0
+    },
+    "r3_b18_groups_fixed": {
+      "block": 18,
+      "common_issued": 142,
+      "common_loss": 5,
+      "drain_ns": 7973562309,
+      "full_issued": 120,
+      "full_loss": 5,
+      "half": "upper12",
+      "initial_ns": 196772911,
+      "last_command_ns": 7966901220,
+      "last_model_ns": 7896906730,
+      "last_receipt_ns": 7897612012,
+      "last_send_ns": 7897260718,
+      "mode": "fixed",
+      "order": 3,
+      "phase": "groups",
+      "pre_ns": 125233176,
+      "probe_ns": [
+        126660761,
+        124804253,
+        122526620,
+        122913579,
+        121772291
+      ],
+      "repeat": 3,
+      "reserved_ns": 12300000000,
+      "service_3": {
+        "decode_ns": {
+          "max_ns": 403396,
+          "n": 41,
+          "p50_ns": 334403,
+          "p95_ns": 391899,
+          "p99_ns": 403396,
+          "sum_ns": 13661788
+        },
+        "sample_ns": {
+          "max_ns": 89523749,
+          "n": 41,
+          "p50_ns": 87531579,
+          "p95_ns": 89360652,
+          "p99_ns": 89523749,
+          "sum_ns": 3594342080
+        },
+        "total_ns": {
+          "max_ns": 134807672,
+          "n": 41,
+          "p50_ns": 127711941,
+          "p95_ns": 131033140,
+          "p99_ns": 134807672,
+          "sum_ns": 5169669253
+        },
+        "transform_ns": {
+          "max_ns": 45778060,
+          "n": 41,
+          "p50_ns": 38770119,
+          "p95_ns": 43791818,
+          "p99_ns": 45778060,
+          "sum_ns": 1561665385
+        }
+      },
+      "speed": "slow",
+      "speed20": "slow20",
+      "spill_ns": 0
+    },
+    "r3_b18_groups_guarded": {
+      "block": 18,
+      "common_issued": 142,
+      "common_loss": 5,
+      "drain_ns": 8654674043,
+      "full_issued": 120,
+      "full_loss": 4,
+      "half": "upper12",
+      "initial_ns": 196772911,
+      "last_command_ns": 8569557740,
+      "last_model_ns": 8647584582,
+      "last_receipt_ns": 8648259204,
+      "last_send_ns": 8647900315,
+      "mode": "guarded",
+      "order": 2,
+      "phase": "groups",
+      "pre_ns": 125233176,
+      "probe_ns": [
+        127187506,
+        123612149,
+        126496533,
+        123347399,
+        125749335
+      ],
+      "repeat": 3,
+      "reserved_ns": 12300000000,
+      "service_3": {
+        "decode_ns": {
+          "max_ns": 402421,
+          "n": 38,
+          "p50_ns": 295804,
+          "p95_ns": 385315,
+          "p99_ns": 402421,
+          "sum_ns": 11659194
+        },
+        "sample_ns": {
+          "max_ns": 89320283,
+          "n": 38,
+          "p50_ns": 87691171,
+          "p95_ns": 89253628,
+          "p99_ns": 89320283,
+          "sum_ns": 3329358910
+        },
+        "total_ns": {
+          "max_ns": 134880320,
+          "n": 38,
+          "p50_ns": 125755327,
+          "p95_ns": 134104198,
+          "p99_ns": 134880320,
+          "sum_ns": 4823753177
+        },
+        "transform_ns": {
+          "max_ns": 47174978,
+          "n": 38,
+          "p50_ns": 37957904,
+          "p95_ns": 45413072,
+          "p99_ns": 47174978,
+          "sum_ns": 1482735073
+        }
+      },
+      "speed": "slow",
+      "speed20": "slow20",
+      "spill_ns": 0
+    },
+    "r3_b18_groups_proactive": {
+      "block": 18,
+      "common_issued": 142,
+      "common_loss": 1,
+      "drain_ns": 8421916105,
+      "full_issued": 120,
+      "full_loss": 1,
+      "half": "upper12",
+      "initial_ns": 196772911,
+      "last_command_ns": 8416471757,
+      "last_model_ns": 8400267912,
+      "last_receipt_ns": 8401678980,
+      "last_send_ns": 8400572778,
+      "mode": "proactive",
+      "order": 0,
+      "phase": "groups",
+      "pre_ns": 125233176,
+      "probe_ns": [
+        128074561,
+        125808053,
+        125233176,
+        123271420,
+        121980215
+      ],
+      "repeat": 3,
+      "reserved_ns": 12300000000,
+      "service_3": {
+        "decode_ns": {
+          "max_ns": 464259,
+          "n": 45,
+          "p50_ns": 298953,
+          "p95_ns": 359406,
+          "p99_ns": 464259,
+          "sum_ns": 13739078
+        },
+        "sample_ns": {
+          "max_ns": 89989222,
+          "n": 45,
+          "p50_ns": 87099786,
+          "p95_ns": 88728745,
+          "p99_ns": 89989222,
+          "sum_ns": 3933265468
+        },
+        "total_ns": {
+          "max_ns": 132576260,
+          "n": 45,
+          "p50_ns": 125389835,
+          "p95_ns": 130494949,
+          "p99_ns": 132576260,
+          "sum_ns": 5588354385
+        },
+        "transform_ns": {
+          "max_ns": 45099952,
+          "n": 45,
+          "p50_ns": 36999026,
+          "p95_ns": 43032335,
+          "p99_ns": 45099952,
+          "sum_ns": 1641349839
+        }
+      },
+      "speed": "slow",
+      "speed20": "slow20",
+      "spill_ns": 0
+    },
+    "r3_b18_groups_single": {
+      "block": 18,
+      "common_issued": 142,
+      "common_loss": 21,
+      "drain_ns": 9525063061,
+      "full_issued": 120,
+      "full_loss": 20,
+      "half": "upper12",
+      "initial_ns": 196772911,
+      "last_command_ns": 9519778402,
+      "last_model_ns": 9395332733,
+      "last_receipt_ns": 9395941474,
+      "last_send_ns": 9395601904,
+      "mode": "single",
+      "order": 1,
+      "phase": "groups",
+      "pre_ns": 125233176,
+      "probe_ns": [
+        130289240,
+        127973381,
+        126804071,
+        124299557,
+        124560446
+      ],
+      "repeat": 3,
+      "reserved_ns": 12300000000,
+      "service_3": {
+        "decode_ns": {
+          "max_ns": 346488,
+          "n": 2,
+          "p50_ns": 315753,
+          "p95_ns": 346488,
+          "p99_ns": 346488,
+          "sum_ns": 662241
+        },
+        "sample_ns": {
+          "max_ns": 87037898,
+          "n": 2,
+          "p50_ns": 86904696,
+          "p95_ns": 87037898,
+          "p99_ns": 87037898,
+          "sum_ns": 173942594
+        },
+        "total_ns": {
+          "max_ns": 126209910,
+          "n": 2,
+          "p50_ns": 125452272,
+          "p95_ns": 126209910,
+          "p99_ns": 126209910,
+          "sum_ns": 251662182
+        },
+        "transform_ns": {
+          "max_ns": 38825524,
+          "n": 2,
+          "p50_ns": 38231823,
+          "p95_ns": 38825524,
+          "p99_ns": 38825524,
+          "sum_ns": 77057347
+        }
+      },
+      "speed": "slow",
+      "speed20": "slow20",
+      "spill_ns": 0
+    },
+    "r3_b18_spread_fixed": {
+      "block": 18,
+      "common_issued": 143,
+      "common_loss": 1,
+      "drain_ns": 6759514532,
+      "full_issued": 127,
+      "full_loss": 1,
+      "half": "upper12",
+      "initial_ns": 196772911,
+      "last_command_ns": 6750069875,
+      "last_model_ns": 6673194649,
+      "last_receipt_ns": 6673805948,
+      "last_send_ns": 6673424916,
+      "mode": "fixed",
+      "order": 2,
+      "phase": "spread",
+      "pre_ns": 125995007,
+      "probe_ns": [
+        131645991,
+        122543248,
+        121953074,
+        121967935,
+        124991471
+      ],
+      "repeat": 3,
+      "reserved_ns": 12458333333,
+      "service_3": {
+        "decode_ns": {
+          "max_ns": 513827,
+          "n": 43,
+          "p50_ns": 299674,
+          "p95_ns": 385843,
+          "p99_ns": 513827,
+          "sum_ns": 12788644
+        },
+        "sample_ns": {
+          "max_ns": 88834691,
+          "n": 43,
+          "p50_ns": 87962721,
+          "p95_ns": 88615018,
+          "p99_ns": 88834691,
+          "sum_ns": 3783303993
+        },
+        "total_ns": {
+          "max_ns": 128464592,
+          "n": 43,
+          "p50_ns": 124404036,
+          "p95_ns": 128189280,
+          "p99_ns": 128464592,
+          "sum_ns": 5324018913
+        },
+        "transform_ns": {
+          "max_ns": 40719369,
+          "n": 43,
+          "p50_ns": 35923468,
+          "p95_ns": 39829747,
+          "p99_ns": 40719369,
+          "sum_ns": 1527926276
+        }
+      },
+      "speed": "slow",
+      "speed20": "fast20",
+      "spill_ns": 0
+    },
+    "r3_b18_spread_guarded": {
+      "block": 18,
+      "common_issued": 143,
+      "common_loss": 3,
+      "drain_ns": 7390972489,
+      "full_issued": 127,
+      "full_loss": 2,
+      "half": "upper12",
+      "initial_ns": 196772911,
+      "last_command_ns": 7383675708,
+      "last_model_ns": 7262163687,
+      "last_receipt_ns": 7262676226,
+      "last_send_ns": 7262431725,
+      "mode": "guarded",
+      "order": 0,
+      "phase": "spread",
+      "pre_ns": 125995007,
+      "probe_ns": [
+        125995007,
+        125651479,
+        123361104,
+        129766336,
+        132388082
+      ],
+      "repeat": 3,
+      "reserved_ns": 12458333333,
+      "service_3": {
+        "decode_ns": {
+          "max_ns": 374139,
+          "n": 40,
+          "p50_ns": 283498,
+          "p95_ns": 344071,
+          "p99_ns": 374139,
+          "sum_ns": 11380862
+        },
+        "sample_ns": {
+          "max_ns": 89193522,
+          "n": 40,
+          "p50_ns": 87817199,
+          "p95_ns": 88993360,
+          "p99_ns": 89193522,
+          "sum_ns": 3517109524
+        },
+        "total_ns": {
+          "max_ns": 133157591,
+          "n": 40,
+          "p50_ns": 124158786,
+          "p95_ns": 127505795,
+          "p99_ns": 133157591,
+          "sum_ns": 4958324208
+        },
+        "transform_ns": {
+          "max_ns": 44495520,
+          "n": 40,
+          "p50_ns": 36046811,
+          "p95_ns": 39389314,
+          "p99_ns": 44495520,
+          "sum_ns": 1429833822
+        }
+      },
+      "speed": "slow",
+      "speed20": "fast20",
+      "spill_ns": 0
+    },
+    "r3_b18_spread_proactive": {
+      "block": 18,
+      "common_issued": 143,
+      "common_loss": 2,
+      "drain_ns": 6831091209,
+      "full_issued": 127,
+      "full_loss": 2,
+      "half": "upper12",
+      "initial_ns": 196772911,
+      "last_command_ns": 6824912080,
+      "last_model_ns": 6798516525,
+      "last_receipt_ns": 6799096961,
+      "last_send_ns": 6798776616,
+      "mode": "proactive",
+      "order": 1,
+      "phase": "spread",
+      "pre_ns": 125995007,
+      "probe_ns": [
+        125916142,
+        120667232,
+        122071554,
+        122938498,
+        121613063
+      ],
+      "repeat": 3,
+      "reserved_ns": 12458333333,
+      "service_3": {
+        "decode_ns": {
+          "max_ns": 391125,
+          "n": 41,
+          "p50_ns": 288746,
+          "p95_ns": 347376,
+          "p99_ns": 391125,
+          "sum_ns": 11741588
+        },
+        "sample_ns": {
+          "max_ns": 88283374,
+          "n": 41,
+          "p50_ns": 87797950,
+          "p95_ns": 88221251,
+          "p99_ns": 88283374,
+          "sum_ns": 3601369818
+        },
+        "total_ns": {
+          "max_ns": 129971195,
+          "n": 41,
+          "p50_ns": 124678021,
+          "p95_ns": 128677794,
+          "p99_ns": 129971195,
+          "sum_ns": 5099471402
+        },
+        "transform_ns": {
+          "max_ns": 41856871,
+          "n": 41,
+          "p50_ns": 36653130,
+          "p95_ns": 40336521,
+          "p99_ns": 41856871,
+          "sum_ns": 1486359996
+        }
+      },
+      "speed": "slow",
+      "speed20": "fast20",
+      "spill_ns": 0
+    },
+    "r3_b18_spread_single": {
+      "block": 18,
+      "common_issued": 143,
+      "common_loss": 3,
+      "drain_ns": 6956319680,
+      "full_issued": 127,
+      "full_loss": 3,
+      "half": "upper12",
+      "initial_ns": 196772911,
+      "last_command_ns": 6947957396,
+      "last_model_ns": 6926711097,
+      "last_receipt_ns": 6927449192,
+      "last_send_ns": 6927026242,
+      "mode": "single",
+      "order": 3,
+      "phase": "spread",
+      "pre_ns": 125995007,
+      "probe_ns": [
+        136913306,
+        133764850,
+        118750710,
+        122276110,
+        123890716
+      ],
+      "repeat": 3,
+      "reserved_ns": 12458333333,
+      "service_3": {
+        "decode_ns": {
+          "max_ns": 378222,
+          "n": 42,
+          "p50_ns": 294170,
+          "p95_ns": 352231,
+          "p99_ns": 378222,
+          "sum_ns": 12176958
+        },
+        "sample_ns": {
+          "max_ns": 88674415,
+          "n": 42,
+          "p50_ns": 87819088,
+          "p95_ns": 88194726,
+          "p99_ns": 88674415,
+          "sum_ns": 3689832994
+        },
+        "total_ns": {
+          "max_ns": 135272017,
+          "n": 42,
+          "p50_ns": 125922492,
+          "p95_ns": 129449053,
+          "p99_ns": 135272017,
+          "sum_ns": 5271472427
+        },
+        "transform_ns": {
+          "max_ns": 46399901,
+          "n": 42,
+          "p50_ns": 37710845,
+          "p95_ns": 41385488,
+          "p99_ns": 46399901,
+          "sum_ns": 1569462475
+        }
+      },
+      "speed": "slow",
+      "speed20": "fast20",
+      "spill_ns": 0
+    },
+    "r4_b15_groups_fixed": {
+      "block": 15,
+      "common_issued": 150,
+      "common_loss": 11,
+      "drain_ns": 12277930422,
+      "full_issued": 129,
+      "full_loss": 10,
+      "half": "upper12",
+      "initial_ns": 195324042,
+      "last_command_ns": 12266191515,
+      "last_model_ns": 12166284354,
+      "last_receipt_ns": 12167294766,
+      "last_send_ns": 12166748222,
+      "mode": "fixed",
+      "order": 2,
+      "phase": "groups",
+      "pre_ns": 125622352,
+      "probe_ns": [
+        150401200,
+        138061069,
+        127735120,
+        131309347,
+        129072788
+      ],
+      "repeat": 4,
+      "reserved_ns": 12300000000,
+      "service_3": {
+        "decode_ns": {
+          "max_ns": 2808677,
+          "n": 41,
+          "p50_ns": 334951,
+          "p95_ns": 654774,
+          "p99_ns": 2808677,
+          "sum_ns": 16902544
+        },
+        "sample_ns": {
+          "max_ns": 91316197,
+          "n": 41,
+          "p50_ns": 86766449,
+          "p95_ns": 89560638,
+          "p99_ns": 91316197,
+          "sum_ns": 3588229321
+        },
+        "total_ns": {
+          "max_ns": 141166093,
+          "n": 41,
+          "p50_ns": 128319430,
+          "p95_ns": 137696342,
+          "p99_ns": 141166093,
+          "sum_ns": 5283049446
+        },
+        "transform_ns": {
+          "max_ns": 54458833,
+          "n": 41,
+          "p50_ns": 40664517,
+          "p95_ns": 48482318,
+          "p99_ns": 54458833,
+          "sum_ns": 1677917581
+        }
+      },
+      "speed": "slow",
+      "speed20": "slow20",
+      "spill_ns": 0
+    },
+    "r4_b15_groups_guarded": {
+      "block": 15,
+      "common_issued": 150,
+      "common_loss": 6,
+      "drain_ns": 10025725781,
+      "full_issued": 129,
+      "full_loss": 3,
+      "half": "upper12",
+      "initial_ns": 195324042,
+      "last_command_ns": 10017067994,
+      "last_model_ns": 9897390128,
+      "last_receipt_ns": 9898097704,
+      "last_send_ns": 9897703192,
+      "mode": "guarded",
+      "order": 0,
+      "phase": "groups",
+      "pre_ns": 125622352,
+      "probe_ns": [
+        130995567,
+        125011243,
+        125622352,
+        123319758,
+        128719241
+      ],
+      "repeat": 4,
+      "reserved_ns": 12300000000,
+      "service_3": {
+        "decode_ns": {
+          "max_ns": 573326,
+          "n": 37,
+          "p50_ns": 320496,
+          "p95_ns": 387015,
+          "p99_ns": 573326,
+          "sum_ns": 11855209
+        },
+        "sample_ns": {
+          "max_ns": 89803380,
+          "n": 37,
+          "p50_ns": 87969964,
+          "p95_ns": 89644712,
+          "p99_ns": 89803380,
+          "sum_ns": 3246083077
+        },
+        "total_ns": {
+          "max_ns": 135001350,
+          "n": 37,
+          "p50_ns": 126368172,
+          "p95_ns": 133875140,
+          "p99_ns": 135001350,
+          "sum_ns": 4666350410
+        },
+        "transform_ns": {
+          "max_ns": 47273624,
+          "n": 37,
+          "p50_ns": 38725443,
+          "p95_ns": 44102201,
+          "p99_ns": 47273624,
+          "sum_ns": 1408412124
+        }
+      },
+      "speed": "slow",
+      "speed20": "slow20",
+      "spill_ns": 0
+    },
+    "r4_b15_groups_proactive": {
+      "block": 15,
+      "common_issued": 150,
+      "common_loss": 8,
+      "drain_ns": 8431124704,
+      "full_issued": 129,
+      "full_loss": 7,
+      "half": "upper12",
+      "initial_ns": 195324042,
+      "last_command_ns": 8371348705,
+      "last_model_ns": 8423394830,
+      "last_receipt_ns": 8424268649,
+      "last_send_ns": 8423729017,
+      "mode": "proactive",
+      "order": 1,
+      "phase": "groups",
+      "pre_ns": 125622352,
+      "probe_ns": [
+        133460902,
+        131308528,
+        131159364,
+        127106866,
+        124786869
+      ],
+      "repeat": 4,
+      "reserved_ns": 12300000000,
+      "service_3": {
+        "decode_ns": {
+          "max_ns": 1196147,
+          "n": 33,
+          "p50_ns": 326412,
+          "p95_ns": 763049,
+          "p99_ns": 1196147,
+          "sum_ns": 12147158
+        },
+        "sample_ns": {
+          "max_ns": 90339982,
+          "n": 33,
+          "p50_ns": 88216411,
+          "p95_ns": 90087945,
+          "p99_ns": 90339982,
+          "sum_ns": 2901157173
+        },
+        "total_ns": {
+          "max_ns": 141602583,
+          "n": 33,
+          "p50_ns": 128769192,
+          "p95_ns": 137998718,
+          "p99_ns": 141602583,
+          "sum_ns": 4257097703
+        },
+        "transform_ns": {
+          "max_ns": 54330821,
+          "n": 33,
+          "p50_ns": 40082103,
+          "p95_ns": 48982630,
+          "p99_ns": 54330821,
+          "sum_ns": 1343793372
+        }
+      },
+      "speed": "slow",
+      "speed20": "slow20",
+      "spill_ns": 0
+    },
+    "r4_b15_groups_single": {
+      "block": 15,
+      "common_issued": 150,
+      "common_loss": 28,
+      "drain_ns": 8976743320,
+      "full_issued": 129,
+      "full_loss": 24,
+      "half": "upper12",
+      "initial_ns": 195324042,
+      "last_command_ns": 8966711217,
+      "last_model_ns": 8860647887,
+      "last_receipt_ns": 8861342936,
+      "last_send_ns": 8860926135,
+      "mode": "single",
+      "order": 3,
+      "phase": "groups",
+      "pre_ns": 125622352,
+      "probe_ns": [
+        142826491,
+        134971138,
+        129475735,
+        132321334,
+        124957392
+      ],
+      "repeat": 4,
+      "reserved_ns": 12300000000,
+      "service_3": {
+        "decode_ns": {
+          "max_ns": 775294,
+          "n": 2,
+          "p50_ns": 526933,
+          "p95_ns": 775294,
+          "p99_ns": 775294,
+          "sum_ns": 1302227
+        },
+        "sample_ns": {
+          "max_ns": 91975437,
+          "n": 2,
+          "p50_ns": 87319611,
+          "p95_ns": 91975437,
+          "p99_ns": 91975437,
+          "sum_ns": 179295048
+        },
+        "total_ns": {
+          "max_ns": 182285331,
+          "n": 2,
+          "p50_ns": 132464140,
+          "p95_ns": 182285331,
+          "p99_ns": 182285331,
+          "sum_ns": 314749471
+        },
+        "transform_ns": {
+          "max_ns": 89534600,
+          "n": 2,
+          "p50_ns": 44617596,
+          "p95_ns": 89534600,
+          "p99_ns": 89534600,
+          "sum_ns": 134152196
+        }
+      },
+      "speed": "slow",
+      "speed20": "slow20",
+      "spill_ns": 0
+    },
+    "r4_b15_spread_fixed": {
+      "block": 15,
+      "common_issued": 146,
+      "common_loss": 14,
+      "drain_ns": 7732724843,
+      "full_issued": 130,
+      "full_loss": 12,
+      "half": "upper12",
+      "initial_ns": 195324042,
+      "last_command_ns": 7691593605,
+      "last_model_ns": 7724724919,
+      "last_receipt_ns": 7725458994,
+      "last_send_ns": 7724994158,
+      "mode": "fixed",
+      "order": 0,
+      "phase": "spread",
+      "pre_ns": 127545017,
+      "probe_ns": [
+        127545017,
+        128655814,
+        129298376,
+        127069101,
+        127157675
+      ],
+      "repeat": 4,
+      "reserved_ns": 12458333333,
+      "service_3": {
+        "decode_ns": {
+          "max_ns": 570537,
+          "n": 36,
+          "p50_ns": 348362,
+          "p95_ns": 513093,
+          "p99_ns": 570537,
+          "sum_ns": 12935815
+        },
+        "sample_ns": {
+          "max_ns": 90583987,
+          "n": 36,
+          "p50_ns": 88003689,
+          "p95_ns": 90095829,
+          "p99_ns": 90583987,
+          "sum_ns": 3172752132
+        },
+        "total_ns": {
+          "max_ns": 153892105,
+          "n": 36,
+          "p50_ns": 128366202,
+          "p95_ns": 133909334,
+          "p99_ns": 153892105,
+          "sum_ns": 4656640165
+        },
+        "transform_ns": {
+          "max_ns": 64753824,
+          "n": 36,
+          "p50_ns": 40200244,
+          "p95_ns": 44527596,
+          "p99_ns": 64753824,
+          "sum_ns": 1470952218
+        }
+      },
+      "speed": "slow",
+      "speed20": "slow20",
+      "spill_ns": 0
+    },
+    "r4_b15_spread_guarded": {
+      "block": 15,
+      "common_issued": 146,
+      "common_loss": 17,
+      "drain_ns": 9489882232,
+      "full_issued": 130,
+      "full_loss": 14,
+      "half": "upper12",
+      "initial_ns": 195324042,
+      "last_command_ns": 9439816997,
+      "last_model_ns": 9478654902,
+      "last_receipt_ns": 9479488014,
+      "last_send_ns": 9479027784,
+      "mode": "guarded",
+      "order": 1,
+      "phase": "spread",
+      "pre_ns": 127545017,
+      "probe_ns": [
+        130026608,
+        128501107,
+        129632543,
+        137120211,
+        135532317
+      ],
+      "repeat": 4,
+      "reserved_ns": 12458333333,
+      "service_3": {
+        "decode_ns": {
+          "max_ns": 555324,
+          "n": 38,
+          "p50_ns": 334371,
+          "p95_ns": 452142,
+          "p99_ns": 555324,
+          "sum_ns": 13150331
+        },
+        "sample_ns": {
+          "max_ns": 88813278,
+          "n": 38,
+          "p50_ns": 87904527,
+          "p95_ns": 88792286,
+          "p99_ns": 88813278,
+          "sum_ns": 3343167141
+        },
+        "total_ns": {
+          "max_ns": 153496036,
+          "n": 38,
+          "p50_ns": 127618346,
+          "p95_ns": 144958086,
+          "p99_ns": 153496036,
+          "sum_ns": 4891218943
+        },
+        "transform_ns": {
+          "max_ns": 64127434,
+          "n": 38,
+          "p50_ns": 39440186,
+          "p95_ns": 56334591,
+          "p99_ns": 64127434,
+          "sum_ns": 1534901471
+        }
+      },
+      "speed": "slow",
+      "speed20": "slow20",
+      "spill_ns": 0
+    },
+    "r4_b15_spread_proactive": {
+      "block": 15,
+      "common_issued": 146,
+      "common_loss": 21,
+      "drain_ns": 9994180133,
+      "full_issued": 130,
+      "full_loss": 20,
+      "half": "upper12",
+      "initial_ns": 195324042,
+      "last_command_ns": 9893536345,
+      "last_model_ns": 9982563919,
+      "last_receipt_ns": 9983575613,
+      "last_send_ns": 9983115442,
+      "mode": "proactive",
+      "order": 3,
+      "phase": "spread",
+      "pre_ns": 127545017,
+      "probe_ns": [
+        129374750,
+        125889288,
+        123589078,
+        131230024,
+        123283165
+      ],
+      "repeat": 4,
+      "reserved_ns": 12458333333,
+      "service_3": {
+        "decode_ns": {
+          "max_ns": 560942,
+          "n": 24,
+          "p50_ns": 360452,
+          "p95_ns": 405619,
+          "p99_ns": 560942,
+          "sum_ns": 8673829
+        },
+        "sample_ns": {
+          "max_ns": 89248165,
+          "n": 24,
+          "p50_ns": 88106987,
+          "p95_ns": 88973763,
+          "p99_ns": 89248165,
+          "sum_ns": 2117191392
+        },
+        "total_ns": {
+          "max_ns": 145818761,
+          "n": 24,
+          "p50_ns": 130791123,
+          "p95_ns": 136821174,
+          "p99_ns": 145818761,
+          "sum_ns": 3111642243
+        },
+        "transform_ns": {
+          "max_ns": 56865742,
+          "n": 24,
+          "p50_ns": 42074726,
+          "p95_ns": 47767874,
+          "p99_ns": 56865742,
+          "sum_ns": 985777022
+        }
+      },
+      "speed": "slow",
+      "speed20": "slow20",
+      "spill_ns": 0
+    },
+    "r4_b15_spread_single": {
+      "block": 15,
+      "common_issued": 146,
+      "common_loss": 5,
+      "drain_ns": 7460260361,
+      "full_issued": 130,
+      "full_loss": 5,
+      "half": "upper12",
+      "initial_ns": 195324042,
+      "last_command_ns": 7452627922,
+      "last_model_ns": 7443096174,
+      "last_receipt_ns": 7446139470,
+      "last_send_ns": 7443385631,
+      "mode": "single",
+      "order": 2,
+      "phase": "spread",
+      "pre_ns": 127545017,
+      "probe_ns": [
+        139266852,
+        127992704,
+        124496781,
+        124890472,
+        123476808
+      ],
+      "repeat": 4,
+      "reserved_ns": 12458333333,
+      "service_3": {
+        "decode_ns": {
+          "max_ns": 797980,
+          "n": 44,
+          "p50_ns": 327329,
+          "p95_ns": 400651,
+          "p99_ns": 797980,
+          "sum_ns": 14710658
+        },
+        "sample_ns": {
+          "max_ns": 89413304,
+          "n": 44,
+          "p50_ns": 87945471,
+          "p95_ns": 88614722,
+          "p99_ns": 89413304,
+          "sum_ns": 3872806663
+        },
+        "total_ns": {
+          "max_ns": 141431903,
+          "n": 44,
+          "p50_ns": 126593223,
+          "p95_ns": 133973997,
+          "p99_ns": 141431903,
+          "sum_ns": 5558331638
+        },
+        "transform_ns": {
+          "max_ns": 53823016,
+          "n": 44,
+          "p50_ns": 38316016,
+          "p95_ns": 45370968,
+          "p99_ns": 53823016,
+          "sum_ns": 1670814317
+        }
+      },
+      "speed": "slow",
+      "speed20": "slow20",
+      "spill_ns": 0
+    },
+    "r4_b17_groups_fixed": {
+      "block": 17,
+      "common_issued": 160,
+      "common_loss": 22,
+      "drain_ns": 12281399279,
+      "full_issued": 126,
+      "full_loss": 20,
+      "half": "lower12",
+      "initial_ns": 183146357,
+      "last_command_ns": 12268034771,
+      "last_model_ns": 12146907559,
+      "last_receipt_ns": 12148008766,
+      "last_send_ns": 12147304825,
+      "mode": "fixed",
+      "order": 2,
+      "phase": "groups",
+      "pre_ns": 122631369,
+      "probe_ns": [
+        140594532,
+        166839516,
+        135469474,
+        131802641,
+        130642098
+      ],
+      "repeat": 4,
+      "reserved_ns": 12300000000,
+      "service_3": {
+        "decode_ns": {
+          "max_ns": 1776296,
+          "n": 35,
+          "p50_ns": 380359,
+          "p95_ns": 495861,
+          "p99_ns": 1776296,
+          "sum_ns": 14695085
+        },
+        "sample_ns": {
+          "max_ns": 91200943,
+          "n": 35,
+          "p50_ns": 87085680,
+          "p95_ns": 91125402,
+          "p99_ns": 91200943,
+          "sum_ns": 3075828014
+        },
+        "total_ns": {
+          "max_ns": 145168019,
+          "n": 35,
+          "p50_ns": 131932008,
+          "p95_ns": 144655508,
+          "p99_ns": 145168019,
+          "sum_ns": 4631642399
+        },
+        "transform_ns": {
+          "max_ns": 57316128,
+          "n": 35,
+          "p50_ns": 43069897,
+          "p95_ns": 55354371,
+          "p99_ns": 57316128,
+          "sum_ns": 1541119300
+        }
+      },
+      "speed": "fast",
+      "speed20": "slow20",
+      "spill_ns": 0
+    },
+    "r4_b17_groups_guarded": {
+      "block": 17,
+      "common_issued": 160,
+      "common_loss": 3,
+      "drain_ns": 11662802198,
+      "full_issued": 126,
+      "full_loss": 3,
+      "half": "lower12",
+      "initial_ns": 183146357,
+      "last_command_ns": 11570295368,
+      "last_model_ns": 11646820095,
+      "last_receipt_ns": 11647827040,
+      "last_send_ns": 11647134951,
+      "mode": "guarded",
+      "order": 0,
+      "phase": "groups",
+      "pre_ns": 122631369,
+      "probe_ns": [
+        122223976,
+        122537356,
+        127594551,
+        124296331,
+        122631369
+      ],
+      "repeat": 4,
+      "reserved_ns": 12300000000,
+      "service_3": {
+        "decode_ns": {
+          "max_ns": 1006338,
+          "n": 38,
+          "p50_ns": 324582,
+          "p95_ns": 591106,
+          "p99_ns": 1006338,
+          "sum_ns": 13016624
+        },
+        "sample_ns": {
+          "max_ns": 90744042,
+          "n": 38,
+          "p50_ns": 87881870,
+          "p95_ns": 89328399,
+          "p99_ns": 90744042,
+          "sum_ns": 3331556914
+        },
+        "total_ns": {
+          "max_ns": 135996489,
+          "n": 38,
+          "p50_ns": 126251127,
+          "p95_ns": 135002053,
+          "p99_ns": 135996489,
+          "sum_ns": 4773727556
+        },
+        "transform_ns": {
+          "max_ns": 48666329,
+          "n": 38,
+          "p50_ns": 37769488,
+          "p95_ns": 45418362,
+          "p99_ns": 48666329,
+          "sum_ns": 1429154018
+        }
+      },
+      "speed": "fast",
+      "speed20": "slow20",
+      "spill_ns": 0
+    },
+    "r4_b17_groups_proactive": {
+      "block": 17,
+      "common_issued": 160,
+      "common_loss": 27,
+      "drain_ns": 12279310735,
+      "full_issued": 126,
+      "full_loss": 22,
+      "half": "lower12",
+      "initial_ns": 183146357,
+      "last_command_ns": 12266927378,
+      "last_model_ns": 12154583638,
+      "last_receipt_ns": 12155551775,
+      "last_send_ns": 12154947762,
+      "mode": "proactive",
+      "order": 1,
+      "phase": "groups",
+      "pre_ns": 122631369,
+      "probe_ns": [
+        152328646,
+        131524794,
+        130713012,
+        133545923,
+        133715735
+      ],
+      "repeat": 4,
+      "reserved_ns": 12300000000,
+      "service_3": {
+        "decode_ns": {
+          "max_ns": 806682,
+          "n": 22,
+          "p50_ns": 440921,
+          "p95_ns": 608133,
+          "p99_ns": 806682,
+          "sum_ns": 10014177
+        },
+        "sample_ns": {
+          "max_ns": 92053777,
+          "n": 22,
+          "p50_ns": 88000017,
+          "p95_ns": 90555451,
+          "p99_ns": 92053777,
+          "sum_ns": 1948169813
+        },
+        "total_ns": {
+          "max_ns": 154862931,
+          "n": 22,
+          "p50_ns": 136488614,
+          "p95_ns": 154851011,
+          "p99_ns": 154862931,
+          "sum_ns": 3031311737
+        },
+        "transform_ns": {
+          "max_ns": 66024046,
+          "n": 22,
+          "p50_ns": 48467650,
+          "p95_ns": 62163461,
+          "p99_ns": 66024046,
+          "sum_ns": 1073127747
+        }
+      },
+      "speed": "fast",
+      "speed20": "slow20",
+      "spill_ns": 0
+    },
+    "r4_b17_groups_single": {
+      "block": 17,
+      "common_issued": 160,
+      "common_loss": 27,
+      "drain_ns": 10481810605,
+      "full_issued": 126,
+      "full_loss": 24,
+      "half": "lower12",
+      "initial_ns": 183146357,
+      "last_command_ns": 10470167371,
+      "last_model_ns": 10362706163,
+      "last_receipt_ns": 10363776378,
+      "last_send_ns": 10363040868,
+      "mode": "single",
+      "order": 3,
+      "phase": "groups",
+      "pre_ns": 122631369,
+      "probe_ns": [
+        143135267,
+        129274251,
+        132220203,
+        129722706,
+        130501161
+      ],
+      "repeat": 4,
+      "reserved_ns": 12300000000,
+      "service_3": {
+        "decode_ns": {
+          "max_ns": 437454,
+          "n": 5,
+          "p50_ns": 400426,
+          "p95_ns": 437454,
+          "p99_ns": 437454,
+          "sum_ns": 2010225
+        },
+        "sample_ns": {
+          "max_ns": 89162026,
+          "n": 5,
+          "p50_ns": 87299760,
+          "p95_ns": 89162026,
+          "p99_ns": 89162026,
+          "sum_ns": 438403736
+        },
+        "total_ns": {
+          "max_ns": 149642259,
+          "n": 5,
+          "p50_ns": 141335790,
+          "p95_ns": 149642259,
+          "p99_ns": 149642259,
+          "sum_ns": 702100202
+        },
+        "transform_ns": {
+          "max_ns": 60079845,
+          "n": 5,
+          "p50_ns": 53088180,
+          "p95_ns": 60079845,
+          "p99_ns": 60079845,
+          "sum_ns": 261686241
+        }
+      },
+      "speed": "fast",
+      "speed20": "slow20",
+      "spill_ns": 0
+    },
+    "r4_b17_spread_fixed": {
+      "block": 17,
+      "common_issued": 162,
+      "common_loss": 29,
+      "drain_ns": 12448462409,
+      "full_issued": 127,
+      "full_loss": 26,
+      "half": "upper12",
+      "initial_ns": 183146357,
+      "last_command_ns": 12430336022,
+      "last_model_ns": 12308560195,
+      "last_receipt_ns": 12309345829,
+      "last_send_ns": 12308846926,
+      "mode": "fixed",
+      "order": 3,
+      "phase": "spread",
+      "pre_ns": 126322494,
+      "probe_ns": [
+        148728309,
+        139396985,
+        132106573,
+        135011094,
+        132245313
+      ],
+      "repeat": 4,
+      "reserved_ns": 12458333333,
+      "service_3": {
+        "decode_ns": {
+          "max_ns": 830769,
+          "n": 16,
+          "p50_ns": 408783,
+          "p95_ns": 830769,
+          "p99_ns": 830769,
+          "sum_ns": 7460466
+        },
+        "sample_ns": {
+          "max_ns": 89215166,
+          "n": 16,
+          "p50_ns": 88387682,
+          "p95_ns": 89215166,
+          "p99_ns": 89215166,
+          "sum_ns": 1414585696
+        },
+        "total_ns": {
+          "max_ns": 144693942,
+          "n": 16,
+          "p50_ns": 133682595,
+          "p95_ns": 144693942,
+          "p99_ns": 144693942,
+          "sum_ns": 2140299257
+        },
+        "transform_ns": {
+          "max_ns": 55045312,
+          "n": 16,
+          "p50_ns": 45084630,
+          "p95_ns": 55045312,
+          "p99_ns": 55045312,
+          "sum_ns": 718253095
+        }
+      },
+      "speed": "slow",
+      "speed20": "slow20",
+      "spill_ns": 0
+    },
+    "r4_b17_spread_guarded": {
+      "block": 17,
+      "common_issued": 162,
+      "common_loss": 30,
+      "drain_ns": 12272454848,
+      "full_issued": 127,
+      "full_loss": 26,
+      "half": "upper12",
+      "initial_ns": 183146357,
+      "last_command_ns": 12259116878,
+      "last_model_ns": 12156899416,
+      "last_receipt_ns": 12157552106,
+      "last_send_ns": 12157336513,
+      "mode": "guarded",
+      "order": 2,
+      "phase": "spread",
+      "pre_ns": 126322494,
+      "probe_ns": [
+        146652558,
+        131627553,
+        137513808,
+        135688982,
+        138305799
+      ],
+      "repeat": 4,
+      "reserved_ns": 12458333333,
+      "service_3": {
+        "decode_ns": {
+          "max_ns": 558139,
+          "n": 20,
+          "p50_ns": 426261,
+          "p95_ns": 554977,
+          "p99_ns": 558139,
+          "sum_ns": 8959178
+        },
+        "sample_ns": {
+          "max_ns": 89546926,
+          "n": 20,
+          "p50_ns": 88479101,
+          "p95_ns": 89349224,
+          "p99_ns": 89546926,
+          "sum_ns": 1770553233
+        },
+        "total_ns": {
+          "max_ns": 139512050,
+          "n": 20,
+          "p50_ns": 131924540,
+          "p95_ns": 138751181,
+          "p99_ns": 139512050,
+          "sum_ns": 2648181106
+        },
+        "transform_ns": {
+          "max_ns": 49568603,
+          "n": 20,
+          "p50_ns": 42885926,
+          "p95_ns": 48982638,
+          "p99_ns": 49568603,
+          "sum_ns": 868668695
+        }
+      },
+      "speed": "slow",
+      "speed20": "slow20",
+      "spill_ns": 0
+    },
+    "r4_b17_spread_proactive": {
+      "block": 17,
+      "common_issued": 162,
+      "common_loss": 20,
+      "drain_ns": 10425181002,
+      "full_issued": 127,
+      "full_loss": 18,
+      "half": "upper12",
+      "initial_ns": 183146357,
+      "last_command_ns": 10408284669,
+      "last_model_ns": 10392990042,
+      "last_receipt_ns": 10394022893,
+      "last_send_ns": 10393411150,
+      "mode": "proactive",
+      "order": 0,
+      "phase": "spread",
+      "pre_ns": 126322494,
+      "probe_ns": [
+        139479808,
+        126322494,
+        132128388,
+        126168307,
+        123650309
+      ],
+      "repeat": 4,
+      "reserved_ns": 12458333333,
+      "service_3": {
+        "decode_ns": {
+          "max_ns": 510246,
+          "n": 33,
+          "p50_ns": 380112,
+          "p95_ns": 507683,
+          "p99_ns": 510246,
+          "sum_ns": 12631204
+        },
+        "sample_ns": {
+          "max_ns": 92382058,
+          "n": 33,
+          "p50_ns": 88209394,
+          "p95_ns": 88933095,
+          "p99_ns": 92382058,
+          "sum_ns": 2912685980
+        },
+        "total_ns": {
+          "max_ns": 137750743,
+          "n": 33,
+          "p50_ns": 130360556,
+          "p95_ns": 136394393,
+          "p99_ns": 137750743,
+          "sum_ns": 4312185608
+        },
+        "transform_ns": {
+          "max_ns": 47700349,
+          "n": 33,
+          "p50_ns": 41633860,
+          "p95_ns": 46928333,
+          "p99_ns": 47700349,
+          "sum_ns": 1386868424
+        }
+      },
+      "speed": "slow",
+      "speed20": "slow20",
+      "spill_ns": 0
+    },
+    "r4_b17_spread_single": {
+      "block": 17,
+      "common_issued": 162,
+      "common_loss": 23,
+      "drain_ns": 12437776118,
+      "full_issued": 127,
+      "full_loss": 21,
+      "half": "upper12",
+      "initial_ns": 183146357,
+      "last_command_ns": 12427433908,
+      "last_model_ns": 12317311090,
+      "last_receipt_ns": 12318443631,
+      "last_send_ns": 12317732795,
+      "mode": "single",
+      "order": 1,
+      "phase": "spread",
+      "pre_ns": 126322494,
+      "probe_ns": [
+        127603867,
+        125264188,
+        127811629,
+        134363834,
+        119867456
+      ],
+      "repeat": 4,
+      "reserved_ns": 12458333333,
+      "service_3": {
+        "decode_ns": {
+          "max_ns": 658433,
+          "n": 24,
+          "p50_ns": 396923,
+          "p95_ns": 475440,
+          "p99_ns": 658433,
+          "sum_ns": 9687777
+        },
+        "sample_ns": {
+          "max_ns": 89051492,
+          "n": 24,
+          "p50_ns": 88600347,
+          "p95_ns": 88996895,
+          "p99_ns": 89051492,
+          "sum_ns": 2126558024
+        },
+        "total_ns": {
+          "max_ns": 146912245,
+          "n": 24,
+          "p50_ns": 131736030,
+          "p95_ns": 137084906,
+          "p99_ns": 146912245,
+          "sum_ns": 3169446847
+        },
+        "transform_ns": {
+          "max_ns": 57591059,
+          "n": 24,
+          "p50_ns": 42934130,
+          "p95_ns": 47835595,
+          "p99_ns": 57591059,
+          "sum_ns": 1033201046
+        }
+      },
+      "speed": "slow",
+      "speed20": "slow20",
+      "spill_ns": 0
+    },
+    "r4_b18_groups_fixed": {
+      "block": 18,
+      "common_issued": 151,
+      "common_loss": 6,
+      "drain_ns": 12283132955,
+      "full_issued": 126,
+      "full_loss": 6,
+      "half": "upper12",
+      "initial_ns": 193445049,
+      "last_command_ns": 12266151141,
+      "last_model_ns": 12171771945,
+      "last_receipt_ns": 12172446454,
+      "last_send_ns": 12172032506,
+      "mode": "fixed",
+      "order": 0,
+      "phase": "groups",
+      "pre_ns": 127737953,
+      "probe_ns": [
+        136384350,
+        125992700,
+        135701523,
+        127737953,
+        121944029
+      ],
+      "repeat": 4,
+      "reserved_ns": 12300000000,
+      "service_3": {
+        "decode_ns": {
+          "max_ns": 824270,
+          "n": 44,
+          "p50_ns": 344140,
+          "p95_ns": 601870,
+          "p99_ns": 824270,
+          "sum_ns": 15820649
+        },
+        "sample_ns": {
+          "max_ns": 91557635,
+          "n": 44,
+          "p50_ns": 87162544,
+          "p95_ns": 90219531,
+          "p99_ns": 91557635,
+          "sum_ns": 3861833592
+        },
+        "total_ns": {
+          "max_ns": 139226087,
+          "n": 44,
+          "p50_ns": 125721597,
+          "p95_ns": 132343429,
+          "p99_ns": 139226087,
+          "sum_ns": 5537267860
+        },
+        "transform_ns": {
+          "max_ns": 52077501,
+          "n": 44,
+          "p50_ns": 38119444,
+          "p95_ns": 43294169,
+          "p99_ns": 52077501,
+          "sum_ns": 1659613619
+        }
+      },
+      "speed": "slow",
+      "speed20": "slow20",
+      "spill_ns": 0
+    },
+    "r4_b18_groups_guarded": {
+      "block": 18,
+      "common_issued": 151,
+      "common_loss": 8,
+      "drain_ns": 12280968412,
+      "full_issued": 126,
+      "full_loss": 8,
+      "half": "upper12",
+      "initial_ns": 193445049,
+      "last_command_ns": 12265289237,
+      "last_model_ns": 12157817402,
+      "last_receipt_ns": 12159028950,
+      "last_send_ns": 12158224984,
+      "mode": "guarded",
+      "order": 1,
+      "phase": "groups",
+      "pre_ns": 127737953,
+      "probe_ns": [
+        141020274,
+        144246835,
+        133308715,
+        136883549,
+        130789494
+      ],
+      "repeat": 4,
+      "reserved_ns": 12300000000,
+      "service_3": {
+        "decode_ns": {
+          "max_ns": 809848,
+          "n": 31,
+          "p50_ns": 314444,
+          "p95_ns": 586648,
+          "p99_ns": 809848,
+          "sum_ns": 10943577
+        },
+        "sample_ns": {
+          "max_ns": 90774851,
+          "n": 31,
+          "p50_ns": 87676640,
+          "p95_ns": 90308253,
+          "p99_ns": 90774851,
+          "sum_ns": 2722420218
+        },
+        "total_ns": {
+          "max_ns": 151666077,
+          "n": 31,
+          "p50_ns": 130458233,
+          "p95_ns": 142492343,
+          "p99_ns": 151666077,
+          "sum_ns": 4056056787
+        },
+        "transform_ns": {
+          "max_ns": 64122123,
+          "n": 31,
+          "p50_ns": 41891590,
+          "p95_ns": 54589639,
+          "p99_ns": 64122123,
+          "sum_ns": 1322692992
+        }
+      },
+      "speed": "slow",
+      "speed20": "slow20",
+      "spill_ns": 0
+    },
+    "r4_b18_groups_proactive": {
+      "block": 18,
+      "common_issued": 151,
+      "common_loss": 4,
+      "drain_ns": 7668736756,
+      "full_issued": 126,
+      "full_loss": 4,
+      "half": "upper12",
+      "initial_ns": 193445049,
+      "last_command_ns": 7568724391,
+      "last_model_ns": 7655019021,
+      "last_receipt_ns": 7656061843,
+      "last_send_ns": 7655377066,
+      "mode": "proactive",
+      "order": 3,
+      "phase": "groups",
+      "pre_ns": 127737953,
+      "probe_ns": [
+        128899909,
+        125172109,
+        124397414,
+        124514251,
+        120598760
+      ],
+      "repeat": 4,
+      "reserved_ns": 12300000000,
+      "service_3": {
+        "decode_ns": {
+          "max_ns": 510175,
+          "n": 38,
+          "p50_ns": 323784,
+          "p95_ns": 426828,
+          "p99_ns": 510175,
+          "sum_ns": 12502798
+        },
+        "sample_ns": {
+          "max_ns": 90742264,
+          "n": 38,
+          "p50_ns": 87525500,
+          "p95_ns": 89651035,
+          "p99_ns": 90742264,
+          "sum_ns": 3323732167
+        },
+        "total_ns": {
+          "max_ns": 142123208,
+          "n": 38,
+          "p50_ns": 124712056,
+          "p95_ns": 134581969,
+          "p99_ns": 142123208,
+          "sum_ns": 4752712741
+        },
+        "transform_ns": {
+          "max_ns": 54716309,
+          "n": 38,
+          "p50_ns": 37221766,
+          "p95_ns": 47408745,
+          "p99_ns": 54716309,
+          "sum_ns": 1416477776
+        }
+      },
+      "speed": "slow",
+      "speed20": "slow20",
+      "spill_ns": 0
+    },
+    "r4_b18_groups_single": {
+      "block": 18,
+      "common_issued": 151,
+      "common_loss": 26,
+      "drain_ns": 10028786259,
+      "full_issued": 126,
+      "full_loss": 24,
+      "half": "upper12",
+      "initial_ns": 193445049,
+      "last_command_ns": 10019145128,
+      "last_model_ns": 9901264806,
+      "last_receipt_ns": 9901952472,
+      "last_send_ns": 9901542239,
+      "mode": "single",
+      "order": 2,
+      "phase": "groups",
+      "pre_ns": 127737953,
+      "probe_ns": [
+        139847630,
+        127958082,
+        127198842,
+        129721318,
+        130243523
+      ],
+      "repeat": 4,
+      "reserved_ns": 12300000000,
+      "service_3": {
+        "decode_ns": {
+          "n": 0,
+          "sum_ns": 0
+        },
+        "sample_ns": {
+          "n": 0,
+          "sum_ns": 0
+        },
+        "total_ns": {
+          "n": 0,
+          "sum_ns": 0
+        },
+        "transform_ns": {
+          "n": 0,
+          "sum_ns": 0
+        }
+      },
+      "speed": "slow",
+      "speed20": "slow20",
+      "spill_ns": 0
+    },
+    "r4_b18_spread_fixed": {
+      "block": 18,
+      "common_issued": 143,
+      "common_loss": 8,
+      "drain_ns": 9041220206,
+      "full_issued": 126,
+      "full_loss": 7,
+      "half": "lower12",
+      "initial_ns": 193445049,
+      "last_command_ns": 8936412941,
+      "last_model_ns": 9031738440,
+      "last_receipt_ns": 9032622785,
+      "last_send_ns": 9032173159,
+      "mode": "fixed",
+      "order": 1,
+      "phase": "spread",
+      "pre_ns": 122845543,
+      "probe_ns": [
+        145021605,
+        128677714,
+        125066477,
+        135495878,
+        124803541
+      ],
+      "repeat": 4,
+      "reserved_ns": 12458333333,
+      "service_3": {
+        "decode_ns": {
+          "max_ns": 834193,
+          "n": 35,
+          "p50_ns": 333868,
+          "p95_ns": 447314,
+          "p99_ns": 834193,
+          "sum_ns": 12173932
+        },
+        "sample_ns": {
+          "max_ns": 89140546,
+          "n": 35,
+          "p50_ns": 87901996,
+          "p95_ns": 89034805,
+          "p99_ns": 89140546,
+          "sum_ns": 3080087218
+        },
+        "total_ns": {
+          "max_ns": 137959832,
+          "n": 35,
+          "p50_ns": 125430772,
+          "p95_ns": 131167160,
+          "p99_ns": 137959832,
+          "sum_ns": 4389215289
+        },
+        "transform_ns": {
+          "max_ns": 48465384,
+          "n": 35,
+          "p50_ns": 36988818,
+          "p95_ns": 42951774,
+          "p99_ns": 48465384,
+          "sum_ns": 1296954139
+        }
+      },
+      "speed": "fast",
+      "speed20": "slow20",
+      "spill_ns": 0
+    },
+    "r4_b18_spread_guarded": {
+      "block": 18,
+      "common_issued": 143,
+      "common_loss": 7,
+      "drain_ns": 7274557412,
+      "full_issued": 126,
+      "full_loss": 7,
+      "half": "lower12",
+      "initial_ns": 193445049,
+      "last_command_ns": 7232109322,
+      "last_model_ns": 7266530276,
+      "last_receipt_ns": 7267130093,
+      "last_send_ns": 7266779994,
+      "mode": "guarded",
+      "order": 3,
+      "phase": "spread",
+      "pre_ns": 122845543,
+      "probe_ns": [
+        130736241,
+        128353835,
+        129553002,
+        131768348,
+        125773015
+      ],
+      "repeat": 4,
+      "reserved_ns": 12458333333,
+      "service_3": {
+        "decode_ns": {
+          "max_ns": 536849,
+          "n": 38,
+          "p50_ns": 313311,
+          "p95_ns": 440464,
+          "p99_ns": 536849,
+          "sum_ns": 12160983
+        },
+        "sample_ns": {
+          "max_ns": 90866519,
+          "n": 38,
+          "p50_ns": 88010460,
+          "p95_ns": 89008097,
+          "p99_ns": 90866519,
+          "sum_ns": 3345155560
+        },
+        "total_ns": {
+          "max_ns": 131338240,
+          "n": 38,
+          "p50_ns": 126544451,
+          "p95_ns": 130978991,
+          "p99_ns": 131338240,
+          "sum_ns": 4786902859
+        },
+        "transform_ns": {
+          "max_ns": 42646992,
+          "n": 38,
+          "p50_ns": 38439062,
+          "p95_ns": 42519948,
+          "p99_ns": 42646992,
+          "sum_ns": 1429586316
+        }
+      },
+      "speed": "fast",
+      "speed20": "slow20",
+      "spill_ns": 0
+    },
+    "r4_b18_spread_proactive": {
+      "block": 18,
+      "common_issued": 143,
+      "common_loss": 15,
+      "drain_ns": 10437548529,
+      "full_issued": 126,
+      "full_loss": 15,
+      "half": "lower12",
+      "initial_ns": 193445049,
+      "last_command_ns": 10397116937,
+      "last_model_ns": 10430056855,
+      "last_receipt_ns": 10430765447,
+      "last_send_ns": 10430379470,
+      "mode": "proactive",
+      "order": 2,
+      "phase": "spread",
+      "pre_ns": 122845543,
+      "probe_ns": [
+        148130823,
+        138954099,
+        133019513,
+        132376409,
+        130811189
+      ],
+      "repeat": 4,
+      "reserved_ns": 12458333333,
+      "service_3": {
+        "decode_ns": {
+          "max_ns": 4452212,
+          "n": 30,
+          "p50_ns": 357351,
+          "p95_ns": 517907,
+          "p99_ns": 4452212,
+          "sum_ns": 15008363
+        },
+        "sample_ns": {
+          "max_ns": 89868344,
+          "n": 30,
+          "p50_ns": 88516850,
+          "p95_ns": 89259323,
+          "p99_ns": 89868344,
+          "sum_ns": 2655368787
+        },
+        "total_ns": {
+          "max_ns": 148221593,
+          "n": 30,
+          "p50_ns": 126926527,
+          "p95_ns": 140060539,
+          "p99_ns": 148221593,
+          "sum_ns": 3853114132
+        },
+        "transform_ns": {
+          "max_ns": 57852123,
+          "n": 30,
+          "p50_ns": 38765529,
+          "p95_ns": 50570341,
+          "p99_ns": 57852123,
+          "sum_ns": 1182736982
+        }
+      },
+      "speed": "fast",
+      "speed20": "slow20",
+      "spill_ns": 0
+    },
+    "r4_b18_spread_single": {
+      "block": 18,
+      "common_issued": 143,
+      "common_loss": 3,
+      "drain_ns": 8637497332,
+      "full_issued": 126,
+      "full_loss": 3,
+      "half": "lower12",
+      "initial_ns": 193445049,
+      "last_command_ns": 8623931754,
+      "last_model_ns": 8553376833,
+      "last_receipt_ns": 8554201066,
+      "last_send_ns": 8553684369,
+      "mode": "single",
+      "order": 0,
+      "phase": "spread",
+      "pre_ns": 122845543,
+      "probe_ns": [
+        165621007,
+        124987630,
+        122845543,
+        119069328,
+        115650971
+      ],
+      "repeat": 4,
+      "reserved_ns": 12458333333,
+      "service_3": {
+        "decode_ns": {
+          "max_ns": 2301210,
+          "n": 41,
+          "p50_ns": 324536,
+          "p95_ns": 425597,
+          "p99_ns": 2301210,
+          "sum_ns": 15216033
+        },
+        "sample_ns": {
+          "max_ns": 88840327,
+          "n": 41,
+          "p50_ns": 87864441,
+          "p95_ns": 88556141,
+          "p99_ns": 88840327,
+          "sum_ns": 3604646500
+        },
+        "total_ns": {
+          "max_ns": 141250986,
+          "n": 41,
+          "p50_ns": 125320923,
+          "p95_ns": 133451012,
+          "p99_ns": 141250986,
+          "sum_ns": 5137367770
+        },
+        "transform_ns": {
+          "max_ns": 52727331,
+          "n": 41,
+          "p50_ns": 37308700,
+          "p95_ns": 45337983,
+          "p99_ns": 52727331,
+          "sum_ns": 1517505237
+        }
+      },
+      "speed": "fast",
+      "speed20": "slow20",
+      "spill_ns": 0
+    }
+  }
+}

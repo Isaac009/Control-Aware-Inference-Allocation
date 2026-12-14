@@ -1,0 +1,9 @@
+# Controlled inference and feedback check
+
+**13 December 2026 · fixed before collecting B2 policy diagnostics**
+
+B1 found output variation at the first six-lane feedback call for cases 2–7 across two fresh processes. Use the first of these cases, first draw (file indices 1, 0), including unserved lanes. Reconstruct the milk and bottle prefixes from recorded commands in the original six-worker topology. Check all initial inputs, first steps and recapture hashes. Compare full width six and the subset of lanes 0, 3, 4 at width three. Preserve the complete preprocessed model observation tree, explicit noise, key, sampling arguments, normalization outputs and decoded 10 × 7 commands. Compare three calls per width in each of two fresh processes, first with B1's tuned kernels and then with the existing strict kernel configuration. Keep the same device and EGL renderer. Include the cold call in agreement checks. The timing here is a diagnostic, without a workload calibration.
+
+For a separate sham, give all three copies of each robot the same original grant, then identical noise and tick-3 service on five successive observations. At each capture compare observations, commands and native state within replicas and across processes. Compare the raw rendered inputs and the values returned from the actual policy. Stop on an early terminal and report incomplete checks. Require byte matches for all fresh-process input arrays, normalized and decoded outputs, and matched paths to call this control reproducible. Keep failures. A successful control applies only to its tested inputs, horizon, compiler and renderer. The prior drift in the case 1 wrist image remains a separate issue.
+
+Any proposed follow-up intervention on compilation or rendering must be kept separate from the original timing experiment.

@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="718" viewBox="0 0 1080 718" role="img" aria-labelledby="title desc">
+<title id="title">B4 · Lost updates and long interruptions</title>
+<desc id="desc">Pooled loss rates by measured service speed, followed by per-client outage counts and maxima. Lower is better.</desc>
+<rect width="1080" height="718" fill="white"/>
+<g font-family="DejaVu Sans, sans-serif" style="font-variant-numeric:tabular-nums">
+<text x="28" y="39" font-size="26" font-weight="700" fill="#20374a" text-anchor="start">How often did clients lose an update?</text>
+<text x="28" y="68" font-size="16" font-weight="400" fill="#20374a" text-anchor="start">Median service time for three clients ranged from 112.51 to 127.74 ms across 24 matched groups.</text>
+<text x="28" y="95" font-size="15" font-weight="400" fill="#20374a" text-anchor="start">Bars show losses as a share of issued requests. All bars use the same 0–10% scale.</text>
+<text x="28" y="136" font-size="16" font-weight="700" fill="#20374a" text-anchor="start">Probe speed</text>
+<text x="238" y="136" font-size="16" font-weight="700" fill="#56657e" text-anchor="start">Fixed</text>
+<text x="445" y="136" font-size="16" font-weight="700" fill="#a5551b" text-anchor="start">Single batch</text>
+<text x="652" y="136" font-size="16" font-weight="700" fill="#0a6f79" text-anchor="start">Two batches</text>
+<text x="859" y="136" font-size="16" font-weight="700" fill="#6d4d98" text-anchor="start">Guarded</text>
+<rect x="28" y="148" width="1022.00" height="1" fill="#cbd6dc" rx="2"/>
+<text x="28" y="177" font-size="15" font-weight="700" fill="#20374a" text-anchor="start">All groups (24)</text>
+<rect x="238" y="165" width="112.00" height="12" fill="#eef2f4" rx="2"/>
+<rect x="238" y="165" width="65.49" height="12" fill="#56657e" rx="2"/>
+<text x="421" y="177" font-size="14" font-weight="700" fill="#20374a" text-anchor="end">5.85%</text>
+<rect x="445" y="165" width="112.00" height="12" fill="#eef2f4" rx="2"/>
+<rect x="445" y="165" width="97.80" height="12" fill="#a5551b" rx="2"/>
+<text x="628" y="177" font-size="14" font-weight="700" fill="#20374a" text-anchor="end">8.73%</text>
+<rect x="652" y="165" width="112.00" height="12" fill="#eef2f4" rx="2"/>
+<rect x="652" y="165" width="44.93" height="12" fill="#0a6f79" rx="2"/>
+<text x="835" y="177" font-size="14" font-weight="700" fill="#20374a" text-anchor="end">4.01%</text>
+<rect x="859" y="165" width="112.00" height="12" fill="#eef2f4" rx="2"/>
+<rect x="859" y="165" width="54.85" height="12" fill="#6d4d98" rx="2"/>
+<text x="1042" y="177" font-size="14" font-weight="700" fill="#20374a" text-anchor="end">4.90%</text>
+<text x="28" y="220" font-size="15" font-weight="400" fill="#20374a" text-anchor="start">Faster half (12)</text>
+<rect x="238" y="208" width="112.00" height="12" fill="#eef2f4" rx="2"/>
+<rect x="238" y="208" width="60.22" height="12" fill="#56657e" rx="2"/>
+<text x="421" y="220" font-size="14" font-weight="400" fill="#20374a" text-anchor="end">5.38%</text>
+<rect x="445" y="208" width="112.00" height="12" fill="#eef2f4" rx="2"/>
+<rect x="445" y="208" width="110.67" height="12" fill="#a5551b" rx="2"/>
+<text x="628" y="220" font-size="14" font-weight="400" fill="#20374a" text-anchor="end">9.88%</text>
+<rect x="652" y="208" width="112.00" height="12" fill="#eef2f4" rx="2"/>
+<rect x="652" y="208" width="42.76" height="12" fill="#0a6f79" rx="2"/>
+<text x="835" y="220" font-size="14" font-weight="400" fill="#20374a" text-anchor="end">3.82%</text>
+<rect x="859" y="208" width="112.00" height="12" fill="#eef2f4" rx="2"/>
+<rect x="859" y="208" width="38.39" height="12" fill="#6d4d98" rx="2"/>
+<text x="1042" y="220" font-size="14" font-weight="400" fill="#20374a" text-anchor="end">3.43%</text>
+<text x="28" y="258" font-size="15" font-weight="400" fill="#20374a" text-anchor="start">Slower half (12)</text>
+<rect x="238" y="246" width="112.00" height="12" fill="#eef2f4" rx="2"/>
+<rect x="238" y="246" width="70.66" height="12" fill="#56657e" rx="2"/>
+<text x="421" y="258" font-size="14" font-weight="400" fill="#20374a" text-anchor="end">6.31%</text>
+<rect x="445" y="246" width="112.00" height="12" fill="#eef2f4" rx="2"/>
+<rect x="445" y="246" width="84.57" height="12" fill="#a5551b" rx="2"/>
+<text x="628" y="258" font-size="14" font-weight="400" fill="#20374a" text-anchor="end">7.55%</text>
+<rect x="652" y="246" width="112.00" height="12" fill="#eef2f4" rx="2"/>
+<rect x="652" y="246" width="47.11" height="12" fill="#0a6f79" rx="2"/>
+<text x="835" y="258" font-size="14" font-weight="400" fill="#20374a" text-anchor="end">4.21%</text>
+<rect x="859" y="246" width="112.00" height="12" fill="#eef2f4" rx="2"/>
+<rect x="859" y="246" width="70.28" height="12" fill="#6d4d98" rx="2"/>
+<text x="1042" y="258" font-size="14" font-weight="400" fill="#20374a" text-anchor="end">6.28%</text>
+<text x="28" y="301" font-size="15" font-weight="400" fill="#20374a" text-anchor="start">Below 125 ms (14)</text>
+<rect x="238" y="289" width="112.00" height="12" fill="#eef2f4" rx="2"/>
+<rect x="238" y="289" width="64.68" height="12" fill="#56657e" rx="2"/>
+<text x="421" y="301" font-size="14" font-weight="400" fill="#20374a" text-anchor="end">5.78%</text>
+<rect x="445" y="289" width="112.00" height="12" fill="#eef2f4" rx="2"/>
+<rect x="445" y="289" width="108.80" height="12" fill="#a5551b" rx="2"/>
+<text x="628" y="301" font-size="14" font-weight="400" fill="#20374a" text-anchor="end">9.71%</text>
+<rect x="652" y="289" width="112.00" height="12" fill="#eef2f4" rx="2"/>
+<rect x="652" y="289" width="40.99" height="12" fill="#0a6f79" rx="2"/>
+<text x="835" y="301" font-size="14" font-weight="400" fill="#20374a" text-anchor="end">3.66%</text>
+<rect x="859" y="289" width="112.00" height="12" fill="#eef2f4" rx="2"/>
+<rect x="859" y="289" width="39.76" height="12" fill="#6d4d98" rx="2"/>
+<text x="1042" y="301" font-size="14" font-weight="400" fill="#20374a" text-anchor="end">3.55%</text>
+<text x="28" y="339" font-size="15" font-weight="400" fill="#20374a" text-anchor="start">125 ms or more (10)</text>
+<rect x="238" y="327" width="112.00" height="12" fill="#eef2f4" rx="2"/>
+<rect x="238" y="327" width="66.57" height="12" fill="#56657e" rx="2"/>
+<text x="421" y="339" font-size="14" font-weight="400" fill="#20374a" text-anchor="end">5.94%</text>
+<rect x="445" y="327" width="112.00" height="12" fill="#eef2f4" rx="2"/>
+<rect x="445" y="327" width="81.92" height="12" fill="#a5551b" rx="2"/>
+<text x="628" y="339" font-size="14" font-weight="400" fill="#20374a" text-anchor="end">7.31%</text>
+<rect x="652" y="327" width="112.00" height="12" fill="#eef2f4" rx="2"/>
+<rect x="652" y="327" width="50.37" height="12" fill="#0a6f79" rx="2"/>
+<text x="835" y="339" font-size="14" font-weight="400" fill="#20374a" text-anchor="end">4.50%</text>
+<rect x="859" y="327" width="112.00" height="12" fill="#eef2f4" rx="2"/>
+<rect x="859" y="327" width="74.22" height="12" fill="#6d4d98" rx="2"/>
+<text x="1042" y="339" font-size="14" font-weight="400" fill="#20374a" text-anchor="end">6.63%</text>
+<rect x="28" y="194" width="1022.00" height="1" fill="#cbd6dc" rx="2"/>
+<rect x="28" y="275" width="1022.00" height="1" fill="#cbd6dc" rx="2"/>
+<rect x="28" y="358" width="1022.00" height="1" fill="#cbd6dc" rx="2"/>
+<text x="28" y="384" font-size="15" font-weight="700" fill="#20374a" text-anchor="start">Both absolute speed bins met the coverage requirement.</text>
+<text x="28" y="415" font-size="14" font-weight="400" fill="#20374a" text-anchor="start">Each group uses the first five probe calls. The faster and slower halves are defined by rank.</text>
+<text x="28" y="468" font-size="24" font-weight="700" fill="#20374a" text-anchor="start">How long did interruptions last?</text>
+<text x="28" y="497" font-size="15" font-weight="400" fill="#20374a" text-anchor="start">Each of 144 assignments per rule contributes its longest run of consecutive losses, including zero.</text>
+<text x="238" y="536" font-size="16" font-weight="700" fill="#56657e" text-anchor="start">Fixed</text>
+<text x="445" y="536" font-size="16" font-weight="700" fill="#a5551b" text-anchor="start">Single batch</text>
+<text x="652" y="536" font-size="16" font-weight="700" fill="#0a6f79" text-anchor="start">Two batches</text>
+<text x="859" y="536" font-size="16" font-weight="700" fill="#6d4d98" text-anchor="start">Guarded</text>
+<rect x="28" y="548" width="1022.00" height="1" fill="#cbd6dc" rx="2"/>
+<text x="28" y="578" font-size="15" font-weight="400" fill="#20374a" text-anchor="start">95th percentile</text>
+<text x="238" y="578" font-size="16" font-weight="700" fill="#20374a" text-anchor="start">2 updates</text>
+<text x="445" y="578" font-size="16" font-weight="700" fill="#20374a" text-anchor="start">3 updates</text>
+<text x="652" y="578" font-size="16" font-weight="700" fill="#20374a" text-anchor="start">2 updates</text>
+<text x="859" y="578" font-size="16" font-weight="700" fill="#20374a" text-anchor="start">2 updates</text>
+<text x="28" y="615" font-size="15" font-weight="400" fill="#20374a" text-anchor="start">Longest run</text>
+<text x="238" y="615" font-size="16" font-weight="700" fill="#a33323" text-anchor="start">6 updates</text>
+<text x="445" y="615" font-size="16" font-weight="700" fill="#a33323" text-anchor="start">11 updates</text>
+<text x="652" y="615" font-size="16" font-weight="700" fill="#a33323" text-anchor="start">5 updates</text>
+<text x="859" y="615" font-size="16" font-weight="700" fill="#20374a" text-anchor="start">3 updates</text>
+<text x="28" y="652" font-size="15" font-weight="400" fill="#20374a" text-anchor="start">Above four losses</text>
+<text x="238" y="652" font-size="16" font-weight="700" fill="#a33323" text-anchor="start">2 of 144</text>
+<text x="445" y="652" font-size="16" font-weight="700" fill="#a33323" text-anchor="start">4 of 144</text>
+<text x="652" y="652" font-size="16" font-weight="700" fill="#a33323" text-anchor="start">2 of 144</text>
+<text x="859" y="652" font-size="16" font-weight="700" fill="#20374a" text-anchor="start">0 of 144</text>
+<rect x="28" y="670" width="1022.00" height="1" fill="#cbd6dc" rx="2"/>
+<text x="28" y="697" font-size="14" font-weight="400" fill="#20374a" text-anchor="start">The four-loss ceiling is a development criterion. Repeated starts share the same six blocks.</text>
+</g></svg>

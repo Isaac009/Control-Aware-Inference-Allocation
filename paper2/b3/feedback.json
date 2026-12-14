@@ -1,0 +1,1193 @@
+{
+  "repeat_pairs": {
+    "calendar": {
+      "both_denied": 0,
+      "both_returned": 0,
+      "by_width": {},
+      "chunk_changes": 0,
+      "clients": 48,
+      "command_changes": 6702,
+      "common_requests": 1313,
+      "common_steps": 6710,
+      "different_width": {
+        "chunk_changes": 0,
+        "max_abs": null,
+        "n": 0
+      },
+      "first_command_sources": {
+        "initial/initial": 48
+      },
+      "first_command_step": {
+        "0": 48
+      },
+      "first_observation_window": {
+        "1": 48
+      },
+      "first_state_step": {
+        "0": 48
+      },
+      "initial_chunk_changes": 48,
+      "initial_matches": 0,
+      "initial_observation_changes": 0,
+      "initial_prefix_changes": 48,
+      "initial_state_changes": 0,
+      "left_only_requests": 134,
+      "left_only_returned": 0,
+      "length_changes": 44,
+      "outcomes": {
+        "cutoff_success": {
+          "both": 43,
+          "left_only": 1,
+          "neither": 2,
+          "right_only": 2
+        },
+        "terminal": {
+          "both": 43,
+          "left_only": 1,
+          "neither": 2,
+          "right_only": 2
+        }
+      },
+      "prefix_observation_changes": 0,
+      "prefix_observations": 0,
+      "prefix_state_changes": 0,
+      "prefix_states": 0,
+      "right_only_requests": 100,
+      "right_only_returned": 0,
+      "same_ordered_batch_and_lane": {
+        "chunk_changes": 0,
+        "max_abs": null,
+        "n": 0
+      },
+      "same_width": {
+        "chunk_changes": 0,
+        "max_abs": null,
+        "n": 0
+      },
+      "shared_inputs": 0,
+      "source_changes": 1657,
+      "state_changes": 6710,
+      "terminal_changes": 3
+    },
+    "fixed": {
+      "both_denied": 0,
+      "both_returned": 0,
+      "by_width": {},
+      "chunk_changes": 0,
+      "clients": 48,
+      "command_changes": 6405,
+      "common_requests": 1255,
+      "common_steps": 6420,
+      "different_width": {
+        "chunk_changes": 0,
+        "max_abs": null,
+        "n": 0
+      },
+      "first_command_sources": {
+        "initial/initial": 48
+      },
+      "first_command_step": {
+        "0": 48
+      },
+      "first_observation_window": {
+        "1": 48
+      },
+      "first_state_step": {
+        "0": 48
+      },
+      "initial_chunk_changes": 48,
+      "initial_matches": 0,
+      "initial_observation_changes": 0,
+      "initial_prefix_changes": 48,
+      "initial_state_changes": 0,
+      "left_only_requests": 151,
+      "left_only_returned": 0,
+      "length_changes": 42,
+      "outcomes": {
+        "cutoff_success": {
+          "both": 42,
+          "left_only": 1,
+          "neither": 1,
+          "right_only": 4
+        },
+        "terminal": {
+          "both": 42,
+          "left_only": 1,
+          "neither": 1,
+          "right_only": 4
+        }
+      },
+      "prefix_observation_changes": 0,
+      "prefix_observations": 0,
+      "prefix_state_changes": 0,
+      "prefix_states": 0,
+      "right_only_requests": 74,
+      "right_only_returned": 0,
+      "same_ordered_batch_and_lane": {
+        "chunk_changes": 0,
+        "max_abs": null,
+        "n": 0
+      },
+      "same_width": {
+        "chunk_changes": 0,
+        "max_abs": null,
+        "n": 0
+      },
+      "shared_inputs": 0,
+      "source_changes": 1336,
+      "state_changes": 6420,
+      "terminal_changes": 5
+    },
+    "proactive": {
+      "both_denied": 0,
+      "both_returned": 0,
+      "by_width": {},
+      "chunk_changes": 0,
+      "clients": 48,
+      "command_changes": 6226,
+      "common_requests": 1220,
+      "common_steps": 6231,
+      "different_width": {
+        "chunk_changes": 0,
+        "max_abs": null,
+        "n": 0
+      },
+      "first_command_sources": {
+        "initial/initial": 48
+      },
+      "first_command_step": {
+        "0": 48
+      },
+      "first_observation_window": {
+        "1": 48
+      },
+      "first_state_step": {
+        "0": 48
+      },
+      "initial_chunk_changes": 48,
+      "initial_matches": 0,
+      "initial_observation_changes": 0,
+      "initial_prefix_changes": 48,
+      "initial_state_changes": 0,
+      "left_only_requests": 132,
+      "left_only_returned": 0,
+      "length_changes": 44,
+      "outcomes": {
+        "cutoff_success": {
+          "both": 44,
+          "left_only": 0,
+          "neither": 0,
+          "right_only": 4
+        },
+        "terminal": {
+          "both": 44,
+          "left_only": 0,
+          "neither": 0,
+          "right_only": 4
+        }
+      },
+      "prefix_observation_changes": 0,
+      "prefix_observations": 0,
+      "prefix_state_changes": 0,
+      "prefix_states": 0,
+      "right_only_requests": 43,
+      "right_only_returned": 0,
+      "same_ordered_batch_and_lane": {
+        "chunk_changes": 0,
+        "max_abs": null,
+        "n": 0
+      },
+      "same_width": {
+        "chunk_changes": 0,
+        "max_abs": null,
+        "n": 0
+      },
+      "shared_inputs": 0,
+      "source_changes": 1136,
+      "state_changes": 6231,
+      "terminal_changes": 4
+    }
+  },
+  "runs": {
+    "1": {
+      "control": {
+        "calendar": {
+          "command_age_ticks": {
+            "0": 0,
+            "1": 0,
+            "2": 23,
+            "3": 239,
+            "4": 745,
+            "5": 1271,
+            "6": 1259,
+            "7": 1230,
+            "8": 1024,
+            "9": 598
+          },
+          "denied": 153,
+          "eligible_tick": {
+            "1": 0,
+            "2": 23,
+            "3": 226,
+            "4": 517,
+            "5": 503
+          },
+          "fallback": 760,
+          "fallback_runs": 116,
+          "feedback_steps": 7149,
+          "first_use_tick": {
+            "1": 0,
+            "2": 23,
+            "3": 216,
+            "4": 509,
+            "5": 491
+          },
+          "in_window": 748,
+          "installed": 1241,
+          "installed_unused": 2,
+          "installed_without_latch": 493,
+          "issued": 1447,
+          "late": 25,
+          "mean_age_ms": 311.75457818124903,
+          "new": 1007,
+          "old": 5382,
+          "on_time": 1269,
+          "on_time_uninstalled": 28
+        },
+        "fixed": {
+          "command_age_ticks": {
+            "0": 0,
+            "1": 0,
+            "2": 87,
+            "3": 357,
+            "4": 818,
+            "5": 1279,
+            "6": 1270,
+            "7": 1174,
+            "8": 906,
+            "9": 458
+          },
+          "denied": 128,
+          "eligible_tick": {
+            "1": 0,
+            "2": 90,
+            "3": 279,
+            "4": 479,
+            "5": 430
+          },
+          "fallback": 589,
+          "fallback_runs": 87,
+          "feedback_steps": 6938,
+          "first_use_tick": {
+            "1": 0,
+            "2": 87,
+            "3": 272,
+            "4": 466,
+            "5": 422
+          },
+          "in_window": 825,
+          "installed": 1252,
+          "installed_unused": 5,
+          "installed_without_latch": 427,
+          "issued": 1406,
+          "late": 0,
+          "mean_age_ms": 300.2047566545913,
+          "new": 1262,
+          "old": 5087,
+          "on_time": 1278,
+          "on_time_uninstalled": 26
+        },
+        "proactive": {
+          "command_age_ticks": {
+            "0": 0,
+            "1": 0,
+            "2": 113,
+            "3": 443,
+            "4": 792,
+            "5": 1275,
+            "6": 1261,
+            "7": 1139,
+            "8": 817,
+            "9": 477
+          },
+          "denied": 77,
+          "eligible_tick": {
+            "1": 0,
+            "2": 114,
+            "3": 342,
+            "4": 358,
+            "5": 460
+          },
+          "fallback": 344,
+          "fallback_runs": 51,
+          "feedback_steps": 6661,
+          "first_use_tick": {
+            "1": 0,
+            "2": 113,
+            "3": 331,
+            "4": 351,
+            "5": 443
+          },
+          "in_window": 795,
+          "installed": 1240,
+          "installed_unused": 2,
+          "installed_without_latch": 445,
+          "issued": 1352,
+          "late": 1,
+          "mean_age_ms": 296.5489947760013,
+          "new": 1348,
+          "old": 4969,
+          "on_time": 1274,
+          "on_time_uninstalled": 34
+        }
+      },
+      "pairs": {
+        "calendar_vs_proactive": {
+          "both_denied": 1,
+          "both_returned": 90,
+          "by_width": {
+            "2/2": {
+              "chunk_changes": 0,
+              "n": 19
+            },
+            "2/3": {
+              "chunk_changes": 12,
+              "n": 12
+            },
+            "2/5": {
+              "chunk_changes": 2,
+              "n": 2
+            },
+            "3/2": {
+              "chunk_changes": 5,
+              "n": 5
+            },
+            "3/3": {
+              "chunk_changes": 0,
+              "n": 28
+            },
+            "5/3": {
+              "chunk_changes": 22,
+              "n": 22
+            },
+            "5/5": {
+              "chunk_changes": 0,
+              "n": 2
+            }
+          },
+          "chunk_changes": 41,
+          "clients": 48,
+          "command_changes": 5829,
+          "common_requests": 1273,
+          "common_steps": 6505,
+          "different_width": {
+            "chunk_changes": 41,
+            "max_abs": 0.004881838378906211,
+            "n": 41
+          },
+          "first_command_sources": {
+            "fallback/old": 4,
+            "new/new": 5,
+            "new/old": 11,
+            "old/new": 18,
+            "old/old": 10
+          },
+          "first_command_step": {
+            "8": 11,
+            "9": 9,
+            "10": 11,
+            "13": 1,
+            "14": 6,
+            "15": 3,
+            "18": 1,
+            "19": 1,
+            "28": 1,
+            "29": 2,
+            "38": 1,
+            "39": 1
+          },
+          "first_observation_window": {
+            "2": 20,
+            "3": 18,
+            "4": 5,
+            "6": 3,
+            "8": 2
+          },
+          "first_state_step": {
+            "8": 11,
+            "9": 9,
+            "10": 11,
+            "13": 1,
+            "14": 6,
+            "15": 3,
+            "18": 1,
+            "19": 1,
+            "28": 1,
+            "29": 2,
+            "38": 1,
+            "39": 1
+          },
+          "initial_chunk_changes": 0,
+          "initial_matches": 48,
+          "initial_observation_changes": 0,
+          "initial_prefix_changes": 0,
+          "initial_state_changes": 0,
+          "left_only_requests": 174,
+          "left_only_returned": 1,
+          "length_changes": 45,
+          "outcomes": {
+            "cutoff_success": {
+              "both": 41,
+              "left_only": 3,
+              "neither": 1,
+              "right_only": 3
+            },
+            "terminal": {
+              "both": 41,
+              "left_only": 3,
+              "neither": 1,
+              "right_only": 3
+            }
+          },
+          "prefix_observation_changes": 0,
+          "prefix_observations": 100,
+          "prefix_state_changes": 0,
+          "prefix_states": 621,
+          "right_only_requests": 79,
+          "right_only_returned": 8,
+          "same_ordered_batch_and_lane": {
+            "chunk_changes": 0,
+            "max_abs": 0.0,
+            "n": 35
+          },
+          "same_width": {
+            "chunk_changes": 0,
+            "max_abs": 0.0,
+            "n": 49
+          },
+          "shared_inputs": 100,
+          "source_changes": 1774,
+          "state_changes": 5884,
+          "terminal_changes": 6
+        },
+        "fixed_vs_calendar": {
+          "both_denied": 0,
+          "both_returned": 47,
+          "by_width": {
+            "1/2": {
+              "chunk_changes": 4,
+              "n": 4
+            },
+            "1/5": {
+              "chunk_changes": 1,
+              "n": 1
+            },
+            "2/2": {
+              "chunk_changes": 0,
+              "n": 7
+            },
+            "2/3": {
+              "chunk_changes": 2,
+              "n": 2
+            },
+            "3/2": {
+              "chunk_changes": 5,
+              "n": 5
+            },
+            "3/3": {
+              "chunk_changes": 0,
+              "n": 6
+            },
+            "3/5": {
+              "chunk_changes": 22,
+              "n": 22
+            }
+          },
+          "chunk_changes": 34,
+          "clients": 48,
+          "command_changes": 6102,
+          "common_requests": 1288,
+          "common_steps": 6582,
+          "different_width": {
+            "chunk_changes": 34,
+            "max_abs": 0.004881838378906211,
+            "n": 34
+          },
+          "first_command_sources": {
+            "new/old": 26,
+            "old/fallback": 4,
+            "old/new": 14,
+            "old/old": 4
+          },
+          "first_command_step": {
+            "7": 1,
+            "8": 23,
+            "9": 16,
+            "10": 8
+          },
+          "first_observation_window": {
+            "1": 1,
+            "2": 39,
+            "3": 8
+          },
+          "first_state_step": {
+            "7": 1,
+            "8": 23,
+            "9": 16,
+            "10": 8
+          },
+          "initial_chunk_changes": 0,
+          "initial_matches": 48,
+          "initial_observation_changes": 0,
+          "initial_prefix_changes": 0,
+          "initial_state_changes": 0,
+          "left_only_requests": 118,
+          "left_only_returned": 7,
+          "length_changes": 43,
+          "outcomes": {
+            "cutoff_success": {
+              "both": 40,
+              "left_only": 3,
+              "neither": 1,
+              "right_only": 4
+            },
+            "terminal": {
+              "both": 40,
+              "left_only": 3,
+              "neither": 1,
+              "right_only": 4
+            }
+          },
+          "prefix_observation_changes": 1,
+          "prefix_observations": 56,
+          "prefix_state_changes": 0,
+          "prefix_states": 415,
+          "right_only_requests": 159,
+          "right_only_returned": 1,
+          "same_ordered_batch_and_lane": {
+            "chunk_changes": 0,
+            "max_abs": null,
+            "n": 0
+          },
+          "same_width": {
+            "chunk_changes": 0,
+            "max_abs": 0.0,
+            "n": 13
+          },
+          "shared_inputs": 55,
+          "source_changes": 2145,
+          "state_changes": 6167,
+          "terminal_changes": 7
+        },
+        "fixed_vs_proactive": {
+          "both_denied": 1,
+          "both_returned": 66,
+          "by_width": {
+            "1/2": {
+              "chunk_changes": 4,
+              "n": 4
+            },
+            "1/3": {
+              "chunk_changes": 1,
+              "n": 1
+            },
+            "1/5": {
+              "chunk_changes": 1,
+              "n": 1
+            },
+            "2/2": {
+              "chunk_changes": 0,
+              "n": 7
+            },
+            "2/3": {
+              "chunk_changes": 3,
+              "n": 3
+            },
+            "3/2": {
+              "chunk_changes": 3,
+              "n": 3
+            },
+            "3/3": {
+              "chunk_changes": 0,
+              "n": 39
+            },
+            "3/5": {
+              "chunk_changes": 8,
+              "n": 8
+            }
+          },
+          "chunk_changes": 20,
+          "clients": 48,
+          "command_changes": 5637,
+          "common_requests": 1231,
+          "common_steps": 6275,
+          "different_width": {
+            "chunk_changes": 20,
+            "max_abs": 0.0048818383789063224,
+            "n": 20
+          },
+          "first_command_sources": {
+            "new/old": 19,
+            "old/fallback": 2,
+            "old/new": 27
+          },
+          "first_command_step": {
+            "7": 1,
+            "8": 20,
+            "9": 6,
+            "13": 3,
+            "14": 12,
+            "15": 2,
+            "19": 3,
+            "24": 1
+          },
+          "first_observation_window": {
+            "1": 1,
+            "2": 26,
+            "3": 15,
+            "4": 5,
+            "5": 1
+          },
+          "first_state_step": {
+            "7": 1,
+            "8": 20,
+            "9": 6,
+            "13": 3,
+            "14": 12,
+            "15": 2,
+            "19": 3,
+            "24": 1
+          },
+          "initial_chunk_changes": 0,
+          "initial_matches": 48,
+          "initial_observation_changes": 0,
+          "initial_prefix_changes": 0,
+          "initial_state_changes": 0,
+          "left_only_requests": 175,
+          "left_only_returned": 2,
+          "length_changes": 45,
+          "outcomes": {
+            "cutoff_success": {
+              "both": 40,
+              "left_only": 3,
+              "neither": 1,
+              "right_only": 4
+            },
+            "terminal": {
+              "both": 40,
+              "left_only": 3,
+              "neither": 1,
+              "right_only": 4
+            }
+          },
+          "prefix_observation_changes": 1,
+          "prefix_observations": 76,
+          "prefix_state_changes": 0,
+          "prefix_states": 539,
+          "right_only_requests": 121,
+          "right_only_returned": 6,
+          "same_ordered_batch_and_lane": {
+            "chunk_changes": 0,
+            "max_abs": 0.0,
+            "n": 3
+          },
+          "same_width": {
+            "chunk_changes": 0,
+            "max_abs": 0.0,
+            "n": 46
+          },
+          "shared_inputs": 75,
+          "source_changes": 1514,
+          "state_changes": 5736,
+          "terminal_changes": 7
+        }
+      }
+    },
+    "2": {
+      "control": {
+        "calendar": {
+          "command_age_ticks": {
+            "0": 0,
+            "1": 0,
+            "2": 11,
+            "3": 228,
+            "4": 719,
+            "5": 1253,
+            "6": 1244,
+            "7": 1225,
+            "8": 1019,
+            "9": 587
+          },
+          "denied": 149,
+          "eligible_tick": {
+            "1": 0,
+            "2": 11,
+            "3": 224,
+            "4": 506,
+            "5": 511
+          },
+          "fallback": 689,
+          "fallback_runs": 97,
+          "feedback_steps": 6975,
+          "first_use_tick": {
+            "1": 0,
+            "2": 11,
+            "3": 217,
+            "4": 496,
+            "5": 494
+          },
+          "in_window": 724,
+          "installed": 1219,
+          "installed_unused": 1,
+          "installed_without_latch": 495,
+          "issued": 1413,
+          "late": 12,
+          "mean_age_ms": 312.7664651606745,
+          "new": 958,
+          "old": 5328,
+          "on_time": 1252,
+          "on_time_uninstalled": 33
+        },
+        "fixed": {
+          "command_age_ticks": {
+            "0": 0,
+            "1": 0,
+            "2": 58,
+            "3": 429,
+            "4": 842,
+            "5": 1258,
+            "6": 1251,
+            "7": 1180,
+            "8": 823,
+            "9": 405
+          },
+          "denied": 67,
+          "eligible_tick": {
+            "1": 0,
+            "2": 62,
+            "3": 379,
+            "4": 429,
+            "5": 387
+          },
+          "fallback": 310,
+          "fallback_runs": 52,
+          "feedback_steps": 6556,
+          "first_use_tick": {
+            "1": 0,
+            "2": 58,
+            "3": 373,
+            "4": 417,
+            "5": 380
+          },
+          "in_window": 848,
+          "installed": 1230,
+          "installed_unused": 2,
+          "installed_without_latch": 382,
+          "issued": 1329,
+          "late": 5,
+          "mean_age_ms": 296.63784822286266,
+          "new": 1329,
+          "old": 4917,
+          "on_time": 1257,
+          "on_time_uninstalled": 27
+        },
+        "proactive": {
+          "command_age_ticks": {
+            "0": 0,
+            "1": 0,
+            "2": 24,
+            "3": 426,
+            "4": 789,
+            "5": 1224,
+            "6": 1211,
+            "7": 1182,
+            "8": 777,
+            "9": 417
+          },
+          "denied": 32,
+          "eligible_tick": {
+            "1": 0,
+            "2": 27,
+            "3": 411,
+            "4": 381,
+            "5": 404
+          },
+          "fallback": 164,
+          "fallback_runs": 33,
+          "feedback_steps": 6214,
+          "first_use_tick": {
+            "1": 0,
+            "2": 24,
+            "3": 403,
+            "4": 366,
+            "5": 392
+          },
+          "in_window": 793,
+          "installed": 1189,
+          "installed_unused": 4,
+          "installed_without_latch": 396,
+          "issued": 1263,
+          "late": 8,
+          "mean_age_ms": 298.43801652892563,
+          "new": 1239,
+          "old": 4811,
+          "on_time": 1223,
+          "on_time_uninstalled": 34
+        }
+      },
+      "pairs": {
+        "calendar_vs_proactive": {
+          "both_denied": 2,
+          "both_returned": 69,
+          "by_width": {
+            "2/2": {
+              "chunk_changes": 0,
+              "n": 14
+            },
+            "2/3": {
+              "chunk_changes": 15,
+              "n": 15
+            },
+            "3/2": {
+              "chunk_changes": 4,
+              "n": 4
+            },
+            "3/3": {
+              "chunk_changes": 0,
+              "n": 16
+            },
+            "5/2": {
+              "chunk_changes": 1,
+              "n": 1
+            },
+            "5/3": {
+              "chunk_changes": 19,
+              "n": 19
+            }
+          },
+          "chunk_changes": 39,
+          "clients": 48,
+          "command_changes": 5664,
+          "common_requests": 1221,
+          "common_steps": 6242,
+          "different_width": {
+            "chunk_changes": 39,
+            "max_abs": 0.0048818383789061,
+            "n": 39
+          },
+          "first_command_sources": {
+            "fallback/new": 1,
+            "fallback/old": 3,
+            "new/new": 5,
+            "new/old": 12,
+            "old/new": 23,
+            "old/old": 4
+          },
+          "first_command_step": {
+            "8": 11,
+            "9": 17,
+            "10": 6,
+            "13": 1,
+            "14": 4,
+            "18": 3,
+            "19": 2,
+            "20": 1,
+            "23": 1,
+            "24": 1,
+            "29": 1
+          },
+          "first_observation_window": {
+            "2": 28,
+            "3": 11,
+            "4": 5,
+            "5": 3,
+            "6": 1
+          },
+          "first_state_step": {
+            "8": 11,
+            "9": 17,
+            "10": 6,
+            "13": 1,
+            "14": 4,
+            "18": 3,
+            "19": 2,
+            "20": 1,
+            "23": 1,
+            "24": 1,
+            "29": 1
+          },
+          "initial_chunk_changes": 0,
+          "initial_matches": 48,
+          "initial_observation_changes": 0,
+          "initial_prefix_changes": 0,
+          "initial_state_changes": 0,
+          "left_only_requests": 192,
+          "left_only_returned": 2,
+          "length_changes": 47,
+          "outcomes": {
+            "cutoff_success": {
+              "both": 45,
+              "left_only": 0,
+              "neither": 0,
+              "right_only": 3
+            },
+            "terminal": {
+              "both": 45,
+              "left_only": 0,
+              "neither": 0,
+              "right_only": 3
+            }
+          },
+          "prefix_observation_changes": 0,
+          "prefix_observations": 82,
+          "prefix_state_changes": 0,
+          "prefix_states": 558,
+          "right_only_requests": 42,
+          "right_only_returned": 9,
+          "same_ordered_batch_and_lane": {
+            "chunk_changes": 0,
+            "max_abs": 0.0,
+            "n": 23
+          },
+          "same_width": {
+            "chunk_changes": 0,
+            "max_abs": 0.0,
+            "n": 30
+          },
+          "shared_inputs": 82,
+          "source_changes": 1801,
+          "state_changes": 5684,
+          "terminal_changes": 3
+        },
+        "fixed_vs_calendar": {
+          "both_denied": 2,
+          "both_returned": 44,
+          "by_width": {
+            "1/2": {
+              "chunk_changes": 4,
+              "n": 4
+            },
+            "2/2": {
+              "chunk_changes": 0,
+              "n": 7
+            },
+            "2/3": {
+              "chunk_changes": 1,
+              "n": 1
+            },
+            "2/5": {
+              "chunk_changes": 3,
+              "n": 3
+            },
+            "3/2": {
+              "chunk_changes": 8,
+              "n": 8
+            },
+            "3/3": {
+              "chunk_changes": 0,
+              "n": 3
+            },
+            "3/5": {
+              "chunk_changes": 18,
+              "n": 18
+            }
+          },
+          "chunk_changes": 34,
+          "clients": 48,
+          "command_changes": 5826,
+          "common_requests": 1229,
+          "common_steps": 6297,
+          "different_width": {
+            "chunk_changes": 34,
+            "max_abs": 0.0048818383789061,
+            "n": 34
+          },
+          "first_command_sources": {
+            "fallback/new": 1,
+            "new/old": 26,
+            "old/fallback": 4,
+            "old/new": 17
+          },
+          "first_command_step": {
+            "8": 17,
+            "9": 26,
+            "10": 4,
+            "14": 1
+          },
+          "first_observation_window": {
+            "2": 43,
+            "3": 5
+          },
+          "first_state_step": {
+            "8": 17,
+            "9": 26,
+            "10": 4,
+            "14": 1
+          },
+          "initial_chunk_changes": 0,
+          "initial_matches": 48,
+          "initial_observation_changes": 0,
+          "initial_prefix_changes": 0,
+          "initial_state_changes": 0,
+          "left_only_requests": 100,
+          "left_only_returned": 7,
+          "length_changes": 47,
+          "outcomes": {
+            "cutoff_success": {
+              "both": 43,
+              "left_only": 3,
+              "neither": 0,
+              "right_only": 2
+            },
+            "terminal": {
+              "both": 43,
+              "left_only": 3,
+              "neither": 0,
+              "right_only": 2
+            }
+          },
+          "prefix_observation_changes": 0,
+          "prefix_observations": 53,
+          "prefix_state_changes": 0,
+          "prefix_states": 424,
+          "right_only_requests": 184,
+          "right_only_returned": 0,
+          "same_ordered_batch_and_lane": {
+            "chunk_changes": 0,
+            "max_abs": null,
+            "n": 0
+          },
+          "same_width": {
+            "chunk_changes": 0,
+            "max_abs": 0.0,
+            "n": 10
+          },
+          "shared_inputs": 53,
+          "source_changes": 1920,
+          "state_changes": 5873,
+          "terminal_changes": 5
+        },
+        "fixed_vs_proactive": {
+          "both_denied": 0,
+          "both_returned": 126,
+          "by_width": {
+            "1/2": {
+              "chunk_changes": 4,
+              "n": 4
+            },
+            "2/2": {
+              "chunk_changes": 0,
+              "n": 6
+            },
+            "2/3": {
+              "chunk_changes": 7,
+              "n": 7
+            },
+            "2/4": {
+              "chunk_changes": 2,
+              "n": 2
+            },
+            "2/5": {
+              "chunk_changes": 1,
+              "n": 1
+            },
+            "3/2": {
+              "chunk_changes": 7,
+              "n": 7
+            },
+            "3/3": {
+              "chunk_changes": 0,
+              "n": 96
+            },
+            "3/5": {
+              "chunk_changes": 3,
+              "n": 3
+            }
+          },
+          "chunk_changes": 24,
+          "clients": 48,
+          "command_changes": 5268,
+          "common_requests": 1208,
+          "common_steps": 6178,
+          "different_width": {
+            "chunk_changes": 24,
+            "max_abs": 0.004850466796875064,
+            "n": 24
+          },
+          "first_command_sources": {
+            "fallback/old": 1,
+            "new/old": 17,
+            "old/fallback": 4,
+            "old/new": 22,
+            "old/old": 3
+          },
+          "first_command_step": {
+            "8": 20,
+            "9": 7,
+            "10": 6,
+            "14": 10,
+            "15": 2,
+            "124": 2
+          },
+          "first_observation_window": {
+            "2": 27,
+            "3": 16,
+            "4": 2,
+            "25": 2
+          },
+          "first_state_step": {
+            "8": 20,
+            "9": 7,
+            "10": 6,
+            "14": 10,
+            "15": 2,
+            "124": 2
+          },
+          "initial_chunk_changes": 0,
+          "initial_matches": 48,
+          "initial_observation_changes": 0,
+          "initial_prefix_changes": 0,
+          "initial_state_changes": 0,
+          "left_only_requests": 121,
+          "left_only_returned": 3,
+          "length_changes": 41,
+          "outcomes": {
+            "cutoff_success": {
+              "both": 46,
+              "left_only": 0,
+              "neither": 0,
+              "right_only": 2
+            },
+            "terminal": {
+              "both": 46,
+              "left_only": 0,
+              "neither": 0,
+              "right_only": 2
+            }
+          },
+          "prefix_observation_changes": 0,
+          "prefix_observations": 136,
+          "prefix_state_changes": 0,
+          "prefix_states": 817,
+          "right_only_requests": 55,
+          "right_only_returned": 7,
+          "same_ordered_batch_and_lane": {
+            "chunk_changes": 0,
+            "max_abs": 0.0,
+            "n": 45
+          },
+          "same_width": {
+            "chunk_changes": 0,
+            "max_abs": 0.0,
+            "n": 102
+          },
+          "shared_inputs": 136,
+          "source_changes": 1087,
+          "state_changes": 5361,
+          "terminal_changes": 2
+        }
+      }
+    }
+  },
+  "scope": "Descriptive comparisons by block, phase and robot. Repeat pairs use 1 then 2. Terminal outcomes include late completions. Cutoff success requires the final step to end by the reservation boundary. Each start occurs in both phases. Initial matches require equal initial state, observation, full chunk and startup commands, states and done flags. Common steps and requests stop at the shorter trace. Prefix states follow identical commands, prefix observations precede the first changed command. Step indices start at zero including startup. Request windows start at one. Shared inputs require the same focal observation hash and noise key. Returns include late chunks. Width and action comparisons require two returns on shared inputs. Ordered batch and lane is a subset of same width. Chunk equality compares all 70 logged numbers without tolerance. Eligibility requires receipt strictly before a tick. Tick 5 first use requires actual next-buffer consumption. Ages count nominal 50 ms ticks since the source capture, excluding startup steps and fallback. The initial tail uses nominal capture zero. Fallback holds the gripper and zeros relative pose. Starts recur and stopping can differ. Hashes do not verify model tensors. Timing, peers, rendering and runtime may vary. These traces cannot isolate a causal effect of width or scheduling."
+}

@@ -1,0 +1,572 @@
+{
+  "scope": "Engineering checks only. No performance, prevalence or counterfactual claim.",
+  "totals": {
+    "dispatches": 259,
+    "dispatches_before_first_exit": 185,
+    "one_batch": 251,
+    "decisions_with_timing_choice": 0,
+    "above_frozen_budget": 74,
+    "over_planning_allowance": 1,
+    "return_over_allowance": 4,
+    "late": 16,
+    "on_time_tick_5": 87,
+    "early_unused": 0,
+    "overruns": 2,
+    "overlap_requests": 451,
+    "robot_steps": 2515,
+    "requests": 454,
+    "unissued_windows": 134,
+    "multiple_pending": 109,
+    "split_overload": 7,
+    "predicted_overload": 15,
+    "split_on_time": 1
+  },
+  "workloads": {
+    "n1_spacing0_wait0": {
+      "sha256": "38381f3a01a5aa88d2035e60391d8d1ca11e6b3e23f4cd648c36d9179127c14e",
+      "clients": 1,
+      "spacing_ns": 0,
+      "wait_ns": 0,
+      "stats": {
+        "dispatches": 12,
+        "dispatches_before_first_exit": 12,
+        "one_batch": 12,
+        "decisions_with_timing_choice": 0,
+        "above_frozen_budget": 1,
+        "over_planning_allowance": 1,
+        "return_over_allowance": 0,
+        "late": 0,
+        "on_time_tick_5": 0,
+        "early_unused": 0,
+        "overruns": 0,
+        "overlap_requests": 12,
+        "robot_steps": 65,
+        "requests": 12,
+        "unissued_windows": 0
+      },
+      "client_end": {
+        "complete": 1
+      },
+      "batch_histogram": {
+        "1": 12
+      },
+      "exchange_reasons": {},
+      "install_tick": {
+        "3": 1,
+        "2": 11
+      },
+      "median_ready_ms": 97.160664,
+      "max_lag_ms": 13.151959,
+      "max_capture_lag_ms": 0.139035,
+      "error_free_pacing": true
+    },
+    "n2_spacing0_wait0": {
+      "sha256": "0428b3f1f9f1d80e076c691319d4f7a93afc5cd32add4c06bc4db5169e6832c2",
+      "clients": 2,
+      "spacing_ns": 0,
+      "wait_ns": 0,
+      "stats": {
+        "dispatches": 23,
+        "dispatches_before_first_exit": 23,
+        "one_batch": 23,
+        "decisions_with_timing_choice": 0,
+        "above_frozen_budget": 1,
+        "over_planning_allowance": 0,
+        "multiple_pending": 1,
+        "return_over_allowance": 1,
+        "late": 0,
+        "on_time_tick_5": 0,
+        "early_unused": 0,
+        "overruns": 1,
+        "overlap_requests": 24,
+        "robot_steps": 130,
+        "requests": 24,
+        "unissued_windows": 0
+      },
+      "client_end": {
+        "complete": 2
+      },
+      "batch_histogram": {
+        "1": 22,
+        "2": 1
+      },
+      "exchange_reasons": {},
+      "install_tick": {
+        "2": 11,
+        "3": 2,
+        "4": 11
+      },
+      "median_ready_ms": 139.70791,
+      "max_lag_ms": 20.033278,
+      "max_capture_lag_ms": 0.218918,
+      "error_free_pacing": false
+    },
+    "n2_spacing0_wait5000000": {
+      "sha256": "e63638bfdeae23ad6e0302c34e2923f585d4abd4e235f1dd2fbca309aff47796",
+      "clients": 2,
+      "spacing_ns": 0,
+      "wait_ns": 5000000,
+      "stats": {
+        "dispatches": 12,
+        "dispatches_before_first_exit": 12,
+        "one_batch": 12,
+        "multiple_pending": 12,
+        "decisions_with_timing_choice": 0,
+        "above_frozen_budget": 1,
+        "over_planning_allowance": 0,
+        "return_over_allowance": 0,
+        "late": 0,
+        "on_time_tick_5": 0,
+        "early_unused": 0,
+        "overruns": 0,
+        "overlap_requests": 24,
+        "robot_steps": 130,
+        "requests": 24,
+        "unissued_windows": 0
+      },
+      "client_end": {
+        "complete": 2
+      },
+      "batch_histogram": {
+        "2": 12
+      },
+      "exchange_reasons": {},
+      "install_tick": {
+        "3": 24
+      },
+      "median_ready_ms": 124.80299500000001,
+      "max_lag_ms": 8.628646,
+      "max_capture_lag_ms": 0.193889,
+      "error_free_pacing": true
+    },
+    "n2_spacing125000000_wait0": {
+      "sha256": "8e61a0ce24ce137611e5217c8e24e488f45cf5b9b43250a6c2f586ad031d366f",
+      "clients": 2,
+      "spacing_ns": 125000000,
+      "wait_ns": 0,
+      "stats": {
+        "dispatches": 24,
+        "dispatches_before_first_exit": 24,
+        "one_batch": 24,
+        "decisions_with_timing_choice": 0,
+        "above_frozen_budget": 5,
+        "over_planning_allowance": 0,
+        "return_over_allowance": 0,
+        "late": 0,
+        "on_time_tick_5": 0,
+        "early_unused": 0,
+        "overruns": 0,
+        "overlap_requests": 24,
+        "robot_steps": 130,
+        "requests": 24,
+        "unissued_windows": 0
+      },
+      "client_end": {
+        "complete": 2
+      },
+      "batch_histogram": {
+        "1": 24
+      },
+      "exchange_reasons": {},
+      "install_tick": {
+        "2": 18,
+        "3": 6
+      },
+      "median_ready_ms": 95.692687,
+      "max_lag_ms": 6.009134,
+      "max_capture_lag_ms": 0.391125,
+      "error_free_pacing": true
+    },
+    "n2_spacing125000000_wait5000000": {
+      "sha256": "50eb900a3d6005336b1c4c5136639bffbc5862e2124675234081d498faae624a",
+      "clients": 2,
+      "spacing_ns": 125000000,
+      "wait_ns": 5000000,
+      "stats": {
+        "dispatches": 24,
+        "dispatches_before_first_exit": 24,
+        "one_batch": 24,
+        "decisions_with_timing_choice": 0,
+        "above_frozen_budget": 14,
+        "over_planning_allowance": 0,
+        "return_over_allowance": 1,
+        "late": 0,
+        "on_time_tick_5": 0,
+        "early_unused": 0,
+        "overruns": 1,
+        "overlap_requests": 24,
+        "robot_steps": 130,
+        "requests": 24,
+        "unissued_windows": 0
+      },
+      "client_end": {
+        "complete": 2
+      },
+      "batch_histogram": {
+        "1": 24
+      },
+      "exchange_reasons": {},
+      "install_tick": {
+        "3": 20,
+        "2": 4
+      },
+      "median_ready_ms": 108.81992199999999,
+      "max_lag_ms": 5.402889,
+      "max_capture_lag_ms": 0.888043,
+      "error_free_pacing": false
+    },
+    "n4_spacing0_wait0": {
+      "sha256": "1d5bc7265de6964cd3572502834aba1b07d5acb788bce3a487a4cd285563d409",
+      "clients": 4,
+      "spacing_ns": 0,
+      "wait_ns": 0,
+      "stats": {
+        "dispatches": 14,
+        "dispatches_before_first_exit": 2,
+        "one_batch": 13,
+        "decisions_with_timing_choice": 0,
+        "above_frozen_budget": 10,
+        "over_planning_allowance": 0,
+        "split_overload": 1,
+        "predicted_overload": 2,
+        "multiple_pending": 1,
+        "return_over_allowance": 0,
+        "late": 3,
+        "on_time_tick_5": 1,
+        "early_unused": 0,
+        "overruns": 0,
+        "overlap_requests": 14,
+        "robot_steps": 95,
+        "requests": 15,
+        "unissued_windows": 33
+      },
+      "client_end": {
+        "complete": 1,
+        "expired": 3
+      },
+      "batch_histogram": {
+        "1": 13,
+        "2": 1
+      },
+      "exchange_reasons": {},
+      "install_tick": {
+        "3": 8,
+        "none": 4,
+        "2": 3
+      },
+      "median_ready_ms": 107.138916,
+      "max_lag_ms": 13.58938,
+      "max_capture_lag_ms": 0.282985,
+      "error_free_pacing": false
+    },
+    "n4_spacing0_wait5000000": {
+      "sha256": "bb6d72aaaebb59a7908d024ecdb410cf62088b217900da04fdba98fc24c6a245",
+      "clients": 4,
+      "spacing_ns": 0,
+      "wait_ns": 5000000,
+      "stats": {
+        "dispatches": 12,
+        "dispatches_before_first_exit": 12,
+        "one_batch": 12,
+        "multiple_pending": 12,
+        "decisions_with_timing_choice": 0,
+        "above_frozen_budget": 12,
+        "over_planning_allowance": 0,
+        "return_over_allowance": 0,
+        "late": 0,
+        "on_time_tick_5": 0,
+        "early_unused": 0,
+        "overruns": 0,
+        "overlap_requests": 48,
+        "robot_steps": 260,
+        "requests": 48,
+        "unissued_windows": 0
+      },
+      "client_end": {
+        "complete": 4
+      },
+      "batch_histogram": {
+        "4": 12
+      },
+      "exchange_reasons": {},
+      "install_tick": {
+        "4": 48
+      },
+      "median_ready_ms": 170.773035,
+      "max_lag_ms": 8.743304,
+      "max_capture_lag_ms": 0.266048,
+      "error_free_pacing": true
+    },
+    "n4_spacing62500000_wait0": {
+      "sha256": "51387c49ff28d63d37eb0bea059b59c3fdd29fcad17b825e50edd4943cb36d60",
+      "clients": 4,
+      "spacing_ns": 62500000,
+      "wait_ns": 0,
+      "stats": {
+        "dispatches": 25,
+        "dispatches_before_first_exit": 18,
+        "one_batch": 24,
+        "decisions_with_timing_choice": 0,
+        "above_frozen_budget": 16,
+        "over_planning_allowance": 0,
+        "multiple_pending": 18,
+        "split_overload": 1,
+        "predicted_overload": 2,
+        "return_over_allowance": 0,
+        "late": 2,
+        "on_time_tick_5": 16,
+        "early_unused": 0,
+        "overruns": 0,
+        "overlap_requests": 42,
+        "robot_steps": 230,
+        "requests": 42,
+        "unissued_windows": 6
+      },
+      "client_end": {
+        "expired": 2,
+        "complete": 2
+      },
+      "batch_histogram": {
+        "1": 8,
+        "2": 17
+      },
+      "exchange_reasons": {},
+      "install_tick": {
+        "3": 4,
+        "none": 18,
+        "4": 18,
+        "2": 2
+      },
+      "median_ready_ms": 181.42204099999998,
+      "max_lag_ms": 28.104241,
+      "max_capture_lag_ms": 0.971687,
+      "error_free_pacing": false
+    },
+    "n4_spacing62500000_wait5000000": {
+      "sha256": "fcdcd2fcd247914deca464dbca2ee695555ff59f0cefc09841f9d9f503a36901",
+      "clients": 4,
+      "spacing_ns": 62500000,
+      "wait_ns": 5000000,
+      "stats": {
+        "dispatches": 32,
+        "dispatches_before_first_exit": 31,
+        "one_batch": 32,
+        "decisions_with_timing_choice": 0,
+        "above_frozen_budget": 0,
+        "over_planning_allowance": 0,
+        "multiple_pending": 16,
+        "return_over_allowance": 0,
+        "late": 0,
+        "on_time_tick_5": 1,
+        "early_unused": 0,
+        "overruns": 0,
+        "overlap_requests": 48,
+        "robot_steps": 260,
+        "requests": 48,
+        "unissued_windows": 0
+      },
+      "client_end": {
+        "complete": 4
+      },
+      "batch_histogram": {
+        "1": 16,
+        "2": 16
+      },
+      "exchange_reasons": {},
+      "install_tick": {
+        "2": 1,
+        "none": 1,
+        "3": 29,
+        "4": 17
+      },
+      "median_ready_ms": 143.169348,
+      "max_lag_ms": 28.28625,
+      "max_capture_lag_ms": 0.232774,
+      "error_free_pacing": true
+    },
+    "n6_spacing0_wait0": {
+      "sha256": "d1b3c8f7b61468f87f6e6e3fcbfbbe3f5849aa8c00714c749d8915183f7bf7c9",
+      "clients": 6,
+      "spacing_ns": 0,
+      "wait_ns": 0,
+      "stats": {
+        "dispatches": 24,
+        "dispatches_before_first_exit": 3,
+        "one_batch": 22,
+        "decisions_with_timing_choice": 0,
+        "above_frozen_budget": 0,
+        "over_planning_allowance": 0,
+        "split_overload": 2,
+        "predicted_overload": 4,
+        "multiple_pending": 15,
+        "return_over_allowance": 0,
+        "late": 2,
+        "on_time_tick_5": 30,
+        "early_unused": 0,
+        "overruns": 0,
+        "overlap_requests": 49,
+        "robot_steps": 285,
+        "requests": 51,
+        "unissued_windows": 21
+      },
+      "client_end": {
+        "complete": 4,
+        "expired": 2
+      },
+      "batch_histogram": {
+        "1": 9,
+        "4": 3,
+        "2": 6,
+        "3": 6
+      },
+      "exchange_reasons": {},
+      "install_tick": {
+        "none": 32,
+        "3": 15,
+        "2": 4
+      },
+      "median_ready_ms": 217.269782,
+      "max_lag_ms": 20.07731,
+      "max_capture_lag_ms": 0.424945,
+      "error_free_pacing": false
+    },
+    "n6_spacing0_wait5000000": {
+      "sha256": "18c8ab265af641a462c3693f85f29998b33a46f0d8c6aae27fa5b66e2ac9f038",
+      "clients": 6,
+      "spacing_ns": 0,
+      "wait_ns": 5000000,
+      "stats": {
+        "dispatches": 13,
+        "dispatches_before_first_exit": 3,
+        "one_batch": 13,
+        "multiple_pending": 12,
+        "decisions_with_timing_choice": 0,
+        "above_frozen_budget": 7,
+        "over_planning_allowance": 0,
+        "predicted_overload": 1,
+        "return_over_allowance": 1,
+        "late": 1,
+        "on_time_tick_5": 21,
+        "early_unused": 0,
+        "overruns": 0,
+        "overlap_requests": 62,
+        "robot_steps": 340,
+        "requests": 62,
+        "unissued_windows": 10
+      },
+      "client_end": {
+        "complete": 5,
+        "expired": 1
+      },
+      "batch_histogram": {
+        "6": 1,
+        "5": 11,
+        "1": 1
+      },
+      "exchange_reasons": {},
+      "install_tick": {
+        "none": 22,
+        "4": 40
+      },
+      "median_ready_ms": 196.430629,
+      "max_lag_ms": 7.980774,
+      "max_capture_lag_ms": 3.216914,
+      "error_free_pacing": false
+    },
+    "n6_spacing41666666_wait0": {
+      "sha256": "734265ea21d90e4c7bb238dacf1738c429efe827bef6cca421c5253935c3e4d7",
+      "clients": 6,
+      "spacing_ns": 41666666,
+      "wait_ns": 0,
+      "stats": {
+        "dispatches": 16,
+        "dispatches_before_first_exit": 6,
+        "one_batch": 14,
+        "decisions_with_timing_choice": 0,
+        "above_frozen_budget": 7,
+        "over_planning_allowance": 0,
+        "multiple_pending": 5,
+        "split_overload": 2,
+        "predicted_overload": 4,
+        "return_over_allowance": 0,
+        "late": 5,
+        "on_time_tick_5": 5,
+        "early_unused": 0,
+        "overruns": 0,
+        "overlap_requests": 24,
+        "robot_steps": 150,
+        "requests": 24,
+        "unissued_windows": 48
+      },
+      "client_end": {
+        "expired": 5,
+        "complete": 1
+      },
+      "batch_histogram": {
+        "1": 12,
+        "2": 2,
+        "3": 1,
+        "5": 1
+      },
+      "exchange_reasons": {},
+      "install_tick": {
+        "3": 6,
+        "none": 10,
+        "4": 4,
+        "2": 4
+      },
+      "median_ready_ms": 171.909262,
+      "max_lag_ms": 27.388494,
+      "max_capture_lag_ms": 0.218102,
+      "error_free_pacing": false
+    },
+    "n6_spacing41666666_wait5000000": {
+      "sha256": "b4e0ccbe4d5f692f72b72eb5dd15b61ca3cac2444b708250325f896b429bc5f1",
+      "clients": 6,
+      "spacing_ns": 41666666,
+      "wait_ns": 5000000,
+      "stats": {
+        "dispatches": 28,
+        "dispatches_before_first_exit": 15,
+        "one_batch": 26,
+        "decisions_with_timing_choice": 0,
+        "above_frozen_budget": 0,
+        "over_planning_allowance": 0,
+        "multiple_pending": 17,
+        "split_on_time": 1,
+        "split_overload": 1,
+        "predicted_overload": 2,
+        "return_over_allowance": 1,
+        "late": 3,
+        "on_time_tick_5": 13,
+        "early_unused": 0,
+        "overruns": 0,
+        "overlap_requests": 56,
+        "robot_steps": 310,
+        "requests": 56,
+        "unissued_windows": 16
+      },
+      "client_end": {
+        "expired": 3,
+        "complete": 3
+      },
+      "batch_histogram": {
+        "1": 12,
+        "2": 6,
+        "3": 9,
+        "5": 1
+      },
+      "exchange_reasons": {},
+      "install_tick": {
+        "2": 4,
+        "4": 19,
+        "none": 16,
+        "3": 17
+      },
+      "median_ready_ms": 175.512155,
+      "max_lag_ms": 21.129843,
+      "max_capture_lag_ms": 0.250404,
+      "error_free_pacing": false
+    }
+  }
+}

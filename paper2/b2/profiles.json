@@ -1,0 +1,161 @@
+{
+  "profiles": {
+    "fast": {
+      "planning_ns": 0,
+      "profile_ns": {
+        "1": 74706486,
+        "2": 103265303,
+        "3": 114732829,
+        "4": 138409514,
+        "5": 163736510,
+        "6": 173145829
+      },
+      "return_ns": 0
+    },
+    "minimum": {
+      "planning_ns": 0,
+      "profile_ns": {
+        "1": 67592172,
+        "2": 95958356,
+        "3": 108124120,
+        "4": 133829810,
+        "5": 163539989,
+        "6": 173145829
+      },
+      "return_ns": 0
+    },
+    "original": {
+      "per_size": {
+        "1": {
+          "n": 117,
+          "planning_p95_ns": 156404,
+          "return_p95_ns": 1349415,
+          "service_p95_ns": 109231246,
+          "source": "fleet",
+          "weak_sample": false
+        },
+        "2": {
+          "n": 352,
+          "planning_p95_ns": 137421,
+          "return_p95_ns": 1464551,
+          "service_p95_ns": 142205501,
+          "source": "fleet",
+          "weak_sample": false
+        },
+        "3": {
+          "n": 145,
+          "planning_p95_ns": 125662,
+          "return_p95_ns": 1610418,
+          "service_p95_ns": 151440885,
+          "source": "fleet",
+          "weak_sample": false
+        },
+        "4": {
+          "n": 146,
+          "planning_p95_ns": 218916,
+          "return_p95_ns": 1800388,
+          "service_p95_ns": 183551506,
+          "source": "fleet",
+          "weak_sample": false
+        },
+        "5": {
+          "n": 86,
+          "planning_p95_ns": 300857,
+          "return_p95_ns": 1634698,
+          "service_p95_ns": 202998732,
+          "source": "fleet",
+          "weak_sample": false
+        },
+        "6": {
+          "n": 60,
+          "planning_p95_ns": 211579,
+          "return_p95_ns": 1889366,
+          "service_p95_ns": 219999382,
+          "source": "fleet",
+          "weak_sample": false
+        }
+      },
+      "planning_ns": 500000,
+      "profile_ns": {
+        "1": 109231246,
+        "2": 142205501,
+        "3": 151440885,
+        "4": 183551506,
+        "5": 202998732,
+        "6": 219999382
+      },
+      "return_ns": 2000000
+    },
+    "updated": {
+      "per_size": {
+        "1": {
+          "n": 286,
+          "planning_p95_ns": 121456,
+          "return_p95_ns": 994695,
+          "service_p95_ns": 97582655,
+          "source": "fleet",
+          "weak_sample": false
+        },
+        "2": {
+          "n": 517,
+          "planning_p95_ns": 124270,
+          "return_p95_ns": 1166132,
+          "service_p95_ns": 121889862,
+          "source": "fleet",
+          "weak_sample": false
+        },
+        "3": {
+          "n": 309,
+          "planning_p95_ns": 102244,
+          "return_p95_ns": 1606060,
+          "service_p95_ns": 137710745,
+          "source": "fleet",
+          "weak_sample": false
+        },
+        "4": {
+          "n": 51,
+          "planning_p95_ns": 164928,
+          "return_p95_ns": 1865510,
+          "service_p95_ns": 162332356,
+          "source": "fleet",
+          "weak_sample": false
+        },
+        "5": {
+          "n": 26,
+          "planning_p95_ns": 184846,
+          "return_p95_ns": 1487179,
+          "service_p95_ns": 180308043,
+          "source": "fleet",
+          "weak_sample": false
+        },
+        "6": {
+          "n": 20,
+          "planning_p95_ns": 186563,
+          "return_p95_ns": 1760423,
+          "service_p95_ns": 194499399,
+          "source": "fleet",
+          "weak_sample": false
+        }
+      },
+      "planning_ns": 500000,
+      "profile_ns": {
+        "1": 97582655,
+        "2": 121889862,
+        "3": 137710745,
+        "4": 162332356,
+        "5": 180308043,
+        "6": 194499399
+      },
+      "return_ns": 2000000
+    }
+  },
+  "scope": "Original and updated are frozen B0 and B1 p95 fits including allowances. Fast uses B1 nearest-rank p05 and minimum uses observed B1 minima. Both omit planning and delivery. These are empirical sensitivities.",
+  "sizes": {
+    "1": 286,
+    "2": 517,
+    "3": 309,
+    "4": 51,
+    "5": 26,
+    "6": 20
+  }
+}

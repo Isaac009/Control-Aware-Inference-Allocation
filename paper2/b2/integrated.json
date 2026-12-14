@@ -1,0 +1,311 @@
+{
+  "across": {
+    "counts": {
+      "action_changes": 0,
+      "actions": 30,
+      "command_changes": 0,
+      "commands": 180,
+      "identical": 6,
+      "observation_changes": 0,
+      "observations": 30,
+      "pairs": 6,
+      "prefix_action_changes": 0,
+      "prefix_actions": 30,
+      "prefix_observation_changes": 0,
+      "prefix_observations": 30,
+      "prefix_state_changes": 0,
+      "prefix_states": 180,
+      "prefix_terminal_changes": 0
+    },
+    "differences": [],
+    "exact": true,
+    "max_abs": {
+      "actions": 0.0,
+      "commands": 0.0,
+      "prefix_actions": 0.0
+    }
+  },
+  "gpu": "7, GPU-b8949743-3fc1-0e76-ec05-2074b917d753, NVIDIA RTX PRO 6000 Blackwell Server Edition, 580.178.04",
+  "passed": true,
+  "prefix_exact": true,
+  "runs": {
+    "b2_integrated_001": {
+      "equal_lane_tensors": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "exact_calls": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "followups": 5,
+      "initial": true,
+      "initial_observations": [
+        "602b0fc0d301449627ed0e262179d84ceec2d90752281f559673320ff8490b6d",
+        "602b0fc0d301449627ed0e262179d84ceec2d90752281f559673320ff8490b6d",
+        "602b0fc0d301449627ed0e262179d84ceec2d90752281f559673320ff8490b6d",
+        "a53aba2a1a2a4263b800a90016b02421884b19bc7fbbbeed4bdd27fe10f792f1",
+        "a53aba2a1a2a4263b800a90016b02421884b19bc7fbbbeed4bdd27fe10f792f1",
+        "a53aba2a1a2a4263b800a90016b02421884b19bc7fbbbeed4bdd27fe10f792f1"
+      ],
+      "passed": true,
+      "reference_egl_observation_matches": 0,
+      "replicas": {
+        "counts": {
+          "action_changes": 0,
+          "actions": 30,
+          "command_changes": 0,
+          "commands": 180,
+          "identical": 6,
+          "observation_changes": 0,
+          "observations": 30,
+          "pairs": 6,
+          "prefix_action_changes": 0,
+          "prefix_actions": 30,
+          "prefix_observation_changes": 0,
+          "prefix_observations": 30,
+          "prefix_state_changes": 0,
+          "prefix_states": 180,
+          "prefix_terminal_changes": 0
+        },
+        "differences": [],
+        "exact": true,
+        "max_abs": {
+          "actions": 0.0,
+          "commands": 0.0,
+          "prefix_actions": 0.0
+        }
+      },
+      "steps": 180
+    },
+    "b2_integrated_002": {
+      "equal_lane_tensors": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "exact_calls": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "followups": 5,
+      "initial": true,
+      "initial_observations": [
+        "602b0fc0d301449627ed0e262179d84ceec2d90752281f559673320ff8490b6d",
+        "602b0fc0d301449627ed0e262179d84ceec2d90752281f559673320ff8490b6d",
+        "602b0fc0d301449627ed0e262179d84ceec2d90752281f559673320ff8490b6d",
+        "a53aba2a1a2a4263b800a90016b02421884b19bc7fbbbeed4bdd27fe10f792f1",
+        "a53aba2a1a2a4263b800a90016b02421884b19bc7fbbbeed4bdd27fe10f792f1",
+        "a53aba2a1a2a4263b800a90016b02421884b19bc7fbbbeed4bdd27fe10f792f1"
+      ],
+      "passed": true,
+      "reference_egl_observation_matches": 0,
+      "replicas": {
+        "counts": {
+          "action_changes": 0,
+          "actions": 30,
+          "command_changes": 0,
+          "commands": 180,
+          "identical": 6,
+          "observation_changes": 0,
+          "observations": 30,
+          "pairs": 6,
+          "prefix_action_changes": 0,
+          "prefix_actions": 30,
+          "prefix_observation_changes": 0,
+          "prefix_observations": 30,
+          "prefix_state_changes": 0,
+          "prefix_states": 180,
+          "prefix_terminal_changes": 0
+        },
+        "differences": [],
+        "exact": true,
+        "max_abs": {
+          "actions": 0.0,
+          "commands": 0.0,
+          "prefix_actions": 0.0
+        }
+      },
+      "steps": 180
+    }
+  },
+  "scope": "Single-thread OSMesa and strict kernels. The initial grants are archived. The five follow-ups use the new software views with fresh policy sampling. Feedback control only. No live service calibration or task labels.",
+  "tensors": [
+    {
+      "adapter": {
+        "changed": 0,
+        "elements": 420,
+        "exact": true,
+        "lanes": [],
+        "max_abs": 0.0
+      },
+      "decoded": {
+        "changes": {},
+        "comparisons": 3,
+        "exact": true,
+        "matches": 3,
+        "max_abs": 0.0
+      },
+      "exact": true,
+      "inputs": {
+        "changes": {},
+        "comparisons": 12,
+        "exact": true,
+        "matches": 12,
+        "max_abs": 0.0,
+        "metadata_changes": [],
+        "missing": []
+      },
+      "normalized": {
+        "changes": {},
+        "comparisons": 3,
+        "exact": true,
+        "matches": 3,
+        "max_abs": 0.0
+      }
+    },
+    {
+      "adapter": {
+        "changed": 0,
+        "elements": 420,
+        "exact": true,
+        "lanes": [],
+        "max_abs": 0.0
+      },
+      "decoded": {
+        "changes": {},
+        "comparisons": 3,
+        "exact": true,
+        "matches": 3,
+        "max_abs": 0.0
+      },
+      "exact": true,
+      "inputs": {
+        "changes": {},
+        "comparisons": 12,
+        "exact": true,
+        "matches": 12,
+        "max_abs": 0.0,
+        "metadata_changes": [],
+        "missing": []
+      },
+      "normalized": {
+        "changes": {},
+        "comparisons": 3,
+        "exact": true,
+        "matches": 3,
+        "max_abs": 0.0
+      }
+    },
+    {
+      "adapter": {
+        "changed": 0,
+        "elements": 420,
+        "exact": true,
+        "lanes": [],
+        "max_abs": 0.0
+      },
+      "decoded": {
+        "changes": {},
+        "comparisons": 3,
+        "exact": true,
+        "matches": 3,
+        "max_abs": 0.0
+      },
+      "exact": true,
+      "inputs": {
+        "changes": {},
+        "comparisons": 12,
+        "exact": true,
+        "matches": 12,
+        "max_abs": 0.0,
+        "metadata_changes": [],
+        "missing": []
+      },
+      "normalized": {
+        "changes": {},
+        "comparisons": 3,
+        "exact": true,
+        "matches": 3,
+        "max_abs": 0.0
+      }
+    },
+    {
+      "adapter": {
+        "changed": 0,
+        "elements": 420,
+        "exact": true,
+        "lanes": [],
+        "max_abs": 0.0
+      },
+      "decoded": {
+        "changes": {},
+        "comparisons": 3,
+        "exact": true,
+        "matches": 3,
+        "max_abs": 0.0
+      },
+      "exact": true,
+      "inputs": {
+        "changes": {},
+        "comparisons": 12,
+        "exact": true,
+        "matches": 12,
+        "max_abs": 0.0,
+        "metadata_changes": [],
+        "missing": []
+      },
+      "normalized": {
+        "changes": {},
+        "comparisons": 3,
+        "exact": true,
+        "matches": 3,
+        "max_abs": 0.0
+      }
+    },
+    {
+      "adapter": {
+        "changed": 0,
+        "elements": 420,
+        "exact": true,
+        "lanes": [],
+        "max_abs": 0.0
+      },
+      "decoded": {
+        "changes": {},
+        "comparisons": 3,
+        "exact": true,
+        "matches": 3,
+        "max_abs": 0.0
+      },
+      "exact": true,
+      "inputs": {
+        "changes": {},
+        "comparisons": 12,
+        "exact": true,
+        "matches": 12,
+        "max_abs": 0.0,
+        "metadata_changes": [],
+        "missing": []
+      },
+      "normalized": {
+        "changes": {},
+        "comparisons": 3,
+        "exact": true,
+        "matches": 3,
+        "max_abs": 0.0
+      }
+    }
+  ]
+}

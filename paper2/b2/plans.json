@@ -1,0 +1,267 @@
+{
+  "order": [
+    "original",
+    "exchange",
+    "joint",
+    "split"
+  ],
+  "planning": 500000,
+  "profiles": {
+    "median": {
+      "planning_ns": 500000,
+      "profile_ns": {
+        "1": 82874393,
+        "2": 109855575,
+        "3": 124604076,
+        "4": 151262743,
+        "5": 171150912,
+        "6": 185220023
+      },
+      "return_ns": 2000000
+    }
+  },
+  "protocol": "bbee1dbc69434456b5a1ecf9595f73138321aef14f6478099472bfff059abdbd",
+  "repeats": 12,
+  "selected": [
+    {
+      "block": 6,
+      "index": 11,
+      "name": "b6_n6_groups_original",
+      "schedules": {
+        "exchange": [
+          [
+            "0",
+            "4",
+            "3"
+          ]
+        ],
+        "joint": [
+          [
+            "0",
+            "5",
+            "4",
+            "3"
+          ]
+        ],
+        "original": [
+          [
+            "5",
+            "4",
+            "3"
+          ]
+        ],
+        "split": [
+          [
+            "0"
+          ],
+          [
+            "5",
+            "4",
+            "3"
+          ]
+        ]
+      },
+      "sha256": "7a8e99e4baa1883c86778959a3cbb57e3a8093faa948d4f55c29e51c75ded0e7"
+    },
+    {
+      "block": 6,
+      "index": 16,
+      "name": "b6_n6_spread_updated",
+      "schedules": {
+        "exchange": [
+          [
+            "1",
+            "3",
+            "4"
+          ]
+        ],
+        "joint": [
+          [
+            "1",
+            "2",
+            "3",
+            "4"
+          ]
+        ],
+        "original": [
+          [
+            "2",
+            "3",
+            "4"
+          ]
+        ],
+        "split": [
+          [
+            "1",
+            "2",
+            "3"
+          ],
+          [
+            "4"
+          ]
+        ]
+      },
+      "sha256": "12d82359aeaa01bfcc389d7db39f6fbf823910b2ddcf987c3f58805dde2b88d0"
+    },
+    {
+      "block": 6,
+      "index": 35,
+      "name": "b6_n6_spread_updated",
+      "schedules": {
+        "exchange": [
+          [
+            "4",
+            "0",
+            "1"
+          ]
+        ],
+        "joint": [
+          [
+            "4",
+            "5",
+            "0",
+            "1"
+          ]
+        ],
+        "original": [
+          [
+            "5",
+            "0",
+            "1"
+          ]
+        ],
+        "split": [
+          [
+            "4",
+            "5",
+            "0"
+          ],
+          [
+            "1"
+          ]
+        ]
+      },
+      "sha256": "12d82359aeaa01bfcc389d7db39f6fbf823910b2ddcf987c3f58805dde2b88d0"
+    },
+    {
+      "block": 6,
+      "index": 43,
+      "name": "b6_n6_spread_updated",
+      "schedules": {
+        "exchange": [
+          [
+            "4",
+            "0",
+            "1"
+          ]
+        ],
+        "joint": [
+          [
+            "4",
+            "5",
+            "0",
+            "1"
+          ]
+        ],
+        "original": [
+          [
+            "5",
+            "0",
+            "1"
+          ]
+        ],
+        "split": [
+          [
+            "4",
+            "5",
+            "0"
+          ],
+          [
+            "1"
+          ]
+        ]
+      },
+      "sha256": "12d82359aeaa01bfcc389d7db39f6fbf823910b2ddcf987c3f58805dde2b88d0"
+    },
+    {
+      "block": 6,
+      "index": 47,
+      "name": "b6_n6_spread_updated",
+      "schedules": {
+        "exchange": [
+          [
+            "4",
+            "0",
+            "1"
+          ]
+        ],
+        "joint": [
+          [
+            "4",
+            "5",
+            "0",
+            "1"
+          ]
+        ],
+        "original": [
+          [
+            "5",
+            "0",
+            "1"
+          ]
+        ],
+        "split": [
+          [
+            "4",
+            "5",
+            "0"
+          ],
+          [
+            "1"
+          ]
+        ]
+      },
+      "sha256": "12d82359aeaa01bfcc389d7db39f6fbf823910b2ddcf987c3f58805dde2b88d0"
+    },
+    {
+      "block": 7,
+      "index": 9,
+      "name": "b7_n6_groups_updated",
+      "schedules": {
+        "exchange": [
+          [
+            "0",
+            "4",
+            "3"
+          ]
+        ],
+        "joint": [
+          [
+            "0",
+            "5",
+            "4",
+            "3"
+          ]
+        ],
+        "original": [
+          [
+            "5",
+            "4",
+            "3"
+          ]
+        ],
+        "split": [
+          [
+            "0"
+          ],
+          [
+            "5",
+            "4",
+            "3"
+          ]
+        ]
+      },
+      "sha256": "fcfc826290652732c38a5661a53f3fda28fe0878a5e6c9b36de2d2e6ece72a6f"
+    }
+  ]
+}

@@ -1,0 +1,1401 @@
+{
+  "totals": {
+    "actual_on_time": 7,
+    "same_pair_both_checks": 2,
+    "branches": 128,
+    "steps": 18334,
+    "completed": 96,
+    "grant_success": 48,
+    "fallback_steps": 192,
+    "denial_success": 48,
+    "pairs_with_action_change": 64,
+    "rescues": 1,
+    "spoils": 1,
+    "deadline_completions": 49,
+    "alternative_completions": 47
+  },
+  "scoring": {
+    "status": "inconclusive",
+    "reason": "no_replicated_task_shift",
+    "pairs": [
+      {
+        "name": "b0_n4_groups_fixed",
+        "tasks": [
+          "push_the_plate_to_the_front_of_the_stove",
+          "put_the_wine_bottle_on_the_rack"
+        ],
+        "outcomes": [
+          [
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1
+          ]
+        ],
+        "grants": {
+          "A": {
+            "granted": 4,
+            "denied": 4,
+            "rescues": 0,
+            "spoils": 0,
+            "effect": 0
+          },
+          "B": {
+            "granted": 4,
+            "denied": 4,
+            "rescues": 0,
+            "spoils": 0,
+            "effect": 0
+          }
+        },
+        "edf": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "alternative": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "alternative_minus_edf": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "mean_alternative_minus_edf": 0,
+        "half_preferences": [
+          "tie",
+          "tie"
+        ],
+        "stable_recipient": null,
+        "stable_task": null,
+        "held_out_recipients": [
+          "A",
+          "A"
+        ],
+        "held_out_gains": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "mean_held_out_gain_over_edf": 0
+      },
+      {
+        "name": "b0_n5_spread_fixed",
+        "tasks": [
+          "push_the_plate_to_the_front_of_the_stove",
+          "pick_up_the_milk_and_place_it_in_the_basket"
+        ],
+        "outcomes": [
+          [
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            0,
+            1,
+            1
+          ]
+        ],
+        "grants": {
+          "A": {
+            "granted": 1,
+            "denied": 0,
+            "rescues": 1,
+            "spoils": 0,
+            "effect": 0.25
+          },
+          "B": {
+            "granted": 4,
+            "denied": 4,
+            "rescues": 0,
+            "spoils": 0,
+            "effect": 0
+          }
+        },
+        "edf": [
+          1,
+          1,
+          1,
+          2
+        ],
+        "alternative": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "alternative_minus_edf": [
+          0,
+          0,
+          0,
+          -1
+        ],
+        "mean_alternative_minus_edf": -0.25,
+        "half_preferences": [
+          "tie",
+          "A"
+        ],
+        "stable_recipient": null,
+        "stable_task": null,
+        "held_out_recipients": [
+          "A",
+          "A"
+        ],
+        "held_out_gains": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "mean_held_out_gain_over_edf": 0
+      },
+      {
+        "name": "b0_n5_groups_fixed",
+        "tasks": [
+          "pick_up_the_milk_and_place_it_in_the_basket",
+          "put_the_wine_bottle_on_the_rack"
+        ],
+        "outcomes": [
+          [
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            1,
+            1
+          ]
+        ],
+        "grants": {
+          "A": {
+            "granted": 0,
+            "denied": 0,
+            "rescues": 0,
+            "spoils": 0,
+            "effect": 0
+          },
+          "B": {
+            "granted": 4,
+            "denied": 4,
+            "rescues": 0,
+            "spoils": 0,
+            "effect": 0
+          }
+        },
+        "edf": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "alternative": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "alternative_minus_edf": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "mean_alternative_minus_edf": 0,
+        "half_preferences": [
+          "tie",
+          "tie"
+        ],
+        "stable_recipient": null,
+        "stable_task": null,
+        "held_out_recipients": [
+          "A",
+          "A"
+        ],
+        "held_out_gains": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "mean_held_out_gain_over_edf": 0
+      },
+      {
+        "name": "b0_n6_spread_fixed",
+        "tasks": [
+          "push_the_plate_to_the_front_of_the_stove",
+          "pick_up_the_milk_and_place_it_in_the_basket"
+        ],
+        "outcomes": [
+          [
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            1,
+            1
+          ]
+        ],
+        "grants": {
+          "A": {
+            "granted": 0,
+            "denied": 0,
+            "rescues": 0,
+            "spoils": 0,
+            "effect": 0
+          },
+          "B": {
+            "granted": 4,
+            "denied": 4,
+            "rescues": 0,
+            "spoils": 0,
+            "effect": 0
+          }
+        },
+        "edf": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "alternative": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "alternative_minus_edf": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "mean_alternative_minus_edf": 0,
+        "half_preferences": [
+          "tie",
+          "tie"
+        ],
+        "stable_recipient": null,
+        "stable_task": null,
+        "held_out_recipients": [
+          "A",
+          "A"
+        ],
+        "held_out_gains": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "mean_held_out_gain_over_edf": 0
+      },
+      {
+        "name": "b1_n4_spread_fixed",
+        "tasks": [
+          "open_the_middle_drawer_of_the_cabinet",
+          "push_the_plate_to_the_front_of_the_stove"
+        ],
+        "outcomes": [
+          [
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1
+          ]
+        ],
+        "grants": {
+          "A": {
+            "granted": 4,
+            "denied": 4,
+            "rescues": 0,
+            "spoils": 0,
+            "effect": 0
+          },
+          "B": {
+            "granted": 3,
+            "denied": 4,
+            "rescues": 0,
+            "spoils": 1,
+            "effect": -0.25
+          }
+        },
+        "edf": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "alternative": [
+          2,
+          1,
+          2,
+          2
+        ],
+        "alternative_minus_edf": [
+          0,
+          -1,
+          0,
+          0
+        ],
+        "mean_alternative_minus_edf": -0.25,
+        "half_preferences": [
+          "A",
+          "tie"
+        ],
+        "stable_recipient": null,
+        "stable_task": null,
+        "held_out_recipients": [
+          "A",
+          "A"
+        ],
+        "held_out_gains": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "mean_held_out_gain_over_edf": 0
+      },
+      {
+        "name": "b1_n4_groups_fixed",
+        "tasks": [
+          "put_the_wine_bottle_on_the_rack",
+          "push_the_plate_to_the_front_of_the_stove"
+        ],
+        "outcomes": [
+          [
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1
+          ]
+        ],
+        "grants": {
+          "A": {
+            "granted": 4,
+            "denied": 4,
+            "rescues": 0,
+            "spoils": 0,
+            "effect": 0
+          },
+          "B": {
+            "granted": 4,
+            "denied": 4,
+            "rescues": 0,
+            "spoils": 0,
+            "effect": 0
+          }
+        },
+        "edf": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "alternative": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "alternative_minus_edf": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "mean_alternative_minus_edf": 0,
+        "half_preferences": [
+          "tie",
+          "tie"
+        ],
+        "stable_recipient": null,
+        "stable_task": null,
+        "held_out_recipients": [
+          "A",
+          "A"
+        ],
+        "held_out_gains": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "mean_held_out_gain_over_edf": 0
+      },
+      {
+        "name": "b1_n5_groups_fixed",
+        "tasks": [
+          "push_the_plate_to_the_front_of_the_stove",
+          "pick_up_the_milk_and_place_it_in_the_basket"
+        ],
+        "outcomes": [
+          [
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            1,
+            1
+          ]
+        ],
+        "grants": {
+          "A": {
+            "granted": 0,
+            "denied": 0,
+            "rescues": 0,
+            "spoils": 0,
+            "effect": 0
+          },
+          "B": {
+            "granted": 4,
+            "denied": 4,
+            "rescues": 0,
+            "spoils": 0,
+            "effect": 0
+          }
+        },
+        "edf": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "alternative": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "alternative_minus_edf": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "mean_alternative_minus_edf": 0,
+        "half_preferences": [
+          "tie",
+          "tie"
+        ],
+        "stable_recipient": null,
+        "stable_task": null,
+        "held_out_recipients": [
+          "A",
+          "A"
+        ],
+        "held_out_gains": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "mean_held_out_gain_over_edf": 0
+      },
+      {
+        "name": "b1_n6_spread_fixed",
+        "tasks": [
+          "pick_up_the_milk_and_place_it_in_the_basket",
+          "pick_up_the_milk_and_place_it_in_the_basket"
+        ],
+        "outcomes": [
+          [
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1
+          ]
+        ],
+        "grants": {
+          "A": {
+            "granted": 4,
+            "denied": 4,
+            "rescues": 0,
+            "spoils": 0,
+            "effect": 0
+          },
+          "B": {
+            "granted": 4,
+            "denied": 4,
+            "rescues": 0,
+            "spoils": 0,
+            "effect": 0
+          }
+        },
+        "edf": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "alternative": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "alternative_minus_edf": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "mean_alternative_minus_edf": 0,
+        "half_preferences": [
+          "tie",
+          "tie"
+        ],
+        "stable_recipient": null,
+        "stable_task": null,
+        "held_out_recipients": [
+          "A",
+          "A"
+        ],
+        "held_out_gains": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "mean_held_out_gain_over_edf": 0
+      }
+    ],
+    "summary": {
+      "n_pairs": 8,
+      "n_draws": 32,
+      "n_shifts": 0,
+      "draw_ties": 30,
+      "half_ties": 14,
+      "pair_ties": 6,
+      "stable_a": 0,
+      "stable_b": 0,
+      "opposite_halves": 0,
+      "mean_alternative_minus_edf": -0.0625,
+      "mean_held_out_gain_over_edf": 0
+    },
+    "shifts": [],
+    "scope": "Descriptive screen only. Shift comparisons may share trials. Check independence, execution and service validity separately. No fleet throughput, significance or generalization estimate."
+  },
+  "cases": [
+    {
+      "name": "b0_n4_groups_fixed",
+      "observed_delay_ms": 255.93842,
+      "actual_tick": 6,
+      "actual_on_time": false,
+      "draws": [
+        {
+          "outcomes": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "terminal_steps": [
+            122,
+            126,
+            128,
+            122
+          ],
+          "first_different_index": [
+            5,
+            5
+          ]
+        },
+        {
+          "outcomes": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "terminal_steps": [
+            124,
+            126,
+            115,
+            116
+          ],
+          "first_different_index": [
+            5,
+            5
+          ]
+        },
+        {
+          "outcomes": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "terminal_steps": [
+            123,
+            125,
+            112,
+            117
+          ],
+          "first_different_index": [
+            5,
+            5
+          ]
+        },
+        {
+          "outcomes": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "terminal_steps": [
+            129,
+            134,
+            127,
+            121
+          ],
+          "first_different_index": [
+            5,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "name": "b0_n5_spread_fixed",
+      "observed_delay_ms": 223.251515,
+      "actual_tick": 5,
+      "actual_on_time": true,
+      "draws": [
+        {
+          "outcomes": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "terminal_steps": [
+            300,
+            300,
+            126,
+            127
+          ],
+          "first_different_index": [
+            5,
+            3
+          ]
+        },
+        {
+          "outcomes": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "terminal_steps": [
+            300,
+            300,
+            126,
+            128
+          ],
+          "first_different_index": [
+            5,
+            3
+          ]
+        },
+        {
+          "outcomes": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "terminal_steps": [
+            300,
+            300,
+            127,
+            128
+          ],
+          "first_different_index": [
+            5,
+            3
+          ]
+        },
+        {
+          "outcomes": [
+            1,
+            0,
+            1,
+            1
+          ],
+          "terminal_steps": [
+            129,
+            300,
+            126,
+            128
+          ],
+          "first_different_index": [
+            5,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "name": "b0_n5_groups_fixed",
+      "observed_delay_ms": 239.038645,
+      "actual_tick": 5,
+      "actual_on_time": true,
+      "draws": [
+        {
+          "outcomes": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "terminal_steps": [
+            280,
+            280,
+            129,
+            129
+          ],
+          "first_different_index": [
+            5,
+            5
+          ]
+        },
+        {
+          "outcomes": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "terminal_steps": [
+            280,
+            280,
+            131,
+            134
+          ],
+          "first_different_index": [
+            5,
+            5
+          ]
+        },
+        {
+          "outcomes": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "terminal_steps": [
+            280,
+            280,
+            138,
+            128
+          ],
+          "first_different_index": [
+            5,
+            5
+          ]
+        },
+        {
+          "outcomes": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "terminal_steps": [
+            280,
+            280,
+            128,
+            134
+          ],
+          "first_different_index": [
+            5,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "name": "b0_n6_spread_fixed",
+      "observed_delay_ms": 222.737802,
+      "actual_tick": 5,
+      "actual_on_time": true,
+      "draws": [
+        {
+          "outcomes": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "terminal_steps": [
+            300,
+            300,
+            128,
+            131
+          ],
+          "first_different_index": [
+            5,
+            4
+          ]
+        },
+        {
+          "outcomes": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "terminal_steps": [
+            300,
+            300,
+            129,
+            132
+          ],
+          "first_different_index": [
+            5,
+            4
+          ]
+        },
+        {
+          "outcomes": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "terminal_steps": [
+            300,
+            300,
+            129,
+            132
+          ],
+          "first_different_index": [
+            5,
+            4
+          ]
+        },
+        {
+          "outcomes": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "terminal_steps": [
+            300,
+            300,
+            130,
+            133
+          ],
+          "first_different_index": [
+            5,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "name": "b1_n4_spread_fixed",
+      "observed_delay_ms": 220.776561,
+      "actual_tick": 5,
+      "actual_on_time": true,
+      "draws": [
+        {
+          "outcomes": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "terminal_steps": [
+            122,
+            128,
+            131,
+            134
+          ],
+          "first_different_index": [
+            5,
+            4
+          ]
+        },
+        {
+          "outcomes": [
+            1,
+            1,
+            0,
+            1
+          ],
+          "terminal_steps": [
+            125,
+            127,
+            300,
+            195
+          ],
+          "first_different_index": [
+            5,
+            4
+          ]
+        },
+        {
+          "outcomes": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "terminal_steps": [
+            132,
+            124,
+            197,
+            196
+          ],
+          "first_different_index": [
+            5,
+            4
+          ]
+        },
+        {
+          "outcomes": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "terminal_steps": [
+            124,
+            125,
+            197,
+            194
+          ],
+          "first_different_index": [
+            5,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "name": "b1_n4_groups_fixed",
+      "observed_delay_ms": 215.46609,
+      "actual_tick": 5,
+      "actual_on_time": true,
+      "draws": [
+        {
+          "outcomes": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "terminal_steps": [
+            147,
+            146,
+            166,
+            187
+          ],
+          "first_different_index": [
+            5,
+            5
+          ]
+        },
+        {
+          "outcomes": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "terminal_steps": [
+            158,
+            166,
+            204,
+            169
+          ],
+          "first_different_index": [
+            5,
+            5
+          ]
+        },
+        {
+          "outcomes": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "terminal_steps": [
+            142,
+            161,
+            176,
+            219
+          ],
+          "first_different_index": [
+            5,
+            5
+          ]
+        },
+        {
+          "outcomes": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "terminal_steps": [
+            147,
+            160,
+            180,
+            193
+          ],
+          "first_different_index": [
+            5,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "name": "b1_n5_groups_fixed",
+      "observed_delay_ms": 215.351459,
+      "actual_tick": 5,
+      "actual_on_time": true,
+      "draws": [
+        {
+          "outcomes": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "terminal_steps": [
+            300,
+            300,
+            171,
+            182
+          ],
+          "first_different_index": [
+            5,
+            5
+          ]
+        },
+        {
+          "outcomes": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "terminal_steps": [
+            300,
+            300,
+            183,
+            179
+          ],
+          "first_different_index": [
+            5,
+            5
+          ]
+        },
+        {
+          "outcomes": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "terminal_steps": [
+            300,
+            300,
+            172,
+            177
+          ],
+          "first_different_index": [
+            5,
+            5
+          ]
+        },
+        {
+          "outcomes": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "terminal_steps": [
+            300,
+            300,
+            173,
+            180
+          ],
+          "first_different_index": [
+            5,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "name": "b1_n6_spread_fixed",
+      "observed_delay_ms": 227.12008,
+      "actual_tick": 5,
+      "actual_on_time": true,
+      "draws": [
+        {
+          "outcomes": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "terminal_steps": [
+            186,
+            186,
+            142,
+            149
+          ],
+          "first_different_index": [
+            5,
+            4
+          ]
+        },
+        {
+          "outcomes": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "terminal_steps": [
+            179,
+            180,
+            146,
+            142
+          ],
+          "first_different_index": [
+            5,
+            4
+          ]
+        },
+        {
+          "outcomes": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "terminal_steps": [
+            183,
+            184,
+            142,
+            143
+          ],
+          "first_different_index": [
+            5,
+            4
+          ]
+        },
+        {
+          "outcomes": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "terminal_steps": [
+            186,
+            186,
+            141,
+            143
+          ],
+          "first_different_index": [
+            5,
+            4
+          ]
+        }
+      ]
+    }
+  ],
+  "hashes": {
+    "case_0_draw_0.json.gz": "7463085c49df3c40a6eae66d5c6418cff6a41ff15b49f780fff6235eaa9f29d2",
+    "case_0_draw_1.json.gz": "d28b34049fbbfe19a951957755a86fb3ed46da4c248c32583c2404869dc6b0e1",
+    "case_0_draw_2.json.gz": "f66e6422c0aedba64fde240f2b81410c4d957feffdd64e3530318d70b13d4962",
+    "case_0_draw_3.json.gz": "fe31e4b173849ec8804f94561e04dd591806c1f51853822f397bcde31063705c",
+    "case_1_draw_0.json.gz": "3e8db228a6798280137f406c301fd147a6f3b6c3c04b13976f550ad3f38964f9",
+    "case_1_draw_1.json.gz": "4c30a2e7210d92987cb766337ab1a74294ba6428eec33ff619f4056e698756cf",
+    "case_1_draw_2.json.gz": "4407692b5d9d4f5ba074e3166c23849b3360b87f0cc727ba502b42a2fb774bcd",
+    "case_1_draw_3.json.gz": "83b80df98b4fb8b2a9ef2ffb100dd6a6d0670b002357a7132898e46d2f42a996",
+    "case_2_draw_0.json.gz": "51ddebe112fb8464caf3f0c7b9f74b239c6e9db2fe1627562fb695d220208d49",
+    "case_2_draw_1.json.gz": "eddf5c4e82e2b45fa556a04d429d3b3c187e9c80f67d9b5176c663ae95556563",
+    "case_2_draw_2.json.gz": "215830776352b9e518a632b04b71053642804a42a081c82a4b26a4b7bda6f9cc",
+    "case_2_draw_3.json.gz": "d497dc2f4a8fc17212aa5bc511fe822ea81c8c272ad6dc0af9e6c625dc5e5825",
+    "case_3_draw_0.json.gz": "1b24ea57e9813b0bbae761e041f5660b7799c938a2f28d8c685dc2b3e3da45c2",
+    "case_3_draw_1.json.gz": "3ef59ae03c183ee780460b803a6bb362cc4cebe1f9593a3c2f0b1422d307c4eb",
+    "case_3_draw_2.json.gz": "4d4194064a5702e3fb112d30430d40a4aec4954cf96da903019039e2e99ce001",
+    "case_3_draw_3.json.gz": "dd60fca98227c2263d05ab0d5469b7c9da6fd68e9de8460b31b888645a2cc444",
+    "case_4_draw_0.json.gz": "e48435fb0e878721baa6d7fbd9bc05bdf6bc85140af0b7e70a8bfa2bc6bd0779",
+    "case_4_draw_1.json.gz": "39a0cc6e291179b0747f8576cfa483d2124873fd03e5394413485967794cd8ae",
+    "case_4_draw_2.json.gz": "5b35ec3d1e6f4af143a88d00468eebe292a1861e5a85f409d560ebea728cae39",
+    "case_4_draw_3.json.gz": "85bb1a671e776d943f87306563f76fcb1adbffe7d40a131c1520d66c8cb99376",
+    "case_5_draw_0.json.gz": "a6e127df2acd573971cf150563d723b810515f3138b29f117baa424a62abd3dd",
+    "case_5_draw_1.json.gz": "3f02eef304426f57aa7d51b33a0af5bd8601e0b4f488fcf0eb229a4db29027a9",
+    "case_5_draw_2.json.gz": "49f59dadffc1abf6a298eb93b36a7a33d0ec319f6144185d6be321f3a926b058",
+    "case_5_draw_3.json.gz": "9b790874f60afc6805bad0ff933c7feeb051171effb76278ee0b218dde894551",
+    "case_6_draw_0.json.gz": "d299f334388ef5c75a21d334c7226668e7fd5e38a5b2f6aa8792c590af404723",
+    "case_6_draw_1.json.gz": "cec09f6c17b4273cfe5a1811bfb4a83554747832efb67482f46ecb14e3af66c1",
+    "case_6_draw_2.json.gz": "cd62cdc6ea087d5f889a55c91916540db98f0996752026163da345e2989d7924",
+    "case_6_draw_3.json.gz": "dd618694b8b4e1d536176eb6d6a846c369822fd19ddc9436b3732d8b5c9bde47",
+    "case_7_draw_0.json.gz": "cd26fec39d806c1d591fd918700839e9b66e46f49fce3ed757ac8420b2d1b28d",
+    "case_7_draw_1.json.gz": "cf2c273d76c25ac7397a511bca0dc4272761e733d28b9699e15fb40009b98fac",
+    "case_7_draw_2.json.gz": "5e55bef74e6ec1f98d426e9b17514b3a93e3628d912b8a1e722819900f41814b",
+    "case_7_draw_3.json.gz": "c0753b45d4f66969140ec547f006b51b2908dba89544a005e2f11780990fd9d4"
+  },
+  "service_check": {
+    "n": 32,
+    "median_abs_gap_ns": 8744420.5,
+    "max_abs_gap_ns": 7571720694,
+    "scope": "Wall time of offline label generation, including JIT on first use. Only fixed slot timings affect simulated actions."
+  },
+  "scope": "Single grant intervention at injected timing, native success only. Equal batch shapes and peer outputs. No live throughput comparison."
+}

@@ -1,0 +1,350 @@
+{
+  "controls_ok": true,
+  "renderer": "osmesa",
+  "period_ms": 50,
+  "clock_tolerance_ns": 1,
+  "tasks": [
+    {
+      "name": "pick_up_the_milk_and_place_it_in_the_basket",
+      "controls_ok": true,
+      "reported_flags_match": true,
+      "fingerprints": {
+        "initial": "be9da6954db0d20c166e07979b986576ecee350c69b36c53369bb8c284c04698",
+        "observation": "c2d4144046cded2d717c490c35ec524a6104131a6bd59659cbc84d58f37d65a1",
+        "source": "577fb589335b05d1a941e30815d225c7bbcb057cca594197a9e4ef30a1b0368e",
+        "state_paths": "86a1b1af7a247bfb6906c45e7afc976133a48fe17b5dcba151b60b70e53ac3b1",
+        "finals": [
+          {
+            "agentview_image": "5107be293a0725c9dc228fdff42a50b1d705e785b58f833aa5513f5f7b53facf",
+            "robot0_eye_in_hand_image": "f5bfc424640a9d2e0856612636fee07c6236d3d17a797b5e96ae93f122657535",
+            "robot0_eef_pos": "155fda268129c718d10107193f8885e1c37bffe776848df5840b99cdf8c459cd",
+            "robot0_eef_quat": "e1bb2bdab2a8696e74da74bc6fc721d3201a3f95211bcc7b25ba9c7fd0c0ff3e",
+            "robot0_gripper_qpos": "4bd815c196535448bdb3e4ff1198695694c286a3d0d2803ac41e8b4abeee520b",
+            "state": "6bce72e78353fcb651621bc9b76d113ca46e641a1180c0a96401d2e5b2d8d036"
+          },
+          {
+            "agentview_image": "5107be293a0725c9dc228fdff42a50b1d705e785b58f833aa5513f5f7b53facf",
+            "robot0_eye_in_hand_image": "f5bfc424640a9d2e0856612636fee07c6236d3d17a797b5e96ae93f122657535",
+            "robot0_eef_pos": "155fda268129c718d10107193f8885e1c37bffe776848df5840b99cdf8c459cd",
+            "robot0_eef_quat": "e1bb2bdab2a8696e74da74bc6fc721d3201a3f95211bcc7b25ba9c7fd0c0ff3e",
+            "robot0_gripper_qpos": "4bd815c196535448bdb3e4ff1198695694c286a3d0d2803ac41e8b4abeee520b",
+            "state": "6bce72e78353fcb651621bc9b76d113ca46e641a1180c0a96401d2e5b2d8d036"
+          },
+          {
+            "agentview_image": "5107be293a0725c9dc228fdff42a50b1d705e785b58f833aa5513f5f7b53facf",
+            "robot0_eye_in_hand_image": "f5bfc424640a9d2e0856612636fee07c6236d3d17a797b5e96ae93f122657535",
+            "robot0_eef_pos": "155fda268129c718d10107193f8885e1c37bffe776848df5840b99cdf8c459cd",
+            "robot0_eef_quat": "e1bb2bdab2a8696e74da74bc6fc721d3201a3f95211bcc7b25ba9c7fd0c0ff3e",
+            "robot0_gripper_qpos": "4bd815c196535448bdb3e4ff1198695694c286a3d0d2803ac41e8b4abeee520b",
+            "state": "6bce72e78353fcb651621bc9b76d113ca46e641a1180c0a96401d2e5b2d8d036"
+          },
+          {
+            "agentview_image": "bdcb96bfcf7b3a722bff3e0765c29c2f8248a4718c56b5ab4fd362a3314139a7",
+            "robot0_eye_in_hand_image": "e49d99019f4e8b48124d990ee6eaa95335a37cf6cbbe5a20a91b4e754c7958c0",
+            "robot0_eef_pos": "63e8c93a61c6268dfc6c7053b660c6f2886d909ab231235d67ed0a09e1d2b97f",
+            "robot0_eef_quat": "f8d70cdaa1ece86b2eb7d6bfba307958e1a8d0c686d148c5782b51fd83d2bd07",
+            "robot0_gripper_qpos": "eaa76c2230489a67fcdec8255482a513ed8651134d78919047b163de86e92a11",
+            "state": "ccdfd7ee768e637dd9681e964f55bec145b51c592101e251a6b2103ba4323333"
+          }
+        ]
+      },
+      "restored_time_ok": true,
+      "pulse_ok": true,
+      "ticks": [
+        2,
+        2,
+        2,
+        3
+      ],
+      "first_command_change": 2,
+      "replay": true,
+      "sham": true,
+      "first_divergence": 2,
+      "changed_at_expected_tick": true,
+      "steps": 20,
+      "unrendered_step": {
+        "n": 16,
+        "min_ms": 9.588463,
+        "max_ms": 93.313695,
+        "at_or_over_period": 1
+      },
+      "rendered_step": {
+        "n": 4,
+        "min_ms": 96.176514,
+        "max_ms": 117.809864,
+        "at_or_over_period": 4
+      },
+      "simulation_delta": {
+        "n": 16,
+        "min_ms": 50.00000000000004,
+        "max_ms": 50.00000000000004
+      },
+      "max_clock_error_ns": 4.470348358154297e-08,
+      "clock_ok": true
+    },
+    {
+      "name": "open_the_middle_drawer_of_the_cabinet",
+      "controls_ok": true,
+      "reported_flags_match": true,
+      "fingerprints": {
+        "initial": "d6c63e412b1e8101bbf673f138284137f97e19abc3ff8467897c56c426d824f4",
+        "observation": "3b9538487980b1ba8d52a82266b655573cb9e777a025bcbdc3f0d717245b7475",
+        "source": "2fbc3ddd0c23845d8198fb09e626516cd3f9dc052954581fb04507a34ca9eab3",
+        "state_paths": "acaa421e9449d5a3ccb58b2c29034d0325096a8b9ec6cd954f7af82fb55e7e6a",
+        "finals": [
+          {
+            "agentview_image": "45266d2980af9c204f019dc870c7d61995b5acfc0a367db7e3c96c9bf14351d4",
+            "robot0_eye_in_hand_image": "3f497e141534a6497fd837eaf6c417280f4b284c9eb75f4bf64974d7bd8f7420",
+            "robot0_eef_pos": "c0498720aedd49bd91c44ff3e7a6e4371a2bbfd624d6ba8052c5632f4ba5b84a",
+            "robot0_eef_quat": "d8c82accf94ff0f787bc23387750c2a850545cd301cf090f145453994a3ab651",
+            "robot0_gripper_qpos": "9b44a3874c6dfd6a030ced11fc454d5197c8e44e86b186629393e216fe0bb93c",
+            "state": "0f707e2d6581d066c02c56e2635ce91a12eece059f30773ce78e0bfedc19f392"
+          },
+          {
+            "agentview_image": "45266d2980af9c204f019dc870c7d61995b5acfc0a367db7e3c96c9bf14351d4",
+            "robot0_eye_in_hand_image": "3f497e141534a6497fd837eaf6c417280f4b284c9eb75f4bf64974d7bd8f7420",
+            "robot0_eef_pos": "c0498720aedd49bd91c44ff3e7a6e4371a2bbfd624d6ba8052c5632f4ba5b84a",
+            "robot0_eef_quat": "d8c82accf94ff0f787bc23387750c2a850545cd301cf090f145453994a3ab651",
+            "robot0_gripper_qpos": "9b44a3874c6dfd6a030ced11fc454d5197c8e44e86b186629393e216fe0bb93c",
+            "state": "0f707e2d6581d066c02c56e2635ce91a12eece059f30773ce78e0bfedc19f392"
+          },
+          {
+            "agentview_image": "45266d2980af9c204f019dc870c7d61995b5acfc0a367db7e3c96c9bf14351d4",
+            "robot0_eye_in_hand_image": "3f497e141534a6497fd837eaf6c417280f4b284c9eb75f4bf64974d7bd8f7420",
+            "robot0_eef_pos": "c0498720aedd49bd91c44ff3e7a6e4371a2bbfd624d6ba8052c5632f4ba5b84a",
+            "robot0_eef_quat": "d8c82accf94ff0f787bc23387750c2a850545cd301cf090f145453994a3ab651",
+            "robot0_gripper_qpos": "9b44a3874c6dfd6a030ced11fc454d5197c8e44e86b186629393e216fe0bb93c",
+            "state": "0f707e2d6581d066c02c56e2635ce91a12eece059f30773ce78e0bfedc19f392"
+          },
+          {
+            "agentview_image": "5356aebd8c5339df2198cf34b340fbcf6d55bfc7af166ee1ac2619f786028305",
+            "robot0_eye_in_hand_image": "946daca6a622dca92b94027dd86d769d6dd49b26e9b0ef04903f43681a95eeaa",
+            "robot0_eef_pos": "026919cc4716181fbed945fd61097cb55701c11c74cab213b743dec8e62ad24e",
+            "robot0_eef_quat": "3f9bea6559cc5bccfd2d6515926ae056e6270ca19d42e5432f7c470a54c1e8e7",
+            "robot0_gripper_qpos": "6b3890c8dd3202481ac199f547125961d4c601258d8ef54c3cd51787dece05ae",
+            "state": "6eab373da677edf18ce0226fbb70e536b2f9d1878836b5271e9ff19a92ce9076"
+          }
+        ]
+      },
+      "restored_time_ok": true,
+      "pulse_ok": true,
+      "ticks": [
+        2,
+        2,
+        2,
+        3
+      ],
+      "first_command_change": 2,
+      "replay": true,
+      "sham": true,
+      "first_divergence": 2,
+      "changed_at_expected_tick": true,
+      "steps": 20,
+      "unrendered_step": {
+        "n": 16,
+        "min_ms": 9.820954,
+        "max_ms": 145.025401,
+        "at_or_over_period": 1
+      },
+      "rendered_step": {
+        "n": 4,
+        "min_ms": 135.712007,
+        "max_ms": 142.086565,
+        "at_or_over_period": 4
+      },
+      "simulation_delta": {
+        "n": 16,
+        "min_ms": 50.00000000000004,
+        "max_ms": 50.00000000000004
+      },
+      "max_clock_error_ns": 4.470348358154297e-08,
+      "clock_ok": true
+    },
+    {
+      "name": "push_the_plate_to_the_front_of_the_stove",
+      "controls_ok": true,
+      "reported_flags_match": true,
+      "fingerprints": {
+        "initial": "0e23bd528e1bb092db928f42785916382f9c509568cb4868157b12be5d1a0394",
+        "observation": "74dd3d67838d01a92315aaf612e62caee6a53b6fd627052e230b03ccd291b395",
+        "source": "7c2208a32bc4eadffbadef3fb5ca856328503c787ab9b1a9fe86a4b4ce00da41",
+        "state_paths": "4b1702b86b44a6aee82f5566da9eaacc32976142b04dda0a26b3f22742affdd1",
+        "finals": [
+          {
+            "agentview_image": "5770e3e09e99af5e4d6120530b9e44cd2da2409f04c0e35d4c5e244d19d4eb55",
+            "robot0_eye_in_hand_image": "e807cf4c9e52ab2c526368a0ecada881955b323d2765addd74ce5d2530a97f70",
+            "robot0_eef_pos": "84e2316dbac17770cb1603696ebd5781c60de050313dd9a953c4e0153842bee2",
+            "robot0_eef_quat": "4c7cde6db4b5d0b33537127c82271ef2a89fef7233ebdb712d975fe034948ae5",
+            "robot0_gripper_qpos": "7f86e5311aa31fd34f96a3591d7a6be353267c1ab739a92af23eacf76dda5184",
+            "state": "3598a93d428437922cdf2318dce8922490693fe9c07afdd5bb36b24079f4001e"
+          },
+          {
+            "agentview_image": "5770e3e09e99af5e4d6120530b9e44cd2da2409f04c0e35d4c5e244d19d4eb55",
+            "robot0_eye_in_hand_image": "e807cf4c9e52ab2c526368a0ecada881955b323d2765addd74ce5d2530a97f70",
+            "robot0_eef_pos": "84e2316dbac17770cb1603696ebd5781c60de050313dd9a953c4e0153842bee2",
+            "robot0_eef_quat": "4c7cde6db4b5d0b33537127c82271ef2a89fef7233ebdb712d975fe034948ae5",
+            "robot0_gripper_qpos": "7f86e5311aa31fd34f96a3591d7a6be353267c1ab739a92af23eacf76dda5184",
+            "state": "3598a93d428437922cdf2318dce8922490693fe9c07afdd5bb36b24079f4001e"
+          },
+          {
+            "agentview_image": "5770e3e09e99af5e4d6120530b9e44cd2da2409f04c0e35d4c5e244d19d4eb55",
+            "robot0_eye_in_hand_image": "e807cf4c9e52ab2c526368a0ecada881955b323d2765addd74ce5d2530a97f70",
+            "robot0_eef_pos": "84e2316dbac17770cb1603696ebd5781c60de050313dd9a953c4e0153842bee2",
+            "robot0_eef_quat": "4c7cde6db4b5d0b33537127c82271ef2a89fef7233ebdb712d975fe034948ae5",
+            "robot0_gripper_qpos": "7f86e5311aa31fd34f96a3591d7a6be353267c1ab739a92af23eacf76dda5184",
+            "state": "3598a93d428437922cdf2318dce8922490693fe9c07afdd5bb36b24079f4001e"
+          },
+          {
+            "agentview_image": "34efd3d263b40e55dc3e7de1298aa058ae0ad1375fc7cb952bc2b44e39421d63",
+            "robot0_eye_in_hand_image": "8430fa607fe01bb8e0b97dd3200b573b003f40a8164d7763af65aac147ab6fb7",
+            "robot0_eef_pos": "bae26759c11f8bc550ee80e0718c9420f8fccb4eead318d03aad788e01ce20f5",
+            "robot0_eef_quat": "43f34c09ee4b605eca539fad095d0daec1a247d280bd2d69475d7f55e2017975",
+            "robot0_gripper_qpos": "d87ff808006dd4c8999d0712b1011e89fca73faf528e74827e92e0d209d75653",
+            "state": "35c631e47c4367f8ff4b9e735f7fe76062b39025b157cf2f1418aadc1dd6631a"
+          }
+        ]
+      },
+      "restored_time_ok": true,
+      "pulse_ok": true,
+      "ticks": [
+        2,
+        2,
+        2,
+        3
+      ],
+      "first_command_change": 2,
+      "replay": true,
+      "sham": true,
+      "first_divergence": 2,
+      "changed_at_expected_tick": true,
+      "steps": 20,
+      "unrendered_step": {
+        "n": 16,
+        "min_ms": 10.461199,
+        "max_ms": 132.49647,
+        "at_or_over_period": 1
+      },
+      "rendered_step": {
+        "n": 4,
+        "min_ms": 140.049222,
+        "max_ms": 148.052775,
+        "at_or_over_period": 4
+      },
+      "simulation_delta": {
+        "n": 16,
+        "min_ms": 50.00000000000004,
+        "max_ms": 50.00000000000004
+      },
+      "max_clock_error_ns": 4.470348358154297e-08,
+      "clock_ok": true
+    },
+    {
+      "name": "put_the_wine_bottle_on_the_rack",
+      "controls_ok": true,
+      "reported_flags_match": true,
+      "fingerprints": {
+        "initial": "c44d4df518259b294d9f1e61a731e850c9fadf775e24b40b9a94812ebb8daccc",
+        "observation": "b151a2e9407c03ba32b440b5077673dabda2a58e1686d4ea98eb5a3d95d996ea",
+        "source": "743e16b747f36f708f13833bd0c7e6f69ebdfa830d900905ac5b4a0405a900a9",
+        "state_paths": "8739d312f1112dde35c7eb6fcfab47d8cf69b5ad4255c1aaff236c745cef3cfd",
+        "finals": [
+          {
+            "agentview_image": "172707a7cbae12071a21f9bfcd812cda7a047f8ceef05865dc7f360747a713fa",
+            "robot0_eye_in_hand_image": "9da41126e0b09a7c69787b56c66afbcd188eb5178d958db6fb4691b6206c0b70",
+            "robot0_eef_pos": "0f92367c469bbba4695663435a11447fc7c0e4e8530b268449670adbdd518222",
+            "robot0_eef_quat": "aea59fb927238b3c9ee929f1ebf60fc67658f6687075ddb135a0f213fe1cde43",
+            "robot0_gripper_qpos": "b1f6d559d6f83b475f98269fca236bc13726f4ebd9ab604ae8cb4a8cf1a161d7",
+            "state": "ac21f291cbd28f9804e33a3a5f811dbe79d0377ecb5ceb5f32cfa28fab4d7091"
+          },
+          {
+            "agentview_image": "172707a7cbae12071a21f9bfcd812cda7a047f8ceef05865dc7f360747a713fa",
+            "robot0_eye_in_hand_image": "9da41126e0b09a7c69787b56c66afbcd188eb5178d958db6fb4691b6206c0b70",
+            "robot0_eef_pos": "0f92367c469bbba4695663435a11447fc7c0e4e8530b268449670adbdd518222",
+            "robot0_eef_quat": "aea59fb927238b3c9ee929f1ebf60fc67658f6687075ddb135a0f213fe1cde43",
+            "robot0_gripper_qpos": "b1f6d559d6f83b475f98269fca236bc13726f4ebd9ab604ae8cb4a8cf1a161d7",
+            "state": "ac21f291cbd28f9804e33a3a5f811dbe79d0377ecb5ceb5f32cfa28fab4d7091"
+          },
+          {
+            "agentview_image": "172707a7cbae12071a21f9bfcd812cda7a047f8ceef05865dc7f360747a713fa",
+            "robot0_eye_in_hand_image": "9da41126e0b09a7c69787b56c66afbcd188eb5178d958db6fb4691b6206c0b70",
+            "robot0_eef_pos": "0f92367c469bbba4695663435a11447fc7c0e4e8530b268449670adbdd518222",
+            "robot0_eef_quat": "aea59fb927238b3c9ee929f1ebf60fc67658f6687075ddb135a0f213fe1cde43",
+            "robot0_gripper_qpos": "b1f6d559d6f83b475f98269fca236bc13726f4ebd9ab604ae8cb4a8cf1a161d7",
+            "state": "ac21f291cbd28f9804e33a3a5f811dbe79d0377ecb5ceb5f32cfa28fab4d7091"
+          },
+          {
+            "agentview_image": "12e0e33fc262a1098a3b3db91312bc99866e937d8d404034b573f1df69517ab7",
+            "robot0_eye_in_hand_image": "e7f6a67516341d3d4fc18a7edc3477d2937e507600090bd05c4f8a68bff772b7",
+            "robot0_eef_pos": "c1de98556be28a09d011de0d9a53ebb6acd5cac399345220bf7c1d05f5728504",
+            "robot0_eef_quat": "a6fa9ab14ed7c55891a37a537bbe03de3ba14342b49b13cddde9b6e302c0c581",
+            "robot0_gripper_qpos": "76488509e15ad2507a07e10ea89a5d7c5640068df1311305a99c082ebaf6978b",
+            "state": "3160d656b3d3ff22b28e2131b4766e8f5696dd32c63858b0d7d8891b2a71a4d7"
+          }
+        ]
+      },
+      "restored_time_ok": true,
+      "pulse_ok": true,
+      "ticks": [
+        2,
+        2,
+        2,
+        3
+      ],
+      "first_command_change": 2,
+      "replay": true,
+      "sham": true,
+      "first_divergence": 2,
+      "changed_at_expected_tick": true,
+      "steps": 20,
+      "unrendered_step": {
+        "n": 16,
+        "min_ms": 10.467667,
+        "max_ms": 135.866554,
+        "at_or_over_period": 1
+      },
+      "rendered_step": {
+        "n": 4,
+        "min_ms": 138.546287,
+        "max_ms": 156.004579,
+        "at_or_over_period": 4
+      },
+      "simulation_delta": {
+        "n": 16,
+        "min_ms": 50.00000000000004,
+        "max_ms": 50.00000000000004
+      },
+      "max_clock_error_ns": 4.470348358154297e-08,
+      "clock_ok": true
+    }
+  ],
+  "all": {
+    "steps": 80,
+    "unrendered_step": {
+      "n": 64,
+      "min_ms": 9.588463,
+      "max_ms": 145.025401,
+      "at_or_over_period": 4
+    },
+    "rendered_step": {
+      "n": 16,
+      "min_ms": 96.176514,
+      "max_ms": 156.004579,
+      "at_or_over_period": 16
+    },
+    "simulation_delta": {
+      "n": 64,
+      "min_ms": 50.00000000000004,
+      "max_ms": 50.00000000000004
+    },
+    "max_clock_error_ns": 4.470348358154297e-08,
+    "clock_ok": true
+  },
+  "sha256": {
+    "manifest.json": "f974880e70a2df6c690a0cf6e791f9574b4150a597bd64145a5a758aced3ff25",
+    "control_0.json": "749dbaae6f40531daaf1b6c2bcd7db8e74a053c2850da4c18e0ec600af749cb4",
+    "control_1.json": "fae43668066b855edff0ebc1be34c18a01bfda562b20b840bf6dfdee12be4e18",
+    "control_2.json": "666da51a1ef0414dfc9de0d790a1c53bca486f4f63c5d12132345733443ae7d7",
+    "control_3.json": "2d93e86a4ca4ccef3aa21ad6fa61d4e579176da33f8c9c9d759add634542f489"
+  },
+  "scope": "Synthetic commands. Rendered step includes physics. No wall-clock pacing, VLA inference or contention."
+}

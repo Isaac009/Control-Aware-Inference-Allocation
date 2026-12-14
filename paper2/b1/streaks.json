@@ -1,0 +1,4302 @@
+{
+  "fleet": {
+    "all": {
+      "any_contact": 50,
+      "any_followup_contact": 4,
+      "censored": 3,
+      "contact_requests": 54,
+      "onset": 50,
+      "onset_transition": 3,
+      "requests": 129,
+      "runs": 115,
+      "throughout": 50
+    },
+    "consecutive": {
+      "any_contact": 4,
+      "any_followup_contact": 4,
+      "censored": 1,
+      "contact_requests": 8,
+      "onset": 4,
+      "onset_transition": 0,
+      "requests": 27,
+      "runs": 13,
+      "throughout": 4
+    },
+    "episodes": [
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 2
+          }
+        ],
+        "robot": 2,
+        "start": 2,
+        "trial": "b0_n4_groups_calendar"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 3
+          }
+        ],
+        "robot": 3,
+        "start": 3,
+        "trial": "b0_n4_groups_calendar"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 1
+          }
+        ],
+        "robot": 0,
+        "start": 1,
+        "trial": "b0_n4_sync_fixed"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 16
+          }
+        ],
+        "robot": 3,
+        "start": 16,
+        "trial": "b0_n5_groups_fixed"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [
+              {
+                "kind": "close",
+                "offset": 0
+              }
+            ],
+            "window": 10
+          }
+        ],
+        "robot": 0,
+        "start": 10,
+        "trial": "b0_n5_spread_calendar"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": true,
+            "buffer": true,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 17
+          }
+        ],
+        "robot": 0,
+        "start": 17,
+        "trial": "b0_n5_spread_calendar"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 12
+          }
+        ],
+        "robot": 1,
+        "start": 12,
+        "trial": "b0_n5_spread_calendar"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 2
+          }
+        ],
+        "robot": 3,
+        "start": 2,
+        "trial": "b0_n5_spread_calendar"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": true,
+            "buffer": true,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 20
+          }
+        ],
+        "robot": 3,
+        "start": 20,
+        "trial": "b0_n5_spread_calendar"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": true,
+            "buffer": true,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 24
+          }
+        ],
+        "robot": 3,
+        "start": 24,
+        "trial": "b0_n5_spread_calendar"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 4
+          }
+        ],
+        "robot": 4,
+        "start": 4,
+        "trial": "b0_n5_spread_calendar"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 7
+          }
+        ],
+        "robot": 4,
+        "start": 7,
+        "trial": "b0_n5_spread_calendar"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 14
+          }
+        ],
+        "robot": 4,
+        "start": 14,
+        "trial": "b0_n5_spread_calendar"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 18
+          }
+        ],
+        "robot": 4,
+        "start": 18,
+        "trial": "b0_n5_spread_calendar"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": true,
+            "buffer": true,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 22
+          }
+        ],
+        "robot": 4,
+        "start": 22,
+        "trial": "b0_n5_spread_calendar"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 1
+          }
+        ],
+        "robot": 3,
+        "start": 1,
+        "trial": "b0_n6_groups_fixed"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 9
+          }
+        ],
+        "robot": 3,
+        "start": 9,
+        "trial": "b0_n6_groups_fixed"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": true,
+            "buffer": true,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 23
+          }
+        ],
+        "robot": 3,
+        "start": 23,
+        "trial": "b0_n6_groups_fixed"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 4
+          }
+        ],
+        "robot": 4,
+        "start": 4,
+        "trial": "b0_n6_groups_fixed"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 15
+          }
+        ],
+        "robot": 4,
+        "start": 15,
+        "trial": "b0_n6_groups_fixed"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 12
+          }
+        ],
+        "robot": 5,
+        "start": 12,
+        "trial": "b0_n6_groups_fixed"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 2
+          }
+        ],
+        "robot": 0,
+        "start": 2,
+        "trial": "b0_n6_spread_fixed"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 9
+          },
+          {
+            "bilateral": false,
+            "buffer": false,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 10
+          }
+        ],
+        "robot": 0,
+        "start": 9,
+        "trial": "b0_n6_spread_fixed"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": true,
+            "buffer": true,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 18
+          },
+          {
+            "bilateral": true,
+            "buffer": false,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 19
+          }
+        ],
+        "robot": 0,
+        "start": 18,
+        "trial": "b0_n6_spread_fixed"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": true,
+            "buffer": true,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 21
+          },
+          {
+            "bilateral": true,
+            "buffer": false,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 22
+          }
+        ],
+        "robot": 0,
+        "start": 21,
+        "trial": "b0_n6_spread_fixed"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": true,
+            "buffer": true,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 26
+          },
+          {
+            "bilateral": true,
+            "buffer": false,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 27
+          }
+        ],
+        "robot": 0,
+        "start": 26,
+        "trial": "b0_n6_spread_fixed"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": true,
+            "buffer": true,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 29
+          }
+        ],
+        "robot": 0,
+        "start": 29,
+        "trial": "b0_n6_spread_fixed"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 6
+          }
+        ],
+        "robot": 1,
+        "start": 6,
+        "trial": "b0_n6_spread_fixed"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 15
+          }
+        ],
+        "robot": 1,
+        "start": 15,
+        "trial": "b0_n6_spread_fixed"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 17
+          }
+        ],
+        "robot": 1,
+        "start": 17,
+        "trial": "b0_n6_spread_fixed"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 5
+          }
+        ],
+        "robot": 2,
+        "start": 5,
+        "trial": "b0_n6_spread_fixed"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": true,
+            "buffer": true,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 14
+          }
+        ],
+        "robot": 2,
+        "start": 14,
+        "trial": "b0_n6_spread_fixed"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 24
+          }
+        ],
+        "robot": 2,
+        "start": 24,
+        "trial": "b0_n6_spread_fixed"
+      },
+      {
+        "censored": true,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 30
+          }
+        ],
+        "robot": 2,
+        "start": 30,
+        "trial": "b0_n6_spread_fixed"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 8
+          }
+        ],
+        "robot": 3,
+        "start": 8,
+        "trial": "b0_n6_spread_fixed"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": true,
+            "buffer": true,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 21
+          }
+        ],
+        "robot": 3,
+        "start": 21,
+        "trial": "b0_n6_spread_fixed"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 6
+          }
+        ],
+        "robot": 4,
+        "start": 6,
+        "trial": "b0_n6_spread_fixed"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 16
+          }
+        ],
+        "robot": 4,
+        "start": 16,
+        "trial": "b0_n6_spread_fixed"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 2
+          },
+          {
+            "bilateral": false,
+            "buffer": false,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 3
+          },
+          {
+            "bilateral": false,
+            "buffer": false,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 4
+          }
+        ],
+        "robot": 5,
+        "start": 2,
+        "trial": "b0_n6_spread_fixed"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 10
+          }
+        ],
+        "robot": 5,
+        "start": 10,
+        "trial": "b0_n6_spread_fixed"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 13
+          }
+        ],
+        "robot": 5,
+        "start": 13,
+        "trial": "b0_n6_spread_fixed"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 22
+          }
+        ],
+        "robot": 5,
+        "start": 22,
+        "trial": "b0_n6_spread_fixed"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 15
+          }
+        ],
+        "robot": 2,
+        "start": 15,
+        "trial": "b1_n4_groups_calendar"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 7
+          }
+        ],
+        "robot": 0,
+        "start": 7,
+        "trial": "b1_n5_spread_calendar"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 14
+          }
+        ],
+        "robot": 0,
+        "start": 14,
+        "trial": "b1_n5_spread_calendar"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 5
+          }
+        ],
+        "robot": 1,
+        "start": 5,
+        "trial": "b1_n5_spread_calendar"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": true,
+            "buffer": true,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 12
+          }
+        ],
+        "robot": 1,
+        "start": 12,
+        "trial": "b1_n5_spread_calendar"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": true,
+            "buffer": true,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 16
+          }
+        ],
+        "robot": 1,
+        "start": 16,
+        "trial": "b1_n5_spread_calendar"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": true,
+            "buffer": true,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 20
+          }
+        ],
+        "robot": 1,
+        "start": 20,
+        "trial": "b1_n5_spread_calendar"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 3
+          }
+        ],
+        "robot": 2,
+        "start": 3,
+        "trial": "b1_n5_spread_calendar"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 10
+          }
+        ],
+        "robot": 2,
+        "start": 10,
+        "trial": "b1_n5_spread_calendar"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": true,
+            "buffer": true,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 18
+          }
+        ],
+        "robot": 2,
+        "start": 18,
+        "trial": "b1_n5_spread_calendar"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": true,
+            "buffer": true,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 22
+          }
+        ],
+        "robot": 4,
+        "start": 22,
+        "trial": "b1_n5_spread_calendar"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": true,
+            "buffer": true,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 24
+          }
+        ],
+        "robot": 1,
+        "start": 24,
+        "trial": "b1_n6_groups_fixed"
+      },
+      {
+        "censored": true,
+        "events": [
+          {
+            "bilateral": true,
+            "buffer": true,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 23
+          }
+        ],
+        "robot": 3,
+        "start": 23,
+        "trial": "b1_n6_groups_fixed"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 16
+          }
+        ],
+        "robot": 4,
+        "start": 16,
+        "trial": "b1_n6_groups_fixed"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 18
+          }
+        ],
+        "robot": 4,
+        "start": 18,
+        "trial": "b1_n6_groups_fixed"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 25
+          }
+        ],
+        "robot": 4,
+        "start": 25,
+        "trial": "b1_n6_groups_fixed"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 14
+          }
+        ],
+        "robot": 5,
+        "start": 14,
+        "trial": "b1_n6_groups_fixed"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 23
+          }
+        ],
+        "robot": 5,
+        "start": 23,
+        "trial": "b1_n6_groups_fixed"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 21
+          }
+        ],
+        "robot": 0,
+        "start": 21,
+        "trial": "b1_n6_spread_fixed"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 25
+          }
+        ],
+        "robot": 0,
+        "start": 25,
+        "trial": "b1_n6_spread_fixed"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 4
+          }
+        ],
+        "robot": 1,
+        "start": 4,
+        "trial": "b1_n6_spread_fixed"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": true,
+            "buffer": true,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 19
+          }
+        ],
+        "robot": 1,
+        "start": 19,
+        "trial": "b1_n6_spread_fixed"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": true,
+            "buffer": true,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 23
+          }
+        ],
+        "robot": 1,
+        "start": 23,
+        "trial": "b1_n6_spread_fixed"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 2
+          },
+          {
+            "bilateral": false,
+            "buffer": false,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 3
+          }
+        ],
+        "robot": 2,
+        "start": 2,
+        "trial": "b1_n6_spread_fixed"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 8
+          }
+        ],
+        "robot": 2,
+        "start": 8,
+        "trial": "b1_n6_spread_fixed"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 13
+          },
+          {
+            "bilateral": false,
+            "buffer": false,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 14
+          }
+        ],
+        "robot": 2,
+        "start": 13,
+        "trial": "b1_n6_spread_fixed"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 16
+          }
+        ],
+        "robot": 2,
+        "start": 16,
+        "trial": "b1_n6_spread_fixed"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": true,
+            "buffer": true,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 22
+          }
+        ],
+        "robot": 2,
+        "start": 22,
+        "trial": "b1_n6_spread_fixed"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": true,
+            "buffer": true,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 28
+          }
+        ],
+        "robot": 2,
+        "start": 28,
+        "trial": "b1_n6_spread_fixed"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 6
+          }
+        ],
+        "robot": 3,
+        "start": 6,
+        "trial": "b1_n6_spread_fixed"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": true,
+            "buffer": true,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 10
+          }
+        ],
+        "robot": 3,
+        "start": 10,
+        "trial": "b1_n6_spread_fixed"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": true,
+            "buffer": true,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 13
+          }
+        ],
+        "robot": 3,
+        "start": 13,
+        "trial": "b1_n6_spread_fixed"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 4
+          }
+        ],
+        "robot": 4,
+        "start": 4,
+        "trial": "b1_n6_spread_fixed"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 9
+          }
+        ],
+        "robot": 4,
+        "start": 9,
+        "trial": "b1_n6_spread_fixed"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 23
+          }
+        ],
+        "robot": 4,
+        "start": 23,
+        "trial": "b1_n6_spread_fixed"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 1
+          },
+          {
+            "bilateral": false,
+            "buffer": false,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 2
+          }
+        ],
+        "robot": 5,
+        "start": 1,
+        "trial": "b1_n6_spread_fixed"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": true,
+            "buffer": true,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 21
+          }
+        ],
+        "robot": 5,
+        "start": 21,
+        "trial": "b1_n6_spread_fixed"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 3
+          }
+        ],
+        "robot": 0,
+        "start": 3,
+        "trial": "b2_n5_spread_calendar"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": true,
+            "buffer": true,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 10
+          }
+        ],
+        "robot": 0,
+        "start": 10,
+        "trial": "b2_n5_spread_calendar"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": true,
+            "reason": "denied",
+            "stale": 1,
+            "transitions": [],
+            "window": 20
+          }
+        ],
+        "robot": 0,
+        "start": 20,
+        "trial": "b2_n5_spread_calendar"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 12
+          }
+        ],
+        "robot": 1,
+        "start": 12,
+        "trial": "b2_n5_spread_calendar"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 7
+          }
+        ],
+        "robot": 2,
+        "start": 7,
+        "trial": "b2_n5_spread_calendar"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": true,
+            "buffer": true,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 14
+          }
+        ],
+        "robot": 2,
+        "start": 14,
+        "trial": "b2_n5_spread_calendar"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 5
+          }
+        ],
+        "robot": 3,
+        "start": 5,
+        "trial": "b2_n5_spread_calendar"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 16
+          }
+        ],
+        "robot": 3,
+        "start": 16,
+        "trial": "b2_n5_spread_calendar"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 21
+          }
+        ],
+        "robot": 4,
+        "start": 21,
+        "trial": "b2_n5_spread_calendar"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 1
+          }
+        ],
+        "robot": 2,
+        "start": 1,
+        "trial": "b2_n6_groups_fixed"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": true,
+            "buffer": true,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 16
+          }
+        ],
+        "robot": 2,
+        "start": 16,
+        "trial": "b2_n6_groups_fixed"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 2
+          },
+          {
+            "bilateral": false,
+            "buffer": false,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 3
+          }
+        ],
+        "robot": 0,
+        "start": 2,
+        "trial": "b2_n6_spread_fixed"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 8
+          }
+        ],
+        "robot": 0,
+        "start": 8,
+        "trial": "b2_n6_spread_fixed"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": true,
+            "buffer": true,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 13
+          }
+        ],
+        "robot": 0,
+        "start": 13,
+        "trial": "b2_n6_spread_fixed"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 18
+          }
+        ],
+        "robot": 0,
+        "start": 18,
+        "trial": "b2_n6_spread_fixed"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 25
+          },
+          {
+            "bilateral": false,
+            "buffer": false,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 26
+          }
+        ],
+        "robot": 0,
+        "start": 25,
+        "trial": "b2_n6_spread_fixed"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 6
+          },
+          {
+            "bilateral": false,
+            "buffer": false,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 7
+          }
+        ],
+        "robot": 1,
+        "start": 6,
+        "trial": "b2_n6_spread_fixed"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 11
+          }
+        ],
+        "robot": 1,
+        "start": 11,
+        "trial": "b2_n6_spread_fixed"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [
+              {
+                "kind": "close",
+                "offset": 3
+              }
+            ],
+            "window": 17
+          }
+        ],
+        "robot": 1,
+        "start": 17,
+        "trial": "b2_n6_spread_fixed"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": true,
+            "buffer": true,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 20
+          }
+        ],
+        "robot": 1,
+        "start": 20,
+        "trial": "b2_n6_spread_fixed"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": true,
+            "buffer": true,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 23
+          }
+        ],
+        "robot": 1,
+        "start": 23,
+        "trial": "b2_n6_spread_fixed"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 5
+          }
+        ],
+        "robot": 2,
+        "start": 5,
+        "trial": "b2_n6_spread_fixed"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [
+              {
+                "kind": "close",
+                "offset": 3
+              }
+            ],
+            "window": 10
+          }
+        ],
+        "robot": 2,
+        "start": 10,
+        "trial": "b2_n6_spread_fixed"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": true,
+            "buffer": true,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 15
+          }
+        ],
+        "robot": 2,
+        "start": 15,
+        "trial": "b2_n6_spread_fixed"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": true,
+            "buffer": true,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 19
+          }
+        ],
+        "robot": 2,
+        "start": 19,
+        "trial": "b2_n6_spread_fixed"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": true,
+            "buffer": true,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 22
+          }
+        ],
+        "robot": 2,
+        "start": 22,
+        "trial": "b2_n6_spread_fixed"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 1
+          },
+          {
+            "bilateral": false,
+            "buffer": false,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 2
+          }
+        ],
+        "robot": 3,
+        "start": 1,
+        "trial": "b2_n6_spread_fixed"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 8
+          }
+        ],
+        "robot": 3,
+        "start": 8,
+        "trial": "b2_n6_spread_fixed"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 12
+          }
+        ],
+        "robot": 3,
+        "start": 12,
+        "trial": "b2_n6_spread_fixed"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 18
+          }
+        ],
+        "robot": 3,
+        "start": 18,
+        "trial": "b2_n6_spread_fixed"
+      },
+      {
+        "censored": true,
+        "events": [
+          {
+            "bilateral": true,
+            "buffer": true,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 24
+          },
+          {
+            "bilateral": true,
+            "buffer": false,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 25
+          }
+        ],
+        "robot": 3,
+        "start": 24,
+        "trial": "b2_n6_spread_fixed"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 20
+          }
+        ],
+        "robot": 4,
+        "start": 20,
+        "trial": "b2_n6_spread_fixed"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 23
+          }
+        ],
+        "robot": 4,
+        "start": 23,
+        "trial": "b2_n6_spread_fixed"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 4
+          }
+        ],
+        "robot": 5,
+        "start": 4,
+        "trial": "b2_n6_spread_fixed"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 9
+          }
+        ],
+        "robot": 5,
+        "start": 9,
+        "trial": "b2_n6_spread_fixed"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": true,
+            "buffer": true,
+            "contact": true,
+            "reason": "denied",
+            "stale": 1,
+            "transitions": [],
+            "window": 12
+          }
+        ],
+        "robot": 4,
+        "start": 12,
+        "trial": "b2_n6_sync_calendar"
+      }
+    ],
+    "single": {
+      "any_contact": 46,
+      "any_followup_contact": 0,
+      "censored": 2,
+      "contact_requests": 46,
+      "onset": 46,
+      "onset_transition": 3,
+      "requests": 102,
+      "runs": 102,
+      "throughout": 46
+    }
+  },
+  "original": {
+    "all": {
+      "any_contact": 35,
+      "any_followup_contact": 2,
+      "censored": 1,
+      "contact_requests": 37,
+      "onset": 35,
+      "onset_transition": 3,
+      "requests": 84,
+      "runs": 79,
+      "throughout": 35
+    },
+    "consecutive": {
+      "any_contact": 2,
+      "any_followup_contact": 2,
+      "censored": 0,
+      "contact_requests": 4,
+      "onset": 2,
+      "onset_transition": 0,
+      "requests": 10,
+      "runs": 5,
+      "throughout": 2
+    },
+    "episodes": [
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 3
+          }
+        ],
+        "robot": 3,
+        "start": 3,
+        "trial": "b3_n6_groups_original"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 5
+          }
+        ],
+        "robot": 3,
+        "start": 5,
+        "trial": "b3_n6_groups_original"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": true,
+            "buffer": true,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 18
+          }
+        ],
+        "robot": 3,
+        "start": 18,
+        "trial": "b3_n6_groups_original"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": true,
+            "buffer": true,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 22
+          }
+        ],
+        "robot": 3,
+        "start": 22,
+        "trial": "b3_n6_groups_original"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 14
+          }
+        ],
+        "robot": 4,
+        "start": 14,
+        "trial": "b3_n6_groups_original"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 16
+          }
+        ],
+        "robot": 4,
+        "start": 16,
+        "trial": "b3_n6_groups_original"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [
+              {
+                "kind": "close",
+                "offset": 2
+              }
+            ],
+            "window": 18
+          }
+        ],
+        "robot": 4,
+        "start": 18,
+        "trial": "b3_n6_groups_original"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 1
+          }
+        ],
+        "robot": 5,
+        "start": 1,
+        "trial": "b3_n6_groups_original"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 5
+          }
+        ],
+        "robot": 5,
+        "start": 5,
+        "trial": "b3_n6_groups_original"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": true,
+            "buffer": true,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 14
+          }
+        ],
+        "robot": 5,
+        "start": 14,
+        "trial": "b3_n6_groups_original"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": true,
+            "buffer": true,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 22
+          }
+        ],
+        "robot": 5,
+        "start": 22,
+        "trial": "b3_n6_groups_original"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 5
+          }
+        ],
+        "robot": 0,
+        "start": 5,
+        "trial": "b3_n6_spread_original"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 9
+          }
+        ],
+        "robot": 0,
+        "start": 9,
+        "trial": "b3_n6_spread_original"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 13
+          }
+        ],
+        "robot": 0,
+        "start": 13,
+        "trial": "b3_n6_spread_original"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 16
+          }
+        ],
+        "robot": 0,
+        "start": 16,
+        "trial": "b3_n6_spread_original"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": true,
+            "buffer": true,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 21
+          }
+        ],
+        "robot": 0,
+        "start": 21,
+        "trial": "b3_n6_spread_original"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": true,
+            "buffer": true,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 25
+          }
+        ],
+        "robot": 0,
+        "start": 25,
+        "trial": "b3_n6_spread_original"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 2
+          }
+        ],
+        "robot": 1,
+        "start": 2,
+        "trial": "b3_n6_spread_original"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 8
+          }
+        ],
+        "robot": 1,
+        "start": 8,
+        "trial": "b3_n6_spread_original"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 12
+          }
+        ],
+        "robot": 1,
+        "start": 12,
+        "trial": "b3_n6_spread_original"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": true,
+            "buffer": true,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 19
+          }
+        ],
+        "robot": 1,
+        "start": 19,
+        "trial": "b3_n6_spread_original"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": true,
+            "buffer": true,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 24
+          }
+        ],
+        "robot": 1,
+        "start": 24,
+        "trial": "b3_n6_spread_original"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 7
+          }
+        ],
+        "robot": 2,
+        "start": 7,
+        "trial": "b3_n6_spread_original"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 10
+          },
+          {
+            "bilateral": false,
+            "buffer": false,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 11
+          }
+        ],
+        "robot": 2,
+        "start": 10,
+        "trial": "b3_n6_spread_original"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 14
+          }
+        ],
+        "robot": 2,
+        "start": 14,
+        "trial": "b3_n6_spread_original"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 22
+          }
+        ],
+        "robot": 2,
+        "start": 22,
+        "trial": "b3_n6_spread_original"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": true,
+            "buffer": true,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 9
+          }
+        ],
+        "robot": 3,
+        "start": 9,
+        "trial": "b3_n6_spread_original"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": true,
+            "buffer": true,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 13
+          }
+        ],
+        "robot": 3,
+        "start": 13,
+        "trial": "b3_n6_spread_original"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 20
+          }
+        ],
+        "robot": 3,
+        "start": 20,
+        "trial": "b3_n6_spread_original"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 2
+          }
+        ],
+        "robot": 4,
+        "start": 2,
+        "trial": "b3_n6_spread_original"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [
+              {
+                "kind": "close",
+                "offset": 1
+              }
+            ],
+            "window": 19
+          }
+        ],
+        "robot": 4,
+        "start": 19,
+        "trial": "b3_n6_spread_original"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": true,
+            "buffer": true,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 23
+          }
+        ],
+        "robot": 4,
+        "start": 23,
+        "trial": "b3_n6_spread_original"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": true,
+            "buffer": true,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 14
+          }
+        ],
+        "robot": 5,
+        "start": 14,
+        "trial": "b3_n6_spread_original"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": true,
+            "buffer": true,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 17
+          }
+        ],
+        "robot": 5,
+        "start": 17,
+        "trial": "b3_n6_spread_original"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": true,
+            "buffer": true,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 26
+          }
+        ],
+        "robot": 5,
+        "start": 26,
+        "trial": "b3_n6_spread_original"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 7
+          }
+        ],
+        "robot": 0,
+        "start": 7,
+        "trial": "b4_n6_groups_original"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": true,
+            "buffer": true,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 21
+          }
+        ],
+        "robot": 0,
+        "start": 21,
+        "trial": "b4_n6_groups_original"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 3
+          }
+        ],
+        "robot": 3,
+        "start": 3,
+        "trial": "b4_n6_groups_original"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": true,
+            "buffer": true,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 12
+          }
+        ],
+        "robot": 4,
+        "start": 12,
+        "trial": "b4_n6_groups_original"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 3
+          }
+        ],
+        "robot": 5,
+        "start": 3,
+        "trial": "b4_n6_groups_original"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 8
+          }
+        ],
+        "robot": 0,
+        "start": 8,
+        "trial": "b4_n6_spread_original"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": true,
+            "buffer": true,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 13
+          }
+        ],
+        "robot": 0,
+        "start": 13,
+        "trial": "b4_n6_spread_original"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": true,
+            "buffer": true,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 17
+          }
+        ],
+        "robot": 0,
+        "start": 17,
+        "trial": "b4_n6_spread_original"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": true,
+            "buffer": true,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 23
+          },
+          {
+            "bilateral": true,
+            "buffer": false,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 24
+          }
+        ],
+        "robot": 0,
+        "start": 23,
+        "trial": "b4_n6_spread_original"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 6
+          }
+        ],
+        "robot": 1,
+        "start": 6,
+        "trial": "b4_n6_spread_original"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 15
+          }
+        ],
+        "robot": 1,
+        "start": 15,
+        "trial": "b4_n6_spread_original"
+      },
+      {
+        "censored": true,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 22
+          }
+        ],
+        "robot": 1,
+        "start": 22,
+        "trial": "b4_n6_spread_original"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 4
+          }
+        ],
+        "robot": 2,
+        "start": 4,
+        "trial": "b4_n6_spread_original"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 9
+          }
+        ],
+        "robot": 2,
+        "start": 9,
+        "trial": "b4_n6_spread_original"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": true,
+            "buffer": true,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 18
+          },
+          {
+            "bilateral": true,
+            "buffer": false,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 19
+          }
+        ],
+        "robot": 2,
+        "start": 18,
+        "trial": "b4_n6_spread_original"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": true,
+            "buffer": true,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 25
+          }
+        ],
+        "robot": 2,
+        "start": 25,
+        "trial": "b4_n6_spread_original"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 3
+          }
+        ],
+        "robot": 3,
+        "start": 3,
+        "trial": "b4_n6_spread_original"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 13
+          }
+        ],
+        "robot": 3,
+        "start": 13,
+        "trial": "b4_n6_spread_original"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 17
+          }
+        ],
+        "robot": 3,
+        "start": 17,
+        "trial": "b4_n6_spread_original"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 11
+          }
+        ],
+        "robot": 4,
+        "start": 11,
+        "trial": "b4_n6_spread_original"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": true,
+            "buffer": true,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 21
+          }
+        ],
+        "robot": 4,
+        "start": 21,
+        "trial": "b4_n6_spread_original"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 1
+          }
+        ],
+        "robot": 5,
+        "start": 1,
+        "trial": "b4_n6_spread_original"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 4
+          }
+        ],
+        "robot": 5,
+        "start": 4,
+        "trial": "b4_n6_spread_original"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 10
+          }
+        ],
+        "robot": 5,
+        "start": 10,
+        "trial": "b4_n6_spread_original"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 19
+          }
+        ],
+        "robot": 4,
+        "start": 19,
+        "trial": "b5_n6_groups_original"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 6
+          }
+        ],
+        "robot": 0,
+        "start": 6,
+        "trial": "b5_n6_spread_original"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 10
+          }
+        ],
+        "robot": 0,
+        "start": 10,
+        "trial": "b5_n6_spread_original"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 15
+          }
+        ],
+        "robot": 0,
+        "start": 15,
+        "trial": "b5_n6_spread_original"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": true,
+            "buffer": true,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 13
+          }
+        ],
+        "robot": 1,
+        "start": 13,
+        "trial": "b5_n6_spread_original"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 22
+          }
+        ],
+        "robot": 1,
+        "start": 22,
+        "trial": "b5_n6_spread_original"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": true,
+            "buffer": true,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 16
+          }
+        ],
+        "robot": 2,
+        "start": 16,
+        "trial": "b5_n6_spread_original"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": true,
+            "buffer": true,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 21
+          }
+        ],
+        "robot": 2,
+        "start": 21,
+        "trial": "b5_n6_spread_original"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 5
+          }
+        ],
+        "robot": 3,
+        "start": 5,
+        "trial": "b5_n6_spread_original"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [
+              {
+                "kind": "close",
+                "offset": 3
+              }
+            ],
+            "window": 10
+          }
+        ],
+        "robot": 3,
+        "start": 10,
+        "trial": "b5_n6_spread_original"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": true,
+            "buffer": true,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 14
+          }
+        ],
+        "robot": 3,
+        "start": 14,
+        "trial": "b5_n6_spread_original"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": true,
+            "buffer": true,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 19
+          }
+        ],
+        "robot": 3,
+        "start": 19,
+        "trial": "b5_n6_spread_original"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 3
+          },
+          {
+            "bilateral": false,
+            "buffer": false,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 4
+          }
+        ],
+        "robot": 4,
+        "start": 3,
+        "trial": "b5_n6_spread_original"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 7
+          },
+          {
+            "bilateral": false,
+            "buffer": false,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 8
+          }
+        ],
+        "robot": 4,
+        "start": 7,
+        "trial": "b5_n6_spread_original"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 13
+          }
+        ],
+        "robot": 4,
+        "start": 13,
+        "trial": "b5_n6_spread_original"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 17
+          }
+        ],
+        "robot": 4,
+        "start": 17,
+        "trial": "b5_n6_spread_original"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 23
+          }
+        ],
+        "robot": 4,
+        "start": 23,
+        "trial": "b5_n6_spread_original"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 2
+          }
+        ],
+        "robot": 5,
+        "start": 2,
+        "trial": "b5_n6_spread_original"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 6
+          }
+        ],
+        "robot": 5,
+        "start": 6,
+        "trial": "b5_n6_spread_original"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": true,
+            "buffer": true,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 15
+          }
+        ],
+        "robot": 5,
+        "start": 15,
+        "trial": "b5_n6_spread_original"
+      }
+    ],
+    "single": {
+      "any_contact": 33,
+      "any_followup_contact": 0,
+      "censored": 1,
+      "contact_requests": 33,
+      "onset": 33,
+      "onset_transition": 3,
+      "requests": 74,
+      "runs": 74,
+      "throughout": 33
+    }
+  },
+  "scope": "Loss runs within clients. Contact requires three prior completed samples at a capture. Throughout refers to every loss capture in a run, with no claim about intervening substeps. Censored runs may continue. This is a post-screen descriptive breakdown.",
+  "updated": {
+    "all": {
+      "any_contact": 21,
+      "any_followup_contact": 5,
+      "censored": 1,
+      "contact_requests": 26,
+      "onset": 20,
+      "onset_transition": 1,
+      "requests": 44,
+      "runs": 36,
+      "throughout": 20
+    },
+    "consecutive": {
+      "any_contact": 5,
+      "any_followup_contact": 5,
+      "censored": 0,
+      "contact_requests": 10,
+      "onset": 4,
+      "onset_transition": 0,
+      "requests": 15,
+      "runs": 7,
+      "throughout": 4
+    },
+    "episodes": [
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": true,
+            "buffer": true,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 15
+          }
+        ],
+        "robot": 3,
+        "start": 15,
+        "trial": "b3_n6_spread_updated"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 13
+          }
+        ],
+        "robot": 4,
+        "start": 13,
+        "trial": "b3_n6_spread_updated"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": true,
+            "buffer": true,
+            "contact": true,
+            "reason": "expired",
+            "stale": 0,
+            "transitions": [],
+            "window": 32
+          },
+          {
+            "bilateral": true,
+            "buffer": false,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 33
+          }
+        ],
+        "robot": 4,
+        "start": 32,
+        "trial": "b3_n6_spread_updated"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": true,
+            "buffer": true,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 17
+          }
+        ],
+        "robot": 5,
+        "start": 17,
+        "trial": "b3_n6_spread_updated"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 13
+          }
+        ],
+        "robot": 3,
+        "start": 13,
+        "trial": "b4_n6_groups_updated"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 16
+          },
+          {
+            "bilateral": false,
+            "buffer": false,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 17
+          }
+        ],
+        "robot": 3,
+        "start": 16,
+        "trial": "b4_n6_groups_updated"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": true,
+            "buffer": true,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 22
+          }
+        ],
+        "robot": 3,
+        "start": 22,
+        "trial": "b4_n6_groups_updated"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 5
+          }
+        ],
+        "robot": 4,
+        "start": 5,
+        "trial": "b4_n6_groups_updated"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": true,
+            "buffer": true,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 14
+          }
+        ],
+        "robot": 4,
+        "start": 14,
+        "trial": "b4_n6_groups_updated"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": true,
+            "buffer": true,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 16
+          }
+        ],
+        "robot": 4,
+        "start": 16,
+        "trial": "b4_n6_groups_updated"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": true,
+            "buffer": true,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 18
+          },
+          {
+            "bilateral": true,
+            "buffer": false,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 19
+          }
+        ],
+        "robot": 4,
+        "start": 18,
+        "trial": "b4_n6_groups_updated"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 15
+          }
+        ],
+        "robot": 5,
+        "start": 15,
+        "trial": "b4_n6_groups_updated"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 19
+          }
+        ],
+        "robot": 5,
+        "start": 19,
+        "trial": "b4_n6_groups_updated"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 22
+          }
+        ],
+        "robot": 5,
+        "start": 22,
+        "trial": "b4_n6_groups_updated"
+      },
+      {
+        "censored": true,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 26
+          }
+        ],
+        "robot": 5,
+        "start": 26,
+        "trial": "b4_n6_groups_updated"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 6
+          }
+        ],
+        "robot": 1,
+        "start": 6,
+        "trial": "b4_n6_spread_updated"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 10
+          }
+        ],
+        "robot": 1,
+        "start": 10,
+        "trial": "b4_n6_spread_updated"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 13
+          },
+          {
+            "bilateral": false,
+            "buffer": false,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 14
+          }
+        ],
+        "robot": 1,
+        "start": 13,
+        "trial": "b4_n6_spread_updated"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": true,
+            "buffer": true,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 20
+          }
+        ],
+        "robot": 1,
+        "start": 20,
+        "trial": "b4_n6_spread_updated"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 24
+          }
+        ],
+        "robot": 1,
+        "start": 24,
+        "trial": "b4_n6_spread_updated"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": true,
+            "buffer": true,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 11
+          }
+        ],
+        "robot": 2,
+        "start": 11,
+        "trial": "b4_n6_spread_updated"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": true,
+            "buffer": true,
+            "contact": true,
+            "reason": "expired",
+            "stale": 0,
+            "transitions": [],
+            "window": 22
+          }
+        ],
+        "robot": 2,
+        "start": 22,
+        "trial": "b4_n6_spread_updated"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 3
+          }
+        ],
+        "robot": 4,
+        "start": 3,
+        "trial": "b4_n6_spread_updated"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 5
+          },
+          {
+            "bilateral": false,
+            "buffer": false,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 6
+          }
+        ],
+        "robot": 4,
+        "start": 5,
+        "trial": "b4_n6_spread_updated"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 8
+          }
+        ],
+        "robot": 4,
+        "start": 8,
+        "trial": "b4_n6_spread_updated"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [
+              {
+                "kind": "close",
+                "offset": 3
+              }
+            ],
+            "window": 12
+          }
+        ],
+        "robot": 4,
+        "start": 12,
+        "trial": "b4_n6_spread_updated"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": true,
+            "buffer": true,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 14
+          },
+          {
+            "bilateral": true,
+            "buffer": false,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 15
+          }
+        ],
+        "robot": 4,
+        "start": 14,
+        "trial": "b4_n6_spread_updated"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": true,
+            "buffer": true,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 17
+          }
+        ],
+        "robot": 4,
+        "start": 17,
+        "trial": "b4_n6_spread_updated"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": true,
+            "buffer": true,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 19
+          }
+        ],
+        "robot": 4,
+        "start": 19,
+        "trial": "b4_n6_spread_updated"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": true,
+            "buffer": true,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 21
+          },
+          {
+            "bilateral": true,
+            "buffer": false,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 22
+          },
+          {
+            "bilateral": true,
+            "buffer": false,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 23
+          }
+        ],
+        "robot": 4,
+        "start": 21,
+        "trial": "b4_n6_spread_updated"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "expired",
+            "stale": 0,
+            "transitions": [],
+            "window": 10
+          }
+        ],
+        "robot": 5,
+        "start": 10,
+        "trial": "b4_n6_spread_updated"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 22
+          }
+        ],
+        "robot": 5,
+        "start": 22,
+        "trial": "b4_n6_spread_updated"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 10
+          }
+        ],
+        "robot": 2,
+        "start": 10,
+        "trial": "b5_n6_spread_updated"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": true,
+            "buffer": true,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 21
+          }
+        ],
+        "robot": 2,
+        "start": 21,
+        "trial": "b5_n6_spread_updated"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": false,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 8
+          }
+        ],
+        "robot": 3,
+        "start": 8,
+        "trial": "b5_n6_spread_updated"
+      },
+      {
+        "censored": false,
+        "events": [
+          {
+            "bilateral": false,
+            "buffer": true,
+            "contact": true,
+            "reason": "denied",
+            "stale": 0,
+            "transitions": [],
+            "window": 22
+          }
+        ],
+        "robot": 4,
+        "start": 22,
+        "trial": "b5_n6_spread_updated"
+      }
+    ],
+    "single": {
+      "any_contact": 16,
+      "any_followup_contact": 0,
+      "censored": 1,
+      "contact_requests": 16,
+      "onset": 16,
+      "onset_transition": 1,
+      "requests": 29,
+      "runs": 29,
+      "throughout": 16
+    }
+  }
+}

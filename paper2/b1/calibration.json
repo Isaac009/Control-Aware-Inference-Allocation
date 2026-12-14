@@ -1,0 +1,1212 @@
+{
+  "block_modes": {
+    "0": {
+      "4_groups": "calendar",
+      "4_spread": "calendar",
+      "4_sync": "fixed",
+      "5_groups": "fixed",
+      "5_spread": "fixed",
+      "5_sync": "calendar",
+      "6_groups": "fixed",
+      "6_spread": "fixed",
+      "6_sync": "calendar"
+    },
+    "1": {
+      "4_groups": "calendar",
+      "4_spread": "calendar",
+      "4_sync": "fixed",
+      "5_groups": "fixed",
+      "5_spread": "calendar",
+      "5_sync": "fixed",
+      "6_groups": "fixed",
+      "6_spread": "fixed",
+      "6_sync": "fixed"
+    }
+  },
+  "block_tables": {
+    "0": {
+      "per_size": {
+        "1": {
+          "n": 62,
+          "planning_p95_ns": 148517,
+          "return_p95_ns": 1073572,
+          "service_p95_ns": 114804154,
+          "source": "fleet",
+          "weak_sample": false
+        },
+        "2": {
+          "n": 158,
+          "planning_p95_ns": 146158,
+          "return_p95_ns": 1528822,
+          "service_p95_ns": 140221007,
+          "source": "fleet",
+          "weak_sample": false
+        },
+        "3": {
+          "n": 95,
+          "planning_p95_ns": 133115,
+          "return_p95_ns": 1610418,
+          "service_p95_ns": 147053815,
+          "source": "fleet",
+          "weak_sample": false
+        },
+        "4": {
+          "n": 76,
+          "planning_p95_ns": 205741,
+          "return_p95_ns": 1810480,
+          "service_p95_ns": 184565518,
+          "source": "fleet",
+          "weak_sample": false
+        },
+        "5": {
+          "n": 38,
+          "planning_p95_ns": 291577,
+          "return_p95_ns": 1449397,
+          "service_p95_ns": 190794684,
+          "source": "fleet",
+          "weak_sample": false
+        },
+        "6": {
+          "n": 31,
+          "planning_p95_ns": 213838,
+          "return_p95_ns": 1891380,
+          "service_p95_ns": 223548697,
+          "source": "fleet",
+          "weak_sample": false
+        }
+      },
+      "planning_ns": 500000,
+      "profile_ns": {
+        "1": 114804154,
+        "2": 140221007,
+        "3": 147053815,
+        "4": 184565518,
+        "5": 190794684,
+        "6": 223548697
+      },
+      "return_ns": 2000000
+    },
+    "1": {
+      "per_size": {
+        "1": {
+          "n": 55,
+          "planning_p95_ns": 158276,
+          "return_p95_ns": 1365977,
+          "service_p95_ns": 105586977,
+          "source": "fleet",
+          "weak_sample": false
+        },
+        "2": {
+          "n": 194,
+          "planning_p95_ns": 127854,
+          "return_p95_ns": 1382992,
+          "service_p95_ns": 143095922,
+          "source": "fleet",
+          "weak_sample": false
+        },
+        "3": {
+          "n": 50,
+          "planning_p95_ns": 115626,
+          "return_p95_ns": 2327135,
+          "service_p95_ns": 153591623,
+          "source": "fleet",
+          "weak_sample": false
+        },
+        "4": {
+          "n": 70,
+          "planning_p95_ns": 232961,
+          "return_p95_ns": 1785941,
+          "service_p95_ns": 182672580,
+          "source": "fleet",
+          "weak_sample": false
+        },
+        "5": {
+          "n": 48,
+          "planning_p95_ns": 424063,
+          "return_p95_ns": 1659798,
+          "service_p95_ns": 203787230,
+          "source": "fleet",
+          "weak_sample": false
+        },
+        "6": {
+          "n": 29,
+          "planning_p95_ns": 211579,
+          "return_p95_ns": 1889366,
+          "service_p95_ns": 216047728,
+          "source": "fleet",
+          "weak_sample": false
+        }
+      },
+      "planning_ns": 500000,
+      "profile_ns": {
+        "1": 105586977,
+        "2": 143095922,
+        "3": 153591623,
+        "4": 182672580,
+        "5": 203787230,
+        "6": 216047728
+      },
+      "return_ns": 2327135
+    }
+  },
+  "coverage": {
+    "b0": {
+      "all": {
+        "n": 906,
+        "over": {
+          "planning": 1,
+          "return_path": 13,
+          "service": 199,
+          "total": 182
+        },
+        "rate": {
+          "planning": 0.0011037527593818985,
+          "return_path": 0.01434878587196468,
+          "service": 0.2196467991169978,
+          "total": 0.20088300220750552
+        }
+      },
+      "per_size": {
+        "1": {
+          "n": 117,
+          "over": {
+            "planning": 0,
+            "return_path": 0,
+            "service": 18,
+            "total": 14
+          },
+          "rate": {
+            "planning": 0.0,
+            "return_path": 0.0,
+            "service": 0.15384615384615385,
+            "total": 0.11965811965811966
+          }
+        },
+        "2": {
+          "n": 352,
+          "over": {
+            "planning": 0,
+            "return_path": 2,
+            "service": 50,
+            "total": 42
+          },
+          "rate": {
+            "planning": 0.0,
+            "return_path": 0.005681818181818182,
+            "service": 0.14204545454545456,
+            "total": 0.11931818181818182
+          }
+        },
+        "3": {
+          "n": 145,
+          "over": {
+            "planning": 0,
+            "return_path": 4,
+            "service": 41,
+            "total": 41
+          },
+          "rate": {
+            "planning": 0.0,
+            "return_path": 0.027586206896551724,
+            "service": 0.2827586206896552,
+            "total": 0.2827586206896552
+          }
+        },
+        "4": {
+          "n": 146,
+          "over": {
+            "planning": 0,
+            "return_path": 4,
+            "service": 40,
+            "total": 39
+          },
+          "rate": {
+            "planning": 0.0,
+            "return_path": 0.0273972602739726,
+            "service": 0.273972602739726,
+            "total": 0.2671232876712329
+          }
+        },
+        "5": {
+          "n": 86,
+          "over": {
+            "planning": 1,
+            "return_path": 2,
+            "service": 23,
+            "total": 22
+          },
+          "rate": {
+            "planning": 0.011627906976744186,
+            "return_path": 0.023255813953488372,
+            "service": 0.26744186046511625,
+            "total": 0.2558139534883721
+          }
+        },
+        "6": {
+          "n": 60,
+          "over": {
+            "planning": 0,
+            "return_path": 1,
+            "service": 27,
+            "total": 24
+          },
+          "rate": {
+            "planning": 0.0,
+            "return_path": 0.016666666666666666,
+            "service": 0.45,
+            "total": 0.4
+          }
+        }
+      }
+    },
+    "fit_0_test_1": {
+      "all": {
+        "n": 446,
+        "over": {
+          "planning": 1,
+          "return_path": 8,
+          "service": 39,
+          "total": 37
+        },
+        "rate": {
+          "planning": 0.002242152466367713,
+          "return_path": 0.017937219730941704,
+          "service": 0.08744394618834081,
+          "total": 0.08295964125560538
+        }
+      },
+      "per_size": {
+        "1": {
+          "n": 55,
+          "over": {
+            "planning": 0,
+            "return_path": 0,
+            "service": 0,
+            "total": 0
+          },
+          "rate": {
+            "planning": 0.0,
+            "return_path": 0.0,
+            "service": 0.0,
+            "total": 0.0
+          }
+        },
+        "2": {
+          "n": 194,
+          "over": {
+            "planning": 0,
+            "return_path": 0,
+            "service": 11,
+            "total": 11
+          },
+          "rate": {
+            "planning": 0.0,
+            "return_path": 0.0,
+            "service": 0.05670103092783505,
+            "total": 0.05670103092783505
+          }
+        },
+        "3": {
+          "n": 50,
+          "over": {
+            "planning": 0,
+            "return_path": 3,
+            "service": 8,
+            "total": 7
+          },
+          "rate": {
+            "planning": 0.0,
+            "return_path": 0.06,
+            "service": 0.16,
+            "total": 0.14
+          }
+        },
+        "4": {
+          "n": 70,
+          "over": {
+            "planning": 0,
+            "return_path": 2,
+            "service": 3,
+            "total": 3
+          },
+          "rate": {
+            "planning": 0.0,
+            "return_path": 0.02857142857142857,
+            "service": 0.04285714285714286,
+            "total": 0.04285714285714286
+          }
+        },
+        "5": {
+          "n": 48,
+          "over": {
+            "planning": 1,
+            "return_path": 2,
+            "service": 17,
+            "total": 16
+          },
+          "rate": {
+            "planning": 0.020833333333333332,
+            "return_path": 0.041666666666666664,
+            "service": 0.3541666666666667,
+            "total": 0.3333333333333333
+          }
+        },
+        "6": {
+          "n": 29,
+          "over": {
+            "planning": 0,
+            "return_path": 1,
+            "service": 0,
+            "total": 0
+          },
+          "rate": {
+            "planning": 0.0,
+            "return_path": 0.034482758620689655,
+            "service": 0.0,
+            "total": 0.0
+          }
+        }
+      }
+    },
+    "fit_1_test_0": {
+      "all": {
+        "n": 460,
+        "over": {
+          "planning": 0,
+          "return_path": 5,
+          "service": 31,
+          "total": 27
+        },
+        "rate": {
+          "planning": 0.0,
+          "return_path": 0.010869565217391304,
+          "service": 0.06739130434782609,
+          "total": 0.058695652173913045
+        }
+      },
+      "per_size": {
+        "1": {
+          "n": 62,
+          "over": {
+            "planning": 0,
+            "return_path": 0,
+            "service": 7,
+            "total": 6
+          },
+          "rate": {
+            "planning": 0.0,
+            "return_path": 0.0,
+            "service": 0.11290322580645161,
+            "total": 0.0967741935483871
+          }
+        },
+        "2": {
+          "n": 158,
+          "over": {
+            "planning": 0,
+            "return_path": 1,
+            "service": 7,
+            "total": 7
+          },
+          "rate": {
+            "planning": 0.0,
+            "return_path": 0.006329113924050633,
+            "service": 0.04430379746835443,
+            "total": 0.04430379746835443
+          }
+        },
+        "3": {
+          "n": 95,
+          "over": {
+            "planning": 0,
+            "return_path": 1,
+            "service": 3,
+            "total": 3
+          },
+          "rate": {
+            "planning": 0.0,
+            "return_path": 0.010526315789473684,
+            "service": 0.031578947368421054,
+            "total": 0.031578947368421054
+          }
+        },
+        "4": {
+          "n": 76,
+          "over": {
+            "planning": 0,
+            "return_path": 2,
+            "service": 6,
+            "total": 5
+          },
+          "rate": {
+            "planning": 0.0,
+            "return_path": 0.02631578947368421,
+            "service": 0.07894736842105263,
+            "total": 0.06578947368421052
+          }
+        },
+        "5": {
+          "n": 38,
+          "over": {
+            "planning": 0,
+            "return_path": 0,
+            "service": 1,
+            "total": 1
+          },
+          "rate": {
+            "planning": 0.0,
+            "return_path": 0.0,
+            "service": 0.02631578947368421,
+            "total": 0.02631578947368421
+          }
+        },
+        "6": {
+          "n": 31,
+          "over": {
+            "planning": 0,
+            "return_path": 1,
+            "service": 7,
+            "total": 5
+          },
+          "rate": {
+            "planning": 0.0,
+            "return_path": 0.03225806451612903,
+            "service": 0.22580645161290322,
+            "total": 0.16129032258064516
+          }
+        }
+      }
+    },
+    "pooled": {
+      "all": {
+        "n": 906,
+        "over": {
+          "planning": 1,
+          "return_path": 15,
+          "service": 43,
+          "total": 37
+        },
+        "rate": {
+          "planning": 0.0011037527593818985,
+          "return_path": 0.016556291390728478,
+          "service": 0.04746136865342163,
+          "total": 0.04083885209713024
+        }
+      },
+      "per_size": {
+        "1": {
+          "n": 117,
+          "over": {
+            "planning": 0,
+            "return_path": 0,
+            "service": 5,
+            "total": 5
+          },
+          "rate": {
+            "planning": 0.0,
+            "return_path": 0.0,
+            "service": 0.042735042735042736,
+            "total": 0.042735042735042736
+          }
+        },
+        "2": {
+          "n": 352,
+          "over": {
+            "planning": 0,
+            "return_path": 2,
+            "service": 17,
+            "total": 14
+          },
+          "rate": {
+            "planning": 0.0,
+            "return_path": 0.005681818181818182,
+            "service": 0.048295454545454544,
+            "total": 0.03977272727272727
+          }
+        },
+        "3": {
+          "n": 145,
+          "over": {
+            "planning": 0,
+            "return_path": 4,
+            "service": 7,
+            "total": 7
+          },
+          "rate": {
+            "planning": 0.0,
+            "return_path": 0.027586206896551724,
+            "service": 0.04827586206896552,
+            "total": 0.04827586206896552
+          }
+        },
+        "4": {
+          "n": 146,
+          "over": {
+            "planning": 0,
+            "return_path": 4,
+            "service": 7,
+            "total": 6
+          },
+          "rate": {
+            "planning": 0.0,
+            "return_path": 0.0273972602739726,
+            "service": 0.04794520547945205,
+            "total": 0.0410958904109589
+          }
+        },
+        "5": {
+          "n": 86,
+          "over": {
+            "planning": 1,
+            "return_path": 3,
+            "service": 4,
+            "total": 3
+          },
+          "rate": {
+            "planning": 0.011627906976744186,
+            "return_path": 0.03488372093023256,
+            "service": 0.046511627906976744,
+            "total": 0.03488372093023256
+          }
+        },
+        "6": {
+          "n": 60,
+          "over": {
+            "planning": 0,
+            "return_path": 2,
+            "service": 3,
+            "total": 2
+          },
+          "rate": {
+            "planning": 0.0,
+            "return_path": 0.03333333333333333,
+            "service": 0.05,
+            "total": 0.03333333333333333
+          }
+        }
+      }
+    }
+  },
+  "modes": {
+    "4_groups": "calendar",
+    "4_spread": "calendar",
+    "4_sync": "fixed",
+    "5_groups": "fixed",
+    "5_spread": "calendar",
+    "5_sync": "calendar",
+    "6_groups": "fixed",
+    "6_spread": "fixed",
+    "6_sync": "calendar"
+  },
+  "per_size": {
+    "1": {
+      "b0_service_ns": 100074150,
+      "b1_service_ns": 109231246,
+      "n": 117,
+      "total_budget_ns": 111731246,
+      "total_p95_ns": 109971917
+    },
+    "2": {
+      "b0_service_ns": 133782759,
+      "b1_service_ns": 142205501,
+      "n": 352,
+      "total_budget_ns": 144705501,
+      "total_p95_ns": 143294624
+    },
+    "3": {
+      "b0_service_ns": 138081175,
+      "b1_service_ns": 151440885,
+      "n": 145,
+      "total_budget_ns": 153940885,
+      "total_p95_ns": 152618690
+    },
+    "4": {
+      "b0_service_ns": 169164641,
+      "b1_service_ns": 183551506,
+      "n": 146,
+      "total_budget_ns": 186051506,
+      "total_p95_ns": 185574940
+    },
+    "5": {
+      "b0_service_ns": 187202888,
+      "b1_service_ns": 202998732,
+      "n": 86,
+      "total_budget_ns": 205498732,
+      "total_p95_ns": 204359398
+    },
+    "6": {
+      "b0_service_ns": 207029191,
+      "b1_service_ns": 219999382,
+      "n": 60,
+      "total_budget_ns": 222499382,
+      "total_p95_ns": 221159909
+    }
+  },
+  "profile": {
+    "per_size": {
+      "1": {
+        "n": 117,
+        "planning_p95_ns": 156404,
+        "return_p95_ns": 1349415,
+        "service_p95_ns": 109231246,
+        "source": "fleet",
+        "weak_sample": false
+      },
+      "2": {
+        "n": 352,
+        "planning_p95_ns": 137421,
+        "return_p95_ns": 1464551,
+        "service_p95_ns": 142205501,
+        "source": "fleet",
+        "weak_sample": false
+      },
+      "3": {
+        "n": 145,
+        "planning_p95_ns": 125662,
+        "return_p95_ns": 1610418,
+        "service_p95_ns": 151440885,
+        "source": "fleet",
+        "weak_sample": false
+      },
+      "4": {
+        "n": 146,
+        "planning_p95_ns": 218916,
+        "return_p95_ns": 1800388,
+        "service_p95_ns": 183551506,
+        "source": "fleet",
+        "weak_sample": false
+      },
+      "5": {
+        "n": 86,
+        "planning_p95_ns": 300857,
+        "return_p95_ns": 1634698,
+        "service_p95_ns": 202998732,
+        "source": "fleet",
+        "weak_sample": false
+      },
+      "6": {
+        "n": 60,
+        "planning_p95_ns": 211579,
+        "return_p95_ns": 1889366,
+        "service_p95_ns": 219999382,
+        "source": "fleet",
+        "weak_sample": false
+      }
+    },
+    "planning_ns": 500000,
+    "profile_ns": {
+      "1": 109231246,
+      "2": 142205501,
+      "3": 151440885,
+      "4": 183551506,
+      "5": 202998732,
+      "6": 219999382
+    },
+    "return_ns": 2000000
+  },
+  "scope": "B0 development traces only. Wait selection pools misses and denials per issued request, ties to fixed. Timing fits use all executed batches across both waits. Coverage compares fixed traces, with each block also scored on the opposite fit.",
+  "selected": {
+    "fit_0_test_1": {
+      "denied": 71,
+      "issued": 720,
+      "missed": 21,
+      "missed_or_denied": 92,
+      "rate": 0.12777777777777777
+    },
+    "fit_1_test_0": {
+      "denied": 28,
+      "issued": 720,
+      "missed": 7,
+      "missed_or_denied": 35,
+      "rate": 0.04861111111111111
+    },
+    "pooled": {
+      "denied": 90,
+      "issued": 1440,
+      "missed": 27,
+      "missed_or_denied": 117,
+      "rate": 0.08125
+    }
+  },
+  "sha256": {
+    "b0_n4_groups_calendar.json": "0a2ceb39a7a995238872171b739901e8527ab40cda8ed7c8a5ed940897e8f0b5",
+    "b0_n4_groups_fixed.json": "71d3f903b76600807b7da475905d5110d7dfbc91003d9c3b6e612c96b91c7762",
+    "b0_n4_spread_calendar.json": "eb7ec11c6dfff080c12d75eaefc964b73fd87a4037bc2a3f91a93c7f4f52ca7d",
+    "b0_n4_spread_fixed.json": "f68a9657c29ebd431d9f9e7101c12440fab6a4c8093d9e4d2f1de2ce28cc6ca7",
+    "b0_n4_sync_calendar.json": "465d8854f7666eca6bfb48a2ded85cb24ee2a9b34b8ae998756cf5f41637002d",
+    "b0_n4_sync_fixed.json": "091bde5969f6c3df11d69af44fe6a75d256752affc2e82615360644d3526e6df",
+    "b0_n5_groups_calendar.json": "38e0a31b04b3300a566d8976dbd2c8e42bfd41707b94557729aae06f540dcb0e",
+    "b0_n5_groups_fixed.json": "1e7fb18b08d66274e8eb13be874f9c019614999669e3e785f0ad3c207c551934",
+    "b0_n5_spread_calendar.json": "5ee7feba7568511343d2ec4fb384cb8b799b6cfc501cac84b7b234d83f61bbb2",
+    "b0_n5_spread_fixed.json": "0a31d57a41299bdb5bc24ae168adcbd7ab7f2775b1b74948d485e6fd3b29cc21",
+    "b0_n5_sync_calendar.json": "582e81f0b870178ab82eb952fe4ef9bd650a5144029667e0862b853d4e1529ba",
+    "b0_n5_sync_fixed.json": "9eb694001c9ebc3997327c8fadb4520ac1c5a083f94e706777c2f64c04dc7e70",
+    "b0_n6_groups_calendar.json": "01afc9fbd9a8b5888ecbce47a52461adb13baf2a120f6bcd9a4dc6e5741a2ce8",
+    "b0_n6_groups_fixed.json": "51a46dab655d99ed0d0643f2934cfb0ca504c904dd752d845d3d9e9a831ce28a",
+    "b0_n6_spread_calendar.json": "db758a7354839c81bf7f972af3b047c0db0ecc1ed08f8686185723c3860aa113",
+    "b0_n6_spread_fixed.json": "0104b3d34e1d5076029834f9234137d9a4d6772c44d7f66eaf07a28dff214d96",
+    "b0_n6_sync_calendar.json": "b6db1a11d0a8900f827f560ae085c6cf488d9d6c54d5cce90c08b54746bd1588",
+    "b0_n6_sync_fixed.json": "97453fce7df11d665a0585b9a795ea109b673dc6115ccd2e4c213351740cadf6",
+    "b1_n4_groups_calendar.json": "eb41a41274e49892b042733a0149bf85db5d4014ab68637d2979ac35c3a42e3a",
+    "b1_n4_groups_fixed.json": "ac13c3fdc3e2ddbb34a5752447ba6155a3d31c5b5d0a393a13c0f44b36540cee",
+    "b1_n4_spread_calendar.json": "3f09b3a71d8bba9bf5e8693b40b76b5e3f47438ffec541fb0dc86a64409a705a",
+    "b1_n4_spread_fixed.json": "76d171f9e43081d4622180d1016f08be10c052a7da46a23eb31782aa3eced2be",
+    "b1_n4_sync_calendar.json": "72ac69cc4f2701a0dc5da4d52f1b2780b25e712ca8252cfdcf09ae192dd89fa8",
+    "b1_n4_sync_fixed.json": "4908285c5d6f1c6570db03a34bfe4aaad60197fa945d9bb3e8c16919b65aa457",
+    "b1_n5_groups_calendar.json": "36fbdf3911bba36756261381146dd601f823ccce6a07ff22e67a06e477755916",
+    "b1_n5_groups_fixed.json": "7e31594e23e9a3d61ab94a9b70c8e0859b1634901196915d0089706295cfae78",
+    "b1_n5_spread_calendar.json": "f51308b14248a6923ded5fa657dbe27c41f193ca00644e1936bdf71b4790bf31",
+    "b1_n5_spread_fixed.json": "4826879c87816cf5abb1439608227016f44be663fa417e9775bfee61cdd00c69",
+    "b1_n5_sync_calendar.json": "77180ba5dbfa01c4e2eb3467fead6f03b9f32910a2ce1dac2cbb26c3838fd17a",
+    "b1_n5_sync_fixed.json": "f0aa9f33d3e169c26bed247016a48e2ce8b2e887ec5120c2b880cff93cc87262",
+    "b1_n6_groups_calendar.json": "719edcfc7cd5f4b097666dd28ace18f43cea7697e677ea1faed305d777413625",
+    "b1_n6_groups_fixed.json": "86a50a51872a620de4b151b58e24b3824341bbec41b5381804f417e46163e9c9",
+    "b1_n6_spread_calendar.json": "657adb74ab2d0a8897ede0f06c8922acd4569de17fdf3ddaeb8db2ff08dbfe59",
+    "b1_n6_spread_fixed.json": "bfafb83a2b90a17cd8bfdf5330bbcb9616a17c66dd5241979479a82c81f226f8",
+    "b1_n6_sync_calendar.json": "11f3e22b5a5587b76713a9d27f6aeb7a1609b07faa8a5ee0bb2390bedfe01796",
+    "b1_n6_sync_fixed.json": "19fd87b95e018af3b6018346ca054170b9ada42eaac7c24eedea3afa41bdb011",
+    "clients_0.json": "5b1c60a97f0bca5336a27b32a9b908dd2e3d8823282b5635eef5fcf1ff25b0a5",
+    "clients_1.json": "19ca953ba96a01501e0b55c02d8e3e6403ab2c3cbf367b43c7e811a583facc00",
+    "manifest.json": "37982f4b5d5b47140599ce6df09fb5a534b23d34cffcd7131d4b8e2905f761b6"
+  },
+  "waits": {
+    "0": {
+      "4_groups": {
+        "calendar": {
+          "denied": 0,
+          "issued": 64,
+          "missed": 2,
+          "missed_or_denied": 2,
+          "rate": 0.03125
+        },
+        "fixed": {
+          "denied": 4,
+          "issued": 64,
+          "missed": 2,
+          "missed_or_denied": 6,
+          "rate": 0.09375
+        }
+      },
+      "4_spread": {
+        "calendar": {
+          "denied": 1,
+          "issued": 64,
+          "missed": 0,
+          "missed_or_denied": 1,
+          "rate": 0.015625
+        },
+        "fixed": {
+          "denied": 7,
+          "issued": 64,
+          "missed": 1,
+          "missed_or_denied": 8,
+          "rate": 0.125
+        }
+      },
+      "4_sync": {
+        "calendar": {
+          "denied": 0,
+          "issued": 64,
+          "missed": 0,
+          "missed_or_denied": 0,
+          "rate": 0.0
+        },
+        "fixed": {
+          "denied": 0,
+          "issued": 64,
+          "missed": 0,
+          "missed_or_denied": 0,
+          "rate": 0.0
+        }
+      },
+      "5_groups": {
+        "calendar": {
+          "denied": 12,
+          "issued": 80,
+          "missed": 0,
+          "missed_or_denied": 12,
+          "rate": 0.15
+        },
+        "fixed": {
+          "denied": 7,
+          "issued": 80,
+          "missed": 0,
+          "missed_or_denied": 7,
+          "rate": 0.0875
+        }
+      },
+      "5_spread": {
+        "calendar": {
+          "denied": 9,
+          "issued": 80,
+          "missed": 2,
+          "missed_or_denied": 11,
+          "rate": 0.1375
+        },
+        "fixed": {
+          "denied": 9,
+          "issued": 80,
+          "missed": 0,
+          "missed_or_denied": 9,
+          "rate": 0.1125
+        }
+      },
+      "5_sync": {
+        "calendar": {
+          "denied": 0,
+          "issued": 80,
+          "missed": 0,
+          "missed_or_denied": 0,
+          "rate": 0.0
+        },
+        "fixed": {
+          "denied": 1,
+          "issued": 80,
+          "missed": 0,
+          "missed_or_denied": 1,
+          "rate": 0.0125
+        }
+      },
+      "6_groups": {
+        "calendar": {
+          "denied": 28,
+          "issued": 96,
+          "missed": 0,
+          "missed_or_denied": 28,
+          "rate": 0.2916666666666667
+        },
+        "fixed": {
+          "denied": 1,
+          "issued": 96,
+          "missed": 3,
+          "missed_or_denied": 4,
+          "rate": 0.041666666666666664
+        }
+      },
+      "6_spread": {
+        "calendar": {
+          "denied": 9,
+          "issued": 96,
+          "missed": 1,
+          "missed_or_denied": 10,
+          "rate": 0.10416666666666667
+        },
+        "fixed": {
+          "denied": 6,
+          "issued": 96,
+          "missed": 0,
+          "missed_or_denied": 6,
+          "rate": 0.0625
+        }
+      },
+      "6_sync": {
+        "calendar": {
+          "denied": 0,
+          "issued": 96,
+          "missed": 0,
+          "missed_or_denied": 0,
+          "rate": 0.0
+        },
+        "fixed": {
+          "denied": 3,
+          "issued": 96,
+          "missed": 0,
+          "missed_or_denied": 3,
+          "rate": 0.03125
+        }
+      }
+    },
+    "1": {
+      "4_groups": {
+        "calendar": {
+          "denied": 0,
+          "issued": 64,
+          "missed": 0,
+          "missed_or_denied": 0,
+          "rate": 0.0
+        },
+        "fixed": {
+          "denied": 5,
+          "issued": 64,
+          "missed": 2,
+          "missed_or_denied": 7,
+          "rate": 0.109375
+        }
+      },
+      "4_spread": {
+        "calendar": {
+          "denied": 0,
+          "issued": 64,
+          "missed": 0,
+          "missed_or_denied": 0,
+          "rate": 0.0
+        },
+        "fixed": {
+          "denied": 2,
+          "issued": 64,
+          "missed": 1,
+          "missed_or_denied": 3,
+          "rate": 0.046875
+        }
+      },
+      "4_sync": {
+        "calendar": {
+          "denied": 0,
+          "issued": 64,
+          "missed": 0,
+          "missed_or_denied": 0,
+          "rate": 0.0
+        },
+        "fixed": {
+          "denied": 0,
+          "issued": 64,
+          "missed": 0,
+          "missed_or_denied": 0,
+          "rate": 0.0
+        }
+      },
+      "5_groups": {
+        "calendar": {
+          "denied": 9,
+          "issued": 80,
+          "missed": 6,
+          "missed_or_denied": 15,
+          "rate": 0.1875
+        },
+        "fixed": {
+          "denied": 9,
+          "issued": 80,
+          "missed": 6,
+          "missed_or_denied": 15,
+          "rate": 0.1875
+        }
+      },
+      "5_spread": {
+        "calendar": {
+          "denied": 12,
+          "issued": 80,
+          "missed": 1,
+          "missed_or_denied": 13,
+          "rate": 0.1625
+        },
+        "fixed": {
+          "denied": 17,
+          "issued": 80,
+          "missed": 2,
+          "missed_or_denied": 19,
+          "rate": 0.2375
+        }
+      },
+      "5_sync": {
+        "calendar": {
+          "denied": 0,
+          "issued": 80,
+          "missed": 0,
+          "missed_or_denied": 0,
+          "rate": 0.0
+        },
+        "fixed": {
+          "denied": 0,
+          "issued": 80,
+          "missed": 0,
+          "missed_or_denied": 0,
+          "rate": 0.0
+        }
+      },
+      "6_groups": {
+        "calendar": {
+          "denied": 26,
+          "issued": 96,
+          "missed": 12,
+          "missed_or_denied": 38,
+          "rate": 0.3958333333333333
+        },
+        "fixed": {
+          "denied": 20,
+          "issued": 96,
+          "missed": 12,
+          "missed_or_denied": 32,
+          "rate": 0.3333333333333333
+        }
+      },
+      "6_spread": {
+        "calendar": {
+          "denied": 26,
+          "issued": 96,
+          "missed": 0,
+          "missed_or_denied": 26,
+          "rate": 0.2708333333333333
+        },
+        "fixed": {
+          "denied": 23,
+          "issued": 96,
+          "missed": 1,
+          "missed_or_denied": 24,
+          "rate": 0.25
+        }
+      },
+      "6_sync": {
+        "calendar": {
+          "denied": 2,
+          "issued": 96,
+          "missed": 0,
+          "missed_or_denied": 2,
+          "rate": 0.020833333333333332
+        },
+        "fixed": {
+          "denied": 2,
+          "issued": 96,
+          "missed": 0,
+          "missed_or_denied": 2,
+          "rate": 0.020833333333333332
+        }
+      }
+    },
+    "pooled": {
+      "4_groups": {
+        "calendar": {
+          "denied": 0,
+          "issued": 128,
+          "missed": 2,
+          "missed_or_denied": 2,
+          "rate": 0.015625
+        },
+        "fixed": {
+          "denied": 9,
+          "issued": 128,
+          "missed": 4,
+          "missed_or_denied": 13,
+          "rate": 0.1015625
+        }
+      },
+      "4_spread": {
+        "calendar": {
+          "denied": 1,
+          "issued": 128,
+          "missed": 0,
+          "missed_or_denied": 1,
+          "rate": 0.0078125
+        },
+        "fixed": {
+          "denied": 9,
+          "issued": 128,
+          "missed": 2,
+          "missed_or_denied": 11,
+          "rate": 0.0859375
+        }
+      },
+      "4_sync": {
+        "calendar": {
+          "denied": 0,
+          "issued": 128,
+          "missed": 0,
+          "missed_or_denied": 0,
+          "rate": 0.0
+        },
+        "fixed": {
+          "denied": 0,
+          "issued": 128,
+          "missed": 0,
+          "missed_or_denied": 0,
+          "rate": 0.0
+        }
+      },
+      "5_groups": {
+        "calendar": {
+          "denied": 21,
+          "issued": 160,
+          "missed": 6,
+          "missed_or_denied": 27,
+          "rate": 0.16875
+        },
+        "fixed": {
+          "denied": 16,
+          "issued": 160,
+          "missed": 6,
+          "missed_or_denied": 22,
+          "rate": 0.1375
+        }
+      },
+      "5_spread": {
+        "calendar": {
+          "denied": 21,
+          "issued": 160,
+          "missed": 3,
+          "missed_or_denied": 24,
+          "rate": 0.15
+        },
+        "fixed": {
+          "denied": 26,
+          "issued": 160,
+          "missed": 2,
+          "missed_or_denied": 28,
+          "rate": 0.175
+        }
+      },
+      "5_sync": {
+        "calendar": {
+          "denied": 0,
+          "issued": 160,
+          "missed": 0,
+          "missed_or_denied": 0,
+          "rate": 0.0
+        },
+        "fixed": {
+          "denied": 1,
+          "issued": 160,
+          "missed": 0,
+          "missed_or_denied": 1,
+          "rate": 0.00625
+        }
+      },
+      "6_groups": {
+        "calendar": {
+          "denied": 54,
+          "issued": 192,
+          "missed": 12,
+          "missed_or_denied": 66,
+          "rate": 0.34375
+        },
+        "fixed": {
+          "denied": 21,
+          "issued": 192,
+          "missed": 15,
+          "missed_or_denied": 36,
+          "rate": 0.1875
+        }
+      },
+      "6_spread": {
+        "calendar": {
+          "denied": 35,
+          "issued": 192,
+          "missed": 1,
+          "missed_or_denied": 36,
+          "rate": 0.1875
+        },
+        "fixed": {
+          "denied": 29,
+          "issued": 192,
+          "missed": 1,
+          "missed_or_denied": 30,
+          "rate": 0.15625
+        }
+      },
+      "6_sync": {
+        "calendar": {
+          "denied": 2,
+          "issued": 192,
+          "missed": 0,
+          "missed_or_denied": 2,
+          "rate": 0.010416666666666666
+        },
+        "fixed": {
+          "denied": 5,
+          "issued": 192,
+          "missed": 0,
+          "missed_or_denied": 5,
+          "rate": 0.026041666666666668
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,1142 @@
+{
+  "scope": "Provisional timing diagnostic only. No study gate or task outcomes.",
+  "sha256": {
+    "manifest.json": "8da37c4be1f256f175ec5c9a79f9bcd08dbcb2939f46ce9f814d5268f3f10cec",
+    "timing.jsonl": "47044cbddb609ebd2ac3788383978937c5895cea7ec2c93211f12b72b5066dbb"
+  },
+  "period_ns": 50000000,
+  "remaining": 5,
+  "largest_profiled_size": 8,
+  "residual_ns": [
+    0,
+    23731539,
+    47463079,
+    71194618,
+    94926158
+  ],
+  "service": [
+    {
+      "size": 1,
+      "fit_n": 12,
+      "frozen_p95_ns": 94926158,
+      "holdout_n": 12,
+      "holdout_above_budget": 0,
+      "holdout_max_ns": 91135492
+    },
+    {
+      "size": 2,
+      "fit_n": 12,
+      "frozen_p95_ns": 121889018,
+      "holdout_n": 12,
+      "holdout_above_budget": 0,
+      "holdout_max_ns": 116716924
+    },
+    {
+      "size": 3,
+      "fit_n": 12,
+      "frozen_p95_ns": 139532062,
+      "holdout_n": 12,
+      "holdout_above_budget": 0,
+      "holdout_max_ns": 137549995
+    },
+    {
+      "size": 4,
+      "fit_n": 12,
+      "frozen_p95_ns": 154344523,
+      "holdout_n": 12,
+      "holdout_above_budget": 2,
+      "holdout_max_ns": 165739822
+    },
+    {
+      "size": 5,
+      "fit_n": 12,
+      "frozen_p95_ns": 175200357,
+      "holdout_n": 12,
+      "holdout_above_budget": 1,
+      "holdout_max_ns": 187208168
+    },
+    {
+      "size": 6,
+      "fit_n": 12,
+      "frozen_p95_ns": 194269157,
+      "holdout_n": 12,
+      "holdout_above_budget": 0,
+      "holdout_max_ns": 190881629
+    },
+    {
+      "size": 7,
+      "fit_n": 12,
+      "frozen_p95_ns": 242949887,
+      "holdout_n": 12,
+      "holdout_above_budget": 0,
+      "holdout_max_ns": 221647276
+    },
+    {
+      "size": 8,
+      "fit_n": 12,
+      "frozen_p95_ns": 232338425,
+      "holdout_n": 12,
+      "holdout_above_budget": 5,
+      "holdout_max_ns": 242796684
+    }
+  ],
+  "scenarios": [
+    {
+      "clients": 1,
+      "joint_size_profiled": true,
+      "missing_sizes_within_profile": [],
+      "at_or_above_largest": false,
+      "artificial_cap_stress": false,
+      "witnesses": [],
+      "contexts": [
+        {
+          "residual_ns": 0,
+          "batch_sizes": [
+            1
+          ],
+          "ticks": [
+            2
+          ],
+          "all_on_time": true,
+          "timing_exchanges": 0,
+          "holdout": {
+            "blocks": 12,
+            "exact_tick_vector": 12,
+            "all_on_time": 12,
+            "first_two_distinct_usable_and_all_on_time": 0
+          },
+          "reason": "single_batch"
+        },
+        {
+          "residual_ns": 23731539,
+          "batch_sizes": [
+            1
+          ],
+          "ticks": [
+            3
+          ],
+          "all_on_time": true,
+          "timing_exchanges": 0,
+          "holdout": {
+            "blocks": 12,
+            "exact_tick_vector": 12,
+            "all_on_time": 12,
+            "first_two_distinct_usable_and_all_on_time": 0
+          },
+          "reason": "single_batch"
+        },
+        {
+          "residual_ns": 47463079,
+          "batch_sizes": [
+            1
+          ],
+          "ticks": [
+            3
+          ],
+          "all_on_time": true,
+          "timing_exchanges": 0,
+          "holdout": {
+            "blocks": 12,
+            "exact_tick_vector": 12,
+            "all_on_time": 12,
+            "first_two_distinct_usable_and_all_on_time": 0
+          },
+          "reason": "single_batch"
+        },
+        {
+          "residual_ns": 71194618,
+          "batch_sizes": [
+            1
+          ],
+          "ticks": [
+            4
+          ],
+          "all_on_time": true,
+          "timing_exchanges": 0,
+          "holdout": {
+            "blocks": 12,
+            "exact_tick_vector": 10,
+            "all_on_time": 12,
+            "first_two_distinct_usable_and_all_on_time": 0
+          },
+          "reason": "single_batch"
+        },
+        {
+          "residual_ns": 94926158,
+          "batch_sizes": [
+            1
+          ],
+          "ticks": [
+            4
+          ],
+          "all_on_time": true,
+          "timing_exchanges": 0,
+          "holdout": {
+            "blocks": 12,
+            "exact_tick_vector": 12,
+            "all_on_time": 12,
+            "first_two_distinct_usable_and_all_on_time": 0
+          },
+          "reason": "single_batch"
+        }
+      ]
+    },
+    {
+      "clients": 2,
+      "joint_size_profiled": true,
+      "missing_sizes_within_profile": [],
+      "at_or_above_largest": false,
+      "artificial_cap_stress": false,
+      "witnesses": [],
+      "contexts": [
+        {
+          "residual_ns": 0,
+          "batch_sizes": [
+            2
+          ],
+          "ticks": [
+            3
+          ],
+          "all_on_time": true,
+          "timing_exchanges": 0,
+          "holdout": {
+            "blocks": 12,
+            "exact_tick_vector": 12,
+            "all_on_time": 12,
+            "first_two_distinct_usable_and_all_on_time": 0
+          },
+          "reason": "single_batch"
+        },
+        {
+          "residual_ns": 23731539,
+          "batch_sizes": [
+            2
+          ],
+          "ticks": [
+            3
+          ],
+          "all_on_time": true,
+          "timing_exchanges": 0,
+          "holdout": {
+            "blocks": 12,
+            "exact_tick_vector": 12,
+            "all_on_time": 12,
+            "first_two_distinct_usable_and_all_on_time": 0
+          },
+          "reason": "single_batch"
+        },
+        {
+          "residual_ns": 47463079,
+          "batch_sizes": [
+            2
+          ],
+          "ticks": [
+            4
+          ],
+          "all_on_time": true,
+          "timing_exchanges": 0,
+          "holdout": {
+            "blocks": 12,
+            "exact_tick_vector": 12,
+            "all_on_time": 12,
+            "first_two_distinct_usable_and_all_on_time": 0
+          },
+          "reason": "single_batch"
+        },
+        {
+          "residual_ns": 71194618,
+          "batch_sizes": [
+            2
+          ],
+          "ticks": [
+            4
+          ],
+          "all_on_time": true,
+          "timing_exchanges": 0,
+          "holdout": {
+            "blocks": 12,
+            "exact_tick_vector": 12,
+            "all_on_time": 12,
+            "first_two_distinct_usable_and_all_on_time": 0
+          },
+          "reason": "single_batch"
+        },
+        {
+          "residual_ns": 94926158,
+          "batch_sizes": [
+            2
+          ],
+          "ticks": [
+            5
+          ],
+          "all_on_time": true,
+          "timing_exchanges": 0,
+          "holdout": {
+            "blocks": 12,
+            "exact_tick_vector": 12,
+            "all_on_time": 12,
+            "first_two_distinct_usable_and_all_on_time": 0
+          },
+          "reason": "single_batch"
+        }
+      ]
+    },
+    {
+      "clients": 3,
+      "joint_size_profiled": true,
+      "missing_sizes_within_profile": [],
+      "at_or_above_largest": false,
+      "artificial_cap_stress": false,
+      "witnesses": [],
+      "contexts": [
+        {
+          "residual_ns": 0,
+          "batch_sizes": [
+            3
+          ],
+          "ticks": [
+            3
+          ],
+          "all_on_time": true,
+          "timing_exchanges": 0,
+          "holdout": {
+            "blocks": 12,
+            "exact_tick_vector": 12,
+            "all_on_time": 12,
+            "first_two_distinct_usable_and_all_on_time": 0
+          },
+          "reason": "single_batch"
+        },
+        {
+          "residual_ns": 23731539,
+          "batch_sizes": [
+            3
+          ],
+          "ticks": [
+            4
+          ],
+          "all_on_time": true,
+          "timing_exchanges": 0,
+          "holdout": {
+            "blocks": 12,
+            "exact_tick_vector": 8,
+            "all_on_time": 12,
+            "first_two_distinct_usable_and_all_on_time": 0
+          },
+          "reason": "single_batch"
+        },
+        {
+          "residual_ns": 47463079,
+          "batch_sizes": [
+            3
+          ],
+          "ticks": [
+            4
+          ],
+          "all_on_time": true,
+          "timing_exchanges": 0,
+          "holdout": {
+            "blocks": 12,
+            "exact_tick_vector": 12,
+            "all_on_time": 12,
+            "first_two_distinct_usable_and_all_on_time": 0
+          },
+          "reason": "single_batch"
+        },
+        {
+          "residual_ns": 71194618,
+          "batch_sizes": [
+            3
+          ],
+          "ticks": [
+            5
+          ],
+          "all_on_time": true,
+          "timing_exchanges": 0,
+          "holdout": {
+            "blocks": 12,
+            "exact_tick_vector": 6,
+            "all_on_time": 12,
+            "first_two_distinct_usable_and_all_on_time": 0
+          },
+          "reason": "single_batch"
+        },
+        {
+          "residual_ns": 94926158,
+          "batch_sizes": [
+            3
+          ],
+          "ticks": [
+            5
+          ],
+          "all_on_time": true,
+          "timing_exchanges": 0,
+          "holdout": {
+            "blocks": 12,
+            "exact_tick_vector": 12,
+            "all_on_time": 12,
+            "first_two_distinct_usable_and_all_on_time": 0
+          },
+          "reason": "single_batch"
+        }
+      ]
+    },
+    {
+      "clients": 4,
+      "joint_size_profiled": true,
+      "missing_sizes_within_profile": [],
+      "at_or_above_largest": false,
+      "artificial_cap_stress": false,
+      "witnesses": [],
+      "contexts": [
+        {
+          "residual_ns": 0,
+          "batch_sizes": [
+            4
+          ],
+          "ticks": [
+            4
+          ],
+          "all_on_time": true,
+          "timing_exchanges": 0,
+          "holdout": {
+            "blocks": 12,
+            "exact_tick_vector": 6,
+            "all_on_time": 12,
+            "first_two_distinct_usable_and_all_on_time": 0
+          },
+          "reason": "single_batch"
+        },
+        {
+          "residual_ns": 23731539,
+          "batch_sizes": [
+            4
+          ],
+          "ticks": [
+            4
+          ],
+          "all_on_time": true,
+          "timing_exchanges": 0,
+          "holdout": {
+            "blocks": 12,
+            "exact_tick_vector": 12,
+            "all_on_time": 12,
+            "first_two_distinct_usable_and_all_on_time": 0
+          },
+          "reason": "single_batch"
+        },
+        {
+          "residual_ns": 47463079,
+          "batch_sizes": [
+            4
+          ],
+          "ticks": [
+            5
+          ],
+          "all_on_time": true,
+          "timing_exchanges": 0,
+          "holdout": {
+            "blocks": 12,
+            "exact_tick_vector": 4,
+            "all_on_time": 12,
+            "first_two_distinct_usable_and_all_on_time": 0
+          },
+          "reason": "single_batch"
+        },
+        {
+          "residual_ns": 71194618,
+          "batch_sizes": [
+            4
+          ],
+          "ticks": [
+            5
+          ],
+          "all_on_time": true,
+          "timing_exchanges": 0,
+          "holdout": {
+            "blocks": 12,
+            "exact_tick_vector": 12,
+            "all_on_time": 12,
+            "first_two_distinct_usable_and_all_on_time": 0
+          },
+          "reason": "single_batch"
+        },
+        {
+          "residual_ns": 94926158,
+          "batch_sizes": [
+            4
+          ],
+          "ticks": [
+            5
+          ],
+          "all_on_time": true,
+          "timing_exchanges": 0,
+          "holdout": {
+            "blocks": 12,
+            "exact_tick_vector": 10,
+            "all_on_time": 10,
+            "first_two_distinct_usable_and_all_on_time": 0
+          },
+          "reason": "single_batch"
+        }
+      ]
+    },
+    {
+      "clients": 5,
+      "joint_size_profiled": true,
+      "missing_sizes_within_profile": [],
+      "at_or_above_largest": false,
+      "artificial_cap_stress": false,
+      "witnesses": [],
+      "contexts": [
+        {
+          "residual_ns": 0,
+          "batch_sizes": [
+            5
+          ],
+          "ticks": [
+            4
+          ],
+          "all_on_time": true,
+          "timing_exchanges": 0,
+          "holdout": {
+            "blocks": 12,
+            "exact_tick_vector": 12,
+            "all_on_time": 12,
+            "first_two_distinct_usable_and_all_on_time": 0
+          },
+          "reason": "single_batch"
+        },
+        {
+          "residual_ns": 23731539,
+          "batch_sizes": [
+            5
+          ],
+          "ticks": [
+            4
+          ],
+          "all_on_time": true,
+          "timing_exchanges": 0,
+          "holdout": {
+            "blocks": 12,
+            "exact_tick_vector": 11,
+            "all_on_time": 12,
+            "first_two_distinct_usable_and_all_on_time": 0
+          },
+          "reason": "single_batch"
+        },
+        {
+          "residual_ns": 47463079,
+          "batch_sizes": [
+            5
+          ],
+          "ticks": [
+            5
+          ],
+          "all_on_time": true,
+          "timing_exchanges": 0,
+          "holdout": {
+            "blocks": 12,
+            "exact_tick_vector": 12,
+            "all_on_time": 12,
+            "first_two_distinct_usable_and_all_on_time": 0
+          },
+          "reason": "single_batch"
+        },
+        {
+          "residual_ns": 71194618,
+          "batch_sizes": [
+            5
+          ],
+          "ticks": [
+            5
+          ],
+          "all_on_time": true,
+          "timing_exchanges": 0,
+          "holdout": {
+            "blocks": 12,
+            "exact_tick_vector": 11,
+            "all_on_time": 11,
+            "first_two_distinct_usable_and_all_on_time": 0
+          },
+          "reason": "single_batch"
+        },
+        {
+          "residual_ns": 94926158,
+          "batch_sizes": [
+            4,
+            1
+          ],
+          "ticks": [
+            5,
+            7
+          ],
+          "all_on_time": false,
+          "timing_exchanges": 0,
+          "holdout": {
+            "blocks": 6,
+            "exact_tick_vector": 4,
+            "all_on_time": 0,
+            "first_two_distinct_usable_and_all_on_time": 0
+          },
+          "reason": "overload"
+        }
+      ]
+    },
+    {
+      "clients": 6,
+      "joint_size_profiled": true,
+      "missing_sizes_within_profile": [],
+      "at_or_above_largest": false,
+      "artificial_cap_stress": false,
+      "witnesses": [],
+      "contexts": [
+        {
+          "residual_ns": 0,
+          "batch_sizes": [
+            6
+          ],
+          "ticks": [
+            4
+          ],
+          "all_on_time": true,
+          "timing_exchanges": 0,
+          "holdout": {
+            "blocks": 12,
+            "exact_tick_vector": 12,
+            "all_on_time": 12,
+            "first_two_distinct_usable_and_all_on_time": 0
+          },
+          "reason": "single_batch"
+        },
+        {
+          "residual_ns": 23731539,
+          "batch_sizes": [
+            6
+          ],
+          "ticks": [
+            5
+          ],
+          "all_on_time": true,
+          "timing_exchanges": 0,
+          "holdout": {
+            "blocks": 12,
+            "exact_tick_vector": 11,
+            "all_on_time": 12,
+            "first_two_distinct_usable_and_all_on_time": 0
+          },
+          "reason": "single_batch"
+        },
+        {
+          "residual_ns": 47463079,
+          "batch_sizes": [
+            6
+          ],
+          "ticks": [
+            5
+          ],
+          "all_on_time": true,
+          "timing_exchanges": 0,
+          "holdout": {
+            "blocks": 12,
+            "exact_tick_vector": 12,
+            "all_on_time": 12,
+            "first_two_distinct_usable_and_all_on_time": 0
+          },
+          "reason": "single_batch"
+        },
+        {
+          "residual_ns": 71194618,
+          "batch_sizes": [
+            5,
+            1
+          ],
+          "ticks": [
+            5,
+            7
+          ],
+          "all_on_time": false,
+          "timing_exchanges": 0,
+          "holdout": {
+            "blocks": 6,
+            "exact_tick_vector": 5,
+            "all_on_time": 0,
+            "first_two_distinct_usable_and_all_on_time": 0
+          },
+          "reason": "overload"
+        },
+        {
+          "residual_ns": 94926158,
+          "batch_sizes": [
+            4,
+            2
+          ],
+          "ticks": [
+            5,
+            8
+          ],
+          "all_on_time": false,
+          "timing_exchanges": 0,
+          "holdout": {
+            "blocks": 6,
+            "exact_tick_vector": 3,
+            "all_on_time": 0,
+            "first_two_distinct_usable_and_all_on_time": 0
+          },
+          "reason": "overload"
+        }
+      ]
+    },
+    {
+      "clients": 7,
+      "joint_size_profiled": true,
+      "missing_sizes_within_profile": [],
+      "at_or_above_largest": false,
+      "artificial_cap_stress": false,
+      "witnesses": [],
+      "contexts": [
+        {
+          "residual_ns": 0,
+          "batch_sizes": [
+            7
+          ],
+          "ticks": [
+            5
+          ],
+          "all_on_time": true,
+          "timing_exchanges": 0,
+          "holdout": {
+            "blocks": 12,
+            "exact_tick_vector": 12,
+            "all_on_time": 12,
+            "first_two_distinct_usable_and_all_on_time": 0
+          },
+          "reason": "single_batch"
+        },
+        {
+          "residual_ns": 23731539,
+          "batch_sizes": [
+            6,
+            1
+          ],
+          "ticks": [
+            5,
+            7
+          ],
+          "all_on_time": false,
+          "timing_exchanges": 0,
+          "holdout": {
+            "blocks": 6,
+            "exact_tick_vector": 0,
+            "all_on_time": 0,
+            "first_two_distinct_usable_and_all_on_time": 0
+          },
+          "reason": "overload"
+        },
+        {
+          "residual_ns": 47463079,
+          "batch_sizes": [
+            6,
+            1
+          ],
+          "ticks": [
+            5,
+            7
+          ],
+          "all_on_time": false,
+          "timing_exchanges": 0,
+          "holdout": {
+            "blocks": 6,
+            "exact_tick_vector": 6,
+            "all_on_time": 0,
+            "first_two_distinct_usable_and_all_on_time": 0
+          },
+          "reason": "overload"
+        },
+        {
+          "residual_ns": 71194618,
+          "batch_sizes": [
+            5,
+            2
+          ],
+          "ticks": [
+            5,
+            8
+          ],
+          "all_on_time": false,
+          "timing_exchanges": 0,
+          "holdout": {
+            "blocks": 6,
+            "exact_tick_vector": 3,
+            "all_on_time": 0,
+            "first_two_distinct_usable_and_all_on_time": 0
+          },
+          "reason": "overload"
+        },
+        {
+          "residual_ns": 94926158,
+          "batch_sizes": [
+            4,
+            3
+          ],
+          "ticks": [
+            5,
+            8
+          ],
+          "all_on_time": false,
+          "timing_exchanges": 0,
+          "holdout": {
+            "blocks": 6,
+            "exact_tick_vector": 4,
+            "all_on_time": 0,
+            "first_two_distinct_usable_and_all_on_time": 0
+          },
+          "reason": "overload"
+        }
+      ]
+    },
+    {
+      "clients": 8,
+      "joint_size_profiled": true,
+      "missing_sizes_within_profile": [],
+      "at_or_above_largest": true,
+      "artificial_cap_stress": false,
+      "witnesses": [],
+      "contexts": [
+        {
+          "residual_ns": 0,
+          "batch_sizes": [
+            8
+          ],
+          "ticks": [
+            5
+          ],
+          "all_on_time": true,
+          "timing_exchanges": 0,
+          "holdout": {
+            "blocks": 12,
+            "exact_tick_vector": 12,
+            "all_on_time": 12,
+            "first_two_distinct_usable_and_all_on_time": 0
+          },
+          "reason": "single_batch"
+        },
+        {
+          "residual_ns": 23731539,
+          "batch_sizes": [
+            6,
+            2
+          ],
+          "ticks": [
+            5,
+            7
+          ],
+          "all_on_time": false,
+          "timing_exchanges": 0,
+          "holdout": {
+            "blocks": 6,
+            "exact_tick_vector": 6,
+            "all_on_time": 0,
+            "first_two_distinct_usable_and_all_on_time": 0
+          },
+          "reason": "overload"
+        },
+        {
+          "residual_ns": 47463079,
+          "batch_sizes": [
+            6,
+            2
+          ],
+          "ticks": [
+            5,
+            8
+          ],
+          "all_on_time": false,
+          "timing_exchanges": 0,
+          "holdout": {
+            "blocks": 6,
+            "exact_tick_vector": 0,
+            "all_on_time": 0,
+            "first_two_distinct_usable_and_all_on_time": 0
+          },
+          "reason": "overload"
+        },
+        {
+          "residual_ns": 71194618,
+          "batch_sizes": [
+            5,
+            3
+          ],
+          "ticks": [
+            5,
+            8
+          ],
+          "all_on_time": false,
+          "timing_exchanges": 0,
+          "holdout": {
+            "blocks": 6,
+            "exact_tick_vector": 5,
+            "all_on_time": 0,
+            "first_two_distinct_usable_and_all_on_time": 0
+          },
+          "reason": "overload"
+        },
+        {
+          "residual_ns": 94926158,
+          "batch_sizes": [
+            4,
+            4
+          ],
+          "ticks": [
+            5,
+            9
+          ],
+          "all_on_time": false,
+          "timing_exchanges": 0,
+          "holdout": {
+            "blocks": 6,
+            "exact_tick_vector": 0,
+            "all_on_time": 0,
+            "first_two_distinct_usable_and_all_on_time": 0
+          },
+          "reason": "overload"
+        }
+      ]
+    },
+    {
+      "clients": 9,
+      "joint_size_profiled": false,
+      "missing_sizes_within_profile": [],
+      "at_or_above_largest": true,
+      "artificial_cap_stress": true,
+      "witnesses": [],
+      "contexts": [
+        {
+          "residual_ns": 0,
+          "batch_sizes": [
+            8,
+            1
+          ],
+          "ticks": [
+            5,
+            7
+          ],
+          "all_on_time": false,
+          "timing_exchanges": 0,
+          "holdout": {
+            "blocks": 6,
+            "exact_tick_vector": 5,
+            "all_on_time": 0,
+            "first_two_distinct_usable_and_all_on_time": 0
+          },
+          "reason": "overload"
+        },
+        {
+          "residual_ns": 23731539,
+          "batch_sizes": [
+            6,
+            3
+          ],
+          "ticks": [
+            5,
+            8
+          ],
+          "all_on_time": false,
+          "timing_exchanges": 0,
+          "holdout": {
+            "blocks": 6,
+            "exact_tick_vector": 0,
+            "all_on_time": 0,
+            "first_two_distinct_usable_and_all_on_time": 0
+          },
+          "reason": "overload"
+        },
+        {
+          "residual_ns": 47463079,
+          "batch_sizes": [
+            6,
+            3
+          ],
+          "ticks": [
+            5,
+            8
+          ],
+          "all_on_time": false,
+          "timing_exchanges": 0,
+          "holdout": {
+            "blocks": 6,
+            "exact_tick_vector": 4,
+            "all_on_time": 0,
+            "first_two_distinct_usable_and_all_on_time": 0
+          },
+          "reason": "overload"
+        },
+        {
+          "residual_ns": 71194618,
+          "batch_sizes": [
+            5,
+            4
+          ],
+          "ticks": [
+            5,
+            9
+          ],
+          "all_on_time": false,
+          "timing_exchanges": 0,
+          "holdout": {
+            "blocks": 6,
+            "exact_tick_vector": 0,
+            "all_on_time": 0,
+            "first_two_distinct_usable_and_all_on_time": 0
+          },
+          "reason": "overload"
+        },
+        {
+          "residual_ns": 94926158,
+          "batch_sizes": [
+            4,
+            5
+          ],
+          "ticks": [
+            5,
+            9
+          ],
+          "all_on_time": false,
+          "timing_exchanges": 0,
+          "holdout": {
+            "blocks": 6,
+            "exact_tick_vector": 4,
+            "all_on_time": 0,
+            "first_two_distinct_usable_and_all_on_time": 0
+          },
+          "reason": "overload"
+        }
+      ]
+    },
+    {
+      "clients": 16,
+      "joint_size_profiled": false,
+      "missing_sizes_within_profile": [],
+      "at_or_above_largest": true,
+      "artificial_cap_stress": true,
+      "witnesses": [],
+      "contexts": [
+        {
+          "residual_ns": 0,
+          "batch_sizes": [
+            8,
+            8
+          ],
+          "ticks": [
+            5,
+            10
+          ],
+          "all_on_time": false,
+          "timing_exchanges": 0,
+          "holdout": {
+            "blocks": 6,
+            "exact_tick_vector": 5,
+            "all_on_time": 0,
+            "first_two_distinct_usable_and_all_on_time": 0
+          },
+          "reason": "overload"
+        },
+        {
+          "residual_ns": 23731539,
+          "batch_sizes": [
+            6,
+            6,
+            4
+          ],
+          "ticks": [
+            5,
+            9,
+            12
+          ],
+          "all_on_time": false,
+          "timing_exchanges": 0,
+          "holdout": {
+            "blocks": 4,
+            "exact_tick_vector": 1,
+            "all_on_time": 0,
+            "first_two_distinct_usable_and_all_on_time": 0
+          },
+          "reason": "overload"
+        },
+        {
+          "residual_ns": 47463079,
+          "batch_sizes": [
+            6,
+            6,
+            4
+          ],
+          "ticks": [
+            5,
+            9,
+            12
+          ],
+          "all_on_time": false,
+          "timing_exchanges": 0,
+          "holdout": {
+            "blocks": 4,
+            "exact_tick_vector": 4,
+            "all_on_time": 0,
+            "first_two_distinct_usable_and_all_on_time": 0
+          },
+          "reason": "overload"
+        },
+        {
+          "residual_ns": 71194618,
+          "batch_sizes": [
+            5,
+            6,
+            5
+          ],
+          "ticks": [
+            5,
+            9,
+            13
+          ],
+          "all_on_time": false,
+          "timing_exchanges": 0,
+          "holdout": {
+            "blocks": 4,
+            "exact_tick_vector": 1,
+            "all_on_time": 0,
+            "first_two_distinct_usable_and_all_on_time": 0
+          },
+          "reason": "overload"
+        },
+        {
+          "residual_ns": 94926158,
+          "batch_sizes": [
+            4,
+            8,
+            4
+          ],
+          "ticks": [
+            5,
+            10,
+            13
+          ],
+          "all_on_time": false,
+          "timing_exchanges": 0,
+          "holdout": {
+            "blocks": 4,
+            "exact_tick_vector": 3,
+            "all_on_time": 0,
+            "first_two_distinct_usable_and_all_on_time": 0
+          },
+          "reason": "overload"
+        }
+      ]
+    }
+  ],
+  "caveats": [
+    "Frozen nearest-rank p95 of first-half warm total_ns per size includes host transforms, synchronized sampling and decode. It excludes camera, network, scoring, clock uncertainty, actuator and concurrent simulation costs.",
+    "Synthetic simultaneous captures at tick zero. Residual work varies from zero to one frozen singleton duration in quarters. Natural arrival prevalence is unknown.",
+    "Only measured batch sizes compete. Missing sizes can create artificial splits. At or above the largest measurement, inspect cap sensitivity. Larger batches are untested, not known to be infeasible.",
+    "Exchanges count alternative assignments in the first two batches. Only distinct slot pairs for the same synthetic pair and shape permit a reversal test. Pooled ticks do not establish this. Neither service order nor action parity was validated live.",
+    "Holdout replays use consecutive disjoint warm rounds per frozen plan, with shared data across scenarios. Zero blocks means untested. Deadline success alone permits tick 5, which cannot alter a command before the next capture."
+  ]
+}

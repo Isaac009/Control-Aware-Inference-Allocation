@@ -1,0 +1,687 @@
+{
+  "leave_one_block_out": {
+    "0": {
+      "fit": {
+        "per_size": {
+          "1": {
+            "n": 170,
+            "planning_p95_ns": 115896,
+            "return_p95_ns": 972736,
+            "service_p95_ns": 94023490,
+            "source": "fleet",
+            "weak_sample": false
+          },
+          "2": {
+            "n": 336,
+            "planning_p95_ns": 119689,
+            "return_p95_ns": 1100788,
+            "service_p95_ns": 121193038,
+            "source": "fleet",
+            "weak_sample": false
+          },
+          "3": {
+            "n": 194,
+            "planning_p95_ns": 87989,
+            "return_p95_ns": 1895746,
+            "service_p95_ns": 131891677,
+            "source": "fleet",
+            "weak_sample": false
+          },
+          "4": {
+            "n": 22,
+            "planning_p95_ns": 138435,
+            "return_p95_ns": 1786320,
+            "service_p95_ns": 155127356,
+            "source": "fleet",
+            "weak_sample": false
+          },
+          "5": {
+            "n": 26,
+            "planning_p95_ns": 184846,
+            "return_p95_ns": 1487179,
+            "service_p95_ns": 180308043,
+            "source": "fleet",
+            "weak_sample": false
+          },
+          "6": {
+            "n": 20,
+            "planning_p95_ns": 186563,
+            "return_p95_ns": 1760423,
+            "service_p95_ns": 194499399,
+            "source": "fleet",
+            "weak_sample": false
+          }
+        },
+        "planning_ns": 500000,
+        "profile_ns": {
+          "1": 94023490,
+          "2": 121193038,
+          "3": 131891677,
+          "4": 155127356,
+          "5": 180308043,
+          "6": 194499399
+        },
+        "return_ns": 2000000
+      },
+      "validation": {
+        "all": {
+          "n": 441,
+          "over": {
+            "planning": 0,
+            "return_path": 3,
+            "service": 73,
+            "total": 54
+          },
+          "rate": {
+            "planning": 0.0,
+            "return_path": 0.006802721088435374,
+            "service": 0.1655328798185941,
+            "total": 0.12244897959183673
+          }
+        },
+        "per_size": {
+          "1": {
+            "n": 116,
+            "over": {
+              "planning": 0,
+              "return_path": 0,
+              "service": 24,
+              "total": 17
+            },
+            "rate": {
+              "planning": 0.0,
+              "return_path": 0.0,
+              "service": 0.20689655172413793,
+              "total": 0.14655172413793102
+            }
+          },
+          "2": {
+            "n": 181,
+            "over": {
+              "planning": 0,
+              "return_path": 1,
+              "service": 13,
+              "total": 10
+            },
+            "rate": {
+              "planning": 0.0,
+              "return_path": 0.0055248618784530384,
+              "service": 0.0718232044198895,
+              "total": 0.055248618784530384
+            }
+          },
+          "3": {
+            "n": 115,
+            "over": {
+              "planning": 0,
+              "return_path": 1,
+              "service": 24,
+              "total": 18
+            },
+            "rate": {
+              "planning": 0.0,
+              "return_path": 0.008695652173913044,
+              "service": 0.20869565217391303,
+              "total": 0.1565217391304348
+            }
+          },
+          "4": {
+            "n": 29,
+            "over": {
+              "planning": 0,
+              "return_path": 1,
+              "service": 12,
+              "total": 9
+            },
+            "rate": {
+              "planning": 0.0,
+              "return_path": 0.034482758620689655,
+              "service": 0.41379310344827586,
+              "total": 0.3103448275862069
+            }
+          },
+          "5": {
+            "n": 0,
+            "over": {
+              "planning": 0,
+              "return_path": 0,
+              "service": 0,
+              "total": 0
+            },
+            "rate": {
+              "planning": null,
+              "return_path": null,
+              "service": null,
+              "total": null
+            }
+          },
+          "6": {
+            "n": 0,
+            "over": {
+              "planning": 0,
+              "return_path": 0,
+              "service": 0,
+              "total": 0
+            },
+            "rate": {
+              "planning": null,
+              "return_path": null,
+              "service": null,
+              "total": null
+            }
+          }
+        }
+      }
+    },
+    "1": {
+      "fit": {
+        "per_size": {
+          "1": {
+            "n": 197,
+            "planning_p95_ns": 121456,
+            "return_p95_ns": 1011317,
+            "service_p95_ns": 99762531,
+            "source": "fleet",
+            "weak_sample": false
+          },
+          "2": {
+            "n": 349,
+            "planning_p95_ns": 124270,
+            "return_p95_ns": 1168975,
+            "service_p95_ns": 122311471,
+            "source": "fleet",
+            "weak_sample": false
+          },
+          "3": {
+            "n": 209,
+            "planning_p95_ns": 104896,
+            "return_p95_ns": 1566056,
+            "service_p95_ns": 141177373,
+            "source": "fleet",
+            "weak_sample": false
+          },
+          "4": {
+            "n": 40,
+            "planning_p95_ns": 164928,
+            "return_p95_ns": 1865510,
+            "service_p95_ns": 162332356,
+            "source": "fleet",
+            "weak_sample": false
+          },
+          "5": {
+            "n": 3,
+            "planning_p95_ns": 106087,
+            "return_p95_ns": 5063123,
+            "service_p95_ns": 206910573,
+            "source": "fleet",
+            "weak_sample": true
+          },
+          "6": {
+            "n": 20,
+            "planning_p95_ns": 186563,
+            "return_p95_ns": 1760423,
+            "service_p95_ns": 194499399,
+            "source": "fleet",
+            "weak_sample": false
+          }
+        },
+        "planning_ns": 500000,
+        "profile_ns": {
+          "1": 99762531,
+          "2": 122311471,
+          "3": 141177373,
+          "4": 162332356,
+          "5": 206910573,
+          "6": 206910573
+        },
+        "return_ns": 5063123
+      },
+      "validation": {
+        "all": {
+          "n": 391,
+          "over": {
+            "planning": 0,
+            "return_path": 1,
+            "service": 7,
+            "total": 5
+          },
+          "rate": {
+            "planning": 0.0,
+            "return_path": 0.0025575447570332483,
+            "service": 0.017902813299232736,
+            "total": 0.01278772378516624
+          }
+        },
+        "per_size": {
+          "1": {
+            "n": 89,
+            "over": {
+              "planning": 0,
+              "return_path": 1,
+              "service": 1,
+              "total": 1
+            },
+            "rate": {
+              "planning": 0.0,
+              "return_path": 0.011235955056179775,
+              "service": 0.011235955056179775,
+              "total": 0.011235955056179775
+            }
+          },
+          "2": {
+            "n": 168,
+            "over": {
+              "planning": 0,
+              "return_path": 0,
+              "service": 6,
+              "total": 4
+            },
+            "rate": {
+              "planning": 0.0,
+              "return_path": 0.0,
+              "service": 0.03571428571428571,
+              "total": 0.023809523809523808
+            }
+          },
+          "3": {
+            "n": 100,
+            "over": {
+              "planning": 0,
+              "return_path": 0,
+              "service": 0,
+              "total": 0
+            },
+            "rate": {
+              "planning": 0.0,
+              "return_path": 0.0,
+              "service": 0.0,
+              "total": 0.0
+            }
+          },
+          "4": {
+            "n": 11,
+            "over": {
+              "planning": 0,
+              "return_path": 0,
+              "service": 0,
+              "total": 0
+            },
+            "rate": {
+              "planning": 0.0,
+              "return_path": 0.0,
+              "service": 0.0,
+              "total": 0.0
+            }
+          },
+          "5": {
+            "n": 23,
+            "over": {
+              "planning": 0,
+              "return_path": 0,
+              "service": 0,
+              "total": 0
+            },
+            "rate": {
+              "planning": 0.0,
+              "return_path": 0.0,
+              "service": 0.0,
+              "total": 0.0
+            }
+          },
+          "6": {
+            "n": 0,
+            "over": {
+              "planning": 0,
+              "return_path": 0,
+              "service": 0,
+              "total": 0
+            },
+            "rate": {
+              "planning": null,
+              "return_path": null,
+              "service": null,
+              "total": null
+            }
+          }
+        }
+      }
+    },
+    "2": {
+      "fit": {
+        "per_size": {
+          "1": {
+            "n": 205,
+            "planning_p95_ns": 124527,
+            "return_p95_ns": 1011317,
+            "service_p95_ns": 98142583,
+            "source": "fleet",
+            "weak_sample": false
+          },
+          "2": {
+            "n": 349,
+            "planning_p95_ns": 128768,
+            "return_p95_ns": 1205003,
+            "service_p95_ns": 122209750,
+            "source": "fleet",
+            "weak_sample": false
+          },
+          "3": {
+            "n": 215,
+            "planning_p95_ns": 114229,
+            "return_p95_ns": 1482915,
+            "service_p95_ns": 140289826,
+            "source": "fleet",
+            "weak_sample": false
+          },
+          "4": {
+            "n": 40,
+            "planning_p95_ns": 164928,
+            "return_p95_ns": 1837987,
+            "service_p95_ns": 162332356,
+            "source": "fleet",
+            "weak_sample": false
+          },
+          "5": {
+            "n": 23,
+            "planning_p95_ns": 184846,
+            "return_p95_ns": 1272466,
+            "service_p95_ns": 178685922,
+            "source": "fleet",
+            "weak_sample": false
+          },
+          "6": {
+            "n": 0,
+            "planning_p95_ns": null,
+            "return_p95_ns": null,
+            "service_p95_ns": 219999382,
+            "source": "original_budget",
+            "weak_sample": true
+          }
+        },
+        "planning_ns": 500000,
+        "profile_ns": {
+          "1": 98142583,
+          "2": 122209750,
+          "3": 140289826,
+          "4": 162332356,
+          "5": 178685922,
+          "6": 219999382
+        },
+        "return_ns": 2000000
+      },
+      "validation": {
+        "all": {
+          "n": 377,
+          "over": {
+            "planning": 0,
+            "return_path": 8,
+            "service": 12,
+            "total": 9
+          },
+          "rate": {
+            "planning": 0.0,
+            "return_path": 0.021220159151193633,
+            "service": 0.03183023872679045,
+            "total": 0.023872679045092837
+          }
+        },
+        "per_size": {
+          "1": {
+            "n": 81,
+            "over": {
+              "planning": 0,
+              "return_path": 0,
+              "service": 3,
+              "total": 3
+            },
+            "rate": {
+              "planning": 0.0,
+              "return_path": 0.0,
+              "service": 0.037037037037037035,
+              "total": 0.037037037037037035
+            }
+          },
+          "2": {
+            "n": 168,
+            "over": {
+              "planning": 0,
+              "return_path": 1,
+              "service": 7,
+              "total": 5
+            },
+            "rate": {
+              "planning": 0.0,
+              "return_path": 0.005952380952380952,
+              "service": 0.041666666666666664,
+              "total": 0.02976190476190476
+            }
+          },
+          "3": {
+            "n": 94,
+            "over": {
+              "planning": 0,
+              "return_path": 5,
+              "service": 1,
+              "total": 0
+            },
+            "rate": {
+              "planning": 0.0,
+              "return_path": 0.05319148936170213,
+              "service": 0.010638297872340425,
+              "total": 0.0
+            }
+          },
+          "4": {
+            "n": 11,
+            "over": {
+              "planning": 0,
+              "return_path": 1,
+              "service": 0,
+              "total": 0
+            },
+            "rate": {
+              "planning": 0.0,
+              "return_path": 0.09090909090909091,
+              "service": 0.0,
+              "total": 0.0
+            }
+          },
+          "5": {
+            "n": 3,
+            "over": {
+              "planning": 0,
+              "return_path": 1,
+              "service": 1,
+              "total": 1
+            },
+            "rate": {
+              "planning": 0.0,
+              "return_path": 0.3333333333333333,
+              "service": 0.3333333333333333,
+              "total": 0.3333333333333333
+            }
+          },
+          "6": {
+            "n": 20,
+            "over": {
+              "planning": 0,
+              "return_path": 0,
+              "service": 0,
+              "total": 0
+            },
+            "rate": {
+              "planning": 0.0,
+              "return_path": 0.0,
+              "service": 0.0,
+              "total": 0.0
+            }
+          }
+        }
+      }
+    }
+  },
+  "modes": {
+    "4_groups": "calendar",
+    "4_spread": "calendar",
+    "4_sync": "fixed",
+    "5_groups": "fixed",
+    "5_spread": "calendar",
+    "5_sync": "calendar",
+    "6_groups": "fixed",
+    "6_spread": "fixed",
+    "6_sync": "calendar"
+  },
+  "profiles": {
+    "original": {
+      "per_size": {
+        "1": {
+          "n": 117,
+          "planning_p95_ns": 156404,
+          "return_p95_ns": 1349415,
+          "service_p95_ns": 109231246,
+          "source": "fleet",
+          "weak_sample": false
+        },
+        "2": {
+          "n": 352,
+          "planning_p95_ns": 137421,
+          "return_p95_ns": 1464551,
+          "service_p95_ns": 142205501,
+          "source": "fleet",
+          "weak_sample": false
+        },
+        "3": {
+          "n": 145,
+          "planning_p95_ns": 125662,
+          "return_p95_ns": 1610418,
+          "service_p95_ns": 151440885,
+          "source": "fleet",
+          "weak_sample": false
+        },
+        "4": {
+          "n": 146,
+          "planning_p95_ns": 218916,
+          "return_p95_ns": 1800388,
+          "service_p95_ns": 183551506,
+          "source": "fleet",
+          "weak_sample": false
+        },
+        "5": {
+          "n": 86,
+          "planning_p95_ns": 300857,
+          "return_p95_ns": 1634698,
+          "service_p95_ns": 202998732,
+          "source": "fleet",
+          "weak_sample": false
+        },
+        "6": {
+          "n": 60,
+          "planning_p95_ns": 211579,
+          "return_p95_ns": 1889366,
+          "service_p95_ns": 219999382,
+          "source": "fleet",
+          "weak_sample": false
+        }
+      },
+      "planning_ns": 500000,
+      "profile_ns": {
+        "1": 109231246,
+        "2": 142205501,
+        "3": 151440885,
+        "4": 183551506,
+        "5": 202998732,
+        "6": 219999382
+      },
+      "return_ns": 2000000
+    },
+    "updated": {
+      "per_size": {
+        "1": {
+          "n": 286,
+          "planning_p95_ns": 121456,
+          "return_p95_ns": 994695,
+          "service_p95_ns": 97582655,
+          "source": "fleet",
+          "weak_sample": false
+        },
+        "2": {
+          "n": 517,
+          "planning_p95_ns": 124270,
+          "return_p95_ns": 1166132,
+          "service_p95_ns": 121889862,
+          "source": "fleet",
+          "weak_sample": false
+        },
+        "3": {
+          "n": 309,
+          "planning_p95_ns": 102244,
+          "return_p95_ns": 1606060,
+          "service_p95_ns": 137710745,
+          "source": "fleet",
+          "weak_sample": false
+        },
+        "4": {
+          "n": 51,
+          "planning_p95_ns": 164928,
+          "return_p95_ns": 1865510,
+          "service_p95_ns": 162332356,
+          "source": "fleet",
+          "weak_sample": false
+        },
+        "5": {
+          "n": 26,
+          "planning_p95_ns": 184846,
+          "return_p95_ns": 1487179,
+          "service_p95_ns": 180308043,
+          "source": "fleet",
+          "weak_sample": false
+        },
+        "6": {
+          "n": 20,
+          "planning_p95_ns": 186563,
+          "return_p95_ns": 1760423,
+          "service_p95_ns": 194499399,
+          "source": "fleet",
+          "weak_sample": false
+        }
+      },
+      "planning_ns": 500000,
+      "profile_ns": {
+        "1": 97582655,
+        "2": 121889862,
+        "3": 137710745,
+        "4": 162332356,
+        "5": 180308043,
+        "6": 194499399
+      },
+      "return_ns": 2000000
+    }
+  },
+  "source": {
+    "b0_n4_groups_calendar.json": "5f32e5c611267c000ac83b9a1754b0768aa53d084d7cc16ec9aecee23b65d983",
+    "b0_n4_spread_calendar.json": "9a8be94ddcd47ee19d73226f2951ad8ac2b737a4acf886df67a7c9afffe7b70e",
+    "b0_n4_sync_fixed.json": "2aa8291e92003ad29b9337a130526f9144857cb1478cffec40257decbac2b6b9",
+    "b0_n5_groups_fixed.json": "67cf34823839063078ad291b48042fe9e73be53749571d4883bcd94bdd6db8b6",
+    "b0_n5_spread_calendar.json": "9ab4756f4327fee80eea713b1cc2fac8eef12b83dd2e662ec61592d609a946c3",
+    "b0_n6_groups_fixed.json": "b279fdebd924251e5b4c7d8e7ebfc16e7187595ae20dd97b2807b262095285ce",
+    "b0_n6_spread_fixed.json": "80403a4fe7bdac1126f6fa78e11cbbcd7c019fad7210ed8fc1e36bb7d82c1007",
+    "b1_n4_groups_calendar.json": "d207e572acd1805460f096f87da4cf6bd972a4e5dedb9e9a62bd988c916b754d",
+    "b1_n4_spread_calendar.json": "413626a43bbd644990a85066d722d9785620ca5a4ead87f75ba1adf057ce8174",
+    "b1_n5_groups_fixed.json": "f71ec26434b23a6bf9c0d79af230e412695d440b62ed6e6483a245e25f1e9168",
+    "b1_n5_spread_calendar.json": "a6f880b173c763d4bc2ce28a47bb13cd08d303d84963b700e6d2416419d324c7",
+    "b1_n5_sync_calendar.json": "19e7ae99356c21a859e6c294f5ad7d0081f65f9b92413f1d31c51d23a81bbac0",
+    "b1_n6_groups_fixed.json": "a4605b75c98641e26d460592de2bfacd39a2368f7db6780b471f53b0814fa2a5",
+    "b1_n6_spread_fixed.json": "b8b4f1d054a33febf353e23bf1359f0622d96cfe665d37aba8830a1d13d33d6b",
+    "b2_n4_groups_calendar.json": "8f8eaee6ef80caac7cf0ffad18b722add191d0cef855e6c4e51482598e01299b",
+    "b2_n4_spread_calendar.json": "f987f6caa62dcf9e5f7d461d42d2930f7b65d7725b6055ca0c1c2807bb5713a1",
+    "b2_n5_groups_fixed.json": "e14347721e4d0cb28399b6e7a74aa637cb0ece004868519f254c0f21da4055d4",
+    "b2_n5_spread_calendar.json": "b090d44da7fc6b4410637bc8f7a8e23a6a90595df71ab628529b580b7ae4be15",
+    "b2_n6_groups_fixed.json": "0cb046025bcff8a3d0f604c0e25f941d6ebe197d21c4623adf5d331da65d3fa2",
+    "b2_n6_spread_fixed.json": "fea671f6c6ecc4f2caa8ec2c9aff5bdbe70cb26af2ea77bf1271818411b273f5",
+    "b2_n6_sync_calendar.json": "bc081d25fae418da55404ec3b430e4dedf6cfd1cb6990cfbfe6ffceb7ca53ddd",
+    "clients_0.json": "022a0c10dd3c8cc2340ea17aa9cd0f20a288ef883ba6d7900eeb191125adf0c8",
+    "clients_1.json": "7cfe7b8647a9c3fd56f26a89e30d86f466360a71ef9118ae2eaf059389bdc034",
+    "clients_2.json": "f163da60713e7ba8e3705db7a53f990806ce4d198b74cabd48261130592f03f2",
+    "manifest.json": "a3f7fd68aa15b99f82d5c597eebfec4e319f73f0e8f2b9768886f98da7eddc52"
+  }
+}

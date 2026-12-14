@@ -1,0 +1,91 @@
+{
+  "assignments": 72,
+  "change_percentage_points": -6.224757343992718,
+  "deployed_runtime_control": false,
+  "eligible_before_probes": [],
+  "fast_queues": 6,
+  "issued": 2013,
+  "label_gate": false,
+  "loss_rates": [
+    0.08625592417061612,
+    0.024008350730688934
+  ],
+  "offline_control": true,
+  "required_blocks": 2,
+  "scope": "For this archive there are no qualifying cases before the repeated-probe step. An offline control cannot certify tuned fleet inference.",
+  "selected_trials": 0,
+  "service_times": {
+    "b2_strict_001": {
+      "3": {
+        "adapter_ns": 228765223,
+        "warm_sample_ns": [
+          178201620,
+          177245504
+        ]
+      },
+      "6": {
+        "adapter_ns": 386833034,
+        "warm_sample_ns": [
+          311753168,
+          311592412
+        ]
+      }
+    },
+    "b2_strict_002": {
+      "3": {
+        "adapter_ns": 215534195,
+        "warm_sample_ns": [
+          177960195,
+          177883164
+        ]
+      },
+      "6": {
+        "adapter_ns": 359237654,
+        "warm_sample_ns": [
+          311757503,
+          311285364
+        ]
+      }
+    },
+    "b2_tuned_001": {
+      "3": {
+        "adapter_ns": 133424036,
+        "warm_sample_ns": [
+          86501414,
+          85776552
+        ]
+      },
+      "6": {
+        "adapter_ns": 208072921,
+        "warm_sample_ns": [
+          144295790,
+          143701306
+        ]
+      }
+    },
+    "b2_tuned_002": {
+      "3": {
+        "adapter_ns": 134470763,
+        "warm_sample_ns": [
+          86881168,
+          86080258
+        ]
+      },
+      "6": {
+        "adapter_ns": 193258133,
+        "warm_sample_ns": [
+          142853082,
+          142692869
+        ]
+      }
+    }
+  },
+  "timing_decision": {
+    "consecutive_rate_not_higher": true,
+    "late_at_most_one_percent": true,
+    "loss_rate_lower": true,
+    "prefer_updated": true
+  },
+  "updated_supported_blocks": 0,
+  "visible_decisions": 584
+}
